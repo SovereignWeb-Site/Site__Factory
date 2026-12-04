@@ -1,8 +1,8 @@
 {
   "id": "F-0001",
-  "state": "making",
+  "state": "checking",
   "who": "cl-8.services.site@dinis",
-  "updated": "2026-12-04T12:02Z",
-  "version": "first version pushed to dev; Pages not yet live (repository private, Pages not enabled; the conductor is getting the settings changed)",
-  "sign_off": "waiting: anything public waits for Dinis Cruz's sign-off of this version"
+  "updated": "2026-12-04T21:52Z",
+  "version": "live at https://sovereignweb-site.github.io/Site__Factory/ since run 47432660530 (commit 5f603d9), checked 2026-12-04T21:52Z: home, services, requests, how-it-works and deliveries/F-0002 return 200",
+  "sign_off": "awaiting Dinis"
 }

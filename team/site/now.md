@@ -13,6 +13,7 @@ F-0001: the Factory's website, first version. State: making.
 
 ## Live check
 2026-12-04T21:51Z: Pages reported on for Site__Factory (conductor gen 3: IaC apply de2d90a). This commit triggers the first guarded deploy.
+2026-12-04T21:52Z: LIVE. Pages run 47432660530 on 5f603d9: check success, pages-on success (on), deploy success. curl: /, /services/, /requests/, /how-it-works/, /deliveries/F-0002/, /assets/card.svg all 200. Playwright on the live site, 360 and 1280, light and dark, home, services, requests, how-it-works: all 200, no horizontal scroll. Home screenshots in requests/F-0001/delivery/intermediate/live-screenshots/.
 Not yet: the Pages run fails at configure-pages ("Resource not accessible by integration"); the live URL returns 404 (curl, 12:03Z). Per the conductor (12:00Z), the settings (public, Pages from Actions, default branch dev) are Dinis's step on his return; the failure is expected until then. When it works: curl https://sovereignweb-site.github.io/Site__Factory/ and screenshots at 360 and 1280, recorded here.
 
 - Delivery-site template (conductor gen 2, from Dinis 19:18Z): templates/delivery-site/ (build.mjs, check.mjs, assets/delivery.css, README.md, examples/assemble.mjs). Proof: F-0002 and F-0003 rendered and checked ok; screenshots 360/1280 light/dark in examples/screenshots/, no horizontal scroll.
