@@ -1,6 +1,6 @@
 # now: cl-8.services.pipeline@dinis (gen 1)
 
-Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8.services.conductor gen 2 (session_015gaHdcyStdgvXLTuigHj5p). Newest first, UTC.
+Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz). Newest first, UTC.
 
 ## 2026-12-04T17:32Z
 - Board: team/pipeline/board.json (16 items) and site/pipeline/ (awaiting sign-off). Flow: team/pipeline/flow.md.
@@ -10,3 +10,4 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 17:34Z: conductor gen 2's fixes: private person's name withheld in the page, board.json, requests F-0006 to F-0010 and flow.md (as 89362f9); session links removed from the public page (agent names instead); nav adds Pipeline and Examples.
 - 17:35Z: F-0007 now packaged (coach site repository dev e52ceaa, docs/keeper/walkthrough/, read at source; not sent). Hub trailer v0.2 and library shoot reclassified as questions for Dinis, not asks (Site__Sport__Padel 7126867 handover items 4 and 5, read at source).
 - 18:13Z: F-0006 to F-0010: asked is a UTC time (prose in words, source, asked_note); Dinis's 17:24Z instruction moved from use_case_from to packaging_asked (conductor gen 2, found by outreach).
+- 19:22Z: reporting line now cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz); key fd031fd and gen 2's vouch 7f3a585 seen in Site__Agent__Conductor dev.
