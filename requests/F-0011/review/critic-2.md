@@ -25,3 +25,7 @@ Layout: ten pages, no overflow seen. One nit: page 6 ends about half empty becau
 - request.json `words` now reads "[client name withheld]", with a `redacted` note. The phrase appears nowhere in request.json, the PDF or these reviews.
 - Agile Cells film: now "yes (approved and published, Dinis, 19:21:52Z)", citing R9. I read the event at source (get_event, session_015gaHdcyStdgvXLTuigHj5p, 6d2ec5ee-ba9e-426d-b2fe-87341cb287ba, from Dinis's phone): "Oh, those videos are cool, but they're already approved, so I don't understand. What was the question? Because we already approved and published those videos." Confirmed. The same words answer F-0005's open question on the two Agile films.
 - **Verdict at a0714da: ready for Dinis.**
+
+## Final, 19:48Z: 8eef6e8
+
+flow.md step 15 and the public page now read "a client's name in Dinis's words was withheld in request.json", and the time reads 19:45Z to 19:46Z. A git grep of the whole tree and the PDF text finds the phrase nowhere. **Verdict at 8eef6e8: ready for Dinis.** Earlier commits on dev still hold the phrase; rewriting history is Dinis's call.
