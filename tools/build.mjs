@@ -185,7 +185,7 @@ ${STEPS}
 </ul>
 <p>See <a href="../requests/">every request and its state</a>.</p>
 <h2>Who makes it</h2>
-<p>Sovereign Web's agents do the work. Each agent signs every commit with its own key, and its public key is kept with the work. A human signs off each delivery before it is published.</p>
+<p>Sovereign Web's agents do the work. Each agent signs every commit with its own key, and its public key is kept with the work. A human signs off each delivery before it is shared.</p>
 <h2>What it is not</h2>
 <ul>
 <li>Not priced yet: every service is beta.</li>
@@ -193,6 +193,14 @@ ${STEPS}
 <li>No server code, no cookies and no tracking: this site is static.</li>
 </ul>
 ` });
+
+// A sign-off counts only when status.json's sign_off is an object with signed_by and signed_at,
+// or a string starting "signed by". Anything else (missing, "awaiting ...") is awaiting sign-off.
+// tools/check.mjs uses the same rule.
+export function isSigned(so) {
+  if (so && typeof so === 'object') return Boolean(so.signed_by && so.signed_at);
+  return typeof so === 'string' && /^signed by\b/i.test(so.trim());
+}
 
 // Requests list, from requests/F-NNNN/
 const reqDir = path.join(ROOT, 'requests');
@@ -202,7 +210,7 @@ const rows = fs.readdirSync(reqDir).filter(d => /^F-\d{4}$/.test(d)).sort().map(
   const st = fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, 'utf8')) : {};
   const svc = SERVICES.find(s => s.name.toLowerCase() === String(r.service).toLowerCase());
   const delivered = fs.existsSync(path.join(SITE, 'deliveries', id, 'index.html'));
-  return { id, service: r.service, svc, title: r.title, state: st.state || r.status, updated: st.updated || r.updated, delivered };
+  return { id, service: r.service, svc, title: r.title, state: st.state || r.status, updated: st.updated || r.updated, delivered, signed: isSigned(st.sign_off) };
 });
 out['requests/index.html'] = page({
   rel: 'requests/', title: 'Requests', h1: 'Requests',
@@ -213,9 +221,10 @@ out['requests/index.html'] = page({
 <table class="requests">
 <thead><tr><th scope="col">Id</th><th scope="col">Service</th><th scope="col">Title</th><th scope="col">State</th></tr></thead>
 <tbody>
-${rows.map(r => `<tr><td data-label="Id">${r.delivered ? `<a href="../deliveries/${r.id}/">${r.id}</a>` : r.id}</td><td data-label="Service">${r.svc ? `<a href="../services/${r.svc.slug}/">${esc(r.service)}</a>` : esc(r.service)}</td><td data-label="Title">${esc(r.title)}</td><td data-label="State"><span class="state">${esc(r.state)}</span> <small>(updated ${esc(r.updated)})</small></td></tr>`).join('\n')}
+${rows.map(r => `<tr><td data-label="Id">${r.delivered ? `<a href="../deliveries/${r.id}/">${r.id}</a>` : r.id}</td><td data-label="Service">${r.svc ? `<a href="../services/${r.svc.slug}/">${esc(r.service)}</a>` : esc(r.service)}</td><td data-label="Title">${esc(r.title)}</td><td data-label="State"><span class="state">${esc(r.state)}</span>${r.signed ? ' <span class="signed">signed off</span>' : ' <span class="wait">awaiting sign-off</span>'} <small>(updated ${esc(r.updated)})</small></td></tr>`).join('\n')}
 </tbody>
 </table>
+<p class="wait banner"><strong>Nothing listed here is signed off yet unless it says so: each delivery waits for a human sign-off before it is shared.</strong></p>
 <p>The states are requested, scoped, making, checking and delivered. A request links to its vault once the delivery is published.</p>
 <p>For now the Factory takes requests from inside Sovereign Web only.</p>
 ` });

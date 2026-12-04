@@ -1,7 +1,7 @@
 // Checks every HTML page in site/ before a push. Usage, from the repository root:  node tools/check.mjs
 // Checks: doctype, lang, viewport, title, description, Open Graph and Twitter tags; internal links and
 // assets resolve; no external scripts, stylesheets or fonts; no inline script; images have alt text;
-// one h1 and headings in order; no em dashes. Exits 1 on any failure. No dependencies.
+// one h1 and headings in order; no em dashes; unsigned deliveries show an "awaiting sign-off" banner. Exits 1 on any failure. No dependencies.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -73,6 +73,22 @@ for (const f of files.filter(f => f.endsWith('.svg'))) {
   if (/<script/i.test(svg)) bad(f, 'script in SVG');
   if (/(?:href|src)="(https?:)?\/\//i.test(svg)) bad(f, 'external reference in SVG');
 }
+// delivery pages: unless status.json records a signed sign-off, the page must show an "awaiting sign-off"
+// banner (an element with class "wait") before its first h2. Signed: sign_off is {signed_by, signed_at}
+// or a string starting "signed by" (same rule as tools/build.mjs).
+const isSigned = so => (so && typeof so === 'object') ? Boolean(so.signed_by && so.signed_at)
+  : typeof so === 'string' && /^signed by\b/i.test(so.trim());
+for (const f of pages.filter(f => /^deliveries\/F-\d{4}\/index\.html$/.test(path.relative(SITE, f).split(path.sep).join('/')))) {
+  const id = path.relative(SITE, f).split(path.sep)[1];
+  const sf = path.join(process.cwd(), 'requests', id, 'status.json');
+  const st = fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, 'utf8')) : {};
+  if (isSigned(st.sign_off)) continue;
+  const top = fs.readFileSync(f, 'utf8').split(/<h2\b/i)[0];
+  const ok = [...top.matchAll(/<(\w+)\b[^>]*class="[^"]*\bwait\b[^"]*"[^>]*>([\s\S]*?)<\/\1>/gi)]
+    .some(m => /awaiting[\s\S]*sign-off/i.test(m[2].replace(/<[^>]+>/g, '')));
+  if (!ok) bad(f, `no "awaiting sign-off" banner (class="wait") before the first h2, and requests/${id}/status.json has no signed sign_off`);
+}
+
 // nothing private in the public site
 for (const f of files) if (/(^|\/)keys\//.test(path.relative(SITE, f))) bad(f, 'keys/ must not be in site/');
 
