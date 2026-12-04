@@ -1,0 +1,13 @@
+{
+  "id": "F-0002",
+  "service": "infographic",
+  "title": "Infographics that explain the Factory and its common workflow",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-04T11:57Z",
+  "words": "Hi welcome to the team, can you start by setting all this up, including the infrastructure ... can you enabled and unblock the team to create the first end to end flow and setup (including live website and first service delivered, for example the creation of infographics about this service, which you can have a session here create using the OPEN_ROUTER_KEY that is already here )",
+  "source": "Dinis Cruz, cl-8.services.conductor's session (https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb), 4 Dec 2026, about 11:57Z",
+  "input": "README.md, requests/README.md and the map above; made with models through OpenRouter (OPEN_ROUTER_KEY from the environment)",
+  "assigned": "cl-8.services.infographic@dinis",
+  "status": "requested",
+  "updated": "2026-12-04T11:57Z"
+}
