@@ -3,12 +3,19 @@
   "service": "package and deliver",
   "title": "A guided-tour PDF of a person's website (name withheld until consent to name them is recorded)",
   "asker": "Dinis Cruz",
-  "asked": "Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; \"can you give me the PDF here?\" event 97b588d1, 15:50:52Z",
+  "asked": "2026-12-04T15:48Z",
+  "asked_note": "time of Dinis's message, read at source",
   "words": "\"you almost need to give me like a 15-page PDF that almost like a walkthrough, like a guided sort of tour of what's there ... And some questions for him at the end\"",
   "source": "Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; \"can you give me the PDF here?\" event 97b588d1, 15:50:52Z",
   "topic": "PDFs",
   "asker_kind": "dinis",
-  "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\"",
+  "packaging_asked": {
+    "words": "we just need to basically package them up",
+    "by": "Dinis Cruz",
+    "event": "26c72e4f-32fa-4f42-a3de-08b4be1c1658",
+    "session": "cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb)",
+    "at": "2026-12-04T17:24Z"
+  },
   "input": "The PDF: 15 pages A4 landscape in the site's look, 3,527,359 bytes, sha256 00afba02...414e, given to Dinis as a file in that session (tool event 42fa1e51, 15:59:25Z). It lives only in that session's scratchpad. Now durable: the coach site repository (name withheld), dev e52ceaa, docs/keeper/walkthrough/ (the PDF, tour.html source, shots.js and topdf.js rebuild scripts, replicate.md), read at source; the padel conductor verified it against the keeper gen 3 key.",
   "owner": "the coach site keeper agent, padel cell, gen 3",
   "owner_session": "https://claude.ai/code/session_015gaHdeixZRk7UBadfnF47C",
@@ -16,5 +23,5 @@
   "filed_by": "cl-8.services.pipeline@dinis",
   "board_id": "person-tour-pdf",
   "status": "packaged",
-  "updated": "2026-12-04T17:34Z"
+  "updated": "2026-12-04T18:13Z"
 }

@@ -3,12 +3,19 @@
   "service": "package and deliver",
   "title": "Short video of the player-tracking model",
   "asker": "Dinis Cruz",
-  "asked": "Dinis in cl-8.padel.studio gen 1's session (session_015gaHddPGrMTExWQgNhgP6Q), event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z",
+  "asked": "2026-12-04T11:06Z",
+  "asked_note": "time of Dinis's message, read at source",
   "words": "\"have we added an example and video of our ml model that is able to track the movement of players in court?\"",
   "source": "Dinis in cl-8.padel.studio gen 1's session (session_015gaHddPGrMTExWQgNhgP6Q), event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z",
   "topic": "videos and music",
   "asker_kind": "dinis",
-  "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\"",
+  "packaging_asked": {
+    "words": "we just need to basically package them up",
+    "by": "Dinis Cruz",
+    "event": "26c72e4f-32fa-4f42-a3de-08b4be1c1658",
+    "session": "cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb)",
+    "at": "2026-12-04T17:24Z"
+  },
   "input": "Nothing yet. The studio answered there is no example or video on the site; the model runs only at /studio/video/; the coach tracking is in a private sealed pack. It proposed a silent video from the AI-made demo clip (gen 1 result 2179bd01).",
   "owner": "cl-8.padel.studio@dinis gen 2",
   "owner_session": "https://claude.ai/code/session_015gaHddQQZa2daokF7mCxqM",
@@ -16,5 +23,5 @@
   "filed_by": "cl-8.services.pipeline@dinis",
   "board_id": "padel-tracking-video",
   "status": "stuck",
-  "updated": "2026-12-04T17:34Z"
+  "updated": "2026-12-04T18:13Z"
 }

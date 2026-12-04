@@ -3,12 +3,19 @@
   "service": "package and deliver",
   "title": "Animated film of the Lambda flows and the design pages (aws ephemeral site)",
   "asker": "Dinis Cruz",
-  "asked": "Dinis in cl-8.aws.lambda gen 2's session (session_015gaHdaXuvjWwSSnuJj5bG6), events 9edc388a-3465-43fa-8b8c-e6bc1ad15872 (04:23:55Z) and 4b836f9e-2464-487f-bd97-a290d463b526 (04:25:24Z)",
+  "asked": "2026-12-04T04:23Z",
+  "asked_note": "time of Dinis's message, read at source",
   "words": "\"can you create a whole set of pages that have the architecture diagram, the flows? ... work with the studio team to create programmatically visualizations of this\"; \"They really could do with a very big animation\"",
   "source": "Dinis in cl-8.aws.lambda gen 2's session (session_015gaHdaXuvjWwSSnuJj5bG6), events 9edc388a-3465-43fa-8b8c-e6bc1ad15872 (04:23:55Z) and 4b836f9e-2464-487f-bd97-a290d463b526 (04:25:24Z)",
   "topic": "videos and music",
   "asker_kind": "dinis",
-  "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\"",
+  "packaging_asked": {
+    "words": "we just need to basically package them up",
+    "by": "Dinis Cruz",
+    "event": "26c72e4f-32fa-4f42-a3de-08b4be1c1658",
+    "session": "cl-8.services.conductor gen 1 (session_015gaHda2gXZVF5MnamQUQdb)",
+    "at": "2026-12-04T17:24Z"
+  },
   "input": "Five design pages (Site__Agent__AWS 2ed8d3d) and a rebuilt site with a 2 min 36 s, eight-scene three.js film and scene lab (ad1787d), at aws.agents.sovereignweb.site/factory/dinis-cruz/cl-8/lambda/ephemeral/. The deploy of ad1787d was cancelled and not confirmed (gen 2 result 4e8823f4). Four Higgsfield images queued as CL8-M-001, waiting on account B's reset on Mon 7 Dec.",
   "owner": "cl-8.aws.lambda@dinis gen 4",
   "owner_session": "https://claude.ai/code/session_015gaHdbJjwWv9QB11EuHFS8",
@@ -16,5 +23,5 @@
   "filed_by": "cl-8.services.pipeline@dinis",
   "board_id": "lambda-film",
   "status": "made but not packaged",
-  "updated": "2026-12-04T17:34Z"
+  "updated": "2026-12-04T18:13Z"
 }

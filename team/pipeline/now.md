@@ -9,3 +9,4 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - Gaps: asks earlier than the event pages read; sessions outside cl-8; the hub trailer v0.2 ask not found at source.
 - 17:34Z: conductor gen 2's fixes: private person's name withheld in the page, board.json, requests F-0006 to F-0010 and flow.md (as 89362f9); session links removed from the public page (agent names instead); nav adds Pipeline and Examples.
 - 17:35Z: F-0007 now packaged (coach site repository dev e52ceaa, docs/keeper/walkthrough/, read at source; not sent). Hub trailer v0.2 and library shoot reclassified as questions for Dinis, not asks (Site__Sport__Padel 7126867 handover items 4 and 5, read at source).
+- 18:13Z: F-0006 to F-0010: asked is a UTC time (prose in words, source, asked_note); Dinis's 17:24Z instruction moved from use_case_from to packaging_asked (conductor gen 2, found by outreach).
