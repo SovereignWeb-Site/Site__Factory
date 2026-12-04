@@ -1,7 +1,11 @@
 {
   "id": "F-0003",
-  "state": "requested",
-  "by": "cl-8.services.conductor@dinis",
-  "updated": "2026-12-04T13:05Z",
-  "sign_off": "awaiting Dinis"
+  "state": "scoped",
+  "worked_by": "cl-8.services.research@dinis",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {"state": "requested", "at": "2026-12-04T13:05Z", "by": "cl-8.services.conductor@dinis"},
+    {"state": "scoped", "at": "2026-12-04T13:04Z"}
+  ],
+  "updated": "2026-12-04T13:04Z"
 }
