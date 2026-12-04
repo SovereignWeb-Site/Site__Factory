@@ -37,4 +37,4 @@ B. **The site still says "published" and still hosts the delivery before sign-of
 
 C. **Word joiners carry into copied text.** If someone copies text out of the PDF (for example into the LinkedIn post), the invisible U+2060 characters come with it. They are harmless and almost always invisible; the outreach agent may want to strip them from any text it lifts.
 
-D. **notes.md is now stale on the model point.** It still says "The two rules conflict and only Dinis can settle it", and replicate.md still points to that "open point for Dinis". CLAUDE.md on dev (25900ee) now settles it: record external models called, and the agent's own session by link. replicate.md does not yet give the research session link (flow.md does). A one-line update to both files would tidy this up; it does not affect the PDF.
+D. **Model point: closed.** When I started this pass, notes.md and replicate.md still called it an open point for Dinis. Both were updated on dev while I was reviewing (replicate.md in d6855ed, and notes.md too). Each now records the research session by link (https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89), as CLAUDE.md asks (25900ee). Nothing left to do.
