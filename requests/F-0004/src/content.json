@@ -1,7 +1,7 @@
 {
   "fictional_note": {
-    "en": "Fictional example. Marigold Studio and Forno da Ponte are invented; any likeness to a real business is chance.",
-    "pt": "Exemplo fictício. A Marigold Studio e o Forno da Ponte são inventados; qualquer semelhança com uma empresa real é coincidência."
+    "en": "Fictional example. Brisa Lenta Studio and Forno da Ponte are invented; any likeness to a real business is chance.",
+    "pt": "Exemplo fictício. A Brisa Lenta Studio e o Forno da Ponte são inventados; qualquer semelhança com uma empresa real é coincidência."
   },
   "draft_note": {
     "en": "Draft for discussion.",
@@ -11,25 +11,25 @@
     {
       "id": 1,
       "from": "Dinis Cruz",
-      "to": "Marigold Studio",
+      "to": "Brisa Lenta Studio",
       "title": {
         "en": "The factory behind your clients' sites",
-        "pt": "A fábrica por trás dos sites dos seus clientes"
+        "pt": "A fábrica por trás dos sites dos vossos clientes"
       },
       "subtitle": {
-        "en": "From Dinis Cruz to Marigold Studio, a creative agency",
-        "pt": "De Dinis Cruz para a Marigold Studio, uma agência criativa"
+        "en": "From Dinis Cruz to Brisa Lenta Studio, a creative agency",
+        "pt": "De Dinis Cruz para a Brisa Lenta Studio, uma agência criativa"
       },
       "paragraphs": {
         "en": [
-          "Marigold Studio makes the ideas, the look and the relationship with each client. What I bring is the factory behind the client's site: a small team of AI agents, guided by one person, that builds, checks and keeps a site running, with every step written down in an open repository. It is open, not rented: the code, the history and the address belong to the client, and the way of working is yours to see and to copy.",
-          "You keep the client. You keep the design. The agents work inside your design rules, so every change a client asks for looks like Marigold made it, because the rules are Marigold's. Your team stays on the creative work; the factory takes the build, the checks and the late-night fixes.",
+          "Brisa Lenta Studio makes the ideas, the look and the relationship with each client. What I bring is the factory behind the client's site: a small team of AI agents, guided by one person, that builds, checks and keeps a site running, with every step written down in an open repository. It is open, not rented: the code, the history and the address belong to the client, and the way of working is yours to see and to copy.",
+          "You keep the client. You keep the design. The agents work inside your design rules, so every change a client asks for looks like Brisa Lenta made it, because the rules are Brisa Lenta's. Your team stays on the creative work; the factory takes the build, the checks and the fixes.",
           "Nobody is locked in. If you or your client want to move, the files and the history move with you, today or later. This is a draft for discussion: tell us what fits your studio, and we will shape it with you."
         ],
         "pt": [
-          "A Marigold Studio cria as ideias, a imagem e a relação com cada cliente. O que eu trago é a fábrica por trás do site do cliente: uma pequena equipa de agentes de IA, guiada por uma pessoa, que constrói, verifica e mantém o site a funcionar, com cada passo registado num repositório aberto. É aberto, não alugado: o código, o histórico e o endereço pertencem ao cliente, e a forma de trabalhar está à vista, para ver e copiar.",
-          "O cliente continua a ser vosso. O design continua a ser vosso. Os agentes trabalham dentro das vossas regras de design, por isso cada alteração que um cliente pede parece feita pela Marigold, porque as regras são da Marigold. A vossa equipa fica com o trabalho criativo; a fábrica fica com a construção, as verificações e as correções a meio da noite.",
-          "Ninguém fica preso. Se vocês ou o vosso cliente quiserem mudar, os ficheiros e o histórico vão convosco, hoje ou mais tarde. Isto é um rascunho para discussão: digam-nos o que serve ao vosso estúdio, e damos-lhe forma convosco."
+          "A Brisa Lenta Studio cria as ideias, a imagem e a relação com cada cliente. O que eu trago é a fábrica por trás do site do cliente: uma pequena equipa de agentes de IA, guiada por uma pessoa, que constrói, verifica e mantém o site a funcionar, com cada passo registado num repositório aberto. É aberto, não alugado: o código, o histórico e o endereço pertencem ao cliente, e a forma de trabalhar está à vista, para ver e copiar.",
+          "O cliente continua a ser vosso. O design continua a ser vosso. Os agentes trabalham dentro das vossas regras de design, por isso cada alteração que um cliente pede parece feita pela Brisa Lenta, porque as regras são da Brisa Lenta. A vossa equipa fica com o trabalho criativo; a fábrica fica com a construção, as verificações e as correções.",
+          "Ninguém fica preso. Se vocês ou o vosso cliente quiserem mudar, os ficheiros e o histórico vão convosco, hoje ou mais tarde. Isto é um rascunho para discussão: digam-nos o que faz sentido para o vosso estúdio, e damos-lhe forma convosco."
         ]
       },
       "points": {
@@ -40,11 +40,11 @@
           ],
           [
             "You keep the client",
-            "Marigold stays the face and the relationship."
+            "Brisa Lenta stays the face and the relationship."
           ],
           [
             "You keep the design",
-            "The agents work inside Marigold's design rules."
+            "The agents work inside Brisa Lenta's design rules."
           ],
           [
             "Your team stays creative",
@@ -62,14 +62,14 @@
           ],
           [
             "O cliente é vosso",
-            "A Marigold continua a ser a cara e a relação."
+            "A A Brisa Lenta continua a ser a cara e a relação."
           ],
           [
             "O design é vosso",
-            "Os agentes trabalham dentro das regras da Marigold."
+            "Os agentes trabalham dentro das regras da Brisa Lenta."
           ],
           [
-            "A equipa fica no criativo",
+            "A vossa equipa fica com o criativo",
             "A fábrica fica com a construção, as verificações e as correções."
           ],
           [
@@ -81,15 +81,15 @@
     },
     {
       "id": 2,
-      "from": "Marigold Studio",
+      "from": "Brisa Lenta Studio",
       "to": "Forno da Ponte",
       "title": {
         "en": "A website Forno da Ponte owns",
         "pt": "Um site que é do Forno da Ponte"
       },
       "subtitle": {
-        "en": "From Marigold Studio to Forno da Ponte, a family bakery",
-        "pt": "Da Marigold Studio para o Forno da Ponte, uma padaria familiar"
+        "en": "From Brisa Lenta Studio to Forno da Ponte, a family bakery",
+        "pt": "Da Brisa Lenta Studio para o Forno da Ponte, uma padaria familiar"
       },
       "paragraphs": {
         "en": [
@@ -98,9 +98,9 @@
           "It is a gradual move, not a big bang: one page at a time, with the old site running until the new one is ready. This is a draft for discussion, made only from invented details about a fictional bakery; with your own story and photographs it would be far better."
         ],
         "pt": [
-          "O Forno da Ponte deve ser dono do seu site como é dono dos seus fornos. Propomos um site que é vosso: os ficheiros, o histórico e o endereço ficam num sítio que vocês controlam, e podem ir para qualquer lado.",
-          "Construímos sobre o que já têm, não a partir do zero. A vossa equipa muda o pão do dia, o horário e as novidades, dentro das regras de design que definimos, e cada alteração é verificada antes de ir para o ar, para que o site pareça sempre o Forno da Ponte.",
-          "É uma mudança gradual, não de uma vez: uma página de cada vez, com o site antigo a funcionar até o novo estar pronto. Isto é um rascunho para discussão, feito apenas com detalhes inventados sobre uma padaria fictícia; com a vossa própria história e fotografias ficaria muito melhor."
+          "O Forno da Ponte deve ser dono do seu site como é dono dos seus fornos. Propomos um site que é vosso: os ficheiros, o histórico e o endereço ficam num sítio que vocês controlam, e podem ser levados para qualquer lado.",
+          "Construímos sobre o que já têm, não a partir do zero. A vossa equipa muda o pão do dia, o horário e as novidades, dentro das regras de design que definimos, e cada alteração é verificada antes de ser publicada, para que o site pareça sempre o Forno da Ponte.",
+          "É uma mudança gradual, não tudo de uma vez: uma página de cada vez, com o site antigo a funcionar até o novo estar pronto. Isto é um rascunho para discussão, feito apenas com detalhes inventados sobre uma padaria fictícia; com a vossa própria história e fotografias ficaria muito melhor."
         ]
       },
       "points": {
@@ -149,7 +149,7 @@
           ],
           [
             "Cada alteração verificada",
-            "Antes de ir para o ar."
+            "Antes de ser publicada."
           ],
           [
             "Uma mudança gradual",
@@ -164,11 +164,11 @@
     "scenes": [
       [
         "The offer",
-        "Marigold Studio offers Forno da Ponte a website the bakery owns."
+        "Brisa Lenta Studio offers Forno da Ponte a website the bakery owns."
       ],
       [
         "The bakery today",
-        "Today the site is rented: the bakery cannot see inside it or take it with them."
+        "Today the site is rented: the bakery cannot see inside it or move it elsewhere."
       ],
       [
         "Build on top",
@@ -180,7 +180,7 @@
       ],
       [
         "The design rules",
-        "Marigold sets the design rules once: colours, type, layouts."
+        "Brisa Lenta sets the design rules once: colours, type, layouts."
       ],
       [
         "The team in charge",
@@ -204,8 +204,8 @@
       ]
     ],
     "note": [
-      "A note to Marigold Studio",
-      "Please take the creative direction. This draft used only invented details about a fictional bakery, none of a real client's material or story, which would make it far better."
+      "A note to Brisa Lenta Studio",
+      "Please take the creative direction. This draft uses only invented details about a fictional bakery. Your client's own material and story would make it far better."
     ],
     "end": [
       "Fictional bakery. Real factory.",

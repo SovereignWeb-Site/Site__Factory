@@ -25,19 +25,17 @@ for line in sys.stdin:
         seen.add(h); commits.append({"commit": h, "at": t, "subject": s})
     commits.sort(key=lambda c: c["at"])
     if commits: out["repos"].append({"repo": r, "commits": len(commits), "log": commits})
-withheld = {l.strip() for l in open("team/examples/withheld.txt") if l.strip() and not l.startswith("#")}
-import re
-tokens = set()
-for w in withheld:
-    last = w.split("__")[-1]
-    tokens.add(last.replace("-", "[- ]?"))
-    tokens.update(t for t in last.split("-") if len(t) > 3 and t not in {"Site", "Folk", "Market", "Cheese", "Heritage", "Evolution"})
-name_re = re.compile(r"\b(" + "|".join(sorted(tokens, key=len, reverse=True)) + r")\b", re.I)
+import hashlib, re
+H = lambda x: hashlib.sha256(x.encode()).hexdigest()
+rows = [l.split() for l in open("team/examples/withheld.txt") if l.strip() and not l.startswith("#")]
+withheld = {v for k, v in rows if k == "repo"}; tokens = {v for k, v in rows if k == "token"}
+def redact(s):  # any word whose lower-case hash is listed becomes [withheld]
+    return re.sub(r"[A-Za-z][A-Za-z0-9]*", lambda m: "[withheld]" if H(m.group(0).lower()) in tokens else m.group(0), s)
 n = 0
 for x in out["repos"]:
     for c in x["log"]:
-        c["subject"] = name_re.sub("[withheld]", c["subject"])
-    if x["repo"] in withheld:
+        c["subject"] = redact(c["subject"])
+    if H(x["repo"]) in withheld:
         n += 1; x["repo"] = f"withheld {n} (needs consent)"; x["log"] = []
 out["repos"].sort(key=lambda x: -x["commits"])
 out["total_commits"] = sum(x["commits"] for x in out["repos"])

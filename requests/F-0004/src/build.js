@@ -32,19 +32,23 @@ function deck(p) {
   S.push(`<section class="s quote"><p>${esc(p.paragraphs[L][0])}</p></section>`);
   p.points[L].forEach(([h, t], i) => S.push(`<section class="s point"><div class="num">${i + 1}</div>${icon(i, 96)}<h2>${esc(h)}</h2><p>${esc(t)}</p></section>`));
   const roles = p.id === 1
-    ? [['The operator', 'Dinis Cruz guides the work in plain words and signs off.'], ['The agent team', 'Builds, checks and keeps the site running; signs its own work.'], ['The partner', 'Marigold Studio: the design, the creative direction, the client.'], ['The client', 'Owns the site, its files, its history and its address.']]
-    : [['Marigold Studio', 'Sets the design rules and leads the creative direction.'], ['Forno da Ponte', 'Owns the site and changes its own content.'], ['The agent team', 'Builds on top, checks every change, keeps it running.'], ['Everyone', 'Can see every step in the open repository.']];
+    ? [['The operator', 'Dinis Cruz guides the work in plain words and signs off.'], ['The agent team', 'Builds, checks and keeps the site running; signs its own work.'], ['The partner', 'Brisa Lenta Studio: the design, the creative direction, the client.'], ['The client', 'Owns the site, its files, its history and its address.']]
+    : [['Brisa Lenta Studio', 'Sets the design rules and leads the creative direction.'], ['Forno da Ponte', 'Owns the site and changes its own content.'], ['The agent team', 'Builds on top, checks every change, keeps it running.'], ['The choice', 'Every step can be kept in an open repository, if the bakery wants it.']];
   S.push(`<section class="s roles"><h2>Who does what</h2><div class="grid">${roles.map(([h, t]) => `<div><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join('')}</div></section>`);
   S.push(`<section class="s close"><p>${esc(p.paragraphs[L][2])}</p><p class="fict">${esc(C.fictional_note[L])}</p></section>`);
   const css = `${BASE}@page{size:1280px 720px;margin:0}
 .s{width:1280px;height:720px;padding:80px 96px;page-break-after:always;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
 .s::after{content:"";position:absolute;right:-120px;bottom:-120px;width:420px;height:420px;border-radius:50%;background:var(--soft)}
 .s>*{position:relative;z-index:1}
+.s .foot{position:absolute;left:96px;bottom:34px;font-size:18px;color:var(--muted);z-index:2}
+.s .tag{font-size:18px;padding:4px 14px}
 .title h1{font-size:68px;line-height:1.05;margin:24px 0 16px;color:var(--deep);max-width:980px}.title .sub{font-size:28px;color:var(--muted);margin:0 0 24px}
 .quote p{font-size:34px;line-height:1.4;max-width:1060px;border-left:8px solid var(--marigold);padding-left:32px}
 .point .num{font-size:120px;font-weight:700;color:var(--marigold);line-height:1;margin-bottom:8px}.point h2{font-size:56px;margin:16px 0 8px;color:var(--deep)}.point p{font-size:30px;color:var(--muted);max-width:900px}
 .roles h2{font-size:48px;margin:0 0 32px;color:var(--deep)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}.grid h3{font-size:28px;margin:0 0 6px;color:#8a5a00}.grid p{font-size:22px;margin:0;color:var(--ink)}
 .close p:first-child{font-size:32px;line-height:1.45;max-width:1060px}`;
+  const FOOT = `<p class="foot">${esc(C.fictional_note[L])} ${esc(C.draft_note[L])}</p>`;
+  for (let i = 0; i < S.length; i++) S[i] = S[i].replace('</section>', FOOT + '</section>');
   return { html: `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>${esc(p.title[L])}: deck</title><style>${css}</style></head><body>${S.join('')}</body></html>`, slides: S.length };
 }
 
@@ -59,7 +63,7 @@ h1{font-size:54px;margin:12px 0 4px;color:var(--deep)}.sub{font-size:24px;color:
 .card h2{font-size:30px;margin:6px 0 0;color:var(--deep);line-height:1.15}.card p{font-size:22px;margin:0;color:var(--ink);line-height:1.35}
 .foot{display:flex;justify-content:space-between;margin-top:auto;font-size:16px;color:var(--muted)}
 .journey{display:flex;align-items:center;justify-content:center;gap:22px;margin:auto 0 auto}.journey div{background:var(--deep);color:#fff;border-radius:999px;padding:16px 28px;font-size:22px;font-weight:600}.journey div.hi{background:var(--marigold)}.journey span{font-size:30px;color:var(--marigold)}`;
-  const J = p.id === 1 ? ['Dinis Cruz and the agents', 'Marigold Studio', 'The client', 'A site the client owns'] : ['Marigold sets the rules', 'The bakery changes its content', 'Every change checked', 'Live, and theirs'];
+  const J = p.id === 1 ? ['Dinis Cruz and the agents', 'Brisa Lenta Studio', 'The client', 'A site the client owns'] : ['Brisa Lenta sets the rules', 'The bakery changes its content', 'Every change checked', 'Live, and theirs'];
   const cards = pts.map(([h, t], i) => `<div class="card"><span class="n">${i + 1}</span>${icon(i, 52)}<h2>${esc(h)}</h2><p>${esc(t)}</p></div>`).join('');
   return `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>${esc(p.title[L])}: infographic</title><style>${css}</style></head><body><div class="wrap"><span class="tag">${esc(C.draft_note[L])}</span><h1>${esc(p.title[L])}</h1><p class="sub">${esc(p.subtitle[L])}</p><div class="flow">${cards}</div><div class="journey">${J.map((x, i) => (i ? '<span aria-hidden="true">&#8594;</span>' : '') + `<div class="${i === J.length - 1 ? 'hi' : ''}">${esc(x)}</div>`).join('')}</div><div class="foot"><span>${esc(C.fictional_note[L])}</span><span>Made by an agent team guided by Dinis Cruz. Open, not rented.</span></div></div></body></html>`;
 }

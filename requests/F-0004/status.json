@@ -28,9 +28,14 @@
       "state": "checking",
       "at": "2026-12-04T19:28Z",
       "note": "all credit-free pieces and three AI infographics made; to the critic next"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T19:36Z",
+      "note": "critic round 1 (c1b1e38) fixed: real partner's name removed from the folder, partner renamed Brisa Lenta Studio, Portuguese, scene 11, deck footers, page status; back to the critic"
     }
   ],
-  "updated": "2026-12-04T19:28Z",
+  "updated": "2026-12-04T19:36Z",
   "not_made": [
     {
       "piece": "soundtrack (brief 7.5)",

@@ -15,3 +15,6 @@ Re-scoped at 19:22Z from Dinis's words (request.json, `rescoped`). The original 
 
 ## Layout
 As deliverable-repos.md section 1 (Site__Agent__Conductor cce1655), so the folder can move into `Delivery__F-0004__partner-pitch-pack` unchanged: `result/`, `prompts/`, `models.json`, `outputs/`, `src/` (the build), `flow.md`, `replicate.md`, `checks.md`, `sign-off.json`, `vault/` (empty: nothing here names anyone). The mini site is built into `site/deliveries/F-0004/` here.
+
+## Why this pack is public
+Brief 7.2 says to keep the pack "in the encrypted vault, not on any public site". That rule is for a real partner and client. This pack is fictional, and Dinis asked for it to be shown ("put that on a website as an example of what's delivered", 17:23:07Z), so it is public. A pack for a real partner keeps to 7.2.
