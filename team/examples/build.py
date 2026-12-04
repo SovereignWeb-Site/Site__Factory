@@ -14,7 +14,7 @@ def link(i):
     return i["link"]
 def small(i):
     m = []
-    if i.get("repo"):
+    if i.get("repo") and (i["shareable"] == "yes" or i["repo"].endswith("/Site__Factory")):
         m.append(f'<a href="https://github.com/{e(i["repo"])}/commit/{e(i["commit"])}">{e(i["repo"].split("/")[1])} {e(i["commit"])}</a>')
     if i.get("note"): m.append(e(i["note"]))
     return f'<p class="meta">{" ".join(m)}</p>' if m else ""
