@@ -26,3 +26,6 @@
   10. scope.md says why this pack is public.
   11. "Everyone can see every step" became "Every step can be kept in an open repository, if the bakery wants it"; "late-night fixes" became "fixes".
 - Round 2 (29f8b85): review/critic-2.md, 74f5339, "ready for Dinis". Two nits left as they are: the deck footer's second line touches the arc on slide 4; a comma before "e damos-lhe".
+
+## Soundtrack (cl-8.suno, about 22:22Z)
+- Two takes from one generation, checked by cl-8.suno with Suno's listening tool (outputs/soundtrack/takes.md). 235894c9 picked: no vocals, about 104 bpm, ends about 73 s of 77 s, a peak warning. fe5f1ba8 rejected: melodic whistling. Not yet heard by this agent; not downloaded; not laid under the video until Dinis picks and says yes to download.

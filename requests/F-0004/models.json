@@ -69,11 +69,38 @@
   "total_external_cost_usd": 0.413252,
   "credits": {
     "higgsfield": 0,
-    "suno": 0,
-    "note": "No Higgsfield or Suno access in this session, so none spent; the AI infographics were made through OpenRouter instead."
+    "suno": 10,
+    "note": "Suno: 10 credits for the soundtrack (one generation, two takes), not yet downloaded. Higgsfield: none yet."
   },
   "no_model": [
     "decks, code infographics and A4 PDFs (src/build.js, Playwright)",
     "story video (src/video.html, src/render-video.js, Playwright and ffmpeg)"
-  ]
+  ],
+  "soundtrack": {
+    "made_by": "cl-8.suno@dinis, in its own session, at Dinis's yes (about 22:22Z)",
+    "model": "Suno v6",
+    "parameters": {
+      "instrumental": true,
+      "duration_s": 77,
+      "title": "A Website You Own",
+      "style": "cinematic indie folk-pop instrumental, warm plucked acoustic guitar, pizzicato strings, glockenspiel, building to a full joyful band, hopeful and playful, major key, 104 bpm, clear sections, warm ending",
+      "negative": "vocals, singing, choir, humming, dark, sad, aggressive, heavy distortion, EDM drop",
+      "lyrics_field": "section tags only ([Intro], [Verse], [Build], [Chorus], [Bridge], [Outro]), each with an [Instrumental: ...] cue"
+    },
+    "generations": 1,
+    "takes": [
+      {
+        "id": "235894c9-4d28-47c3-b2cf-f788d1279680",
+        "state": "picked by cl-8.suno; awaiting Dinis"
+      },
+      {
+        "id": "fe5f1ba8-fde9-4dcd-81ea-3f07448f0443",
+        "state": "rejected: melodic whistling (brief: no vocals)"
+      }
+    ],
+    "credits": 10,
+    "credits_source": "cl-8.services.conductor gen 3's message, 22:28Z, relaying cl-8.suno; the takes record itself does not state credits",
+    "downloaded": false,
+    "record": "outputs/soundtrack/takes.md (from Site__Agent__Suno fa2bc70)"
+  }
 }
