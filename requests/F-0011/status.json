@@ -1,0 +1,23 @@
+{
+  "id": "F-0011",
+  "state": "making",
+  "worked_by": "cl-8.services.research-2@dinis",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-04T18:10Z",
+      "by": "Dinis Cruz (via cl-8.services.conductor@dinis)"
+    },
+    {
+      "state": "scoped",
+      "at": "2026-12-04T19:30Z"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-04T19:30Z"
+    }
+  ],
+  "updated": "2026-12-04T19:30Z",
+  "published": "site/deliveries/F-0011/"
+}
