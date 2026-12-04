@@ -83,7 +83,7 @@ for k in order:
     out.append('</div></section>')
 nc = sum(1 for i in held if i["shareable"] == "needs consent")
 out.append(f'''<section><h2>Not shown yet</h2>
-<p>{nc} more made for real people or clients (coaches' sites, a tutor's site, a market demo, a heritage film, a padel film and the padel hub) wait for their consent to be shown. One pack made for a design partner (F-0004) is not shown because its originals have not been found yet.</p>
+<p>{nc} more made for real people or clients (coaches' sites, a tutor's site, a market demo, a heritage film, a padel film and the padel hub) wait for their consent to be shown.</p>
 </section>
 <section><h2>How this list was made</h2>
 <p>Each item was opened: its repository cloned and read (README, domain, latest commit) and its public link fetched. Descriptions come from each repository's own README. Nothing here is estimated. The list as data: <a href="https://github.com/SovereignWeb-Site/Site__Factory/blob/dev/team/examples/catalogue.json">team/examples/catalogue.json</a>. Request F-0005.</p>

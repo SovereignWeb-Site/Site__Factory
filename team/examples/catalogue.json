@@ -285,15 +285,15 @@
       "note": "Ask Dinis whether the book's marketing plan may be shown as an example."
     },
     {
-      "kind": "pack",
-      "title": "Partner engagement pack (F-0004)",
-      "what": "Operating model PDF in two languages, infographic, partner PDF, engagement PDF and movie made for a design partner.",
-      "link": null,
-      "repo": null,
-      "commit": null,
-      "commit_at": null,
-      "shareable": "not found yet",
-      "note": "Originals not found; see requests/F-0004/delivery/search.md."
+      "kind": "pdf",
+      "title": "The default partner pitch pack (F-0004)",
+      "what": "Two propositions, decks, infographics, A4 sheets in English and Portuguese, a story video made in code and three AI infographics, for a fictional creative agency and its fictional client.",
+      "link": "https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0004/",
+      "repo": "SovereignWeb-Site/Site__Factory",
+      "commit": "cd0cc07",
+      "commit_at": "2026-12-04T19:29:38Z",
+      "shareable": "after sign-off",
+      "note": "Delivery awaiting the critic and Dinis's sign-off."
     },
     {
       "kind": "video",
