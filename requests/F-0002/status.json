@@ -1,0 +1,11 @@
+{
+  "id": "F-0002",
+  "state": "scoped",
+  "worked_by": "cl-8.services.infographic@dinis",
+  "sign_off": "awaiting Dinis's sign-off",
+  "history": [
+    {"state": "requested", "at": "2026-12-04T11:57Z"},
+    {"state": "scoped", "at": "2026-12-04T12:00Z"}
+  ],
+  "updated": "2026-12-04T12:00Z"
+}
