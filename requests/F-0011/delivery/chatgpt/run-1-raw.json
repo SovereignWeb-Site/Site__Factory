@@ -1,0 +1,530 @@
+{
+  "request": {
+    "model": "openai/gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "You are a research analyst. Today is 4 December 2026. Research the current competitive landscape for the following question, using web search, and answer in English.\n\nQuestion: which companies or services position themselves as an outsourced \"AI engine room\", \"LLM engine room\", AI R&D lab, or outsourced technical and AI department for creative companies, advertising and marketing agencies, design and film studios, and publishers or news organisations?\n\nFor each company you find (aim for 12 to 20, real and currently operating), give:\n1. Name and website URL.\n2. What they offer, in one or two sentences.\n3. Who they say they serve (creative firms, agencies, publishers, enterprises in general).\n4. Their position, where they state it publicly, on each of these: (a) data and model sovereignty, or self-hosting, or open models; (b) no vendor lock-in, or the client owns the code and outputs; (c) work delivered in the client's own GitHub (or other git) repositories; (d) automation and CI; (e) teams of AI agents doing the work.\n5. For every claim in 4, the exact URL of the page that says it and a short verbatim quote from that page. If you cannot find a public statement, write \"not stated\". Do not guess.\n\nThen, separately:\n6. Any published figures (with source URL and verbatim quote) on what it costs, or how long it takes, for a company to set up AI capability in-house (hiring AI or ML engineers, salaries, time to hire, cost of first AI projects, failure rates of in-house AI projects), compared with outsourcing.\n7. Three or four gaps in this landscape: positions nobody in your list takes.\n\nRules: only real companies and real pages. Every URL must be one you actually found. If unsure, say so. No marketing language. Plain British English.\n"
+      }
+    ],
+    "plugins": [
+      {
+        "id": "web",
+        "max_results": 10
+      }
+    ],
+    "usage": {
+      "include": true
+    }
+  },
+  "response": {
+    "id": "gen-1796412243-OPj0iiQagTaQlaIyki4s",
+    "object": "chat.completion",
+    "created": 1796412243,
+    "model": "openai/gpt-6.2-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "# Outsourced AI capability for creative and media companies  \n**Market scan, 4 December 2026**\n\n**KoobrikLabs is the closest match to an outsourced AI and IT department for creative companies.** Ability AI is the clearest agency-facing match for self-hosting, client-owned GitHub and teams of agents doing operational work. Kartel, Contender and Comfy are closer to outsourced **creative production infrastructure** than to a whole technical department. For newsrooms, Fathm offers implementation support, but does not publish the engineering handover commitments that some generalist firms do. ([koobriklabs.com](https://koobriklabs.com/services/?utm_source=openai))\n\nI found **16 publicly offered services**, separating creative and media suppliers from broader comparators. I used public service pages, documentation and case studies as evidence of positioning, not as proof of contractual terms or past performance. **Not stated** means I did not find an explicit statement in the pages reviewed. In particular, a private vendor workspace is not the same as self-hosting; a public GitHub project is not delivery into a client\u2019s repository; and a supplier that builds agents does not necessarily use a team of agents to do the work.\n\n**Evidence key:** **(a)** data or model control, self-hosting or open models; **(b)** ownership or no lock-in; **(c)** delivery into client git; **(d)** automation and continuous integration (CI), distinguished where only one is stated; **(e)** teams of agents doing the work, distinguishing client operations from the supplier\u2019s own engineering.\n\n## 1. Creative, agency and media suppliers\n\n### 1. KoobrikLabs \u2014 https://koobriklabs.com/\nProvides managed IT and security, AI advisory, bespoke software and ongoing support. It names studios, agencies, publishers, production companies and post-production houses. ([koobriklabs.com](https://koobriklabs.com/?utm_source=openai))\n\n- **(a)** Client-controlled accounts in the readiness sprint: \u201cscripts, briefs and client data stay in accounts you control\u201d \u2014 https://koobriklabs.com/pricing/ ([koobriklabs.com](https://koobriklabs.com/pricing/))\n- **(d)** Project example, not a CI pledge: \u201cautomate the busy work of cutting and transferring comic cels\u201d \u2014 https://koobriklabs.com/ ([koobriklabs.com](https://koobriklabs.com/?utm_source=openai))\n- **(b), (c), (e):** not stated.\n\n### 2. Ability AI \u2014 https://www.ability.ai/\nAn applied AI lab that builds and can operate agents on its Trinity platform. It targets professional services firms, marketing teams, agencies and integrators; agencies can also deliver the systems to their own clients. ([ability.ai](https://www.ability.ai/?utm_source=openai))\n\n- **(a)** \u201cYou can self-host the open-source platform inside your own infrastructure.\u201d **(c)** \u201cyour agents live in your GitHub\u201d \u2014 https://www.ability.ai/ . The git claim is about the agents, not every possible deliverable. ([ability.ai](https://www.ability.ai/?utm_source=openai))\n- **(b)** \u201cYou own the systems.\u201d **(e)** \u201c14 specialized subagents for parallel task execution\u201d \u2014 https://www.ability.ai/agents-for-marketing . These agents do client marketing and operations work, not necessarily the consultancy\u2019s engineering. ([ability.ai](https://www.ability.ai/agents-for-marketing?utm_source=openai))\n- **(d)** \u201cAutomate newsletters, trend discovery, and multi-channel distribution.\u201d CI not stated \u2014 https://www.ability.ai/solutions ([ability.ai](https://www.ability.ai/solutions?utm_source=openai))\n\n### 3. Kartel \u2014 https://kartel.ai/\nCombines a creative strategy and production platform with production staff and a network of artists. It explicitly markets to brands and agencies. ([kartel.ai](https://kartel.ai/))\n\n- **(a)** \u201cAI generation runs entirely within client-isolated infrastructure.\u201d This says isolated, not self-hosted. **(b)** \u201cAll deliverables are client-owned IP\u201d and \u201cLoRA models are client IP.\u201d These are production deliverables and custom model weights, not ownership of the Kartel platform \u2014 https://www.kartel.ai/security/ ([kartel.ai](https://www.kartel.ai/security/))\n- **(d)** Production automation example: \u201cResizes one master file into every retail and social size.\u201d CI not stated \u2014 https://kartel.ai/pricing/ ([kartel.ai](https://kartel.ai/pricing/))\n- **(c), (e):** not stated. The current pricing page describes a creative agent, not a team of agents. ([kartel.ai](https://kartel.ai/pricing/))\n\n### 4. Ophelin \u2014 https://ophelin.com/\nOffers white-label builds, co-development, training and back-end technical delivery for agencies and studios, including design-focused agencies. It also sells directly to enterprises and other businesses. ([ophelin.com](https://ophelin.com/))\n\n- **(a)** Its **enterprise** offer states \u201cflexible deployment options\u2014cloud, hybrid, or on-premise.\u201d The agency page does not make the same commitment \u2014 https://ophelin.com/solutions/enterprise/ ([ophelin.com](https://ophelin.com/solutions/enterprise/))\n- **(d)** \u201cWorkflow optimization with AI\u201d under Automation; CI not stated \u2014 https://ophelin.com/solutions/agencies/ ([ophelin.com](https://ophelin.com/solutions/agencies/))\n- **(b), (c), (e):** not stated. The agency page discusses handover and an ownership model, but does not say who owns the code or outputs. ([ophelin.com](https://ophelin.com/solutions/agencies/))\n\n### 5. Contender \u2014 https://wearecontender.ai/\nProvides campaign production, custom brand models, a private generation environment called Shadowbox, and training. It names enterprise brands, global agencies and creative teams. ([wearecontender.ai](https://wearecontender.ai/?utm_source=openai))\n\n- **(a)** \u201cSecure GPUs and storage, only yours.\u201d This describes dedicated infrastructure, not a self-hosting commitment \u2014 https://wearecontender.ai/shadowbox ([wearecontender.ai](https://wearecontender.ai/shadowbox))\n- **(b)** \u201ccustom models your brand owns\u201d \u2014 https://wearecontender.ai/pricing ([wearecontender.ai](https://wearecontender.ai/pricing?utm_source=openai))\n- **(d)** Studio production is \u201cDirected, not automated.\u201d That is a statement about creative production, not a denial of workflow tooling. CI not stated \u2014 https://wearecontender.ai/studio ([wearecontender.ai](https://wearecontender.ai/studio?utm_source=openai))\n- **(c), (e):** not stated.\n\n### 6. Comfy \u2014 Forward Deployed Creatives \u2014 https://comfy.org/\nAn Enterprise add-on that embeds a Comfy specialist to build production workflows and train the client\u2019s staff to run and change them. Comfy\u2019s sales page names design studios and production houses. ([blog.comfy.org](https://blog.comfy.org/p/forward-deployed-creatives?utm_source=openai))\n\n- **(a)** \u201cCloud or in-house deployment with data ownership\u201d \u2014 https://comfy.org/contact/ ([comfy.org](https://comfy.org/contact/?utm_source=openai))\n- **(b)** \u201cthe workflow(s) are delivered and they\u2019re yours!\u201d \u2014 https://blog.comfy.org/p/forward-deployed-creatives ([blog.comfy.org](https://blog.comfy.org/p/forward-deployed-creatives?utm_source=openai))\n- **(d)** \u201cThe CLI is for automation: batch runs, CI, shell pipelines\u201d \u2014 https://comfy.org/cli/ . This is a product capability, not a promise to set up client CI as part of the engagement. ([comfy.org](https://comfy.org/cli/?utm_source=openai))\n- **(c), (e):** not stated for the service.\n\n### 7. AInVFX \u2014 https://www.ainvfx.com/\nAdvises on AI pipelines, fine-tunes models, builds custom ComfyUI workflows and provides ongoing support. It specifically serves visual effects and animation studios, artists and filmmakers. ([ainvfx.com](https://www.ainvfx.com/))\n\n- **(a)** It evaluates and implements models \u201cwhether open-source or commercial\u201d \u2014 https://www.ainvfx.com/consulting/ ([ainvfx.com](https://www.ainvfx.com/consulting/))\n- **(b), (c), (d), (e):** not stated. The consulting page promises workflow development and integration, but does not specify automation or CI as a delivery commitment. ([ainvfx.com](https://www.ainvfx.com/consulting/))\n\n### 8. Vidia \u2014 https://www.vidia.tools/\nBuilds custom AI tools and private production pipelines for studios and teams. Its Open Studio product turns ComfyUI workflows into deployable applications. ([vidia.tools](https://www.vidia.tools/))\n\n- **(a)** For Open Studio: \u201cLocally on your GPU or on any cloud.\u201d **(d)** The product includes \u201cqueueing, live progress, GPU orchestration\u201d; CI not stated for client work \u2014 https://www.vidia.tools/ ([vidia.tools](https://www.vidia.tools/))\n- **(b), (c), (e):** not stated for bespoke engagements. The licence and GitHub link on the site concern the public product, not client code ownership or repository delivery. ([vidia.tools](https://www.vidia.tools/))\n\n### 9. Emergent Studio \u2014 https://www.emergent.solutions/\nThe services arm of a media production technology company. It offers AI advisory, integration, installation and managed support for media production, including broadcast and live content. ([emergent.solutions](https://www.emergent.solutions/))\n\n- **(a)** \u201cOn\u2011prem / edge system commissioning.\u201d This is a deployment option, not a statement on model ownership \u2014 https://www.emergent.solutions/services ([emergent.solutions](https://www.emergent.solutions/services?utm_source=openai))\n- **(d)** \u201cdata-driven content distribution and third-party automation integrations\u201d; CI not stated \u2014 https://www.emergent.solutions/ ([emergent.solutions](https://www.emergent.solutions/))\n- **(b), (c), (e):** not stated.\n\n### 10. PopTech Studio \u2014 https://poptechstudio.ai/\nA brand and communications agency with an AI implementation practice. It builds custom software, integrations and governed content workflows for growing organisations, and shows a transmedia studio as a client example. ([poptechstudio.ai](https://poptechstudio.ai/))\n\n- **(d)** \u201ccustom AI agents, agentic workflows and business process automation\u201d; CI not stated \u2014 https://poptechstudio.ai/services/ai-agency/ ([poptechstudio.ai](https://poptechstudio.ai/services/ai-agency/?utm_source=openai))\n- **(a), (b), (c), (e):** not stated. The offer to build agents does not establish that they work as a team. ([poptechstudio.ai](https://poptechstudio.ai/services/ai-agency/?utm_source=openai))\n\n### 11. Fathm \u2014 https://www.fathm.co/\nA newsroom and media consultancy offering AI strategy, workflow design, governance and implementation support. It serves newsrooms, media and communications organisations, and non-profits; it is closer to an implementation partner than a standing engineering department. ([fathm.co](https://www.fathm.co/))\n\n- **(d)** Fathm describes helping clients \u201cmake use of emerging technologies such as generative AI, automation, and Rich Communication Services.\u201d This is a service-area statement, not a CI commitment \u2014 https://www.fathm.co/about ([fathm.co](https://www.fathm.co/about?utm_source=openai))\n- **(a), (b), (c), (e):** not stated.\n\n## 2. Broader comparators\n\nThese are useful comparisons for the *delivery model*. They are not all creative-industry specialists.\n\n### 12. Ingram Technologies \u2014 https://ingram.tech/\nAn EU AI R&D lab that builds, evaluates, deploys and maintains custom agents and LLM workflows for start-ups and enterprises. It cites marketing alongside finance, security and internal knowledge as uses. ([ingram.tech](https://ingram.tech/))\n\n- **(a)** \u201cDeployed in your own stack, or hosted in our EU cloud.\u201d **(b)** \u201cYou own what we ship\u201d \u2014 https://ingram.tech/agents . This is a broad claim; the quoted wording does not specify which artefacts transfer. ([ingram.tech](https://ingram.tech/agents?utm_source=openai))\n- **(d)** Example of operational automation: \u201cAgents that reconcile and report on your numbers with an audit trail\u201d; CI not stated \u2014 https://ingram.tech/ ([ingram.tech](https://ingram.tech/))\n- **(c), (e):** not stated.\n\n### 13. MagenticLabs.ai \u2014 https://magnasearchgroup.com/labs/how-we-work/\nOffers full implementation, co-development or an ongoing fractional AI department. It targets companies generally and offers to build and improve automations, train staff and guide AI strategy. ([magnasearchgroup.com](https://magnasearchgroup.com/labs/how-we-work/))\n\n- **(a)** \u201crunning software inside your environment\u201d \u2014 a client-environment claim, not an open-model pledge. **(d)** \u201cbuild new automations\u201d; CI not stated \u2014 https://magnasearchgroup.com/labs/how-we-work/ ([magnasearchgroup.com](https://magnasearchgroup.com/labs/how-we-work/))\n- **(b), (c), (e):** not stated.\n\n### 14. Agentic Giants \u2014 https://www.agenticgiants.com/\nBuilds bespoke AI applications with a senior engineering team working alongside the client. It targets enterprises, scale-ups, brands and smaller teams; it also lists agencies among the smaller businesses it serves. ([agenticgiants.com](https://www.agenticgiants.com/))\n\n- **(a)** \u201cinside your own cloud boundary\u201d. **(b)** \u201cAll code, models, prompts, eval sets, and docs are yours.\u201d **(c)** \u201cgit pushing to your GitHub org from week one.\u201d **(d)** \u201csame CI checks, same deployment pipeline\u201d \u2014 https://www.agenticgiants.com/services/custom-ai-software-engineering ([agenticgiants.com](https://www.agenticgiants.com/services/custom-ai-software-engineering))\n- **(e):** not stated for its engineering delivery. The cited offer describes a human engineering team. ([agenticgiants.com](https://www.agenticgiants.com/services/custom-ai-software-engineering))\n\n### 15. Kinisys \u2014 https://www.kinisys.in/\nA new engineering studio offering bespoke software, AI applications and automation. It targets enterprises and software businesses across several sectors rather than creative companies specifically. It says AI agents write the code under senior engineering supervision. ([kinisys.in](https://www.kinisys.in/))\n\n- **(a)** \u201cProduction deploy on your cloud\u201d. **(b)** \u201c100% of the IP is yours\u201d. **(c)** \u201cCode in your GitHub from commit one.\u201d **(d)** \u201cAutomated tests & CI/CD\u201d. **(e)** \u201cAI agents do the building\u201d \u2014 https://www.kinisys.in/ . This is agent-led **supplier engineering**, not just agents operating the delivered software. ([kinisys.in](https://www.kinisys.in/))\n\n### 16. Leadsourcing \u2014 AI Engine Room \u2014 https://leadsourcing.co/\nUses the exact **AI Engine Room** label, but for a narrow service: it builds and hands over a LinkedIn outbound system for B2B teams. It is not a general outsourced AI department. ([leadsourcing.co](https://leadsourcing.co/?utm_source=openai))\n\n- **(b)** \u201cYou keep everything we build.\u201d **(d)** \u201ca documented lead-gen and enrichment workflow you can re-run\u201d; CI not stated. **(e)** \u201cFour agents, one growth engine.\u201d The agents do outbound work for the client \u2014 https://leadsourcing.co/ ([leadsourcing.co](https://leadsourcing.co/?utm_source=openai))\n- **(a), (c):** not stated. The client pays for the tool accounts; that is not a self-hosting or model-sovereignty pledge. ([leadsourcing.co](https://leadsourcing.co/?utm_source=openai))\n\n## 3. In-house versus outsourcing: published figures\n\nThese figures measure different things. A salary is not a team budget; time to accept an offer is not time to deploy; and a supplier\u2019s pilot price does not cover the same scope as an internal department.\n\n| Measure | Published figure and exact source |\n|---|---|\n| **In-house: US machine-learning engineer salary** | Incumbently\u2019s November 2026 analysis of 530 advertised US-dollar salary ranges: \u201cThe median salary midpoint in machine learning engineer job postings is $205,000\u201d. This is advertised pay, not total compensation or an employer\u2019s full cost. https://www.incumbently.com/research/machine-learning-engineer-salary ([incumbently.com](https://www.incumbently.com/research/machine-learning-engineer-salary)) |\n| **In-house: a publisher\u2019s AI engineering hire** | Penguin Random House\u2019s autumn 2026 advert for a senior AI solutions engineer: \u201cThe salary range for this position is $180,000 to $220,000.\u201d This is one US role, not a sector benchmark. The employer\u2019s advert is reproduced on Built In; the listing has been removed from active recruitment there. https://www.builtinnyc.com/job/senior-ai-solutions-engineer-data-science-penguin-random-house-open-remote/11603426 ([builtinnyc.com](https://www.builtinnyc.com/job/senior-ai-solutions-engineer-data-science-penguin-random-house-open-remote/11603426?utm_source=openai)) |\n| **In-house: time to fill a role** | SHRM\u2019s 2026 benchmark: \u201cTime-to-fill has decreased to a median of 39 calendar days for nonexecutive positions\u201d. This is a general recruiting benchmark, not specific to AI engineers, and does not include ramp-up. https://www.shrm.org/topics-tools/research/recruiting-benchmarking?trk=article-ssr-frontend-pulse_little-text-block ([shrm.org](https://www.shrm.org/topics-tools/research/recruiting-benchmarking?trk=article-ssr-frontend-pulse_little-text-block)) |\n| **Outsourcing: a first creative-sector engagement** | KoobrikLabs lists a \u201cOne-week sprint\u201d at \u201c$15,000\u201d, with \u201cAt least one real AI workflow, agent or project live\u201d. Its Build and Lead retainers are \u201c$6,000/month\u201d and \u201c$9,000/month\u201d, with a 12-month minimum. These are advertised terms, not measured delivery averages. https://koobriklabs.com/pricing/ ([koobriklabs.com](https://koobriklabs.com/pricing/)) |\n| **Outsourcing: specialist engineering versus recruiting** | Horizon Labs lists custom AI or embedded engineering at \u201c$200+/ hour\u201d and says it can \u201crecruit senior engineering talent to yours within 2-6 months\u201d. Both are supplier statements; the recruiting window is not a market benchmark. https://www.horizon-labs.co/agency ([horizon-labs.co](https://www.horizon-labs.co/agency?utm_source=openai)) |\n| **External partnership versus internal build: deployment** | Project NANDA\u2019s preliminary 2025 report: \u201cIn our sample, external partnerships with learning-capable, customized tools reached deployment ~67% of the time, compared to ~33% for internally built tools.\u201d The comparison drew on interviews with 52 organisations, relied on self-reported outcomes and does not establish causation. The URL is a mirror of the original report. https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf#page=19 ([intelligengroup.com](https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf#page=19)) |\n| **Project abandonment: not specific to in-house builds** | In January 2026 Gartner reported that, by the end of 2025, \u201cat least 50% of generative AI projects were abandoned after proof of concept\u201d. It did not give a separate in-house rate on that page. https://www.gartner.com/en/articles/genai-project-failure?nav=/ ([gartner.com](https://www.gartner.com/en/articles/genai-project-failure?nav=/)) |\n\nI did not find a like-for-like public benchmark for the **total cost or elapsed time of a creative firm or publisher building its first production AI capability in-house versus outsourcing the same work**. FT Strategies publishes newsroom build-or-buy case studies from eight publishers, but those are individual experiments, not a common cost benchmark. The figures above are useful for budgeting a first decision, not for claiming a percentage saving. ([programmes.ftstrategies.com](https://programmes.ftstrategies.com/insights/ai-news-build-or-buy))\n\n## 4. Gaps in the published positioning\n\nThese are gaps **in this shortlist\u2019s public commitments**, not claims that no supplier would agree to them privately.\n\n1. **A newsroom-specific engineering department with repo-first delivery.** I found no newsroom specialist here promising to put production code in the publisher\u2019s own git organisation from the first commit and run the publisher\u2019s CI. Fathm offers implementation support; Agentic Giants and Kinisys publish the engineering terms, but neither positions that offer specifically for newsrooms. ([fathm.co](https://www.fathm.co/ai-solutions))\n2. **A tested exit, not just ownership.** Several suppliers promise ownership or self-hosting. I found none that publicly makes a demonstrated exit test standard: the client redeploys the system from its own repository, replaces a model provider and runs it without supplier credentials before acceptance. ([ability.ai](https://www.ability.ai/?utm_source=openai))\n3. **An open-model-only guarantee across both LLMs and creative media.** Some support private infrastructure, open models or local execution. I found no creative or media supplier here promising that *every* production workflow can run without proprietary model APIs, including image, video and language tasks. ([ainvfx.com](https://www.ainvfx.com/consulting/))\n4. **A standard rights and provenance check in CI.** I found creative-sector providers discussing data control, and engineering providers committing to automated tests. None publicly joined the two in a standard delivery promise that blocks release when asset permissions, model licences or required provenance records are missing. ([wearecontender.ai](https://wearecontender.ai/shadowbox))",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABrExOU5UzL72UHWvJcGMjRzcZSppC0m6_eSbEXHJu5_uWpJ49PoNXfvnWnwFghjM1iaBDcvNJa83Xj-8Ga81jPU8W1_8QH_gxg9mI6_VSTofMFnv7_i1VEXMKZqW2GCnKBkMESt_trIqprnvtFQXkKfR7Vs5mJfio2XC_9sDc7PwHEk8yXhfm6T2ci9QHfVHrJGQG--sfsI0CeLTgh5jSoNR1UQ5WVuw0a-uC_w_3KoPa9ZN78-ktn-_BEu_iP57W8RVqmIFin7Epf0eiDrdt4UY9SMozTbcKpiw8iWgjyfC0Lu1UCaXNjsmpeUsBX5cn5T2FlMNWVeYLHOWk5uAaI38nziwaheg7jDiej5mH0CNdDagkKglDAfd22UjRCB8J_gSlKBgTPWBVpmFqW76CoMbYde-0kXg7eQ3tC9Pwk0__vAASprlOBFwJTzVRhtdVPZYwtig0P82A3x8RsemNqa49P3GCYcdrEJmv_cwqlKgHyLIjwQJyjKmag7tfBpGvz9f8YFvxazoYuADRNbh-3w2SW5JnYx_oL6R2kWCvl0ahoB06MtClnb9C8tyEpOafS9u5g7C-xmkwIKmewEaPoIWhlgyq0VccKhJftun4JY2m67FipTSQvLaR8MRuoM-jsb2A0JLF_ZmkAfrp-1F44b-VXdfIoY-0WBf1vQpZhOOj-LtwwecFycbdag7LcbOEyrt1lquYL3jYdQWmnraK6xKwbN9-oIBwd23l17G7PQIzDpVM15On2_bdAeXkOnfIEjmXXALhV5HW7D1r7ptDafL4sJE0fnAhixdX-KQCQ2ZW_8u5jIv-CqhEHWpgKxY_hluY9of-YRmE-4tRg0YIbzotkkrx5c8kWyhwGRN1UkPpaIBKN4Me2Ye2-0Ll8lFZ5cTRlWiZg4KeOnVn0vivOF5Fi5DqzrMASrej5Rg1bmR-0zdmF-T0xIzfMnwk0cZ8xKWsjgpbFQQK9W4bkVBINaVM0JVF3BmDT6hrl_PPThWJDwo4T3mYe8yIeBlE7d38UJ0o8himO1PnpK8JqJ4HbIl4F2GSl58TZx9BYpKiRLM86Udiy3B7ZH2tnbByae5n1YBsNNFYQ3VZW9sGTVERoTtgeORxzB8s_Je1PyqwKivI4UJrMTi0vdKThUsUrFD6qLshvojsys8ZRAuKmvMDSJxP1tGW5poaiDWX_ZBEeTVElKWE1-_koc3mQGhYSOjqVSHhINZjK7m6NCg7mxGZ0i21m04hqgbveeJJzyWKWvVyKHsZ5yyni-IPBe8mRFKOhUdTQJNRco5uIuWrXpXxbmKSQTX661yWo7ehX3ramlRi4pS2IbiGbi6jjdMZjQe2lYYM5DLUwJduUMN9W264umMFPAO2lMAaC9dozDkzSNwyhDZW5gTu8tNhQETs15lk64Ns6_j2J8FljUQnAlaVUU2j5bsGa2X5qYgHkNAGzcgYEvsXsixo0lFDbxhk_zZem1GZhfQmOJKNOGPzqMtfuirZ1imMevmugepiTSCv07InE556n67DngXys2-IhkwgBOQ8CAoIyrY3elsh1E5AveUzbSu76wkZRurHp4OSrhnDidRj9m0IYT3kaikD2giLQGHkqUv8uyCOkVF91Zb-CTw-TWXqJ39jM3GemJzm2RGcaSpJdoP_0MuNTnEocgm3xH6CAsdegt_DiMeh7MdvADPaBp4-x1Uc8yxomJCIAvYFyC3Dp8gnH_ecXMoDEBKVv5-j5BFbEVDAbFFv-oni5GDyvTzN_9XPysvQ66l2XrBDbCOE8yHW2bKIhfuy15tIXuSUG2ouXfXRw_vH5pSaNnRNtG5tbcujSMwHyaMsl86qoIF7vJb3VhvIzALpE2awr4EbHX2TuH0MbBmcHSwSuyeclxZm9i4re3eD4frVYMCkPhhFfA_rWhAb5RE_U8B7fGA3yOjc9NvDrdTsQ0MOngiGEzo6AsKF6nMQj-rod8KfAkHdhmzEYgrwGuDV75Tc7StAPv-vZFnyh2kJpNNMQV1Ais9aC6PJiLo-QAu5pMXYAO9p_1GHJv3SzFTwOMrdUssqeOxQjiIW6FhHKom316FTpcz3Jo6U-vHVZ1yFuThLJIuIhJF23ZvKas0Rxyi-CHz8q40vFKRK8cEcnbwra5Vs_EpgjW5cgpBQ_Kkqbpf6h2b9-qBwEylcW4HV3zhgcu8cYEzx4E8HEfb4ItHZoC1uwXl9hkxxdmMtMI8-GJG2ltGuTL8G1_lC0N85cQur84gLwO45sewuGDKWtmtD-cm3vpKOPDZPI2GINQ9K0A__erYUsM8gTFVG3cr3GPdrxXYymMmnwNK7iPOa4p3eegoi6cNX3nI7g-7zXMqpV5WH3PyxtZDO-ObvYmW1iKaWbomzM-5IG6Qc_eMQKTb-FU5mAKgH2P8szI582Wul1bUlBT1yxNYSGPMUqTQ9c4FWdV4e3qn_bzvR-12ZFKjhw0neUwz8BUfvxpN_hwM59dESLB3e0Ss9k4eIE7YxDlaBLdwKp64UMJ37OkdIL7BWPoU0i-7N7qVdfOH4qa9V2PUSPBqFyf7Zs0CP0an_bESGVnCtW7_iPZiodDZKsHCMqydzCQemgAAEty7Hk3escWxJ0QylxF3loSpC699QqKVKplzx7rPTHKLAJi3Jc0B-DcG3qo4O0-HyD4CiTj9ROPyE1JnKSDxRb7bsX_zoyqrI7kHru8z0wh3M4t88Uic41b2KPiEmjwekokOS2F8MWUWWcaHqYaJoxwbteKCAKggKlfaQ7a_Q1gRBrHHB0HIserPZpHOqDR0j6IeI9EbErTpU5LkRHUrCXsh8Ti7TLooap3aR7vWvpumcH5a0BVyqrsr0eBtVzaS4xjtKZcpKnxNXKfuMJY7kT6iLqbSnqc41Ru3c3iBYyRShZSVYXQB8AQ-nFsLxew-9LXPUJSrRjUA_P2gjFtJlkHhwDv7RWoCiveq_wVKZxUrYd9uJqlhHlTuiCah9RUut6tHqjs0xXMZceQolBcSnRXdS1zkpE3BDAKmjWhSCoFQ6MThkMWYmulLcmnw8pCCQT_VKCsZwVLhQCr7GgG0Y7nbG3V-63WxZ1keKt5d-rB5XwaC_a6oaO4e2E6ouGtbn1vOfu8e9BzAZzy2iJycmE1gohV5D7DFo4RVKFVjkwSqBy8k-nIfoMwd9rFRR-eiATvyYwcHeObiQu68P2IG0wpEGsyY_LS0m8vYhQHZpeT353MWaGMhT0NNfo5nWLE8WGF4x_tFerkKiMFX5wSZ0HYHqWFNAHGr1OCDXNKxDyhZXpO71hMQQy6oqgL1rH0Dw3JwD2jcQy9n1_QXDqjFnKHMM8-UycXeV-t94wZr1mA-_Xgkaz534t16Zzh1Baorh-f6U6-NOvfxsYY7h6B67BXNfjp2ZDOMpAjxvXhsLifJU2wW4UP4xkj9er-KueDTvUDb2YWhzlJURtFRansTkxIILNgnwEH9L88IyAZDWavqJpFk6wwT2ufhcSIxoIyskfF_NrmhfVmMZhiCw9GS5ijpuYhPv7VZzl1LaFwSBnZbKXzZkal6UukLPMRbhIwjLrhszDvA4IZsiOjvRJSeaWjcUMFA5PVsf82HiuC70CIgD7dNNmjs-3rUs2p3huplih13FbYnQyOMWW4y0BFj3gZRUTFhqAhvv8K1PHXTAePZTEUWeLL0aaMVvRKpkCn5nT8xCcVZAYwO4Y4jKzvRACjpo2rfyBIsHgdU2Wz1t4X3fOlPpVZKLd2lSOZeNkKQSk6ym1N-owGYRLzTQpFdNKXBdHJIUSiejbxyYf1swKGH2-4gm_uAzf20kenuX8u72OaTEy-Q_POdixuywGRdR5phsfQk_NJKO85ZihobIzjNJbY6ZGvrmgzsWr8gKIY8o4by3nPZI0ne04P4xoD1z4NBjHARMprzt0RXT6cKES4ghHD6Y-5__EWJ6kxMd1D4aIKFf2txttZUSgohmq4C6Ji8BpYpu7IbQJ4nQ5qld22d7AtH4s_W0T1xPv4k7fNzen-0OeCsBQGW9zEp5y60yD7k_2yK4vdfFAvwwj3PBIeZus2AFyi8sE_ukmnqc-xrlkeMSGqF1EYQuM4KcuAjcqN8zw02Z46b5a5UL5T040guapXgSC6R2gHuiZPTxnSnO2FTYzCG-CF-kUrc0Lm9MQx6W8zAWYuFFWmnrvePRtGOjHdyjklppmIRE2tkTewPL6cY-mw6PIisOrUaosHHr79F4dpJ5OMkDvIvSAxjkUQ5jLzynhYbZTvLTLAG-A-Gncizt2R_NnYgIVvl-MSxKT8g56-whLnr6HqLoWKYG1pTdGLA5Azz8lTX6cJ1TL-_IMC7EsC7GFvUqwVdG59_gYmRrHorjsqcdeNtQh6U65krJe1i0EUbpq6jALaEM3l4jVQAzf97-QfHpLGSsZM5k8yyqj-3OGETNZUQj4NN2aHhP1jz5VPKWiEkxFONh47F98tFteuTEC6kVkneekmToK_umQILBS-BPWy0vW_3wfo1ELqRgYMC8oUqLw9_xyG2qNM2j9YJdVQxEUyEjsvzXCoHQnrrPRwWegr5XQ0WdoHJt_pHwmzRmwBW6umKnWdU2_sl3NJrk108WnL8k9idD1YTUpG74EGGDNKD7CbxDe7ImA2V1UEIvePwbZF8XdffaUsOx2aodqlQqn_MZjefFpEqUDPIad9cLLbv6LkFnljVaY2cs1zck-3WzzUYk_MsZrPgaOCVO4U7r65tP-z9RmRFBjwD2RseHj8ZakLXwyjWWe9fgiCHaRxDRHfaSjMQoGvOB41dHtVmRZEmBomkuwLOf0jKHT92Ww8iEMyRoij3s0mR5SGf64dIhaI2AmmlMBaEIbEIw24mr5od_l9uWXHCXfOYGkZPpv3gXVnFOSk2pjBJSMXQFU3NvfRzJeVYmaPAVfByBc0AYKftsQVoCywnlBwkbEX1m1zp7CkBTSqD7jPICtppNeLeHDDIefpy_5AVi_HcLbxh0jNN-92Pu4FAYFPbnFU-o4RJsbsQ9_YwKnVJYroNCvF2eAnS9QAMX5hasDRNIO_n4fDRisGpt4jdT6jCmwu4E0WpoG0FNdP6WV35tl_kwc2II9ojMVc5102j763tuNwyBXkRDhK--dEz8VY5I7bR2-WkZFa-WpMPR4d39H_F5NR4tQ7C6oNJKoSI7SNDy9AHuSZXFYPgiRGakz2z7hVc_idD898g9TSd6_S5dp1g-mu5rmdJdVF5nVInIms7sd0-i8DYWQ5f7UlLG0OG1q9bmi8PF533yWSt6WFldPzW9DmI4hMCBVpKlxWEfm8x65NDqBOkfamdN1Ivth6aAiRpW_obYhdKqVy0iQIf_j9CwWnj5f4r6CVtmxjwp-K4NSLbnWLcSRxe31U5-YBw6-iItZO8vsq8cZdi7z9ih2vRCxhpZjEcpEMRVac0qQMz2kKLUtyhIIyF4Znlh2Vl2n-kmKwDaU9AeKeVAZJDT7bq7jF8t7QhEo09UTmENKJnSPMVRYwrnBXdgRanlTfszeeuJgpFJp3Iyl_R7p9K64PCwjsHja6oxaWoOBZ8IR2oJ23oK5VJQzcpXZ6_43A7WU95lSv8NVsyXEm3AP2hAPFSYkzBZXLpC_zp4RO_yR9M7XXtj6-gxZ8dRfndgE_AU0ukshRjtlun6kyzaeeyjd9yj2m94_UKhUqroHdHQHzaihc12cTKM=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+              "format": "openai-responses-v1",
+              "id": "rs_07e5421a18955f0e016b13139392e887d2818ffbe1acce1579",
+              "index": 0
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering project options**\n\nI'm deciding on several potential project names, including Koobrik, Kartel, and Ophelin, while aiming for strong data on each case. I also want to avoid low-quality options.",
+              "format": "openai-responses-v1",
+              "index": 1
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABrExOqmJsz0rbFdljOeHt131caUk1NtVXWgLEw0JcS9prDTcvggcZMcTYGUODv_reMb5244glRCi8Y4JcrBXHkd-awYxnuO-TKZGO_Ylv6PSIS6ZQK0FrK39TDBydqjktP1W4MOTuCD3zNCPqpwAnQNFq3ogFW7o6eheQo_U8yfEMpuM7z5uIvd11k4o74fiiMBXG6zhZI0Mz-XA6uogOJRrH3-tP0I5cuGpcD4hT5KWe6GwlpVkT9sJpV1_xfv3ekwhDguuO2BsOJo9_9qRvWVIwfUXcrlwkIQkyrTgYF8iiU_v_aXW8esNtrwjk846COQn0Sy77fF-vc4p08Ysn84OSLGAvpHB86Rg1HbIDdOriodtCnVNmfa4Gf8yC2xKKpNwdiP4fJ9t3E2eX48tsubpoPLHeSdBjjWZasfZ_c8sBknKqbBfE3q5oLLwm__HCd4AkjRfIsSOyHUn1LYcUbhfuD3sOnWMD-5Wos8uAVM4VpVbUiAswrU0qFdE4CRSaE4fSTECanUNhZIK5WGdaw3oe6WVXAmrcrRBbWg6aUj-Ea0vv_NuJt1K3HplRLPORWQYEaCPAhopCLt7dGuvW3nqRsyrHGEmrW_7LjCNJjavFhOMcY6mpvdYkwg2ueeksxY_4ByyecJOIQ3FAJ5OKUicrJmoPhe-zshlcXR-2HKifWJANCz1nOOUCZ5hF5ysoYTbG6dRWWxcwO9-Irbzk9IS7JkGn8TLzcyf1il9q5ZCjVbHDo49DPdZYRID8SovGa9yqVAVbA9QhGalx3EZrTP8T2wzS5KTm2FZ--c9PJuS6cZ5_sYP0kldYoIrz1eo7b2_bo1hsOqKwQJovzh_6KXuWavfzWTOLyeWMYzSLb0NsJLuZu5IBukD2BouwrxQ_8FRXLE7wHMZFuFnEfyIRlSBgK21u8JTgB51sdut2bvvjLdei52PUozLtiTXDGkXiyRDH2FBHAkCheYNG1KWGqZgMr2Ahld9rBHPAxI0ssBhie75Ku9rYnJfs3UmKPebNdcpWI9uhMfRx4CxD35ukDDr7mm2GLp-LRvrhi8XK7iRRFdUHdN3mRuuBfvymUrJMtGVJ9_41q7h4FnMGMob58rXXeqXo5c_gYDfGC1bhm7JTznnYFmPC5YTildVdff7XZWt36pEKELmveXBKNh0uF9D2WUDsVFf-MyslXX27TPkqiyNnuyH_ZL6nN4Ynxrj8UldRlvE3v0sUAmHN_C4sGRTKWGSwAV_TRNqu2UfT8HEN4OTFtofGo1xMJMVs_xJRBCPEWMlQgw_CjBBIsdIx2VbMf7Tv6EJXRSNlN6xbjcIJhymAFyuBwcAVb4yy5rbivCPXkmc5XjNgky_bExfewjqA_lK4D24UQbUECQlrYW5Gwq04kZJZn8quTCLGEbjaQQ0k8uNXmf-TAOr44UhhBS-K0-pKSkrHRcURVLcfklYs6aLzMar3ONnY0oC4PoCxBo7sRgJNM3FCayKP9q6_O7_HkKPMHBQuIbxY1JmsYSMDRNYkzD7jbwVw7HGmJd5YqtQDit8AMXIzpuk06_V9U2D8E8foqml3NYhqi5bU_T-rGYL9cbohG5yhgbHqcYW4KaEGWW2JCC9LNexBsX24o6iAYGbSc9UVNC8tJtlokZh3lqVf-SY8yuUQjL_Gmqb_iZcyluDryteYCeMIwmVgewSJT_MB97v3h4Tzj-pHV5c55KKWlcYY3NkMKjWg6fPbFOdxaf4QzUenU3W74Cl9QjKcjOUtKKo5AHNKwrVYIRm3LFrWphH-U5xvOOrLdaBL6Fn2BiD3F-gZxzDRZj5zrB6lKFQdwU2ZAiz5gnb2mSrlNYVDcsM6ygXwTDC9xNBpLbjFartiPmck9VyClqr1MKNWbz_I_JUK88WL7EEYmk6zYhGs6JqvSBPBs_r3AG6KfxGAgZ4CMirnODXHSWhk2q7oMVmQ1w_jNx1TRq7V4HBfiDzE_UKKRWtV8UaVG6ibTz1zy92BaE6H0hcKiEsE1lkz2UO2OKVI8JX1gjfMSPQFq2OnMrLE2T14MzmZ5xWRXYd2vSc5E7d-SnpEvejqJK8D0ETp1ofTPGTZUKFRFVC5c6ydd2JSshU76gjFuOuETKDWfPZTVfmUwwxsCd8mdebIAcCv4M4JkA4nkyLylvlWCg6ncluAFltzhvCpUSTZj4qKuqKMnSBZpS03qQsg13eIEkE9mbnaslN8KPPi8p4yoVk1zN9NTdxDcI9SO3jbOdqF6_yQvgnM22BePI3vgXWrQqw8H99hxoVTx_Bb8pToV2hzanddmfYqrVzV03jZbDmRs9-psSZ4jOfbUMNGNgvk_rPrFXhX2NlZgLHnhxn-SuIxAUV2Fy50PKhcqhFTy-FTbfaysdDBrj-T23AEBGDLLKvtb6PoxxZHWUCWaffZSIhIjIRw1HohI35thppWv9GEmH1GqQbGIe9I-lUdp30tLp3sDkS79Cj5RpO9nZ15B3D5B0RzOK0EHL1TsC_6rO2_ktrI8KijCTaAvJeafggkCkvo7vcD1fnaMDcbLCiogiLrffFrKCHVGokSpewikQvjay4NT36NIb4JAo94GMDy2_k0GZx9YAGE1KhAr50ZKC75lR7RsQ2E5xYfJe5chGSiy7DL7p5q9GSqYx9HwkjyRrE_869foxdWDLO2XjCcntVMFt2eHarsAhpEB-W73cWVHM2NQI55jTcoH_K0qMiFP56UhQQ-uKdix7NKnWJ8ccsYzDu6ZNXWoo0tuAfXBn6WednzRfG984HKRJDN-SUN9TJVUn_FbAYBvci_dtVWJgqvVo2bzmo6N95iTjZtHKuNbski1DZmbdRH92_txMRThKAhetpmd8BTajXYqBI9D25pwuuqULVtvHnghy6AFC_u_wubDHK4xDuS1wQaC-c_cozU68IrQlIwslph4xxjOIGirXEBGdStnY2mfd8UY6Ki5HOrR9OHGnQ6DefL_JrpWyUOyR9Pd8ENHouBryUEVXokHfcxhjQLbSBVXkTFxxxwEyooVTi7xpLVlWHebptoOes3EXI_KV5C9pUqavUoKTBNeR7oQMsOKC0MifmgO_B3_KqxbtAS-iM9-0oKX6pUpvTPA1ZnFjMUQ-DCiiBr9dKC9_eyP8sPUFxUVxcNlfd95wObFfOEK6jT9D9wDYPr7s79zCiwLolzd8qSiQncXI7yBJ-TCZmyWrpZPayeRJVyuxnr9zbj76EZPJjna0fLa_bPDz-sIIwviG1ND--6zIFU2ZbZI1tdRZaC5ls8pIGQiUOpiW8a5ipWo-s3Tsdv5pwVVX5a0Yfpn6mDKlzsgd8O6EnQTFoHWEwzP2m2Qn_NCqKpG1QlO3o31WOn5BCRcXwLnvEMuDQqJqKGG4EXavLLR7H-Y_7gPzsRak5CKUKlhX7rlODs7Bkyun5mS3gRZ3ixjMsroNGCkRhZ7WooFq50-d_h6oxJ5i1K7c7-GXMQ6nOPjF4fE89FRWj74uyqT83Nn4TCi16tpurh3i1pvNkMGV0ViqiK-7iKB_vEwuBEp2HghLDLT1lAiXZT3EA93jUI6t_TQ36IUr8zIyG7C035QeZfDm4B9D1zbYAeu3alfcSPGMBX9t-2cGGml0i9LlgfxL02qWG3GMQ2terLATRtqWbdgYnFgQMdS09uL_0H7ZFkQMzoRSMVmgueiJ74SxvEpnuWKkg20kNK4wL6ROHi6Ik-2kj2yiTE544B6IYowUvUwSe5F1fLV_aSxjh4ckDK4c5FPQNuVn60taipdrjVueGhQ2Yg-InuUI_fqFJN3--c3CrZwOzKqq0PH2gy2AyfltM4U7WzQonSjR3YL4J7xcQamTo6BHDEDo2Dm-WUdkZDkwn4OBMaxAR0HnoHvQqBB1oh_Z_rd3xMF6FWkGvrvqi4PCAT55EUtjNrCFnqeOPXDKATARXll8acv0fA7HO1_ipVfbrSvtFO1Fyzp2XlhRMxvQqSGcU_6Eq8CZM_NvLSUlbnBJ4ayQbzWzq4rAr5kIKpX3-e5chaWKvm7W_Err3ERonHiD0zLQElRLEB0AGk8Esb53a0eECXDt26IG4pwR6ItU5kPcnXNZo3JzWMEmWKPkmMZ4mxK_u9HHUqg-rV_uUdIvhkiC9dAV7vUObpeSCNVnYlMOGWS-kGE4GdqShsHMwZcPMvQvLkxXG0_cBSf_cuE6KZiUamfe7Kevov7iS8EVkgDK_hO71TAuXLxv2_r3VO0RVzsClCmDwZJGlPugKVaHJRUnjF7jouoqOV1zLIS5LFtU4uw4UIXg8Jp0Frg6N57Zh5qK0ZWRDLt-uaKn_vhaZwyloBfL4OA7B-_WJHJRsvdtwCPIf_-xIqm4GgKPZzyLK_kfArt0AlLEYp8FykuyWnSCFVedjgmC11MsjpYy9EXiXytE83iDAlvk6b3vIGyVoTSAp2zwOueLtLVfZNvrVc2x_XIXvjnTzxtAkMY415-m1T0GAF8gnnXzNOY4rVh64k6GXi1jR9jcN6XKuKFi8dzLX0RnkwCj3vim-I9WM1QV3uu7AWCTpqzUBItL_qfcq6xJtsJSb_ZVkmHi7vhNaq9gAFo7M3gYJhDjflGqGybB7cKdFrO-pR-lCwGiiJum9DMpAT51YBRyiaqi4asFKyMpIHNiZO8A15C5e9GRvC3vLFFpvYPmLGlUgRedBNS1uP14sdDsYE3FzAKZUTiFe9qAKx6OMA3Kik3qLsTaJJIKxkAgL5N9VNNpYIo01iMQw_ohQiPEmB0izQMKeOhO8ZLlqq-eBgfpM58leRYc7yVvYs3hkNpF3NH17hpDGaw7BklHB-SRyMtQx1njD2B43hoG5QJCzLsezR_pmF0N3mGCi1BjBUGSwq8VDywc19E92mP7Vt3Xt9WqUo10x3hP43uwNW38f_nRRE5LKfhUiXvQYjOMU7dcPZ5uhUw5KPZ_sUQ9VIC2OisIX-agTWwveEhUYwLxRf2dvzjYDW99IoLnTNLtwdPwWi3q24sknj8GAGcdhXyXIiHSdyVCTmM7zx-wYeUyvtLtHy_cO9Fu99Q8WwtdKC2nMZ565bRgdivMZrckgNQMZy5uY_nr-n3ftmus98NKYbF0ii_3VdXPyXqgu04yYFigpoqNpRLa4DDJrMx8IMaQdE0IRbUyPy9HgGmiKDJHKbcU8U_Z8t1UB4scVJo9x-e-HFdUKwjDtl2xRBFJd-S5or_YNssMB4ckJjPrfzkrJpn3Hmh6XI_ihrjFI4yObKfHYmDa3rqogFYkXb_2iY54iJpMqf3idY8FiPkERDuYxWgEnAuD0aeadcEthoUjmkCr7Pl8ek3Tq9BiZNyRrnz6W18_m4acRr_WxBqGve2BZ7elDUOg56euHhfHQy_jz3WlO_teQYQAfcw4Ruc8PS3bdlvCC-WkLJFs5s_L9V1rx07tHl7MUapD88bcrGaBl1FAltlYxBnu3yaZJ5IAoIgo_1uAVi1vWpMW8w-a54eN0w-dMxnZFTjHhjgeT0_5a8KICji7v8ODm9SQUHZqxB-j5Tv3FlUOEON3-1FR7h6lFAqmH6jw3LO32bL_7hNFWYpQAVH24MCsj7AHbJBFwC7D5boPWfAMKuUjUzG-wf95C51Az_-n51wRJXdy9VfFd_HH37TXtn82_qGpSoehfP2KQaURsFr4vK5ziasrFUW9bhy5rkhZ200VgfGTwDXpWBXq3fGRVVaBhLtqm4QzU4xHHQ2XZjpJ4BBOWi16OeLej9FqT84TnG3o0ARdlmi-syyVK5UCJ4rPukYVmwlAAOXu85Z_WEOF8XlWzJsHPdy2tgFLWdm5ggYjQs10ZoplZ2mE8BKJXoOjH8ZXmbG8V40wbjo7aWTEQzKJb8MZQlcUOtMGN97BtgMzt1Rl3bTsD1yhBWu2Qz_oppmrkBHQJsggYDXDtoVin_SgFp9vwwaBQ9lz33Yy550Ei9ylwyP4r2krifV_OnqWS3-VdMLCl6M-5Rl_SOIrm13Rc--5tq9QMZYEVmn_sQGaCOuwinmqeK33gGtxwT7mzZTvkgoebCqfzQ88zApmxcmejDDzSFfKYOPRO-RsgpewgDP4tOwMN0yMSp5SA7esmTzTQaalFgCK41xJwJXKCMMc7QEwY-x_2Zv99TGsoVgHdsYhaCh8IjmF_Qu5Q37VGuj0YwH2vLD8dOXta788nav7Ax0frBo5xiqUAoGjUaUHEVCNudIy1FS56RizwTofzIt0BFK1O6Tog9Xf8B2ZWxapF-r8CGjlb-F4gBOjo-IVTkDdn4XEP7vz34bogT3d_-_5feCX1veGHGRiCTfVOSiOhksoOnyoYNY5gjb-2qY1GbL23ZT_PnJ8Sjv8Ml48vRvg7rCCUq00V8PQH17oAYIdhLOo1ba9cZQz9nOXpQ6opyem3ETL8_qC5s=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+              "format": "openai-responses-v1",
+              "id": "rs_07e5421a18955f0e016b1313a755ec87d2a278cdea44eb2000",
+              "index": 2
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABrExO0di9mpJ17fymLp3pHghvLgjoh59uQfbm1Lmu2knWSAZFzSL1HDkePeIyjy-hbic9KyLMyDMUiHeLmYFS7jVNEN-trKRDWYtEEHwdJNAOV-Fu995PKSsNDCgwUUZoR-7IkcZxZ09jD1A4kTfjRjndxMNKSp1tHwCNUMndS8ckzC8kK-6e47cyH54kt__upHRzJecCqYFwKFj1NiOGFLAXqti5acOo1Lq63V-rXolyKD5WO1GK7OmNtXVAONClW74p7Ah-sQfF8xc8KqDG8TKfZzLMYX2SLSeowFllPnwCXnprDz-ewcj2vcHeXL0veBHofkKYKg5v8iCYsIsYyPg3uVkLYzE6qRZjGe8wgA92eyiEOkr-DP3pxqnvRZDm0J3j3ABA4F58EEkzajzFtZuCsWK-r2HUtmvmq0n2ugm58b3d_IjwOSVGOb9U9URd4mpsDEkX2rRHp-oVsWnr_qfQh9W_ljQfHAHuytCHvELWU57UJUoaMPPg4Sz6Gz3iOeQ77la98-BYsdR2yfRDBidKZxbHPptOVC7RLhZKDWXdmdK7A5otXYPc7NcNokx7JoEKKMoOnurawjw8ajr8h7WdfD_76K0K1oZ2MkG0dVRoRZJC2cj3-RDZZqbS1zG0h-KbMKY5ux1hvPfRmzLf2S21CfEKf0VwEA64PrlxgJguV1lPRgRo0iJiLBMIB13x8ar6BRIG5D-bgVXl320HvKkQIXDCfAqkieXxL_DVxRFbhDrrXfW2-Tikm5_HgWEu-O1cS7T9uPRTR7kSSFSzDvof0Jt4bFqQEACM5CXy5gjCV8UjGB3E8FG4YHkO7o-2BrXPSuaZr0Kp2S2k4p7PAe57ius7y-Uf2SDpzbKjSs3VWj4f6K2lieFQ9uIAMhMKimvbpxLJRuEH-B_Bt1miu7CVL_FPd8YLH7_VLFW8pLuvfz-EJAe_ZBE5WOgYhVof1boJOw1UKYtNyWFo_JBEJNcOxkfVZdibewWB75XiUh4Oij22m-XZvESKj7-W6hBSWiqVroSGVzPFVlsmwPBrBGIXA1VDjrRj2K--SiM4vqdpkKwe31BfA5QKBdd4OHwhZ89TlQyq5ZxmqyeKSA7Mpnu6NtOXNoM9NnYhh8d1onMGyj-UhsjViFVWOC5dSWKo7QShRikacYqPj12aVeqBP7r7SoABZZczdGbekP0vgcHA6G7NADfYp7AE2nZ4b-vH_7zAPjrs4wlKUvRk_a-tFoyC-baWj6aBY1OFEmTRD1AII2m7MfDg4wIlNBxpWPON2qwvFjSR1WijJBXj2VbT45b5M3LTzEQbaego8TzCI26q7vyri3QmMlgx50eYmK2zNfRcpdIkrukNo8qGuLg64gpKq4wMe9ZSrJIXWHi7o1wohJplqsx6fSw1OnW-SngqGPSGzPHKrVbtfsH1V54cmWghu50x5N6zpOlCZGdj-Ap8Axu-kFFyWLMbfcWXpaLBsXX_yGCjuLPRR_3F8dIs2cE8JKs0PpR8e0qSrV8Mq6He9ObbU5PB3RSqk5qD0yHKW2348Ox8x8Y_J1p30AlzRt6j9fZ8OW0JHy1Avw0IeCYYygRL5SPAfS3cKHeFpfwWSRgQ9fd_iHFr7Rys2hkTtE60_997bnBTl-33XFFKhmDRugQB4e-UuCqC-mJaBq1kpjHezEl5C2Z7iJKgAAuOttFTU4Z3O4WWVKB9bn9hYCvGaglxndqIxT8qXDDQcJrXRkMtb7D6ASoPaLErhB9yLD-k6945PB9eNYLpAw2VwTazWXf3YDYzGNyTzuLoEYDprWvOij_-zuAVemcwJlf8Dpzqzkp-tSb07ajzKkhd7YXOqpkZkv5Ok7iFrbIBjs_SZkHxvk-hRmYyB1HTxdYqg2ugpjKjBot7cuQx87PDFFIrKoy--36H-mHUwqebo9YzIMxyQ3ev6LYKGk9u1EalHS3X9W9eQf5jdx7LWzpIYrwK3X3suJAjJ4wbC5v3SMyq79d8pVrDudJZs2sVUbZtCf3WEmmvwaa_YWw2EJkJEcLmpt7C4RdGKFEtbVUxJwNP3OmduhLVK-Fnzv6WeoFGpCZ0hHhBCaei38OgH8SrskhredBTC-Oa0YTPPLMe9GWh30qOFltlc25RL1jvS5kojIiNcknx_AtE8b9ZQrd2g4av6JfGeS8su9NoS3GKdkC0UQ05Uj1zINTt-1RwveSrEBhh4Q17RHr9KtBKfIk-R-Vk6uAAToBOkHtAYMwuOQjHQ-03w_Eflipus5PrcAGKPNk6oOP8sPomE2kc-YsD_7iYQX_EAPvkqoaDGfUQYul_dVy1qk2Sg-Zd4ZTk7c7cbkRmG3L2eBCvDp2UuYvXfsHkER_kR0dgtNYQwr9XlSNrdDcCzB8RsKrSQk9NoRyREmx8RpXyV7qTEHtEM5MsT25kAAmM7rIoRssoTkmi8QJoBYbDFqdjTJEJVHnOxH1HI1JtTTpRPW3nMgdd7nZvTkSU5ytwOxVRDAhGYKSJoXqka_-gj3KTdFRY_i2iiAKYpWWKStHTKRm1K_kvBengTCGPSK_EmKrEmrK5SACxro5zGrupD__WasNHngySIKa9TSqeXcps1mH5c2TbIe-wU8fqzlvwursjetnmiFlT0PFc-jB5lfMm8bpvC6RemMOKSXk_6gv1IkxOMkdzAYzww5sY_Yt4pRnQenL_02O6SkYnpd39o_TsBVrqE4n0Oo4v5R-Gdo6dLvXEkEQVETt0F7NKfVKbw0pKqlii-8Xmz7G2IDSMFdB3p-OvX602RsbazOUYJZUbs_ztredbuqQ2nBXzRl480piTwP1ienmEFcGiwALQe2neZiKZ_6JIaoJtLX9Uw8_BrmbAXohzP9JjlkkS5cFvg1wru0DA6jReiFo1n9ZSGTGfrMsTqYdecjDpkIf2LhivGWocV7tmRXbPNaE8NdrBWQULKAJjgVZHv65nB-fj_PrB4y0DBla92hANlPl6osxWAsqco30FtcslyFFS_aXl4zZP72QHRgubuAcKIHcYi_KsSfw2Nn4bACpsgJL7fY0v81tATqXApHv6amzfbEcT_iie6zBFSgq_7SUAwk2eXOmXOM6XhxyeI-_uZwzYiSroNtLEfOPPExK3kr1y0fsDV9sd5EK9_yiXj_lvacAh32V3fuwnVSw1gDi9VdCc6I77vwlXFhcwPMS9tbxkoNAosHkCLcxmhiAkITugcsrZv1toVp90lWu__GsbapXqkC-P2c9y1djw8nfuxa9vTMNkU1iTed-upnjV8Xsr9Wx-HbmOkE08K5d7FxEv7FTZuWrSlLdbRubGlo1gIHRAQpZarSTGv50seZTFjI1k234uEq6zR1uF0iSZ4gSyI6gvasVlESGNnIXBwQAQtGHm-s8Cz1tBmliHpE7Bcmp7ZJoukwv_AwL9SuKfezZ_72egSKsa-qlKNzpph8mtAXXCGDwZRAOwENkKu6xK9CrTdEMUPET8xNzSt4ll3kH6e56Qovuyn3CJJgyEw5DBmo3VklnUMrLnjtwxA5SmVUKYrd4G6tDAeupEq7Aq_szdFn31IUx2aKg7keL8blnA8k0eiHF3gj-swcNTnIXguPLLB4iDNHqcWpICSSTOI8J4_M-ZY7xsvQzj7qcbPDC5UeoaXm-wFF6bY3ANtiL4nm3fu2gOZSZfHqxKk1qkEEuf_TVt7duvqlzCZJ2moAYQLjVPtebD4KUAf_wDrfdfgGtIpV2HCFUeTsKz0XRBrCyuEFcEx6oKtOkbkb0J2ovSFVIDYHkIWKIAakE3bQSUZthSGLzFC6rNK8bI0BcFzoqTKsz8xcNAp4v5mhRkOxoTwaCo2oz01ruKI6mNbaF6tY0sQYEHGcWnDMMAVaEcMjvKdr9fN0GYCqXz2xnC0Gfil_gWnwGUFfHxlsznmoo5RwnaF_ZH-g4jFd6fmxyTBbx-JzcznjnWKsKXBXrBTCbcrPUHAGGxh9Ftnsc-040IGJ0uwKEcu7jtAME60xzepvqYJQM1a8Z2N96zWbgOzuqfR_0ccqal1U2U0mrmPTDCWxZ6F1cZVF2VpH6-Ns7L2CF-2NAo55Z9RHGXsUt8hW2H4_-kBAre6hvhMYL_FiAE8GVxLiMcyh1ZwHdF6yO7a7Y6S4tIkN-mPjprEvd5lw5HPDiiF1uSIJ3a-ghAdNxMvS9Le7KffWFWeuEDxiZo5ogsFrRJdtQxn11YruclLUjxeSD_DQcSxo2yWjZ4_xKdzeHqzxbmXMAgfjeyBCCrUOFeHvT24GKO2KHXMdGtikZqHGcbUXn2iUGEw_QUXeOlk607oUsHJwzcfzm_0z3Ns52DZCMR7MHsxx3O762knUsNvjPrttNX6cDJF-ANYmAJ7RtmtHSbqgrHgpzcJClG8StcKPtzPJ3P9mX-f51451v_-ee1a7O03Mf5PFMJ2jo7kCfIm3sBrftylXr9QQQzDNTS6zr_22pnumfPQ8SPbNSE7am8-Uh74tvu07td4n_hkIFTqjS9v60yPJqgyoFqR0sHSjdf1bg2JJvv_Udavr2klIo71mYgB13-qDgNCf6yeN3xYjEqAYbSMKEO0DtMpQOnEIH--oB5RYYTosJES4JwNgyxnJtJ5eU3H3be9JSWrmWjx1_TicPssaLjQ9uBA4NpepM8MMsFt3plChb3u_EtNPDyW_UuAKVHoMdHr-z1Sxuwq5RfGA1NdgEomioZuLRkqNkY8QoxLHabsrdfdDDL6NME3Lbt_CdrNiWKpREo2OFVIPB4T2ip8_kzI5BHZ4WHiqY8TMqGeZ9NOwkxxPkSjW6sZkdStRzQT7ucgWOPfbvFxugeBC3hTHo2A3lu8D8utbA0YnjWWNpzlzQFP-GKA_w70-rLrBhbDK7EXMM1b-D9byzFtxw8qhPkDGqRt1c5P07URPmXhNiDzQ7BJ-puCjkFNeq5Sh0B0Am9otMgE33_xLeXneR6be3nvnu5ovjLQ38EEG8_95n-I5hBL0Ttf6jKDIqQJXsXQR_3MAetc3D6vPjk3jh-Fn4aY7IuINLWQ46DMtQ8N1QAMH1N9AqIrOenjnAv_vD2bg7TMRfOCYKLblz01EeSVl54oDdS9OnKiIMy1SE1S8oYPDvm2pyuNrjVJ2m4V5kv34qYcLof_rHcOYoxa7JCMs8mxWzD-_rZEFketZ11048Brm5ri1oiXlEFAI4VdJGHlbdxo8M0ESi3m1NMTXXIXAvAW31mIbbtokd_4fYg_gCqvzhX_YjafzTYv4MDhWFb1RklhPp85Bm9aYaC1pnUq1KbX3pYtZQmLaJaFH3L9WdbbD2JczJcv4-DxhFVdsyfSjZNwKIit8rLO1oOWCT_TfnAle3-uG3lj2hYZRKtWqId9dGiK4G7qcTePYXIt_H0feuGqQZfX5oijeA3K6ZGbazcOh7tF2T24hKWVW40dP2XvS3AIZASYk85hHqdD5ym6kncAD3f08n5NI54S6O8Iub6R2U_yVpxAo1zdcnxnmLHmvhvc1f24oIaCEGlbCd_Z-w8KipRKF9_oVqHDMXxUq5TIdhrZUhRWIMxzKw==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+              "format": "openai-responses-v1",
+              "id": "rs_07e5421a18955f0e016b1313b307d887d2a28c143e7ecdefcf",
+              "index": 3
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABrExO8Pdudm6Q9YsKCAuR6PIBqhTTCRkQIT5nfynHgGaDMV9nEAQ0pgciMtPcMWBPAgJYT3iR99pOfDI2i6diNN2xRewOoINE6zqKIxfPuhhhghGwhw5I_0IuPBUY34kEwYSTrH4mOm_0rPLLVKud862IImM9AtEhD5ToMB9QhyXlwQaNH7PXQHwGWh80ZJ0-ATSGUA80xdDqC49hmPrjQfbWoRThaFp_ke7GI7KMDfYUSh4vxMspTx9SBvvydiUEQbkerJQranXerPCHqhB8t1N3DKEgRSLye5IUBoYfTijAe5p_DkxAI4eIIRV-jGdCkN_QGWnwfZW8enKYlgzDmEMY4v9kcOATeuQmvHp33vYyHPwJGQ2TMGh8C87BX01Q8cATzdU06IOoV42VAs354MNbeqe-1yp8kocMHrXWKTCFQEUFlXdJkZd3hxBWtRoiRO-7SK9znGuMBu07YkIwl5ikw2d2k8axoFxOcTGs69LOrYObjlgnuAig3ZGoMGm0jUuWs85Vf0S1RnCFFod_262zXXmRbIU6iKxrV94J6QpjSlqbYMrcPJVV3jTBuUoaMXfPonzrW92cPFBFwk2n5bQyLja_bDBBnWR9HFzm0uz7Pzid-BWBBVd9hhTRidnVAfO8PDY5jRMP7Cp04ae8dzr3hgEvOnljyyT1aCgxVo4OkS0_2vSS0oUJDL-_mfEX7YhzvwUPxRBD8sEet0NRv8qqF6S7WWv68FeoigbJIDZWQeFQeh0f9zdNKhsJQbl0TJSYqeCym53UN9xRrpfcjKGo7jxN6XDmzNJDF301yssuHAtf-G13lsAm_rH0aV8PJhvLV81fusY28ceOPxyse5ud-V3JwQWomSGX-L09vvDh-01XhWZNGSIUTcB7j4c2Ldx28nrWCnh4XstxmotlG8E1czkOVA15nDDqJaEdUtnbLybKMGqraheM2SSzRS8dn5_L4aYcnfHQiDPhPoTZYBn0uS_Q9LTTYhRPqH98d6gREQPpDCwttcfVxuSVnJBAwESSt3Tb4K06u7rZqK9P9olO8nFi1iuy4IkHe2ly6LWQFo7UeLolaSxE6DWIY2uc7Ba6Qn3hEGCqoxlpiQVzv71-lCYrQyio38E45ee73m5Y9wl6Gs-gC0bWuhpa4GcCyE-iGCXl4uNC2mgGlh7rNH7LFKLvc70kB-CSFAw5SB84Tm0YcVMzqiH2C62NZwbe3ITNlexpIqsDjNmeliWTnND0eGcn3akpQ8Xv8lRUBxMtFCihZ31z9yFKBNQ95qr20i1EX903ju3S-n3oB_7JwNHRtQ3FtXEe2NXIAgGBUat3mdc76zG4Y5AIrbyoPMeeKTC_1FWfemgAUzmc49OwDmWmmYnRjvpx21-WybZG0H5T69SM9eJpoQ-3shvSsCwofQyMzzltcAwECyAiUZwH3PXlVfAgOxxfiQKc0ah3O-qZHjUnz_BpuIYfpPWgtjoC8vXHVcWYDd_GKBnK4iUMvvlHsnd1LTdd36YnG4ijNet6_aWixrvUNBwxd5H4oabXO34_WgqoUSUOL--ILGI2duneX9-G0fO9cIeg8-9gm6DTRFi9BMrpnA56iLJ9rInLKBqw8dDxATxh1-p_FGR6YP2xczeAYS3UaeudjjcdQqjlG5hn4LNnofP5rjGYks1KUn3pPwcH4Syth4wKGhtwx4epeEacVsBlihTLcgYn9DXcSt7o0CfOZk1bKtCrFLyeKWQhPD_siFnL-xJKB_-w7lYI2PyfE_p0pUu0L5aY4FV93T3RSx6-pv-UUWeNm1XbZ-lAWi5M8OmMmsDAjrp_NA5osbiN_mMUJa58jOIGKTe4a_I7HjUz4SHQjK2UAwwQQM0ZIMspT8raLnFbtxO5LFL7qCFkb27MD85xOtcFhtq-D7Fv2iALWVMI_0AxTBHsHUNSCafhrQP1q-gaNN2T3AVOYoogko9WEFDu_39mGzDywg9qI9zMqukQ2-MtlE1FioIMKMCS4WpyYVetk98axcBVKlvbntxN1zFarCToH5cQ79n0GsAFgpSkhQ07x-S2sXAZ2LV0-7bFwYGTxxy_4IhH6PQJesksUf2UXrn9Krn-R0bLs5Ke5hKDg7rVkejaYvvNBC9HPIRR9YM1sAW81-0SdXHISDgdvDxfrdVLCS3QzUGeXnUOsHMyqxwaDyf3VfHqH2EPNrpNhYuRJR4pT2yTnscwRi5491EoNHpFtnrxqjMwdbGLMKJoyYtcxHw7hpblpq8wgycPh8Xq8kLKxzJ3gSlBaPLylx0o_rM3o5_DKpi5XutWrniNvOP0_daLNL7Jnj8ufU887guV6Sqz67NZ8E4X71zGyPlWJGqrV8QfH6Ro3AKzvC_mgVCBec_wXmBLqlbRQLl1AeKPBGRG0hEAo8f89CI4MRLMlo3u2R0QBCm1KziXZ4PQ4aRDjPM31xMzPhQIeP3mba7ndCOPULqoKbOjTmxsYTgUUaxXDw_SuEBIn-g9O1LXTzdsnkffXLfwrC0o0dvZZ8_HPYUYQTgqFcRjiwHZVbGeTEJPnkfj61Yf_UkhsLvItcQEXZxm0kflTIO8751lFAoWY0M-sqpqG_-cs-ISqkQZ6BbdhXkKd8pe504Ah7QQAGZWw6ilI_DSKR6in0n75UYtEiH5NFxO70Lu1oPVbu9NvnK0HAFPbbDLav-UBcd2cxXYof9ZlA3dc5F5ClC0Njjxvxl59eK2z6BX9KQBJpB-8AJ9MROVesty3kOHtr3qRbRvgYGP1Q5rFrHntDld4lBm2FrFilLD1unI1E5-OUkQiT1Ngsl_EOPSWuas1MQyPOuZqCKkKofnU2g7WE87hfrz0WTe1OdeAAT5Yu6ynYWTwiKXTa2fQax61nPb4P3t1hBcwh9PS7JYIbcde_zy8Ap8Zu96XbFFETgWnxqNLLqZIF8o85W5Fpo68qGpH1QoHrGBCUM-hGVSbtNpUfTrYhI3P2_lHwNHH-4TL1COcQkKvfL7uKKyIXDLdcXvo88tv6PBMb_oWs--jKNE4jrZC-VrU-IgbmQaU5CUKNiQ19hFQX7blJlOLsoozit9DzNtPl3hFPsa9puU5ldIngJ4RteK3_uqR3khxNVzupSWhfjrmuS18_hKjNeDWobvwRQRHyW_VvE1skyZbUz_eeAzwHcYoGiRxCsqx5r4ZSKDW9p6WJz59HS5LooHf0_k_iMpC2efAq8F1UG_YQmb0FvNOl8JmR8wwYOl996SXseheIw5yuaioIYh63GKm1pbGoy4kRU_1R6AG2AqYKQb-9x7n6aOn09xx7xCsKM8i4CNUDWJZTKlKjqZJMSaQOUEGhEIe9yEU7Nm12UCwH7PvXvUkWrFB5ICcwA6bmYUnmLUHCk8jINC8f1z0omdnTDCHegSmjX_UqTQy2zgX8RLlWeBV2Y5d-AcTq1vTcBUgxorDWp_xWtWeAbLVs1AYPzReDV5WmFwX_pT8e3WyCpL9iE3msveiugRe8BveZYZ-CfAn-teTWdImI3FfW1KrRKQ1zOqipEV3_yZ4f5vF9NX3gdjtvjSBFtp1_Y0pX0oYc-mIEYD0glieKdVVOFpDibHxuQ2l9NcvPJ8IqKYGaOlRzItthzGVZPFLD5ILsf0zBu7V8wqyyCMjZZ4mKDgo0jI7-e67WAvXWeb6QHw9JRzE5G-o_saC-hPN4YIE00yoxKPcbgMW1iHnsJF3_KFmVySl13Wk8hdVDHNjwhNttYVwLt4UJiVWo46wciVK5FM1rOAVPm2g7oGbMr9pgi9qeS9HZBCuBkuU-f7ONdpfR4YWBJrrJTBA4NxO2d65k6uFCpKY2kMT4GZRjJI1OLJLJueRira4UJWMtqQ-8bJwmqa0r_gJDGd4CK1-aULEnG94DdyigCZeLGfBPS2Kr-3pMSIwoixZoV-Kv5du3P7H_GRTnB3eX7dR2GCM_kzmobpJQq-_zn3POEjqgzkw__9oPfLDu0giDvUCrt9WArBz_9lvFBIGUwmuiNWB_ar2Z6Wd68SLlrJrLmm3-wIVo8BTs33u_WCm3W7fWxnE60PB8RQrRe2xQcsa-4U_OIOqBiIL_C1ttoitGsu4lYIjNOQUX5Ya4MsQBIcVdsvdWICIi82kqJQbzbj5QuWYQqjMnjaxLcGUYHjMzSsCpgtKY-3Bj86fH5bISaolSVnzPSK2--rjYvShDYLHE0wDjpgzn2duOH8PubBsQlJLpWfliBf3HNTUXjoLDzl4lV3bqRGDYkM4GkVbZEUNpQ9hufzlkvB28SzJqDcoqfXv9Pz-6nkpdE0-vXQgP5IoGY0YitJc3RJqKS5-K-c_Oqvn8CQa_ceWMht5U328UZ__rtVOfP5B7uLPh_z7vmi4DEx2-WKRDUQ-9HQj2WR540YHkHuve8cxf9UeE1G9bLGYCCf3ULq3onOSZf0mkj5B7P0p28mP65vZBs7K-jgq8z4KwptfgdMaMK4zQulTg4zSUTgzGD_sdpf2TPXTzFOtwiBa4IeBr4qCNg_nViOJGEsPiSQO5buVVAuaQoxKhlenhHUP_4KUlLwGe8BAi8p2xzd8zMPR99wtVCaxn5G3xZjwY5gR1ggl5pF0grn9Ql9IsGrHAq3n5UPJO6S97C7wYronWlEEHlswjeHi2go7w4w0NMoEnAPZxEgyDnf2I6G7WKnfjeDRa75bZDea4VrNtkfgOO9tV6O3FCCcTuQgLPsB8VVSjA645HiShmYzyjURYKoqyiO0oc98outWyaHqU-rNb3mT4_Unz6g9bVUL5SLU5L_dTeIMQzaHP3QuT-PFQ3L6Go6VvHhGMlJormu3rynh-dOXRL7aH9TTx6tXH2c_xi83QsN2glcRiElcjtugLTW9lrCuGo8tFGFGbplPSysoe0iHg_uuDJCyfRjdcmeMM6ZZnBSGfqHV37-8jQnmklrSf4AqfVt2rCd7qiipTxO5FRmM9g5oFGpk4-QlfvfkygLJWCM8BhKUAYHsKoqzP--UhRGpkTJ8GV30qOV0TsHS06fYpJ8asPdJG265c1nSmdDzwEpCYkZpZDsvVtGH-m4zeetV7F4Ggylu6FuelOxq3eBC2ozLMIeyaDFqb1MhDGbhKDA-zSOqJHNe2D0E_R0i8KdLLIudcmc6wNiGB_Whbqq7HiSkEljB5W8bzBxEVWTqMHqemQ3_juYg4-cAgnjnhW7JD93dKQuCr65xls8uvYGbN9ZMXqbF0xlOa4vtpzZVA_kj2i_lMAieV3nM1FETa8kfGEhF2_ujFBCzb3q5-rMTl-11R1AoFnAdz_E8AB2tR-O8GPp-j05rF1QcH9eRkEna0pis330ZpaKvFeoQWw-iTcB9NeapVyCZdtPsfpLTqAZ-hKt3qe6CvNHfCSUg3Zfp69kJPfVpiIWXGY7FXaz4Nb1fJ6HgRfFHzVLf9Ins9-wu1YB4MaLDvsVxeVVG9fuoQNg--YWFOQ6L9c4mbxRHgE6COpN4BAyy-4_zQGKv-YGs_NoSLZCTH00Rfu8noP5VhSpTgt0GHV9Dxit20PbZcKj4yb-MElRXicKanoEw-zampt-4YK7fIT-jgv57t_j1Kdjf3_pJg69cNfNH6bEgQm7c1-iMwh7FBMxCQIhJ58MrC82XW70MmANZFlxp8o38mJ2si9BhKhHg2d4g_BaXvcJIEJTThOUjXkiVFyIG3A==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+              "format": "openai-responses-v1",
+              "id": "rs_07e5421a18955f0e016b1313b940c887d29a64195e44512296",
+              "index": 4
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABrExPIWQjtGkRCqdUH5yvggNyM36JSL8EYwZ3Na1j0MeFyvqy160V-z5hCnHB0daVPbU6rm5rPEsZTAEFZkqGEMuinCIw898RHYvHdqaTPbtXfCPybwQ9Qop--LLApw4QGfjztoKUDREIygHPjm8_hQ5WpEpmEpeT9jZ1kZzoHJg7mVNanHyS4RVcg5kGiPpTtP-2PcKsMD9FsEdgNECYRNrqtzLDbZD2EM4xFQdVv4Lk94fWlZdJVxtRa6ai1xns42oM-soa6vg2THpUbb38SJ5Pbe8rrhvXiCBp4JALqFxe6v0x0VxNQn5uOni0Kxtwe0rr6SLcuzCZ_gz32g9-zH4sTniTiV_0obuZ_Ba1t4UwoHRrHLoPasnnHgb8snlsyi7iHChU4mFLFa2dbEABQzdBjtTzSiqCN4JsdOQ6t08RQOBsid4PwrCIJi23JtUrtlQqNYYCfE88ZGFjVO7zs7hBkQZKWTPrQ-bead8jxzi785UFUcODDMPAjisOPjRhS63qWmK6M48XWqqpqGqj4QVO9M9r0PSoY6ybXfbXLUTC3f4TntAbYYwGCF26UWZxkwbklTnNwS6nKhChVGKg4bOz_aFgF6fZxfqkDdfMb8TZM_hQTti5_Sg1LOwupUxHzewoNbA3w0zYpgBbdSZ5W30feUrrBGnKCsNP8cnxSgUiUb9W-yG0b2oFIfwYMkS62viuJucdNc_A7d4UYitRfQRQigdfPOOMujUbYULCd4YJ8jjFoGOePaJOOE8hLUW-FO1j9twyZwer-bS5q0Fe0wGQaydXAgFt4sCnXPpAurey2fV2miFqQyCorQjXvHiir5fg_7xzkYQ3gx_JsxEyNemcsDX5eN2dEdMpm2ui5FSPN7RTDVevdr9Tn1UyL8M-oIn7RLbnKubDYZVX4djylGVaUgNlMX8RIMd2JM6SmeAtMgAAzPYC7dzS_zrJlcFZfr8LNwr_-1rMlA5IfYY1ebAY0_vGp8KV8OGuGebWeZaP-YR_fZHKI8WRcIEDpoFbe4ovEEBU6rbJb5cmYmiBF0gUxjJYM2RkA0DN2ap1h4rRVpoP2Vis2bvwtFAYh6swog-HGkz7CqY-cSQE_NhUgCtnI8M0_9CiV1ju4EYdC_CaViVQWDWK3VlXqNU6lq6QXQFVnmcfTDag2_mcQbrdIMK09YW-LpBDzOfs_DVk7xZLP_6axglF3hEp53mJhX6x6Py7AlcTiKLOPk0BhV6KFZwqeVRzJiWpqRNNGuh2ITiGETY80e-vocN8aeC3gis3t8_hOngsNDch6V5ozE6yd-OLgk2GbC8ZN1xXI3amM4FDhE8-00fKZXBiUupH_R2UbEkr9VML8HInKlQL59JKPzddiVJxYbuVMxDccq-ciyuWhjSrk9OuF5EHO56wmY2yjB91uORUzd6gHZ2zdJOo2VjFERuifyM20YgUMCzp80iE-RSBC6sJPM3t-o6DUx5lgqf07cHgoiNc0dS-vYT3jZFtd76feD1DkFG5RCLdhpApZMbPua8v9mMTjDdocV7QxHrTf-jy3wVauHkyXanK7qVMviztYGxBFHxepvE8v5s3fGMyBaVR4EkV5aRfR8yBSYAiD5aCrnklJsBZ_aPFyD3fzj-comnYoG3UUmHXkPnWMQotLHVDkJ73yy4SIaauuPsm-qHMYM_8jEGw4dBQp3xIdjKSEMO_GPcHPD3rdMPVAYgx6gl-tr6KHhi1isnuG3OEdjG5YzbWqeudR2TMA0E-hGxf02Ptp6Ww_GwXkDRHjIO2f2nGi2cA2u73eu4SfseQkw2PWugaONbKCp6U7SaHoGIERIgUj1qi-yCtSuEAoU-nucXfPVJLFIo764KAuB2S_dlRjQK83cIhV0guTsvvTCJpZUdPbYRQCzQJfRN7v36E4eCERBP28s5TCFoPojxcJxJyD3AjWzBX72gQMhxDh21xNv0ehiO75iEBXyDRFfNIvg-YOWvBTxJx4zIUKiSkaEwNT13rFtdxbCX6mfDvB9wyggF9Op9lyk_qr0kMB-w8nyT94vXlI_aJfyBAuyUuOEOuXxeZved7tsDS7dqcaBvJp1hhWmCugL2E-EeQLFn7o8AbIqhe6Qjy6UPShI3Y9w-wp5PE4qdnbYeVpSRxn5h-EKzk0wqwZqSxZikBrYc2ahpKmY_q7zQLXfeQgcFcaOJCISA8c3KOi92O5r75eeHQf5PzIS_W42_NOPYGjln0arcy9zXMqOVkuVJuGUEkX3SCbzvHhW1NAcbwfWF7_amHgT6pnxnaQMeJUyygT-YZclu6HnKIa5xg5elB-l0Xqut_WaFRPDOZklh_nnurdQ7KSrk9ESKSdBbvs56rbRhvMuhOWT9n-WBUhTK2pJcc9RETVhOBKsDoxaucziIkuG7ESvIpFdphRiOHjbdYRpdBExIEdsfjD5beyCTk9_3IJGOjzFlKwyTb3pTv7dL-yBifgYmV8TGBpSGyHhXD9GGwFWS0bnanWeDEI0ahSWpKXiyi2aTO84xtmtHmFqjIAKklEtvjHmIN3WLJB_7BwMu79jJ8t3Xeh9xcaUEBWFWx0fnDAUrlMOX64P_OJ73lkCZGNCzvgMdwYqeir4v6xrQiGhh3drQN7rhtckLpv3DTeOlVN8nSd0cdnQ3zI9Aty8NJtnaqlqnjfDnq8RXEsvhQKZLvxQkGOQ1XoiftMfgBtHygdwV0HGqrmvlbInbJbGBHISEwBk3Eb6mXRznVLvGxhPcYZq5vSI3PCAJ2U7sr5HF7440CYRR3-VxUJ6XLOceaRr08RZAsrcuKmtri1ZqVP0azVhhu5CeSRvArAugGwVFtQElHfvBdaWEgX78Pda_jvtDgRZcclM35yhQ-gcJbhXBQL56blIEUnD-_VAxSRwuVZAXleIunVVsDxfC9dNXwGfSLwppY50KBGLlTcdXSVOq_zyAobfVm58wi1foOo9eDZTWRMexwC7wde9ef7nJldyAfRMX_IcPbWNh1VMgGmgEx88XKV6N1k3VrC-acdY05nnygc4H-ELMx_gBQRFNSPGVlzkIzsETgLpPQpMSiiPOzNbVTP49lDk0-hjQej0RLJhlEgz_XaNp6EF8zIJ1t0h2EMxLdHDIV409BIVHHiVccgvwTw07wh5HUx4ffiWevRFe0C9G4j_lyfw3C3bV1g-WZ16VluLFhmi4SGPx9OLASavmwl1KMX5wbcaqyjlTo447H9Au_0dAbByyYa4pcxYA_v55sHcmla8PIBQeuvtlt3kuMA7LEI2Ez2njH45JZVT2bjw-Y3LuBAlqxWEeCBVgicXE4bZJqXlEzuK5af1unDLNUBUB3N5_-94cw9ZuohCJ06bSwvCL4wMZDSMkY1ClNPWaqgkQeTGmNPiB1oXUpDLu3ccuPyq2Q0OC76Dd4m_adfKH5BTu2DCZE-xjsCErPDRg4vlm89DTpAoHnfAnAKT2Ba_PoEbFMPCuGfXhmYytGkTHE2i5OfOjZNZiOc7Ge6YewanBo7ZHD_QclSz2PIFdvD6tYdy27Or5XcAmU9YvmgLKXbBeabcZZF3_cDFI760CKB9cwj4c7pZnDiK9ivuAFKEnXj4Pr0VzsU3b8UmYjnepRrgzaIauQ3r7C9feGSz4oHT5BUwBppuEX1ouSvPiYZNAB3X1pQ1oqujUFQeKawhqK5Pg3u4Mc2fkNaJTe4RFwO_H42KSiwoq-BIV6mV4oFVPYueh33i-haFIzD9QVuTxzk4quV9uDyL7FALpiZ_DRq9xDy3sDbx20jbrqs2bWWiHvmVEwxKLKp8L2rBXpdLbbfvwDhwgxmIe1BefyTivTnJGPCadijPaMmPteL-wTayuVbnAB0sySvVZzrVMYvUk_BHjeUu7i-7n3swJiY22-rMkypml2LqX2Od0IBkl_CGxUsa_co2OJAY039bGWamgVxnuakk3MRLEk4XjUIY7fL8ZFa2Zxr2-TgrUgN2--z8XXYNyCtj7sCLIPnatok7bi2E-ggFjs3VjsLvuF_yE8P6x0yPiIs6iMJ7iC4tZz5FX1PN5yj2yHafuq8tPWmqzJGlZEO9WDDRJic0E_kTRB48gT9DkhH31AWrQJ_HKojhWWmYNOCymNWqhAIZP07FTLyY24iTcd3oQNmTTTU1Vwzd1PuvDI6Pcw5ai1jvTGzQbgcNMcJG23DNtRdldrsG5Kda9Gr_rQEE61mRr6hKgbmR3NEbsTWc5IPOr04X7Rtz4Idw-xT7R_k8GcVZMYiEBuqPVSfBgheSaxnXrHMgbO0iIManXN8tSJCwlU-_7gMrVZ7PZLfqxg402AWBvet4WRK5ZVt0KBb9BM_eS6XygXYxB5Ozpx-RemxaSPvHm6_VIZ0Ny5KzgLCgxa7Sd7X2BgitT5M9jBIyer8e7K7fxQQ-1L81imD7eey28XLcAd12O-ZBk99ibHsReWilTjWS4UspcSsESUCQhABNWcj8r2jIl_Pl1Rmc0yBPKHVGd5dSoR6rH64D2-XYwbDwCUopPrsGp4MliPjE7vNQ0G3dzYyOtuENZnfK0Op_Gob5bcPTPPzVVNYLOJVAyaMInDlLj8O6EtYxYVOm-5CIzeM-5ByHDkIw3CQg-NwPiQpZlzC7Od3rPwHu4ggULBhnmoWBJYLijTRfcSnZmPWdmDC-wXTHDKncPkm0OaX2bpChaReKKW3fRmo_xuJ6lR3s6oPtoQMXTuSXeZvHeJHnHVDFNZvJ6MSqUxC39BARJ42Tes-ez6Xd8fCZHWhRinLK7YmMR2QLOzxWbNLcf-bGcyCK5mF7AG37vKrPc4sVj8kFAgKZR9HeFSkHMkN91ZO-A1UspK1aekhwVHXbYpDILrtRJWA6YU_t37qAQZWwv19g8SUgx1Bm10ElQH8lWUPD4t8_GNy-lgrU6cwCGMZJLQJuXKhuqJ_hvPBMVqPPbt7muZs6s9WjRbv92qr_ZCfbb3PD0BGY4SJxvzFSj-zUjGa7lNKAbuOHLSHhAfasRVEATl2xxa5HLniI94UU4S7aMZeID4LrEFexkMSOSlYtQHSO6_YNS4jUaPmxNn9O4_miZJbRYGjnaYFolSx5HDYWFtPJVqCm9f0UNDdsPTfRnhCtFjRhIO_MSD4xgfF1ZxBjA4iMLQBHk6tnHRiu1fpfsME329EQ3hXw-SOhZRVCcAYVbEnMcF2cnQQDh-4e89WBP4nxnlFvWazsITDXdw_h-DHG29sgAxkoOX00ZAg1TiEfDqBpcJEmxIBHcYsv6YftHt_FndC6d06-xTpiQXY6XzpfxZswDn7f2jQM5WNoY2RHMTik5M8vwjnCuJk8k8PNu22Njmc9q0k9O5pdO_nV2ffGpJbY5zsm8gh5lHAb3i94EYl5abtV6DEoyyW6jSKYYk_Rvo0MCYU8Z6fadn001euDmD1Cc1OK_eg8jVEJJPMG-0H8yBwiOYS01uq2bpENIZjSjrw5k8K7UB4mhCOt94b2wVsEkWR_GOkYTlXqLlM5L4tgJXyelYooGEuLIK2Q3Kvk_rmfU9tU1o3Nmf9Za3FaGE8wVumpo4TXkIN5jPuntgmrpOltu6IzWF_vR2EFUpPwv2qdG186T-om9heFnMIzRFbGkI1pdaU0EdlPR2lOAbOjVC2mtO2kz8fTPYedSHeJIJIZIysZcROkCuIMxcKVP_Df2XYWj8M3PIr4LIKWcCe8Wnccvl4xRUjpMHIQ9HZ1Axg7iD3uFWxBGRnrCovwY3k0b4v8SLUF_ieiL2YTM1njrhTlB7H_NYQvTX6gqT77LpJYb8PyGHjvE_hts1MhW7qRP5OVtLF_wJPs0Q-zZINmhn9AsXSF3OMflWlqKABMvR90YcAOB-nciIa7yIg31dGxRE-FCwBdmOoxPt1lPcw3wLhYYy3oji6zaAzk0NwyTFLKvaiNU5qCMck5PvDOq2jcFxWWFNyd21gbb0KuviuY4hMVg_ojl8Rloojnk7Rb1uVxPf6TmdbdOIsrzKvuTzm9cbE3QeawESNuc8haRW1bGM_yfDNhWhjKfhLEuyLVKMIfgQakfZ1KddutM4mHSL4LndwNfwrSUoE5OgYH6NqG-S__CnjliluaPu4iARhiq4fxCPPMNIP3JHpBKTyW4kN3L9B1GEvY-f3ZZRuC3nBN_L-dn8Ggoke-d-4s-vIqMZn0K_813Jm-FViv_OtPIX8C1cKe_1kRSB7Es7Au1zHgdm854W06NC0cJs2-1AG6sP2x5aXKtia_jty30CWjO8VdMF57cifDC1UgHBwU6KCBVouJ3LpLxd6NbBwS2DKP5KSfak4FiyXbELgJZdZVZt1wSEzYOfxlK30jmCV0Hk-rMyf3TEbWrLFJsBUUGXEIT042BNHEoqd-s6PK5Jg5c6GvX5nP4ldSelJSxlW7kntqyIpwscpksTLb4wzSOvxNPF88VWwES0Uq5Kge_zAmS0mOiRhCCcMk4UBioMWZUODr4wxarSGS3Bo2kQgm9H-bAhKy5RRNwvNnfuRvphxHF1KZ_znmckfaLXMxOrU6fF3CBsgCITsGTW5C5jw_tohBnDKlCq3ADeq16gZKilM0C-PpWWGtC5YtishgmCuKYijDfs9QKbHW59Q6K0TazyqJ1aFQFa8UUQYoeafWTUqDV9Cp6P49IED0g==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+              "format": "openai-responses-v1",
+              "id": "rs_07e5421a18955f0e016b1313c5897087d29238892cc00605f4",
+              "index": 5
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABrExPNd5pDJ_Y82yYCCKpLrEdMWzXATdDLVFGCW22CDPjWmktfRbwhts0gdTVnZ7MR0fIMM0Bd_TT47RJ3XkvcA7XG--dFw01dNeVGy0msbYMZjk8CCGM_LTN67KrRTYXQEVbCkzOt1EqjITMSuqnhSiGr20R8elgN9ZFE98euT4C3m818U2OkATt7E55H6WU9p3mWfQ3RuO7AuPUiEDrzfU9LCImaLTweyMRSrlzfzXMJArnc27Bo7PXFYg3WDBM6aedTJ1Sg1rFwl8v-M0x1INDHocrHbRcG65Zt5q_FxQTYARdO5ndUG8wbSwlCeFOyKNaSkgZWHBvD6Uxeivu_62QFXRnJ9Hkl--Y6GwJUIzWSEefErqrgyp56fIDvJ2ybzS6Ov-trcnQ-6XXYNUTaZ3OA0o--14yqgIa-ERKcjYLet2EEOs53soGuB5z_neEJa2JQIPFzc4MF-Jx4rtvDa6RqMCcUQjpKioRO0EFJZ4VZejpsjqk2QPSrubF9nB6UBkH9Ooc1qYclNFyYCPpdqyouDOA6_87senaA5G3kHPDRXFU9JQfTmvURktcAj-vmg0X7gce_rUOew468SyAsgZfQuSCL7yKvGzVDqrkxOfxz7BkMnSvS7XCgiUtjYFRyjn484ckFnXs4B3nTmVlPhBZBbvt17NZtF8suEpIQ2pjCRlDOrkkXOYu_vchozCMtrw1N3dYfcr6_uY8LF3yky_zMMusWIDMjbHXi8dNz57VzTjjHEJYQW4qilD4glSG__kXebAje3Izase4yZYCs7JIhXR1vk3Ts8zvZe6Qe-WBGc2RW0k_eYZC9IAVB4_cogIGvRiHklJjZ7GJPPuJoty1k2e74A0VV_jLSA1C--Yo-iQEU4H9SV2_EuwqdQRXcTfFF0BtFbHeAaV49uQ55322T-CUt-tG-eYT74b1n2NBKrAdQqxwFbbwNxfG0UNVz9buZB3aKvhPm8fTE4fBUQ3x978wKGgf9o7mOZ0l54ExlPcNTNtvbNwKznVFqDp_WRctFBumOhU770FXozoUyNaJdM43D-eeih3_yhoKMs4d3_cpLZ36r9zU1QHlK458vcD_NYNxh10hTc_VcgVVDhJPPtxe2FsW-3zjGTNQ_-a2XnIteP_40WRotRplcqPQC9IGOD5XlFKHP9uzeXwWg2aVM4FNhqO1KL4Ow59mAJpVb0UptCNv9xKuV28LpCBUYuYba8M_Ni_2eJ9F28KO9NLthJIf6_cZngEoexImey6RBCQYP_00VN8cqDyQ-5tcctCxtYTwQL5iTX8XbFnbZ64GDxiDvK3CbR8KrJd51Bz7ZJ40omOnyvgZFult3oGr6g0_dyaOQh7IQjh_Oy34k88vFC08135pGGsHyYXjqI1ZfIZBqKtEqODn1OxpGrZfZdO1qo_EFb0_CSKSFwDntujqG44UghG1yct86ii__LHt-qeVJNyypJmZvidNCuGpIu0UfnZUKbodCJQfxvMaASuDPcm93TrS_2a-ghrvEPgVXwmA_1GEs1HqvFcyZCpfYJeptPeeK5r-wQUf3Iq0qltCHBxyVH6_BvoCh-4gCpm77XyJm7x_tgN0LanLBdT67jT-ZDFiCCVQrZb5Xk3hYffpkn2xZ4X4h-OIjaNPiKNiDBPVx6RgJmAD09DwysrmxDqRQp6FTpRmOhCjTiLo8JfGFCeMalfl1QLsNv5ykJMHxYoq-GSH_sG0E-FD9kqK4kjSCBIHaV8u27gC0YwK27dZyZUkgMYhEA4sWAHVWznm5NCdPY69oiiR0uLZz6lz-85dDBoZr7d9nlXlpejlnQRoZPGjSEzpPlWvvFVCHeQcd0yNwfbvhOjr4IJVgUR5V-FrNHt3MYfKD5iUaog_0xYr8DTpSWi81inULsTxCSF_lYNDDEYIYJ9rr43cJioLArPz9j7aUzTvMdxPjowiueXDAlPq5xBf-O0ShwDw3yaZ7W4up6exGu6r4_P5eXdxLOYITUv6sLyrykF9ftio62nPp19lRa0DmRwjTUFN6d402p0ZYT9PMAOUmIJpLp2MgnkJ3ag_tEIuvaMMP7jXyNs1Sbv7quEes-6dhEWuQ0NZPx9tiu51ni1tL5tYp_NCF8dDf01ij_XyEnmIfh8yls2gQKJQv0a_mbuV2F_sFTbBOC9w15tT9mA8bIxanEgZQDFOqwWX4ZbOpwz7vXvkytVaUm13xzMPylrV-6WSDr446fr4HSarxj9FprymjVvTrAJFhikORYa8pXrcNpqqjn9egLv-zkLkIj6R8RXKlpNQUTrdhLZhtZbN-O4b16Bu94_a4CKQAs9ptM0Nu_dNLVWarBisS2j_8fuWr9a1EHf1xXmjAFdj4Ebow1fidLA30Nt-erwUfGFlOM-W3lbBd6iNLVWgk1YTP27L63bcA_V-1yHrpuIk1bZZfOt2io_tNPAjX0ntihZr5vznSxGID4GnzRE_AXkgEPmJ_1xVQxvYvb3nvy0NmtQclYJGRmf6QWxqW51HEDYSzvUE4F6z76igdPlDNYLsn-zrJdfqBeMpOuCbSS8EyL5rprb5VOYisROPyyrD6Wq-ktzUMuR8lOD4ofXI5d7xaJx63i5j283w2nwuoDR7pIcPLLfp6fyBTe-zFnnQo2dHUwlBl4ytleYvoQIBaAQDV8KulwJw8DLAjylLjA5kMXmu6cLEg-aSYq8h5TZozHn65fQUnH8wtvwFndFooiSPD9m3rN0O-WpJQ3PTquoVCZxslgDLSYcm2kjaBrZ8eAJ0oWZFHEc3cYF3PyMW47P6TXWfI6KhrVg7CB-M7r8yg1o17BWnZcDB9tD9QMBNxAI9iq0HWCQt0Tf4EEZN-rxV1VpFqdYyNEE-K1HTWFtjut3Td6Li1HIL9-cfxIM2yBq6vO2om3Om0c6DtFumO8D3nmJyGwCP5xfDVzwNvW6Gq0sKUlHiG4LIiwrRAcyRe6a-WLNUXiFd0vt1F8uptj7BYFjxczHG1EDqq54U9mSSxiuS31PxhOl-QzDTlo610UewsNIMS_dcd5xVG9_iFqFOPzLxV8b69XqiFEVsUqyDP2wwjp7to0WnSqmha6lVDviMOr6LmFFJTPu-M0KwJisuIvtYbjvmZ2jbdziclmuMtmtzKp0hR1ubV450jZPLARhV2NljBsi5GYJaUSlvb-Hb1gQOxY0H-6e3oWfEbIswpgRvsd7cKWSNpvihqiiCdTNiPCUL34DUv4uM18DUptRS5-ptyKPDes32Jqrao6LneVNmjJ0TN-kkoPWYKUQtbU6Ie4vPJG0xCqUKATJ2t9zFO11CdLTa7ynmG_mt9RdI7dWSjz5lL377131OwVxds1CfPGMxGiiPHoNePsNfBKGMtBnD-CiFeGgxDIsGkieZ6PqHTLxnBOgWYhWKSdatn-py3sDRj_Gjr0Qq-cvUGusK7N_SX03OKYwOeqiZDthPXx2kqNyfQlZHBkwN37IbWEkRb5miHmCPowztkEohTxdAPZIr9kxz-OLUeX54XGj8Kn8LW-h-q1hnfE1FdY4KFCVhPOio7-SEthyLbkm9QZmderXz5sDQHvbOZVh3DwjgdRiNjttPLu-gMviU3slVhfTtM65CI3g1NiiJ8TzeyVL8KI8-ObBeCg5B-ssAB0pafNw8cYRqZYT9ppf0PSphowit09IW2Kjv0OjzceycgZhUgOQdQGHMUTioo2nWE78ETrXLoz_gitqX6O_5IqMPK2Hh16Pd4wkZPkY2Xn-vwRVQ9lgLezNPmiqmza6v2aDE_xyoWXsApUjr0pTMo3Ziymn2mu8gUDgrIfJLhAVloK3DI1VCgUFHI6R7EINGVKMpPD_7m32ozk7Y76FWota2PQUB21PHrnRPpnhP6QyfyDe821DapcGxzPtHxFEyq5oYUiXoG0pcJ05YRe85kM7M-ZgXQLGmLTfPPp6G2mpGGuizadV7zpg_dQ1sscivLRuLVYwh-ID6neJpwh157TOxMTCjqOzEEP6-ZZvCuEhsTAUAsHBUPe7tfSeJaF66N8KCEhGBn0bNDoufGYl-HR7YRfcJ_v93dQP6jHWFNAiGQZqGcouRyCKC_ntFYISB2ZUkSg8ZsHeLUZs_qfykFH_p-LX_yV-iVDRfTXGJny_OT6ARNV_l3NfofR8QmJe3Lr_-QbF2tg8uxBzbhC7TNNfGug_5KCsI_0Eh3WfDx3jnN6yUcw0n0xIB0TrSDYj1PycHnIoLDsMp0rnH3YjBR3ca3wclEt8WfutzJFbQlb5Zd56ufRSpJdtdnQjt7vzRyPj7jl7ojsrBtWEqflvC6s47UbYxZTqyhXf9B_TNWqIaMSHq-XYmD5CUuVQiEiSiftSeGuhlvHOlQrijiMoYr8TRlzCGvm5yLN9NZhm3_hu-OytlgLP6vGYnULsUgebbgbe1DCYfNCsGsWIqG11XyVOt0kjjmXjY36iXgHLlhYFwYUJgWBhycofTUiTV4hVBisYbXzV-AdEs3kWzv9AYiu4Uuvia4Z22ev5z66N-fSgh_FzbmMJ95pNLloDIe9cZJfDrAbiJn5-LjJzOTC7gVqOMUkVdHcoNJWxvXE_jS97-C5bXpkSqCrz60c8pfx1n6pISNMV698FOv6hp2LmlkJ3fTrU6leaLm7MjPjnSDoWAH_SwtHERYsxnMk341E26ryAahJY6YaqVV4MDMd4zDer6HlO__plPPxCx4EjRsjn8XwmiOs6Gep63zlKAgGM6XgLEXDvg6sIvYZ41BzljmXtusVdg0CX6EzKG4fy7ce4Ju45dAJc8bIw54f2x0zPngm3NMwgYVzHTEz1B7R_PgJOUcdMf6Qb_AsewIzuy-j-6p-uofwQnKUfYlyRvj4nVzY9CcaGknMBLgtDRTY0sm.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+              "format": "openai-responses-v1",
+              "id": "rs_07e5421a18955f0e016b1313cc38f887d2be0e0fe85dac6518",
+              "index": 6
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABrExPVs4XpsIuJD5_bGZriQ-cli43epKjwn-6GsvOxSEVoZGFNrhP3RZsl5qGVw5DaZzn296hCWMSmtTv7_bJk_kjepTkic4E2SsncsEfcHPfnpGBxhPozXITwjhxzaULH0qzxVSE5hiGibk0NhLD-vOfwbu5hN947R3soXuqn24hY5oE0b1bonuIcWzji97kwIFkWrnSd93YJYg4R-tPuPfVOWMZ8RExPBx--9zbk0Nqi_o6Lo33HdqNcjNIXjSpKf7vxBfcdu6ozU-bsrB3RdAns5iEnC39Pv8O5fEVi1GOb4jWiej4YyQ9qMqjekUuUYfoErV7f-jKu2RFJ66ECtPnGpCUfgUMDdixHeX0SKQeM7tzN7J9eqeSndrSVuRBCPRfbHpmcwmBCkYqcvIO7mw_l-kQFRIedZ5QCNgU90xi2EiS9pgl4JUSLHdPQF0P9R3XqkCFEGIy5dWffR-t8sb_MjNJkhNPllCm3YmnDvx8IdVMDuzcpiB-akmQrylnWOMM3Hlz6CdrWlBcBmgEN9DUSBOv0V0X5K1mYtoIbzVDSWKn3LsOUijijAWY7DYN9j6SQndxOpKT8XEMfqIUHf0Z8d5zME4sdf1KE-2d2IgDVpmaubOaAHwlpAmqUImvSH1Pfw1i5nthpz7q8jMltFnfxSQ99GYH0ylJE2qaKEQWCyhUnYHCZaNzLAPdjLMuxbwZJxV-tKYOA6BzacdO7nuCiyWeqqyWohP9RStvTU_45Ru4M-IiX0pV5SjkVdq8LEjKrcjpDkV8adfRAhLvu8fQa8wHh5-QTIpEE6vgzpJ3Kg69HmDqW9SUi2wllHLbldzzdyw81eY8NOx7t04bQEcyx_t82xYpxlTxiFGZ9noW-jjSCPi8FD9-yppYygf0YgQrQzm9RoYJmslz5d8IQawiCDlox63S995_ond3_WRziDzDI1fbZS9LY6KfgljxVQg5B5ebvi5QzRwHBrqZ6CLPkM-WZOlFJOW2PIoU32Y-VVx8WKC7OXUGbENqkHtxgvlVXHUT2RA-ETM-YZ1kQjoDqsJy8FtX3n3MQpuM-Fbw5a4r8uhEwrLMYOYFCCWItIj1uTwzY2vxu7UJB3Vsb1QKtT_ufA-6oaQu0-2VgLm-z9HGsdyyAZcSBJl5TqadNGT9oFIquMy9Alk6E5L29eiLLAsRgySNY4CnqWSsqAOA5qAvXxD147HijD5oSF-10pMHYBj-ffP6XOU6T_T5t4ClVjMXQfMkQkfyk2e34QKoQ2RBEqPRMm7LDZBiL8aJpwN4updIlKjsTFw2A2BiJ3N792HQFlFzJH8QGmpRVm63BKehl-JzTd5XIQzLR2n-wsBpOe0AZMq9Tj5qJOueT9npHxXZRk0LOvF5RHBp_ooPBBII6NzIMf8tjxJSW6MVHTcrBQ3MwuEb87EyoqD-T_uHt7s4U9YHcSibNv1hjB-ydpP5CoKw11uHQPILjBQIbej9FQFvD0hvz-PMENgQuvt1sOyefuvG1cXBazzCyAWSeUQYeFaP5Ct5QX3-t8IomxJYRT290GFICfynRTLCFoIBT3NVxRIiiDY8mZ_a9oTuNEEvIc_BAGdzD92_SiRHXyBQjeVzFjtDDQ_yUWm2xXuildHxAUcpyB1YkbSJNP-xJtyHfmaapb1rT_IES_RYC2wF2xnkj94OUE6__Aq0HCYlfsgaKSrQ5ZqQyva20xm04D3nc0hpWX40ge_C38vl02Vyi2RWu_JxC0hageIxLJ2MKMoynSyYr-NVEM4TTF0aTWYAKAla-aIh1PSmK41Hgok1CfSoYPOlTsrxMsP7xgYjUi0wHhHb3eB2A2ZJfgF9G8ac-cidrcLItMPCecRHbJH8gMJ8znoVHwZj_0yIIyLA8QVANDcbhw8jeK-XkagwXuAT_aBFMYvw7lqqkzdLnGkuiNBMyMKU141914vxlR-SzFbLE9EnATRAJUWUeX3fLD2kphjaRbiAMFduHeU9w4fXcLyp5yKv4bnV2Q6aot7N2QE6cvg4bv9QYQn0M8cHevcr3UYp6JTvdhaSbp6P8KAN5QaknRzMeHx2Nt3ZOSh81XgF3oVbkBTb9G_6iaHgK6-76mFfvlfEJq13Sa-Edsuvv4A9iPyAPWBsitQBfJaK4o1MaGC9kp0mXa4Ui89bvjSKLM1Y_3VcmOSlIlV46ZTZ-dkm9e7VUy_ZiGYu6rXNExvq256X1u6cInb4h4ds8RbI577IgKROV96b1roD6RoISrpkBwSu4guFyUApb1Ggq-tCSfAGrqPJbJyRkC9o0Y3sYtgEoXwm3dyBy-uqKkwS2elMnkPIlzMfJPcSXYma2BQ9zzdGAYX9BI3Ax1nuvSqp_3EQAmPevb6Iq9SQ7Ey34CZmSat9TvSeQZUAFGSpKie1zydssZTmuybjEjDIy5J3QZPbMobMx6Rg32zCSgyQ4baPUjjGciTyOSkYFbSgKsfE4345ntyq6wjxcRV_rV04_XFqujdSAgCixtemHS02Xofku__yAz2OirkuJ52jpTzm-0CI-_0ykSMC_DNyEB5wb_mMOXeRke-z4v7EcozcsbEbqL2qAoOBX27YC6TI_Si7iZR79ZspTlr7E3-7qk6Vii-19wVmfk_1eUBhAJ_3N8g0W30Hc5-9Q8N9FlS2s6se38P3YvNFCEqH2LzkXJqauxTv0L6bNGTdmNw6xsyJTm8jnISsanEUYZKDwU0P6naWsKIA0pEqA63quMZvYK-J11DW5rKVo9ofqpOFBJErnGezNKr80oJ0NYt4mwiuwumGdyxtg7U7L4fSxN9WYhUTyyO9CwBjYcKl319T1I0lmj8RwUeO3GrSHHcxaxnhbBzIu-_MDnsR4RdJzSUV2kIifPTiAp2O-rqFv-WL9KA-vsJNqMkPso9Tt28KSRmpsM38D5j3PovWJSqjDQZjJSLHQH8tzrxRimz1JQNZfYgLaq6vSf-iaqLoZjsP7S3pNA7O-7bNqDjmU6OJpE5LVZ_GoKVGHC6NSGinXs5Z_AvJovpTBCW0Te9N8BnYyFAhsrwXVteJHFCNRwipvNnoC2tFYiBzscupVigKK-Yecy26kLMkvDIPjwEOFV-wPPVExEtrxOyeC_E1auL6uzDbfPMtcc-GkD2wtjexZtr-i7motZJFUQhY5bmCGb9oLtzPZk7KWFspGINmrMu8MwOI6qShc0Kq1N7Lng4eTMYp_rkgh2YZzJntgUnZd-TvK4T6l3o9vvNfi6gRKuEX6uB4Rp3J1XIeHCZuHFWFLDr5jfGP0gFKqjYtPRUieoW2jE76rZA6LaXVDF9C7_-KTGxXofYI84dxKICzut-vowovLxWGa36_2GSXO43tTNVxysp6R52RPLCBZOgcw4MdEXG1iwot4-CvZhEnWwbuloac8n4jIYLmxQDrzx6pDqVYtuqdsOxp4Yut0k1Y8CLIK5zHhtuSu6S8mfAHlvcFYd2XN4wbrSELFmgjnzqeQBzetgz9Ey5SibcWVmi7aUXde8Hx0A75BnZtCE70Gll43kojlsuEhT0lAka4K7nL_-k9d8aEWnJSydN-vh6CMhdApWgflBHH0RwPeCBPdy12khfsymz_n0s_c0J12z0PQTCIA-7SYs7XuRFgDqKPprmxU92h-m2DjN7qEzDWrNXHjjTDmpzXbC98WmtC0HD7QQczWhAyMqQbGfN1GP9GgSGAmCLXPUVvFkykmUFN7xjxblj8f5r1zfDPpT0WuHnckZIM8eP18OxYdGakQKVFjheY-cFNMLC13zJCb5wRkPeXlFaZcWwSfvx3SMODlmZSDNe_As0Ce5v0uFgqkzsweEHUvggncKwwfBiqgPAhPywt79OTp-KK9TgKMLn0zEyyRBW_JHi6_DvkjfIuKyNmqwqQaWm84jxkFGzoDylq9WestKjXWQHKoVrvkFhHczdK588XPtmShkwtEWRQd0j5G1yOH1LJspmJZWnOubax71hWTNIBaS98YQhmmH6tOjgVkb4bnVP0TMmTMTwul5u8cuqXWayanQNzIP1P869m9kTWuFMDTgIpXpV6dLrWxCbYyslJBNF-oE9ShPink9buHkf2gFayJY3frwRA0i7ciC9-W6fvbJT62zCJy0dtOXa183bSwi-VZHy0ZuzIwVklMFBzPaT466ijFjP0yn03fcRXArViuUb69pZpzrGptxzlwc3JpAA4cOE3ok85oKJdx2-Rqtc3VNIZXaLQEMgGS_BEPCstBFB7975Vog-U5Okqq6RL9Lgmh9tAR5Y6tVrRdtB7tFAyf9DFSknjwD5VYMC2ecIHq73wZ1xjDQPs6yzEM-vFTvhGheLDaeqUZzPJ8_hP-Vnb7nUPFWEaEMALg8K5sk50ykdpmOjF5T-QJJbF2c5bfC1jED9r4Ikr0YFTzgEiqWNvwOJhHs0DDZmpH0KVFYEEJcHNL2xK_9v-t1bNTniShs_jnTQK2D9qZDOPhYH-jXYDS1ms_bBxfq8oVTFOsPD8FF2lrPIFNc9z3osNxAv-S3piJ23HcKcGcugeTZ92hDCs4GDMpaiKiVp6GUAE5kumdrc5AUcx19001ysMy2ABaOOEDzik1KxjOZlqi1tlbBW746cAwKhgCi259rqZfgbHOzUC6OH8N2gJ-UylhGqBJdB-Kw_UtHWrUJgxRU4exNc2KddVqNHs7BSdK83ncOObB09u63_Z7C1SR07-44XvaxEJiVFxwCB3jq-ccsHbD20WhnjwclYnZsFN6IcPEMQTMfgtDeQQISxWv9NZEiJwvP3PYlh3ovAFA_a9RThEU9hPobO229W4k1blUFaHZYrUgew8zQCJWqXOEuO_ANETODQ9xXD7iFUa-xM1uS6OGSw65St-jy8QGAKFnvYLlHJYyAGuzQ7vVRD8-JP2eqYgGK_PcSZryetIJeDP0PUnozysIX4JBCFcTuf7eKPZ6v3x0rbDUYn9RBnmRsRr8qn7G-9X9Of75ewzS507BnjSNKPsmz4EXtdr_KTuKBhn17oFtv9HCk5NQV2cr8LFWnRMSyw5qUk8baMuEJgur9diKoQM6A1af_LdbTVoUiRnJUJk_8QDm7mqemAYlOUbBAhwRv18O3b-TqFPGlmSMTa7TJFSIcli4AsZVjX8vLCmujtYARro139KHPzWSAn4i7bS0se-nZmFemqU6Pj6ZdT9cSpmRM6UxhGvR-YXCbEtH2b6QCruGjR-UxxTvoUcItZ5wIVRACIKGMIDcEbDYGkt5cbL_8s_7RIM_8xggNkMkUrUWgngTP1GGpBwOjYYX_Mf0HhVDVCKf8S1rfg7Q8GHOWRIM6kmoK-Fi8UBRm17x_0eow2AbSPqvKvdchhMCROuxIDPBMFZDNeFONdd275-ubDGvikjQbryJgtGvQEQLzTojmqloZGCeY3jkuVNeuuAERNRN66wm3xs8EcCQslAtQIB_D6vVpNbFNHRYlYvWtaoIyIcp11Z4-1HcNgq1PIBhzSvb3Wqq6wlCflSZFwB3ieEeYZmcWijyztg6q7dLKwv1bVXuQUvRZM5eKLqaB-PWvP6jACvtVcOhKvkpoWT6Lw_2ezE-cL4vJb9RklIxNAQMPQU38QruVZ0gxAwe7EEs-igVm-0WEU0pHwVBgBiIoDL52ylQIo2MJ7imHrBe2KmBZeY5OTO-YKoJejLy7z8vgwaUshKuWdPMCwhWvJgs0yyxatArNdPIKiskxUYkO5uYwfPF8kWcxARVZPsZUkoHrQBKIZksh47J6H9vIup6WQV98QBHqnLaCMuCXgOLfD8If002WewwIubY4EDXXmXlZMKptacOMyP4X32JSBtP8C-CFB-RBsBACoffMfDrK6A01csP6aqU4NLxqxfnB-9Jdr8STWgF6cE7y8fyfZ00xbdZUH7NwEGvDLomVsvGL4MfevJbSePmOjft-YbI8Dxzam3RjKX1AqakZmLYF08xY5vYo4Na_YU7hP6aiZMFQdYdXJ6AP5qrvdJ6U6Y0Q436xZM7Ty0YRst6OJi3TCMdBafcQnHLx45iXV4Q0aYtfvbLlaKo.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+              "format": "openai-responses-v1",
+              "id": "rs_07e5421a18955f0e016b1313d2dbe087d2b018bb241edbd8f5",
+              "index": 7
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABrExPdUuCAN4cYDmbKXzwMTq95uarJ0MXCmSxgaABmDhzVFoy-OJtRMrA470oJuRZjZvl30sL_GeHdB_WQ8etwgWGTtgUCcPTUtuLS8hclSi3tylhrN3uyHTsrMCtyktomGQPpQXDjgOYQ4L0vFv2cXGbSER382Goc_u_Lzxp2kDAl9LkoKDmHYs6d5gWPjqXkfjNNW2bwqOftwqqAcHgT0GpNmhgChTMaNJ7tpwfJYGvobXq3Z3SGs8OKCirAumktoSAO5fGoSqlPXxh532gcUpY1ajViuzQR20qy_PCumXJyPo_Bt8I34dls-jgPbo_AeBJuJFHl_WRH5JX-JrW6o-JUD0i19T512dsZlw8UfmisgvgHiqntqZsLpvJIozR_nOfIVQplrJUKxCbivKxi5wEKlake0harn-NvbDM_OaQWSzpTj_twZEseZmOBSYHpDtLApX2ssY-CLPm7QBFiPsyyieZC_QemWmMU3v-B0m6oq-T36lW4KJBXrbIyWsG10MxS2p9A-UM_TdFNvBE5U9NprnlHsYfq8fzArLrwx7nlpp6hJzVa7i2FIKYVpy7KtSkeWh4_WjM2gF1mYdWqEAjhiX7swPcwdS2zG6sFzUc94P6jGw_gscJK_snWfDGlt-Jqqjk5OO1VHwuBCaKt_Q1SevKfJYcEKKNfQX5DyaiQR56kPS-IOfuwg-fiDgocPNeIPjv0VAgT7DuvsvW1MZQB2qky7DrbZifG-dFRjHO3latrZVpZr91qd6i1IDcZxyxeyRXyu9Fxzer0-FC9-8GDNZ73HuQvBjNSKQUDawt3F2TRZtDsE6Cefz0b57PIgd-5GRGIa2IBQeVb9qqtBxEAn7UCUx7seC695P3BIS7l2Cw10xFFL4AAxzj4C61zuppcNqWde9OkBkcxNqv75JcoBDr9fGtLqhTSBEiYqPc-V0DVocU1pRvh50jWBRmQnLizDtYKyn6H0mSeZjpamYdN-rKRcSqLtAa3aSAtrBtqMLzBXurb_OrlVlEcLz2S4dQ3suMWRNKErh3oa-o0Z8PzC_g-oJXX574-tqSS4QB1XibFUVFlAg50Lx7rOqUfU_p7nLbTQkZdR5Rf4F1giIrkWbZ_86X5HUHrfXUFvxKQVP25_Wv4L9DOCEe-yvr93Gde26S_70ElSA6T0py96sw-HhwMMC5x4BlPceBwVXhILLfc6gf27AAW2VSBEkMuMou2AC4UdWH4rsKcqdjxOG6KqfXjMya8-xVutLmjjbw8ZE1rs7EXaZ8ANfeF5-Uxt_gkDRl00EAH11nHoJwrMreYRV7fktPLsLsTzCxVRtX1TL84ndZI1gTYgBV7wFnypFvgN4V6YNlr9OZaXLY9_mqVdBVh1V4jtCFlw-oQTC8alsbSvwWcRXN0B4ZIwNDaQHTZQi_cbH7pHAPCHSLp-e4vbdEmiNQZXHdD2w1Hjnpp35DJirzPEGTcZxfn4nnKXPL3EzDZ1yU1WNqfvfQ8uasg_wtjwXxNBb4bM1P1oFHo3_w9vPcozBqJHdiWYm6gyUyhSS8z4GW4_qjwq3mlNQfim0aHT9ZKgCtnm15c6oF7VWJIj7RbJSCu9iS8sycThjK5tz01cZfTRX4uix-jgkeIAxQpSyNWL1MLbM8OZ3ZO2g2r3N9gOoRueVISCP-DgXYZJurhxOmuwKYkp7nyXCcxXY3uFVaHTEYvpqxtq7fkEAIxOBuezfkeRTx3wxq7cp4EDBWDrsf32dUQvgbcs4oUSNi4ZgFiF5NOcDfidxFgwwXgMnQPpFjsBIMrQSNm3Qlm_NRE1jJeSEzlQnd0fUQOXqSdkmAX2owfZyH0FRZAdPFPgPdsKFzFDuYgazHBOeE6n7DI-GIL9LO2YSXdm0O_92cYPwOjI9HDx0dsQqitxpPwUCAOk92M112aMFsftnIxHtqSJrFHvNOqlPmZEMOcSaUDm8qqdI1OLxyXEdCXmlg7hJXxPyc0J4U8J5Vz8OIxukj-Tq1j2YqmqDOPuxoONwfVASjl0S4O7xp6tnu08i6hocSV90v0xJ0UWZruAplyDVg3ioj9m9Vo4qS5TkgiZZoE2GcgAuecnKnYUsELYcAHaMFU1vDqvUw_sclGprITba5aBu4oWFtLUHUhn7pX04MYYxF3aZrigV0Y10YaF6uEM78nIDbJ9XHqWye3-KWStrOW2J9_dLD5rgV_TMmAg--10_SPjyVOEuzqB3NL7by-XRTd-gGAJoMP_r5AyPDlCZK7hZFhjIqjZB59v6qPfZZdqVs7g5D9vakTiOMVmys7LwlcFnOihKk0HwPL3qMLJ1DqQcZj6RDVcNEZOH89XDyB1qVuC2j6U0vVxlq13uChxAutxQ1KcoU0BLIFL8Af_9JPVvHie26WGQ9Hxc3mYt5FeGFzqGTInJnoyxZplDvjA_ag2o-Omj_RDuwcUbgpSJzGBSA7Pcm4zZiAMmjLEr3IGOT6TbTP-p1MJSwUYgp_SxbrIH_ujlqcYCiJzIidqo3C9iKpTzY1Y3KQabI0vyx_777m4kIH6j2ZlHcx4p1p_xHgXCC4Miy1kKS-TWnmqOYizx-Vzv_InkoEF-S9T9FaI4zoyQP_mgYqlRntgASGzTQzTIWdsgp4EJ__L8cTU0NjKDKp3ftg3kiIdq9gsabIlnx4zmstZhuR57q5E5METjNXem8RT7OGZQqyiped96ZvljeJAwMFIiJKxn5_-AAHxSrfe1uv0uM_hcUvfO-L5aCdwsM1MgF0AvIviEdO4q6h5uee6A33CkSe8TRhRHjx4XmM8NeSaKvPPTVwGxOMhSNuE0rKzN648wsdS3I4NzIvz9whXA6ZjSzevlWaHW9UQi2tWQZAVPRSfDoV7cwH6zpcWdfQfXPcJDQtgqjTIEEK8N5duu15vm3QROiZHQaAlFQoAvyL8Oc4c4KlVe3BTukk4w7d97YekIeowE1bwWbqiS37Uf92CMRYqbDJMVucQ_RxgFiurSu7j_-ImkBynAbmFOoIJ4k-_A3yClqRr8r68xALycnzU1VCPa2IRCg-yahqiLUH8Y0z7mVgPmS3uLW59KB7FHayOJM0nNjIjWuno8DhZ5Ttc8vbnfWx4UmNYkfxuY-e4__Y7C_99oSmDdvynFbxhEqtgWwbH2BUZIzoXbbyXJgD71xcB2u1fDd5sdWSGa20szVYWvGxPpvG9AgTvW0P-PuCrBYBMi8m4Vlsm8cawIWL61wJemId1bxW5IeTHSSQN4zG1d1tMg3GTfJSOZUfNimXY4ubY32kp9AWV_AKqsF3tlzdDdeODNUq74hKIXAjp7UDsn5Y4Be_fvyqAva3qk7rPFUaq6QQC6xXrNoYwZDpVEc3R6gi_OMjVlfm4yK4D_Y5eb1vIZXdWjreXf_k8olkMChQio9OdlkbEX3XOrteQzLjg11mRvTFCW6GQQjEzCw78AfCEGT3y0q9jqXZciBz7VD3GeCgosqO3IL19eZG6NDjklH0V_UbUJ62qOX-x6r-UMx3fEUHBRq9yMcoDEcW9ZGtFvu4E4hR3onTdUjcz92ed3-F36g8agz3zaYFSNFDD1A41IdY_PceF_XxQYONtkrTY44OzhT6E68X1pHON2VRoWEsFwGSdUMLNpElYb0Ap4I87rHwUiWVfwme9Ru-Juk-APHcpXa3fSJotA4Gz-PVBBmqT75eJfEKPcqYNCtSbTl_q9h_O3uEXD7pw78K-8m8L74LBt4fRF4mTx3BN96mM7AVN5YuyVMfoPoNstJz0uYbroURtEEErWA1hPUEktPXBeb9UsXkvhtxdrFyrUMNzeopdTb9ly4IjEYyolscO_EgCVq4OoCFUJVyj2Ials3T1_Rr7WOy0vn-G9xsZ0qNyqUxtCHe3ULfbLqu_3NMxDdZ2aGfc175vqq-3-ZCeyXlgdtcX-nVwf610WMo_-cV0SMMIVVeRwVUCqmT60qU8GvqPhgZuDsj1kXs0cZnLe20f-EvU0yvzfGcMxa5rLgratIqtRjsNDXrkbRZudtQtDDrynnl8aRJWpekfZq3fvh70IutyJIThOXUYXSxjfLiOJFbpCUabxTHLV7451BFPjFfeOa1vZ0buw1RJigkSa-RrHwn3PoBDJWsya_oP81UN0wG_IlJBkpsWYyStGv0hyGvcrxecCvmCBxr_mjo9--li1LCNdxNInwkfaaQrBpE72CGMqo9pdUx84U1eUKX8aEIdmavc-NGqZ0OdWDX69F3D3pR4ICWJ6umKoJzX2Kx-nD5Ya6kT1qheyprjJacyEdaGFtjNna-m8XaZYIvJEGLNGxVR35K63US-mRomCoTBeZAUw3qIFaThMn8A9YC59gnDfaL24-owgb275Cgn9Bfs6kmqegB6tEhsNQL66nD_QB19Je8lN59JkyRn0-q1Bt69siPKTcIkmmaphhPfYHcApb6Rq3R4GhVz0nDRrPRcVf7Bssfz2bBlkoB7dILzE73rybAksTPt-zn-Fk_Jz6H4p9okprX4lr_TMPTm3Vf6ZskocOavbHF_zudYrI4NWHnQldyTYuH4ck5c29k6yU7Mgt-hFByKiTpb7mHihR3lk9vg9PL2Cs72H6BVFUwkM1K3S2ohnCaajf7gYM6JklmHpgG_n0k0sdlS75anrFO9KF4YZoIsuStaftgDCuRJxFeI1hD9wGG-65l1eHDRBOOErivlI0HGSspEiAaSt4-0jJOui_8DrGe_VUH1gnMupyPW6R60VRERhx732MrwiKsk3dc9JcnRgwxja0MqGW_AgLHgASe8upT4YZycvH44ZkmL92kOcuS_KtKITnwfdvPDHe9p1qzOxmpEPTw9QMEY_r-ORKKpijgQBX6p9cteIWapjQCx4PEvqw-8ees4z0lNrqW7yoAARLw1lhezS19j1XCx7iZE0CVE-FekKTJGeie9w_t__LotOIAsepkfQMFx1zA4mMx-1LQq63pSFVbLSZhzCf28GRecpDC_FOoVEQf_M94z5UFHku3X1wimEqiNIOkRp6PnfdSg_xIQpetNnihiPshrgFUkgyjF9U2ToaelLuphSgvIz-SI59Xi_LerCFmDTdfZswQ4yFndxx15wIEAmG5zRo0tcneiW6XfDsV3_XsAB3A9JzroaPXi1xiMsJBX7mhAxpolg689GzExzB0tbqUa0TwLqSxxcBvtzHb7EnN741hCl-HbLV-JiQODaayICAusPrrE28quxoj80BgQ4bzZui4yA2zLB7xO_y-O1RWZnS4o17CCBdiD1qaLI9zSH45ZTygVYo1Q8eomBgRd8c3qVcXKkfOjjKK78SOH7d3Tdv6qlLA4CFDgbw3SfOjrKKGALFswIMZ0nupglppiMCcDisrhN-cLNeb9uZG7QhJ1J_QNPYyJqIbIXPsAY3prziuxZoWw4dFO7NkJivSeHPKmBY9Xo2bxPHaoQvUxTC4a9dNRk1hZlIigfTYq7uvq-628w6wZi4BrXfF7efKvVNSDUnlapJSLsArFC4NI24lWkAEo8ocochsq-O3BlGvki38wS5-xdkZe0K_wo1p5y12g33dbRrtRsmq2d25eMjWGt8tZosqO09weLPH70M_7GSc7thbuBwzSrqIVmOIxZznBqmC6ghH7bAY4DC5VWHzB5rXNHLTfNoYG4yZW2wCfuh5L5MTshQLDhEiXzs3HA==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+              "format": "openai-responses-v1",
+              "id": "rs_07e5421a18955f0e016b1313da0be487d2b1c64428774be99f",
+              "index": 8
+            },
+            {
+              "type": "reasoning.encrypted",
+              "data": "gAAAAABrExPnrPKW_pxpTxAv8zWs2mtw189mspmEvuLzTPx-th-SK37MFUqaZ5damH0m6xhtsyG8wN_9_egJrfFbrhLq3OHZuzn5eU8YThcgWXpoogDc7pgwKoxWC4BZRF7hAMgp5AGHlYq0fAMLXm-PXhp9wIYq73A2jAPJzm4c03FMohIW3kYmqWMHPhNsGSWi_5a8Lf6I46YFgLrvwiywgcSH3mcCdD731Q19h__sTKv4FXMDsjtX0_Sjp_39R9vkOVOkIv8Nrp-4vgDbAVZXlHHM8HxRixXPE7sR5FbFzjgMAbts80k9NG1ut5v5AZX1AmgOApprpEQA6qDgDckkhruqYbRdUCXKNs52NJHWxgbZb2PUdry9eBZGIoM_n6u5SjWaj36SK9Jc6dM9Fi5gNxSTzb-91RD_4N6sjXCqAQzsD3KLs_dQNCajEKnuGMmD2ipdj4bSIH-rfJE0pbFAXAATextTGVHxJxzJRT5wRtfdCMp8M__gyZDpAgcpXjL7YNSveqXzVRMu6OgBj1LHlZDkPq-R3AuK4KkZ14jcHK2CM8WBCrI1RQG0Gv818czhlShNOSZeSUt5wqks_fQjJghJ6mTkiUSyhWKoLNyb92oMt_irGHwvLug3QNTK5wzw6RrIV5Y5g3SMQJlKcZ3ggk6Dkuxn__tqf1ipj9IqWpefmL-eun7E1eXCM-AL5T-RbI1Sc6D-vP2jBGvoBH34DlvpFHN8NL8RsNIZNSc_uwk42GGH3fu3djH1kG9nD0QJR3gFEsGZQapsm-_pBTaMrHagaBwsk_BqmcCMnLj3oIcgGSpSsSSMkVtGpW8mSBpgTtN0FNy1zrKWyX0pLHRcK0pWRgRRvfQOhsQRu2vbsDnw9dBgxPbkV6eR79lLxkBA3jo7JM3R8JMw16yLRsEu2ZyoMpmUEnoRWL209jcgyO-bVfs-cgVazLLN9DA6jCVKjjauYajXyfBGaJ00wvDoncfPM_mrZVlhbLCcKGFUpDpzoTFWBS8nVXCQUpTylueY4-7GY2rU4Fc7RXwLA3C2Azq4mm06uovCxoKGIB6KopTZX_244Jqb_FMRp_Fcs-VVlBhCrLgGh2r4vyOtubxFf4St-yDk10kpiHR5JJw9W9NmBogS-gzvbsY2R_VugaEhwShWJhQ4DfFL92HXVXRZxP6NmC9f-RzS__kmGXkdQsJ9zxu1Ej9bXS-CzwWdhu1-2Boqi2_KSWcn8PaQuh4F1X2D0zZ_LYA2tvxW_9t5WksjTvjPi4ScuTN2Jc3JoKCp_S53MKy2H786EV5-_zdahGxdcIfN5f1NlW9ygCTkIEw_JWbVpQ3qmvfkv3Ma30_Gj_4jIAGgzI6Nnl1JUKm9vKGjpfcGpm2nZ3DH9j4_AoA0nYqlA522Sl230RblmvbSJ7-xoGHbajyeyw_CmvPGgEnQhJ8VsqI3MDW1W603sK5DCENKrx14Nj8DxpM_5_Z934y0EBbdX45qB5BM0RoibX6efWcARNduGCJnscv0ZQYnrciTsF2GC7RWFiK3M0iBIzyhFw-xtQSqP1g1Ajx_x5pSpZ-AnqIzYIBrKBJvROsodVNxoVRLvYcVkarZ6uxASgASmA3Cys7gxXCBKgYhGKeFqWWyRWsoII2BJoFmpwCmlIHr1pCbXNlDyVDfJFjYuznwWz6828Mb6u-fv_rhVa4WZn1X40MMtZxMwn31j12lLu2i1JfBKetOFweZxqOsmUyDMGbs0f1eEDdstW-5emC6FMG_oAHEByz5wU8TDbPZkQxYiKp8z_xOD3d-LhGDVsEzuXG93JcfNDn833vJO0XVF41xwJg4aAv2alxTvA3V3ET72cLDOcFncnSKsOSpPvFV34wkzhWMls4g4wUe1AbtMAbBlcQcaDYpy-NFTxNLTVIEx3JDkvfVA5-wTzvoGc2vXRwnuLbMQh_GJ07jn847XtCByZXkd_oEOWtyrr75_Qlu1r21URUpK67re0zdZythrv1nIa0Ra0Zr0d0S09YoZw0zW9cOFeZK5U_Szt5fb4vT84WCZYleeBFQJFhtqHE3D18HS9nHObnKdifgbCKDOsWo_h6hQVYK6oKmmmRNuRIf8r8dCFshWSo5NTpc3FCgKqV-xFsIeV6NhRvtLEgZIp1Lcr7KdjLKkAXx9A7LOO3EGq1Yoh4o16Nv2iylLMfmXRjIZE9__JmaECYRZMCHQSGxLwqhyak0DsEo9Nh87aPjtH9gP85nKdCgk5P1aOmOZGZiKFk8bihYCCFsU1nQ9KK8dAqPql7lVZn4EY4ySGe0DvvLQjm3xyWr20wSy8WMcL-Ivysj9lIVJh4JPAvhfdH62YFZZP9L2Sn9aUniy_1F_EfUKuZQEsvHcqJh47CclmU5sXolxCuMAMwOrFEhtwNAPyeaIGUOB4TH4SckSvU7AKGc5ECc4htAUCdVR9RH9s2cLvhBnMsl-L7Mc2OoPyl9FBwRwLW3pLvQTkt4ZQ4IwBjeykwn_adxpoaJ4Jj6Zm3M1WWzZRoCx8vQ8cLORurJksflW5p0IWnQ7UWIjXL3iB9_aCfsetUP7-UoJ0nkoKsOY7wpw6j_6ua37T-wETjZHcfcO67bZo-G04w9Ng4UHN6QKsEJ6SqWvVUEOsrOvo2OTg1K5RPvY9ejUPepvLOvZqeyWchOPxcQ_HYSIiXwncq_IG85Wkv5d8lQtmOhvuQbLEMQ1EIXI0uDGGvY_eGY6jPCcobcNQEOLoQANDLaTfhMhOru-kZRr0lk4n-hlmxgQojgj7v8kYnGlE-j9xqakB46UlU_unraC1N_6IyFAAeIx7DKDECcfcvYyEWxbJqB1c-xB7OHMTDYbP0pchULirZzd30nOxySEuvZbYm7jqgeZ43QFH-eL-YrDeJ9BhIOXNBpexYP4IX1mrlhDDW85jOSL42iHBr5sMKh4-WQsOLjHqiBvvNruAnZPwbIXuCoAHSN81kMEQCm4503XRhKJ_t0vsvWNa7wFn6B2A5WNAPCrVpPNWibAMbxztEM_qp8ukDBUiOnSZkavn7RY9BJppSxp1uBkAZ7CbgAa8pwD1RRnklfDrALzAaEc3O1gpwIHwIyO1-eBGBDM1_WLrkC-GzBqfHeFGmVjJuaR7VB0yWIG8A8EyeDQyf1u1Nyv2uYCgsYuwuF3r6_L5niPxdpByhEfD2wLZxOw6sePNt0veknmINaulFAN-peJLD-QYGctHnz_9wU_LNVGyXuWVR3S4_jhLDYFyO-VTDVll_TqpHO1CGmYQ8w-fvW-8p6Utwy3TbEurHLKUU0cLkYFpX-dDfM9_Y3csd9LglLAEGdqT1eYEoe8CQdGFUCXV39lszrXYlLOzMNjhymNWKjb5F4qnhNPBxSwfWpOectOUpzik4P3L8PykMQ1BY2rSHMApkPCKxuVjQcSiXLLze-J2v8Vh8joCuB01q1Ons-fN5R_S_XEDg1L8YzrQDiYsuX__HjWm-ags5UkJxWwN5TV8otaSJvXLdTfeB_TaCzB9oW0cKDz0BMsS8VcZcaVUR9UkYA5JkRZw53h1oO6ymzJY6cBYrgftV6YayCYY3BBynR13jcSw6x-J-iPV2NjfryMKuj69_HKZaxE6mAEfcR_Vp4vHgM1Y468GJv7rMnRA18kHOKTp9FnldulWImV_9EePWIZMvZZfM1XLXEF_9U5_6q1w6tE1koa1rHMmC8VA0cT_QQOZzRO03W18jkiLiLTE6I85oCh2rr_5jYxAHffnE34evRzhBDNL0HU5gdHiSqIDUIxsEIc8iNIQhwUtNPhMu22dISlbRpQNbOAmYtsRT9tg5o0M9kLMifSoaZWiCoVt69cloWzHQbQS9fvkEaZFHLh7Gyg9XA-R5K4LbdTfVJJ9gA0t_RymLoq65iSQQecbLjOOxVM-uqPcLUlE7MmF-4CHj1UUIjXeAofdEuUmIsSZCQVHNzSWBCU-LKDZ13m1Hd2CjOPdEsWQBRw0Wg-Gf7AqvvgFl_7O5BQPyjc3sVjc0BqDXdKuUV817Pa22yCWd1OYwh3T2hQ8gVkzyKCLJbHPknC-l3KvU6QZPLF68I43CoNNveMNGGf4MQS5RxfjQ3VEQojLBkFvVO0h_BihUUNB5ajjIa54I3eOu-V_FLBAAuLLPFPYu7gg0yuZavWnmMNXjLlKpFlJdaqIwZDK-iEDPX4R6G1Kx5zsYiRBWkR2zwS7FHw_Z7gTmRGxVP8OqPoBOIqjGFqGHpvwpM12zL34Kl6DoKVxPPO1ActGbdaGhmnUz_6RtEMSnpkwVtGOPGY5ysDN2O5XuqHTaR6hOruIF39dwe7KTAubIMHvEl9DplHQRAYfny--oCFBrTwsTdSF_n930_B1iFH_10dEV1qkYfvoCFhp0ul9TuyEmixT-mWVbzSrjjXbVFArmNXsNwGG1e_Mt0M9XuxbLt_xwQCtJMBLc8k0gvldYndinkxnh9jrulkGqJs0oMcxAf73sx-bV1vSw6tiByTZGKUltIGaP82G3t4ZCf9mRLb38fkgkzySLOyL6NCG0mHfUmlQrpG8wl0KMC3Tiom8kTNA-kG_ru6kANPJRTYYVLsvQ6wTc-Cgnrohuj2FV4Z39x3XsEngyjcQHftPgsl2AB_uPQNZ454FJAdKNqmexuP-7Fh4AO9baLNdFYfeka3YoupsMjW7kN673jbwNINdskNqAYhdrzZaj_QJO8qpi9sIJBuAmeGWo5uOcr8xV8c59wbw71h9R-ETHszGIxF5k_0bviSdUZcNfkq_SFPLiS3O3lYFbdexkLOogUBiscvwf_VpfYgKRJGnmtMBUU1pWXFOlMVW-j38UulYIK1mpEIjzrspBz5AyzdiGYxM70XPlnPmK1KZ6uimdGH5-_rZeqF3xceLbs2crIEMChU3z-zLHKFs-4L7SRq9pjGoicQLxY0DSvyxOHipwqvfkQ_6VDKRALi0lP-jCwOIA-93bnwqjoEGeEq3CrtYmnKdhgDsRNQpsg4lWBD8vOyBmPMgHrHdzlpzkzzIng1UTL3vca0Pfyp-OjRRaAH8_LVCvaOeT6D9usS3678kmf8q8L1IPnSPh8ajlwHnUzs6TkPTis2kcCenpf6uKw_u_BuMDeJcCjyCwOlSPkMH_s8zGJpV9Ik0z3dlWITe6LyD2lTGojDQo3XFvhPKsAi2zkcPnYhFwcH0MLnaQsh7wBV614-l7vQZW_I8PDGA-Pq9UMrrKn6myMkq3kftQYDAgglSmhUp-ix5VAlV3WD8jVYpzyPOGKoivl6Q4om5LEk7ToabDf47nsvahKfi7jiowauVSYtNXh70zb_jJepYGKgBgjhCc2EvOc0H99YQ95nVc9MqAqs50M3Q3EWMHFrNWdAEVTqF_LZ6vPL0qjH6NNM32kl1lACmeYTaGevPCbzsBOf_TUajaK2GQ8GNMWpJEbj9KML1t2v9urP43cgNG1M7iYvvgzZk2HJmxYWewUJx_GXXBnPSKwy-ztVhnEVuJaPWq0aKvqQ2dzr5d0rLgxw-apFqmbnFApXR-nLQWu810GBflRN7g85HhCSaYBMhENhXqtoSNRZU8CUmvNJC0VuZ_wAHigF-IeHHAiXHEJHM9CsLYBNLORTsaGkSiWXor6HjMD1_pzc1uQf0URx3_6sTnsz8UxF-QKKuYSbPH5ZgGWTkvaTf0HyqmGWhH0EoC7R66Mh3qqUyYy0AqIudkPVx86uxoKdAPImzA5GRMebcmteLr8pp9p6eZZwPjGrJiGy6AWObXwWSUtv6MkPhFqi2uxeMVuwUj8cuYeWZyMaTWkmD63GuHitTAJI37WGLhMIQoAzEezGSIiv-oi5HiVX0IPmsoz-6yJq4nYtgiUKWuoRUz2LNHp3dq7vawlpJLAhsvpdj5qcWrMfExBZf7tIW-BtcocKyfw.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+              "format": "openai-responses-v1",
+              "id": "rs_07e5421a18955f0e016b1313e5352487d2adacb3db189f148b",
+              "index": 9
+            }
+          ],
+          "annotations": [
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://koobriklabs.com/services/?utm_source=openai",
+                "title": "IT & AI Services for Creative Companies in LA | KoobrikLabs",
+                "start_index": 595,
+                "end_index": 667
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://koobriklabs.com/?utm_source=openai",
+                "title": "Managed IT & AI for Creative Companies in LA | KoobrikLabs",
+                "start_index": 1849,
+                "end_index": 1912
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://koobriklabs.com/pricing/",
+                "title": "Pricing: IT and AI Retainers and Sprint | KoobrikLabs",
+                "start_index": 2074,
+                "end_index": 2127
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.ability.ai/?utm_source=openai",
+                "title": "The applied AI lab behind professional services companies",
+                "start_index": 2626,
+                "end_index": 2683
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.ability.ai/agents-for-marketing?utm_source=openai",
+                "title": "AI agents for marketing teams \u2014 Ruby and Corbin | Ability.ai",
+                "start_index": 3212,
+                "end_index": 3289
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.ability.ai/solutions?utm_source=openai",
+                "title": "AI automation solutions by department | Ability AI",
+                "start_index": 3422,
+                "end_index": 3488
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://kartel.ai/",
+                "title": "Kartel | Better strategy from better inputs",
+                "start_index": 3672,
+                "end_index": 3705
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.kartel.ai/security/",
+                "title": "Security \u2014 Kartel",
+                "start_index": 4034,
+                "end_index": 4080
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://kartel.ai/pricing/",
+                "title": "Pricing | Kartel",
+                "start_index": 4226,
+                "end_index": 4267
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://ophelin.com/",
+                "title": "Ophelin \u2014 AI Consulting & Intelligent Systems | Design Intelligence Agency",
+                "start_index": 4657,
+                "end_index": 4694
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://ophelin.com/solutions/enterprise/",
+                "title": "Enterprise AI Solutions | AI Integration & Workflow Automation | Ophelin",
+                "start_index": 4892,
+                "end_index": 4950
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://ophelin.com/solutions/agencies/",
+                "title": "White-Label AI for Agencies | AI Partnership & Co-Development | Ophelin",
+                "start_index": 5067,
+                "end_index": 5123
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://wearecontender.ai/?utm_source=openai",
+                "title": "Contender | AI Infrastructure for Creative Teams",
+                "start_index": 5547,
+                "end_index": 5614
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://wearecontender.ai/shadowbox",
+                "title": "Shadowbox | Contender",
+                "start_index": 5774,
+                "end_index": 5832
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://wearecontender.ai/pricing?utm_source=openai",
+                "title": "Pricing | Contender",
+                "start_index": 5911,
+                "end_index": 5985
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://wearecontender.ai/studio?utm_source=openai",
+                "title": "Studio | Contender",
+                "start_index": 6174,
+                "end_index": 6247
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://blog.comfy.org/p/forward-deployed-creatives?utm_source=openai",
+                "title": "Forward Deployed Creatives - by Doug Hogan",
+                "start_index": 6538,
+                "end_index": 6627
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://comfy.org/contact/?utm_source=openai",
+                "title": "Contact - Comfy",
+                "start_index": 6719,
+                "end_index": 6778
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://comfy.org/cli/?utm_source=openai",
+                "title": "Comfy CLI - Drive ComfyUI from your terminal and any coding agent",
+                "start_index": 7173,
+                "end_index": 7228
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.ainvfx.com/",
+                "title": "AInVFX - We bring AI to VFX and animation in a human way",
+                "start_index": 7505,
+                "end_index": 7544
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.ainvfx.com/consulting/",
+                "title": "AI consulting for VFX and animation studios | AInVFX",
+                "start_index": 7664,
+                "end_index": 7714
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.vidia.tools/",
+                "title": "Vidia | Vidia Open Studio - Open Source SaaS Platform for ComfyUI Workflows",
+                "start_index": 8133,
+                "end_index": 8174
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.emergent.solutions/",
+                "title": "EMERGENT | Transform Content Creation Today",
+                "start_index": 8879,
+                "end_index": 8934
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.emergent.solutions/services?utm_source=openai",
+                "title": "Studio | Transform Visions, Act Now \u2014 EMERGENT",
+                "start_index": 9091,
+                "end_index": 9172
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://poptechstudio.ai/",
+                "title": "PopTech Studio | 4 Clear Solutions for Brand, PR, Web and AI",
+                "start_index": 9667,
+                "end_index": 9714
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://poptechstudio.ai/services/ai-agency/?utm_source=openai",
+                "title": "AI Agency: AI Agents for Growth in 4 Steps | PopTech Studio",
+                "start_index": 9858,
+                "end_index": 9942
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.fathm.co/",
+                "title": "Fathm",
+                "start_index": 10447,
+                "end_index": 10482
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.fathm.co/about?utm_source=openai",
+                "title": "About us | Empower Media Innovation Today \u2014 Fathm",
+                "start_index": 10713,
+                "end_index": 10771
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://ingram.tech/",
+                "title": "Ingram Technologies | AI Deployment & Custom AI Agents",
+                "start_index": 11198,
+                "end_index": 11235
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://ingram.tech/agents?utm_source=openai",
+                "title": "Custom AI Agents, Built by an Engineering Lab | Ingram Technologies",
+                "start_index": 11451,
+                "end_index": 11512
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://magnasearchgroup.com/labs/how-we-work/",
+                "title": "How We Work | MagenticLabs.ai",
+                "start_index": 12001,
+                "end_index": 12073
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.agenticgiants.com/",
+                "title": "Enterprise Knowledge Graph & AI Consulting | Agentic Giants",
+                "start_index": 12659,
+                "end_index": 12712
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.agenticgiants.com/services/custom-ai-software-engineering",
+                "title": "Custom AI Software Engineering | Bespoke AI | Agentic Giants",
+                "start_index": 13005,
+                "end_index": 13097
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.kinisys.in/",
+                "title": "Kinisys \u2014 Think AI. Speak Enterprise.",
+                "start_index": 13608,
+                "end_index": 13647
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://leadsourcing.co/?utm_source=openai",
+                "title": "Leadsourcing | AI Outbound Engine, Built In-House for B2B",
+                "start_index": 14255,
+                "end_index": 14318
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.incumbently.com/research/machine-learning-engineer-salary",
+                "title": "Machine Learning Engineer Salary 2026: Pay by Level and City | Incumbently",
+                "start_index": 15493,
+                "end_index": 15583
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.builtinnyc.com/job/senior-ai-solutions-engineer-data-science-penguin-random-house-open-remote/11603426?utm_source=openai",
+                "title": "Senior AI Solutions Engineer, Data Science, Penguin Random House (Open to Remote) - Bertelsmann | Built In NYC",
+                "start_index": 16047,
+                "end_index": 16199
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.shrm.org/topics-tools/research/recruiting-benchmarking?trk=article-ssr-frontend-pulse_little-text-block",
+                "title": "2026 Recruiting Executives Benchmarking: Attracting Critical Talent",
+                "start_index": 16568,
+                "end_index": 16697
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.horizon-labs.co/agency?utm_source=openai",
+                "title": "Product Development Agency | Horizon Labs",
+                "start_index": 17437,
+                "end_index": 17510
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf#page=19",
+                "title": "The GenAI Divide",
+                "start_index": 18014,
+                "end_index": 18106
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.gartner.com/en/articles/genai-project-failure?nav=/",
+                "title": "Why Half of GenAI Projects Fail: Avoid These 5 Common Mistakes",
+                "start_index": 18428,
+                "end_index": 18508
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://programmes.ftstrategies.com/insights/ai-news-build-or-buy",
+                "title": "Learnings from 1st AI Launchpad regarding Build or Buy technologies",
+                "start_index": 18966,
+                "end_index": 19064
+              }
+            },
+            {
+              "type": "url_citation",
+              "url_citation": {
+                "url": "https://www.fathm.co/ai-solutions",
+                "title": "AI Solutions for Organisations: Unlock the Power of Artificial Intelligence \u2014 Fathm",
+                "start_index": 19617,
+                "end_index": 19664
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 133761,
+      "completion_tokens": 8030,
+      "total_tokens": 141791,
+      "cost": 0.5249376,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 4836,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.53024,
+        "upstream_inference_prompt_cost": 0.26994,
+        "upstream_inference_completions_cost": 0.0803
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2916,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 18
+      }
+    },
+    "_elapsed_s": 239.2
+  }
+}

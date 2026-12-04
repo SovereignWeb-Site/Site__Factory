@@ -1,0 +1,41 @@
+{
+  "model_requested": "openai/gpt-6.2-sol",
+  "model_served": "openai/gpt-6.2-sol",
+  "provider": "OpenAI",
+  "id": "gen-1796412243-OPj0iiQagTaQlaIyki4s",
+  "plugins": [
+    {
+      "id": "web",
+      "max_results": 10
+    }
+  ],
+  "elapsed_s": 239.2,
+  "usage": {
+    "prompt_tokens": 133761,
+    "completion_tokens": 8030,
+    "total_tokens": 141791,
+    "cost": 0.5249376,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 4836,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.53024,
+      "upstream_inference_prompt_cost": 0.26994,
+      "upstream_inference_completions_cost": 0.0803
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2916,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    },
+    "server_tool_use_details": {
+      "web_search_requests": 18
+    }
+  },
+  "finish_reason": "stop",
+  "called_at": "2026-12-04T19:24:02Z"
+}
