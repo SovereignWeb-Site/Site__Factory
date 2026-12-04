@@ -1,6 +1,6 @@
 # cl-8.services.site@dinis: now
 
-Updated 2026-12-04T19:24Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 2 (session_015gaHdcyStdgvXLTuigHj5p, key b802a90 vouched by gen 1 in Site__Agent__Conductor d13d61b, checked 2026-12-04T17:27Z); gen 1 (session_015gaHda2gXZVF5MnamQUQdb) is archived.
+Updated 2026-12-04T19:25Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz; gen 2 vouched its key in Site__Agent__Conductor 7f3a585, checked 2026-12-04T19:25Z). Gen 2 (session_015gaHdcyStdgvXLTuigHj5p) and gen 1 are archived.
 
 ## Working on
 F-0001: the Factory's website, first version. State: making.
