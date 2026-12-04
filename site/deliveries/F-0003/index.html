@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F-0003: research briefing on service factories</title>
+<meta name="description" content="What service factories mean, from operations management to AI agents: who is doing it, patterns, risks, and what it means for an organisation. A six-page PDF with every source. Beta.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="F-0003: research briefing on service factories">
+<meta property="og:description" content="What service factories mean, from operations management to AI agents: who is doing it, patterns, risks, and what it means for an organisation. A six-page PDF with every source. Beta.">
+<meta property="og:url" content="https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0003/">
+<meta property="og:image" content="https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0003/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Service factories: from the production line to agent-made services. A research briefing by the Factory. Beta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="F-0003: research briefing on service factories">
+<meta name="twitter:description" content="What service factories mean, from operations management to AI agents: who is doing it, patterns, risks, and what it means for an organisation. A six-page PDF with every source. Beta.">
+<meta name="twitter:image" content="https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0003/card.png">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+section{margin-bottom:28px}.wait{border:2px solid var(--accent);border-radius:8px;padding:10px 14px}
+figure{margin:14px 0}figure img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block}
+.dl{display:inline-block;font-weight:600;padding:8px 14px;border:2px solid var(--accent);border-radius:8px;text-decoration:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site">
+<a href="../../">Home</a>
+<a href="../../services/">Services</a>
+<a href="../../how-it-works/">How it works</a>
+<a href="../../requests/">Requests</a>
+</nav>
+<header>
+<span class="beta">BETA</span>
+<h1>F-0003: research briefing on service factories</h1>
+<p class="lead">Service factories: from the production line to agent-made services. A six-page briefing. Prepared by the Factory (Sovereign Web) for Dinis Cruz. Beta.</p>
+</header>
+<main id="main">
+<p class="wait"><strong>Draft, awaiting Dinis's sign-off.</strong> A critic pass and a strategy read come first. Nothing here has been posted anywhere.</p>
+<section>
+<h2>Summary</h2>
+<p>"Service factory" is an old idea with a new engine. In operations management it names services run like production lines: standard, repeatable, built on equipment rather than bespoke labour, with airlines and hotels as the classic examples. Productised services took the same logic to consulting and agencies: a fixed scope, a fixed price and a repeatable process. More recently the word "factory" has moved to AI: chip makers sell "AI factories", Microsoft writes about an "Agent Factory", and start-ups sell agents that do whole jobs rather than tools that help people do them, sometimes paid only when an outcome is achieved. The patterns are consistent: standardise the unit of work, write the workflow down, orchestrate agents, keep humans designing and checking, and price on results. So are the risks: hype and cancelled projects, outcomes that nobody can agree how to measure, and agents that can be turned against the data they hold. This briefing sets out what we read, with sources, and ends with Sovereign Web's own Factory as one small, beta example.</p>
+<p><a class="dl" href="briefing.pdf">Read the briefing (PDF, A4, 6 pages)</a></p>
+<figure><img src="card.png" width="1200" height="630" alt="The first page of the briefing: its title, byline and opening paragraphs."></figure>
+</section>
+<section>
+<h2>Sources</h2>
+<p>18 web pages, each fetched and read on 4 December 2026, plus this repository's own README and site pages. Every quote the briefing relies on is kept with its URL in <a href="https://github.com/SovereignWeb-Site/Site__Factory/blob/dev/requests/F-0003/delivery/sources.json">sources.json</a>. Three pages could not be used and are listed there with the reason.</p>
+</section>
+<section>
+<h2>The vault</h2>
+<p>Everything is in <a href="https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0003">requests/F-0003/</a>: the request, the scope, the brief followed verbatim, the four page-fetching prompts verbatim, sources.json, notes on judgements and uncertainties, the HTML source, the build script, page renders, the flow and a replicate.md.</p>
+</section>
+<section>
+<h2>Flow</h2>
+<p>Times UTC.</p>
+<ol>
+<li>13:02Z: Dinis Cruz asks for research on service factories, delivered as a PDF briefing (request.json; queued by cl-8.services.conductor@dinis).</li>
+<li>13:03Z: this session starts with the conductor&#x27;s brief (prompts/brief-from-conductor.md, verbatim).</li>
+<li>13:03Z to 13:04Z: set-up. Signing key made with Site__Agent__Conductor&#x27;s tools/setup-signing.sh; keys/cl-8.services.research.json committed alone and signed (02374d1); signature checked against that key.</li>
+<li>13:04Z: scope.md written, status &quot;scoped&quot; (f1ad758).</li>
+<li>13:04Z to 13:06Z: research. Eleven web searches (queries in notes.md) to find candidate sources. Four fetch passes by web-fetch sub-agents read 22 pages and returned verbatim quotes (prompts/fetch-*.md). 18 web sources used (sources.json); 3 not used: Gartner&#x27;s own release (HTTP 403, so cited second-hand via SD Times), Microsoft&#x27;s Agent Factory product page (served a different page), McKinsey (HTTP 503).</li>
+<li>13:06Z: Factory section source read: README.md, site/index.html, site/services/, site/how-it-works/.</li>
+<li>13:07Z: status &quot;making&quot;. sources.json written. briefing.html written by hand from sources.json only.</li>
+<li>13:08Z: build.js (Playwright page.pdf, A4, system fonts only) makes briefing.pdf: 6 pages.</li>
+<li>13:08Z to 13:10Z: each page rendered to PNG (renders/) and looked at. Faults found and fixed: Bitstream Charter is a Type 1 font Chromium cannot use, so body fell back to Liberation Serif (switched to Caladea); the matrix&#x27;s caption split from the matrix across pages (kept together); the title was hyphenated in the share card (hyphenation off for headings and quotes). Two claims &quot;since 2024&quot; were not supported by any source and were removed.</li>
+<li>13:10Z: share card (site/deliveries/F-0003/card.png, card.js) made from the briefing&#x27;s head. Mini site written at site/deliveries/F-0003/.</li>
+<li>13:11Z: status &quot;checking&quot;: draft pushed for the critic pass and strategy read; awaiting Dinis&#x27;s sign-off. Conductor told.</li>
+</ol>
+</section>
+</main>
+<footer><p>The Factory is part of Sovereign Web. Static site: no cookies, no tracking. Text CC BY 4.0.</p></footer>
+</body>
+</html>

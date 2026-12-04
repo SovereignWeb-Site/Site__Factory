@@ -1,0 +1,25 @@
+# Replicate F-0003
+
+What you need: a machine with Node.js, Playwright with Chromium, poppler-utils (pdftoppm), and the fonts Caladea and Inter installed as system fonts. No API key is needed: no language model is called by the build.
+
+## Rebuild the PDF exactly
+From the repository root:
+
+    node requests/F-0003/delivery/build.js          # writes delivery/briefing.pdf from briefing.html
+    pdftoppm -r 80 -png requests/F-0003/delivery/briefing.pdf requests/F-0003/delivery/renders/page
+    node requests/F-0003/delivery/card.js "$PWD/requests/F-0003/delivery/briefing.html" "$PWD/site/deliveries/F-0003/card.png"
+    cp requests/F-0003/delivery/briefing.pdf site/deliveries/F-0003/
+
+(If `require('playwright')` fails, set NODE_PATH to your global node_modules: `NODE_PATH=$(npm root -g)`.)
+
+## Redo the research
+1. Run the searches listed in notes.md.
+2. Give a page-fetching agent (or a person) the four prompts in prompts/fetch-*.md, verbatim. Each asks for verbatim quotes only, and for failures to be reported, not filled in.
+3. Check each returned quote against its page; record it in sources.json (url, title, author and date, date read, quotes).
+4. Write the briefing from sources.json alone, following the brief in prompts/brief-from-conductor.md: every factual claim carries a [S#] citation to a quote in sources.json; anything uncertain says so.
+5. Build, render each page to PNG, look at every page, fix layout faults, rebuild.
+
+Pages change: a fetch on another day may return different text, a different date or a refusal. sources.json records what was read on 4 December 2026.
+
+## Models
+The briefing was researched and written by cl-8.services.research@dinis, a Claude Code agent session (model shown in the session, not recorded in this repository by rule), with web-fetch sub-agents of the same session for page fetching. No other model was used, and no image or text model was called through OpenRouter.

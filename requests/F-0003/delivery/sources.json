@@ -1,0 +1,268 @@
+{
+  "request": "F-0003",
+  "not_used": [
+    {
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+      "why": "HTTP 403 to our fetch; cited second-hand via S17"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/ai/agent-factory",
+      "why": "Served a page titled 'Frontier Accelerate', not Agent Factory; nothing relied on"
+    },
+    {
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/seizing-the-agentic-ai-advantage",
+      "why": "HTTP 503 twice; not read, not cited"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://sloanreview.mit.edu/article/how-can-service-businesses-survive-and-prosper",
+      "title": "How Can Service Businesses Survive and Prosper?",
+      "by": "Roger W. Schmenner, MIT Sloan Management Review, Spring 1986",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "Labor intensity is defined as the ratio of the labor cost incurred to the value of the plant and equipment.",
+        "service businesses that have a relatively low labor intensity and a low degree of customer interaction and customization are labeled “service factories”: airlines, trucking, hotels, and resorts are classic examples.",
+        "The service factory can develop its “production process” to foster more control."
+      ]
+    },
+    {
+      "id": "S2",
+      "url": "https://store.hbr.org/product/production-line-approach-to-service/72505",
+      "title": "Production-Line Approach to Service",
+      "by": "Theodore Levitt, Harvard Business Review, 1 September 1972 (publisher's product description; article text not read)",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "All industries are, effectively, service industries.",
+        "Many so-called service industries such as fast food, mutual funds, and credit cards have applied manufacturing solutions to people-intensive service problems."
+      ]
+    },
+    {
+      "id": "S3",
+      "url": "https://www.encyclopedia.com/management/encyclopedias-almanacs-transcripts-and-maps/service-process-matrix",
+      "title": "Service Process Matrix",
+      "by": "Encyclopedia of Management, via Encyclopedia.com (no author or date shown)",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "The classification characteristics include the degree of labor intensity and a jointly measured degree of customer interaction and customization.",
+        "Firms classified as service factories include truck lines, hotels/motels, and airlines.",
+        "For firms with low labor intensity, plant and equipment choices are extremely important, implying the need to closely monitor technological advances.",
+        "Since capacity is somewhat inflexible, scheduling service delivery is more important, so demand must be managed."
+      ],
+      "note": "The page also reports a 2000 study by Verma that found only four of twenty-two proposed management-challenge relationships supported (page text, not quoted)."
+    },
+    {
+      "id": "S4",
+      "url": "https://en.wikipedia.org/wiki/Industrialization_of_services_business_model",
+      "title": "Industrialization of services business model",
+      "by": "Wikipedia (last edited 7 January 2023)",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "treats service provision as an industrial process, subject to industrial optimization procedures.",
+        "Employees found working under these conditions disempowering",
+        "By the early 1990s most service providers turned their attention back to the human element and personalized their services."
+      ]
+    },
+    {
+      "id": "S5",
+      "url": "https://www.emerald.com/insight/content/doi/10.1108/09564239810223510/full/html",
+      "title": "“Lean” service: in defense of a production‐line approach",
+      "by": "David E. Bowen and William E. Youngdahl, International Journal of Service Industry Management 9(3), 1998 (abstract read; full text paywalled)",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "services can “reindustrialize” by applying revised, progressive manufacturing technologies",
+        "mass customization can be viewed as the convergence of service and manufacturing logic."
+      ]
+    },
+    {
+      "id": "S6",
+      "url": "https://www.shopify.com/blog/productized-service",
+      "title": "Productized Service: Definition, Guide, and Tips",
+      "by": "Charlotte Muzzi, Shopify blog, updated 1 December 2026",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "A productized service is a predefined, packaged service that’s sold like a physical good with a fixed price.",
+        "Specify what is and isn’t included in each productized service.",
+        "Select services that follow a repeatable process.",
+        "Productized service providers can expect requests outside of project scope, and fielding them can be tricky."
+      ]
+    },
+    {
+      "id": "S7",
+      "url": "https://azure.microsoft.com/en-us/blog/agent-factory-the-new-era-of-agentic-ai-common-use-cases-and-design-patterns/",
+      "title": "Agent Factory: The new era of agentic AI, common use cases and design patterns",
+      "by": "Yina Arenas, Microsoft Azure Blog, 13 August 2025",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "This blog post is the first out of a six-part blog series called",
+        "Agents now surface answers and also complete tasks, update records, and orchestrate workflows end-to-end.",
+        "Most enterprise workflows demand action: submitting forms, updating records, or orchestrating multi-step processes across diverse systems."
+      ],
+      "note": "Patterns named as headings: tool use, reflection, planning, multi-agent, ReAct (Reason + Act)."
+    },
+    {
+      "id": "S8",
+      "url": "https://www.nvidia.com/en-us/glossary/ai-factory.md",
+      "title": "What Is an AI Factory?",
+      "by": "NVIDIA glossary (no author or date shown)",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "An AI factory is a specialized computing infrastructure designed to create value from data by managing the entire AI life cycle, from data ingestion to training, fine-tuning, and high-volume AI inference.",
+        "The primary product is intelligence, measured by token throughput, which drives decisions, automation, and new AI solutions."
+      ]
+    },
+    {
+      "id": "S9",
+      "url": "https://factory.com/",
+      "title": "Build Your Software Factory",
+      "by": "Factory (www.factory.ai redirects here), no date shown",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "Factory is an agent-native software development platform for planning, building, reviewing, testing",
+        "Teams use Factory to implement backlog work, review pull requests, generate tests, investigate incidents"
+      ]
+    },
+    {
+      "id": "S10",
+      "url": "https://factory.com/news/ga",
+      "title": "Factory is GA: Droids for the Entire SDLC",
+      "by": "Factory, 28 May 2025",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "Introducing Droids -- the world's first software development agents.",
+        "Droids independently build production-ready features from a ticket, spec, or prompt."
+      ],
+      "note": "\"world's first\" is the company's own claim, not verified."
+    },
+    {
+      "id": "S11",
+      "url": "https://www.ibm.com/new/announcements/productivity-revolution-with-ai-agents-that-work-across-stack",
+      "title": "Ushering in the agentic enterprise: Putting AI to work across your entire technology estate",
+      "by": "Ritika Gunnar, IBM (no year shown on page)",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "for specific business domains and use-cases, with ready-to-use skills and integrations",
+        "It functions as a multi-agent supervisor, router, and planner"
+      ]
+    },
+    {
+      "id": "S12",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "title": "Building effective AI agents",
+      "by": "Erik S. and Barry Zhang, Anthropic, 19 December 2024",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "Workflows are systems where LLMs and tools are orchestrated through predefined code paths.",
+        "Agents, on the other hand, are systems where LLMs dynamically direct their own processes and tool usage",
+        "we recommend finding the simplest solution possible, and only increasing complexity when needed"
+      ],
+      "note": "Workflow patterns named as headings: prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer."
+    },
+    {
+      "id": "S13",
+      "url": "https://foundationcapital.com/ai-service-as-software/",
+      "title": "AI leads a service as software paradigm shift",
+      "by": "Foundation Capital (no author shown; page date shown as 27 Nov 2026, likely an update date)",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "AI companies are leading a transition from software as a service to service as software",
+        "In the services business, responsibility for achieving the desired outcome sits with the company selling the service.",
+        "Salaries of jobs globally ($2.3 trillion in sales & marketing, software engineering, security, and HR; see chart above), plus",
+        "Humans still design the workflows."
+      ]
+    },
+    {
+      "id": "S14",
+      "url": "https://foundationcapital.com/the-4-6t-service-as-software-opportunity-lessons-from-year-one/",
+      "title": "The $4.6T Services-as-Software opportunity: Lessons from the first year",
+      "by": "Ashu Garg and Jaya Gupta, Foundation Capital (page date shown as 27 Nov 2026)",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "In short, in enterprise AI, integration is not a post-sale activity. It is the product surface.",
+        "In the new AI world, buyers don’t purchase software; they purchase the outcomes it delivers."
+      ]
+    },
+    {
+      "id": "S15",
+      "url": "https://sierra.ai/blog/outcome-based-pricing-for-ai-agents",
+      "title": "Outcome-based pricing for AI agents",
+      "by": "Elliot Greenwald, Sierra, 10 December 2024",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "With outcome-based pricing, Sierra gets paid only when we complete a task for you.",
+        "we recognize that outcome-based pricing may not always be the best fit."
+      ]
+    },
+    {
+      "id": "S16",
+      "url": "https://www.techtarget.com/enterprise-software/feature/Outcome-based-AI-pricing-hits-a-measurement-problem",
+      "title": "Outcome-based AI pricing hits a measurement problem",
+      "by": "Moshe Beauford, TechTarget, 26 August 2026",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "Outcome-based pricing is real, but it is being sold ahead of any agreed way to score it,",
+        "Disagreements over attribution, billing and outcome definitions can emerge",
+        "The question nobody has answered is what happens when the AI does the first half and hands off to a person."
+      ]
+    },
+    {
+      "id": "S17",
+      "url": "https://sdtimes.com/agentic-ai/gartner-more-than-40-of-agentic-ai-projects-will-be-canceled-in-next-few-years/",
+      "title": "Gartner: More than 40% of agentic AI projects will be canceled in the next few years",
+      "by": "Jenna Barron, SD Times, 30 June 2025 (reporting a Gartner press release of 25 June 2025; Gartner's own page refused the fetch, so this is second-hand)",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "predicted that by the end of 2027, over 40% of agentic AI projects will be canceled.",
+        "Factors contributing to this decline include escalating costs, unclear business value, and inadequate risk controls.",
+        "vendors are hyping up AI agents by “agent washing,” or rebranding existing products",
+        "only about 130 of them are real and delivering on their promises."
+      ]
+    },
+    {
+      "id": "S18",
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
+      "by": "Simon Willison, 16 June 2025",
+      "date_read": "2026-12-04",
+      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "quotes": [
+        "Access to your private data",
+        "Exposure to untrusted content",
+        "The ability to externally communicate in a way that could be used to steal your data",
+        "The only way to stay safe there is to avoid that lethal trifecta combination entirely.",
+        "we still don't know how to 100% reliably prevent this from happening."
+      ]
+    },
+    {
+      "id": "F",
+      "url": "https://github.com/SovereignWeb-Site/Site__Factory",
+      "title": "Site__Factory README.md and site/ (index, services, how-it-works)",
+      "by": "Sovereign Web",
+      "date_read": "2026-12-04",
+      "quotes": [
+        "All are beta, with no price.",
+        "its delivery is a vault: the result, the prompts, everything made on the way, the flow, and a way to replicate it.",
+        "Not open to outside requests yet: for now, requests come from inside Sovereign Web only.",
+        "The unit of cost will be all the tokens used to make a delivery; a price comes only after that."
+      ]
+    }
+  ]
+}

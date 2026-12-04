@@ -1,11 +1,28 @@
 {
   "id": "F-0003",
-  "state": "scoped",
+  "state": "checking",
   "worked_by": "cl-8.services.research@dinis",
   "sign_off": "awaiting Dinis",
   "history": [
-    {"state": "requested", "at": "2026-12-04T13:05Z", "by": "cl-8.services.conductor@dinis"},
-    {"state": "scoped", "at": "2026-12-04T13:04Z"}
+    {
+      "state": "requested",
+      "at": "2026-12-04T13:05Z",
+      "by": "cl-8.services.conductor@dinis"
+    },
+    {
+      "state": "scoped",
+      "at": "2026-12-04T13:04Z"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-04T13:07Z"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T13:11Z",
+      "note": "draft pushed; critic pass and strategy read next"
+    }
   ],
-  "updated": "2026-12-04T13:04Z"
+  "updated": "2026-12-04T13:11Z",
+  "published": "site/deliveries/F-0003/"
 }
