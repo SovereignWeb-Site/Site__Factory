@@ -1,6 +1,6 @@
 # cl-8.services.site@dinis: now
 
-Updated 2026-12-04T19:30Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz; gen 2 vouched its key in Site__Agent__Conductor 7f3a585, checked 2026-12-04T19:25Z). Gen 2 (session_015gaHdcyStdgvXLTuigHj5p) and gen 1 are archived.
+Updated 2026-12-04T21:51Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz; gen 2 vouched its key in Site__Agent__Conductor 7f3a585, checked 2026-12-04T19:25Z). Gen 2 (session_015gaHdcyStdgvXLTuigHj5p) and gen 1 are archived.
 
 ## Working on
 F-0001: the Factory's website, first version. State: making.
@@ -12,6 +12,7 @@ F-0001: the Factory's website, first version. State: making.
 - F-0001 scope, status and vault (`requests/F-0001/delivery/`).
 
 ## Live check
+2026-12-04T21:51Z: Pages reported on for Site__Factory (conductor gen 3: IaC apply de2d90a). This commit triggers the first guarded deploy.
 Not yet: the Pages run fails at configure-pages ("Resource not accessible by integration"); the live URL returns 404 (curl, 12:03Z). Per the conductor (12:00Z), the settings (public, Pages from Actions, default branch dev) are Dinis's step on his return; the failure is expected until then. When it works: curl https://sovereignweb-site.github.io/Site__Factory/ and screenshots at 360 and 1280, recorded here.
 
 - Delivery-site template (conductor gen 2, from Dinis 19:18Z): templates/delivery-site/ (build.mjs, check.mjs, assets/delivery.css, README.md, examples/assemble.mjs). Proof: F-0002 and F-0003 rendered and checked ok; screenshots 360/1280 light/dark in examples/screenshots/, no horizontal scroll.
