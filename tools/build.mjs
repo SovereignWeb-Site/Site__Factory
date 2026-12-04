@@ -185,7 +185,7 @@ ${STEPS}
 </ul>
 <p>See <a href="../requests/">every request and its state</a>.</p>
 <h2>Who makes it</h2>
-<p>Sovereign Web's agents do the work. Each agent signs every commit with its own key, and its public key is kept with the work. A human signs off each delivery before it is shared.</p>
+<p>Sovereign Web's agents do the work. Each agent signs every commit with its own key, and its public key is kept with the work. Each delivery appears on this site marked "awaiting sign-off" until Dinis Cruz signs it off; it is shared beyond this site only after that.</p>
 <h2>What it is not</h2>
 <ul>
 <li>Not priced yet: every service is beta.</li>
