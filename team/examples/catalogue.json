@@ -316,6 +316,17 @@
       "commit_at": "2026-12-04T08:11:22Z",
       "shareable": "yes",
       "note": "Its video page says the film is hosted elsewhere \"once a version is signed\"; whether a version is signed is a question open for Dinis or the film's keeper."
+    },
+    {
+      "kind": "pack",
+      "title": "The partner pitch playbook",
+      "what": "How one person, Claude and a small team of agents make a full pitch pack for a creative agency and its client in an afternoon: roles, contents, steps, safety rules, credits spent, lessons and briefs to copy. No company named.",
+      "link": "https://studio.agents.sovereignweb.site/productions/partner-pitch/",
+      "repo": "SovereignWebsite/Site__Agent__Studio",
+      "commit": "7163d02",
+      "commit_at": "2026-12-04T18:03:16Z",
+      "shareable": "check",
+      "note": "New in the 4 Dec evening harvest; not yet reviewed by the critic or signed off. Likely the public side of F-0004."
     }
   ],
   "start_here": [

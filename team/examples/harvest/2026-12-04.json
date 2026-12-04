@@ -8090,6 +8090,287 @@
    ]
   },
   {
+   "repo": "SovereignWebsite/Site__Agent__Strategy",
+   "commits": 55,
+   "log": [
+    {
+     "commit": "07b034f",
+     "at": "2026-12-04T01:59:14+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-01 (A to E, agree with conditions)"
+    },
+    {
+     "commit": "5d34dcb",
+     "at": "2026-12-04T02:01:40+00:00",
+     "subject": "cl-8.strategy: title legend to v4 (📬) and a questions log in now.md"
+    },
+    {
+     "commit": "bec06dd",
+     "at": "2026-12-04T02:04:08+00:00",
+     "subject": "cl-8.strategy: unlink five dead PrompTugal links on account b and d pages"
+    },
+    {
+     "commit": "64c3af1",
+     "at": "2026-12-04T02:05:02+00:00",
+     "subject": "cl-8.strategy: unlink the last five dead strategy.d/ links on account d pages"
+    },
+    {
+     "commit": "0aff421",
+     "at": "2026-12-04T02:13:43+00:00",
+     "subject": "cl-8.strategy: Pages green again; answer-format rules recorded"
+    },
+    {
+     "commit": "5aef057",
+     "at": "2026-12-04T02:21:09+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-02 (Actions collector, agree with conditions)"
+    },
+    {
+     "commit": "1419ce9",
+     "at": "2026-12-04T02:22:09+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-03 (session reporter now, agree with conditions)"
+    },
+    {
+     "commit": "5aa2915",
+     "at": "2026-12-04T02:58:55+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-04 (settings rules: A, B agree with conditions; C disagree)"
+    },
+    {
+     "commit": "38c8c81",
+     "at": "2026-12-04T02:59:37+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-05 (Gmail worker, agree with conditions)"
+    },
+    {
+     "commit": "7235735",
+     "at": "2026-12-04T03:11:08+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-06 (recycle starters; tools cell); ready to recycle"
+    },
+    {
+     "commit": "e85e350",
+     "at": "2026-12-04T03:11:37+00:00",
+     "subject": "cl-8.strategy: recycle waits on a starter"
+    },
+    {
+     "commit": "950de32",
+     "at": "2026-12-04T03:15:10+00:00",
+     "subject": "cl-8.strategy: agent.json points at cl-8.decisions's successor session"
+    },
+    {
+     "commit": "27134c8",
+     "at": "2026-12-04T03:15:50+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-07 (CRM feature requests, agree with conditions)"
+    },
+    {
+     "commit": "0143e26",
+     "at": "2026-12-04T04:19:38+00:00",
+     "subject": "cl-8.strategy: restart.md in full for the successor"
+    },
+    {
+     "commit": "864ae18",
+     "at": "2026-12-04T04:20:34+00:00",
+     "subject": "cl-8.strategy: cl-8.decisions is now gen 3; restart.md names no single session"
+    },
+    {
+     "commit": "205dbd8",
+     "at": "2026-12-04T04:22:43+00:00",
+     "subject": "cl-8.strategy: key swap to gen 2 (session_015gaHdaR9tLprcnyqQgdPvZ)"
+    },
+    {
+     "commit": "d443465",
+     "at": "2026-12-04T04:23:33+00:00",
+     "subject": "cl-8.strategy: gen 2 takes over (agent.json, setup.json, now.md)"
+    },
+    {
+     "commit": "ce361dc",
+     "at": "2026-12-04T04:24:06+00:00",
+     "subject": "cl-8.strategy: JML joiner for gen 2"
+    },
+    {
+     "commit": "24a8424",
+     "at": "2026-12-04T04:27:16+00:00",
+     "subject": "cl-8.strategy: now.md, set-up reported; gen 1 inactive"
+    },
+    {
+     "commit": "e0f9d8b",
+     "at": "2026-12-04T04:37:27+00:00",
+     "subject": "cl-8.strategy: now.md, parent conductor is gen 3"
+    },
+    {
+     "commit": "de3d3e3",
+     "at": "2026-12-04T04:44:06+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-08 (padel parent, agree a with conditions)"
+    },
+    {
+     "commit": "7cb92cd",
+     "at": "2026-12-04T05:14:11+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-09 (B padel agents to cl-8, agree with conditions)"
+    },
+    {
+     "commit": "f2c9314",
+     "at": "2026-12-04T05:14:34+00:00",
+     "subject": "cl-8.strategy: restart.md, state at gen 2 for the next successor"
+    },
+    {
+     "commit": "a07c69d",
+     "at": "2026-12-04T05:21:58+00:00",
+     "subject": "cl-8.strategy: opinion on block 2026-12-04__block-10 (studio and hub by path, agree a); ♻️"
+    },
+    {
+     "commit": "dbe08ba",
+     "at": "2026-12-04T05:24:18+00:00",
+     "subject": "cl-8.strategy: key swap to gen 3 (session_015gaHdcDJJKCov5a4S1bRT9)"
+    },
+    {
+     "commit": "217587a",
+     "at": "2026-12-04T05:24:57+00:00",
+     "subject": "cl-8.strategy: gen 3 area (agent.json, now.md, setup.json)"
+    },
+    {
+     "commit": "5442105",
+     "at": "2026-12-04T05:25:23+00:00",
+     "subject": "cl-8.strategy: gen 3 JML joiner (jml.json, jml.txt); set up"
+    },
+    {
+     "commit": "0a581e6",
+     "at": "2026-12-04T05:25:48+00:00",
+     "subject": "cl-8.strategy: now.md, gen 3 set-up reported"
+    },
+    {
+     "commit": "cc0bb7f",
+     "at": "2026-12-04T05:26:07+00:00",
+     "subject": "cl-8.strategy: now.md, panel seat confirmed by cl-8.decisions gen 4"
+    },
+    {
+     "commit": "293c206",
+     "at": "2026-12-04T05:31:32+00:00",
+     "subject": "cl-8.strategy: parent is cl-8.account.conductor gen 4; restart.md state at gen 3"
+    },
+    {
+     "commit": "51caecd",
+     "at": "2026-12-04T11:26:01+00:00",
+     "subject": "cl-8.strategy: cl-8.decisions is gen 5"
+    },
+    {
+     "commit": "53624d4",
+     "at": "2026-12-04T11:29:00+00:00",
+     "subject": "cl-8.strategy: factory of services, starting map for Dinis's rounds"
+    },
+    {
+     "commit": "8c66b63",
+     "at": "2026-12-04T11:29:12+00:00",
+     "subject": "cl-8.strategy: now.md, reply to cl-8.maestro gen 3 refused (inactive)"
+    },
+    {
+     "commit": "3a93309",
+     "at": "2026-12-04T11:29:37+00:00",
+     "subject": "cl-8.strategy: factory of services, hand-off to cl-8.maestro gen 4 noted"
+    },
+    {
+     "commit": "934d057",
+     "at": "2026-12-04T11:33:28+00:00",
+     "subject": "cl-8.strategy: factory of services, round 1 with Dinis"
+    },
+    {
+     "commit": "31b43ff",
+     "at": "2026-12-04T11:37:11+00:00",
+     "subject": "cl-8.strategy: factory of services, round 2 with Dinis"
+    },
+    {
+     "commit": "5b9c337",
+     "at": "2026-12-04T11:41:29+00:00",
+     "subject": "cl-8.strategy: factory of services, round 3 with Dinis"
+    },
+    {
+     "commit": "776cbd1",
+     "at": "2026-12-04T11:45:35+00:00",
+     "subject": "cl-8.strategy: factory of services, round 4 (GitHub organisations)"
+    },
+    {
+     "commit": "5944c4f",
+     "at": "2026-12-04T11:49:48+00:00",
+     "subject": "cl-8.strategy: cl-8.maestro is gen 5; services map goes there"
+    },
+    {
+     "commit": "8458d8e",
+     "at": "2026-12-04T11:50:06+00:00",
+     "subject": "cl-8.strategy: factory of services, round 5 (organisations created)"
+    },
+    {
+     "commit": "0a37bcb",
+     "at": "2026-12-04T11:52:42+00:00",
+     "subject": "cl-8.strategy: services conductor started on the map"
+    },
+    {
+     "commit": "9558c79",
+     "at": "2026-12-04T11:53:26+00:00",
+     "subject": "cl-8.strategy: factory of services, round 6 (agent account on the organisations)"
+    },
+    {
+     "commit": "0713f51",
+     "at": "2026-12-04T12:03:54+00:00",
+     "subject": "cl-8.strategy: cl-8.decisions is gen 6; restart.md current"
+    },
+    {
+     "commit": "3189935",
+     "at": "2026-12-04T13:02:34+00:00",
+     "subject": "cl-8.strategy: factory of services, round 7 and request 1"
+    },
+    {
+     "commit": "623fada",
+     "at": "2026-12-04T13:02:55+00:00",
+     "subject": "cl-8.strategy: request 1 sent; times corrected; ♻️ handover"
+    },
+    {
+     "commit": "9b5f37f",
+     "at": "2026-12-04T13:03:51+00:00",
+     "subject": "cl-8.strategy: restart.md step 2 names the outgoing generation, not a fixed session"
+    },
+    {
+     "commit": "6959e79",
+     "at": "2026-12-04T13:04:08+00:00",
+     "subject": "cl-8.strategy: request 1 is F-0003 in SovereignWeb-Site; restart.md updated"
+    },
+    {
+     "commit": "2ca892f",
+     "at": "2026-12-04T13:04:55+00:00",
+     "subject": "cl-8.strategy: key swap to gen 4 (session_015gaHdeYnsAiFaExCXD1mR4)"
+    },
+    {
+     "commit": "efd1086",
+     "at": "2026-12-04T13:05:43+00:00",
+     "subject": "cl-8.strategy: gen 4 takes over (session_015gaHdeYnsAiFaExCXD1mR4)"
+    },
+    {
+     "commit": "aeff16e",
+     "at": "2026-12-04T13:06:17+00:00",
+     "subject": "cl-8.strategy: gen 4 JML joiner"
+    },
+    {
+     "commit": "f49e2a7",
+     "at": "2026-12-04T13:06:42+00:00",
+     "subject": "cl-8.strategy: gen 4 set-up reported; refusal from gen 3 recorded"
+    },
+    {
+     "commit": "5192e00",
+     "at": "2026-12-04T13:07:12+00:00",
+     "subject": "cl-8.strategy: parent is the account conductor gen 5; maestro is gen 6"
+    },
+    {
+     "commit": "e9f4fe9",
+     "at": "2026-12-04T13:22:01+00:00",
+     "subject": "cl-8.strategy: F-0003 read for fit asked; private clone refused"
+    },
+    {
+     "commit": "446b2e6",
+     "at": "2026-12-04T13:23:55+00:00",
+     "subject": "cl-8.strategy: F-0003 read for fit, agree with conditions"
+    },
+    {
+     "commit": "a892415",
+     "at": "2026-12-04T13:27:07+00:00",
+     "subject": "cl-8.strategy: no Send price held; answered the account conductor"
+    }
+   ]
+  },
+  {
    "repo": "SovereignWebsite/Site__Agent__Security",
    "commits": 50,
    "log": [
@@ -9371,6 +9652,605 @@
    ]
   },
   {
+   "repo": "SovereignWebsite/Site__Agent__Accountant",
+   "commits": 34,
+   "log": [
+    {
+     "commit": "3844905",
+     "at": "2026-12-04T01:58:52+00:00",
+     "subject": "cl-8.accountant: opinion on block-01 (A agree; B to E agree with conditions)"
+    },
+    {
+     "commit": "503fcf9",
+     "at": "2026-12-04T02:01:44+00:00",
+     "subject": "cl-8.accountant: titles v4 (📬) and a question tracker in now.md"
+    },
+    {
+     "commit": "0361e67",
+     "at": "2026-12-04T02:06:27+00:00",
+     "subject": "cl-8.accountant: 📬 narrowed to unseen answers only"
+    },
+    {
+     "commit": "d38f08b",
+     "at": "2026-12-04T02:07:07+00:00",
+     "subject": "cl-8.accountant: ASCII maps at most 30 characters wide"
+    },
+    {
+     "commit": "8540065",
+     "at": "2026-12-04T02:07:50+00:00",
+     "subject": "cl-8.accountant: no code blocks in answers to Dinis"
+    },
+    {
+     "commit": "7027007",
+     "at": "2026-12-04T02:14:56+00:00",
+     "subject": "cl-8.accountant: read by clone, attach only to push"
+    },
+    {
+     "commit": "60bb5d5",
+     "at": "2026-12-04T02:15:56+00:00",
+     "subject": "cl-8.accountant: title first when processing Dinis's message"
+    },
+    {
+     "commit": "0a594f4",
+     "at": "2026-12-04T02:21:22+00:00",
+     "subject": "cl-8.accountant: opinion on block-02 (Actions collector: agree with conditions)"
+    },
+    {
+     "commit": "9db883a",
+     "at": "2026-12-04T02:24:17+00:00",
+     "subject": "cl-8.accountant: opinion on block-03 (session reporter now: agree with conditions)"
+    },
+    {
+     "commit": "c7de8ee",
+     "at": "2026-12-04T02:58:53+00:00",
+     "subject": "cl-8.accountant: opinion on block-04 (settings rules: A agree; B, C with conditions)"
+    },
+    {
+     "commit": "50e933f",
+     "at": "2026-12-04T02:59:43+00:00",
+     "subject": "cl-8.accountant: opinion on block-05 (Gmail worker and cell repos: agree with conditions)"
+    },
+    {
+     "commit": "8d2e198",
+     "at": "2026-12-04T03:03:27+00:00",
+     "subject": "cl-8.accountant: clone-by-default in restart.md"
+    },
+    {
+     "commit": "9bff011",
+     "at": "2026-12-04T03:11:10+00:00",
+     "subject": "cl-8.accountant: opinion on block-06 (recycle starters, tools cell: agree with conditions)"
+    },
+    {
+     "commit": "9620db3",
+     "at": "2026-12-04T03:11:43+00:00",
+     "subject": "cl-8.accountant: recycle waits on a starter"
+    },
+    {
+     "commit": "59d3972",
+     "at": "2026-12-04T03:15:14+00:00",
+     "subject": "cl-8.accountant: point at cl-8.decisions's successor session"
+    },
+    {
+     "commit": "b55cba8",
+     "at": "2026-12-04T03:15:53+00:00",
+     "subject": "cl-8.accountant: opinion on block-07 (CRM feature requests: agree with conditions)"
+    },
+    {
+     "commit": "1ab55f6",
+     "at": "2026-12-04T04:19:38+00:00",
+     "subject": "cl-8.accountant: hand-over current for gen 2"
+    },
+    {
+     "commit": "bb35d07",
+     "at": "2026-12-04T04:20:40+00:00",
+     "subject": "cl-8.accountant: point at cl-8.decisions gen 3"
+    },
+    {
+     "commit": "886eed2",
+     "at": "2026-12-04T04:24:54+00:00",
+     "subject": "cl-8.accountant: key swap to gen 2 (session_015gaHdaRJ4XWRXuEQRXoduz)"
+    },
+    {
+     "commit": "1f13f2f",
+     "at": "2026-12-04T04:26:10+00:00",
+     "subject": "cl-8.accountant (gen 2): area taken over from gen 1"
+    },
+    {
+     "commit": "25c3a47",
+     "at": "2026-12-04T04:26:58+00:00",
+     "subject": "cl-8.accountant (gen 2): JML joiner"
+    },
+    {
+     "commit": "9870660",
+     "at": "2026-12-04T04:27:28+00:00",
+     "subject": "cl-8.accountant (gen 2): set up, idle"
+    },
+    {
+     "commit": "e62dcff",
+     "at": "2026-12-04T04:27:57+00:00",
+     "subject": "cl-8.accountant (gen 2): recycle complete, gen 1 archived"
+    },
+    {
+     "commit": "5f6de94",
+     "at": "2026-12-04T04:28:24+00:00",
+     "subject": "cl-8.accountant (gen 2): status v4.1 now at source"
+    },
+    {
+     "commit": "0aca60c",
+     "at": "2026-12-04T04:37:25+00:00",
+     "subject": "cl-8.accountant (gen 2): parent is cl-8.account.conductor gen 3"
+    },
+    {
+     "commit": "7166533",
+     "at": "2026-12-04T04:43:44+00:00",
+     "subject": "cl-8.accountant (gen 2): opinion on block-08 (padel agents' parent: agree with a, with conditions)"
+    },
+    {
+     "commit": "ffcb594",
+     "at": "2026-12-04T05:14:11+00:00",
+     "subject": "cl-8.accountant (gen 2): opinion on block-09 (padel successors on cl-8: agree with conditions)"
+    },
+    {
+     "commit": "481c70d",
+     "at": "2026-12-04T05:21:58+00:00",
+     "subject": "cl-8.accountant (gen 2): opinion on block-10 (studio and hub share Site__Sport__Padel: agree with conditions)"
+    },
+    {
+     "commit": "a182615",
+     "at": "2026-12-04T05:31:30+00:00",
+     "subject": "cl-8.accountant (gen 2): parent is cl-8.account.conductor gen 4"
+    },
+    {
+     "commit": "205e9c3",
+     "at": "2026-12-04T11:25:59+00:00",
+     "subject": "cl-8.accountant (gen 2): cl-8.decisions is gen 5"
+    },
+    {
+     "commit": "ec62fa6",
+     "at": "2026-12-04T12:03:45+00:00",
+     "subject": "cl-8.accountant (gen 2): cl-8.decisions is gen 6"
+    },
+    {
+     "commit": "b16d819",
+     "at": "2026-12-04T12:03:56+00:00",
+     "subject": "cl-8.accountant (gen 2): role.md names cl-8.decisions gen 6"
+    },
+    {
+     "commit": "35f4a23",
+     "at": "2026-12-04T12:07:41+00:00",
+     "subject": "cl-8.accountant (gen 2): cost-per-delivery material noted"
+    },
+    {
+     "commit": "92fa5f9",
+     "at": "2026-12-04T13:25:11+00:00",
+     "subject": "cl-8.accountant (gen 2): parent is cl-8.account.conductor gen 5; F-0003 cost material noted"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Counsel",
+   "commits": 33,
+   "log": [
+    {
+     "commit": "38deb16",
+     "at": "2026-12-04T03:01:27+00:00",
+     "subject": "cl-8.counsel: publish my public signing key"
+    },
+    {
+     "commit": "de7b72f",
+     "at": "2026-12-04T03:03:09+00:00",
+     "subject": "cl-8.counsel: area files and JML joiner checklist"
+    },
+    {
+     "commit": "98b80b5",
+     "at": "2026-12-04T03:04:01+00:00",
+     "subject": "cl-8.counsel: signed opinions on blocks 01 to 05"
+    },
+    {
+     "commit": "639ce28",
+     "at": "2026-12-04T03:10:45+00:00",
+     "subject": "cl-8.counsel: signed opinion on block-06"
+    },
+    {
+     "commit": "c5925d4",
+     "at": "2026-12-04T03:15:08+00:00",
+     "subject": "cl-8.counsel: point opinions to cl-8.decisions' successor session"
+    },
+    {
+     "commit": "e2bb030",
+     "at": "2026-12-04T03:15:48+00:00",
+     "subject": "cl-8.counsel: signed opinion on block-07"
+    },
+    {
+     "commit": "66682f6",
+     "at": "2026-12-04T04:19:36+00:00",
+     "subject": "cl-8.counsel: handover for recycle at 341k context"
+    },
+    {
+     "commit": "7692c33",
+     "at": "2026-12-04T04:20:22+00:00",
+     "subject": "cl-8.counsel: point to cl-8.decisions gen 3"
+    },
+    {
+     "commit": "00f89b8",
+     "at": "2026-12-04T04:27:52+00:00",
+     "subject": "cl-8.counsel: key swap to successor session (gen 2)"
+    },
+    {
+     "commit": "5ea85d3",
+     "at": "2026-12-04T04:28:42+00:00",
+     "subject": "cl-8.counsel: gen 2 joined; agent.json and now.md current"
+    },
+    {
+     "commit": "4d1775f",
+     "at": "2026-12-04T04:30:06+00:00",
+     "subject": "cl-8.counsel: JML joiner for gen 2"
+    },
+    {
+     "commit": "6a01d46",
+     "at": "2026-12-04T04:30:14+00:00",
+     "subject": "cl-8.counsel: joiner time corrected to 04:30Z"
+    },
+    {
+     "commit": "bbf0d10",
+     "at": "2026-12-04T04:31:35+00:00",
+     "subject": "cl-8.counsel: recycle complete, gen 1 archived by the conductor"
+    },
+    {
+     "commit": "8be3b2f",
+     "at": "2026-12-04T04:37:23+00:00",
+     "subject": "cl-8.counsel: conductor is now cl-8.account.conductor gen 3"
+    },
+    {
+     "commit": "1c2e386",
+     "at": "2026-12-04T04:37:32+00:00",
+     "subject": "cl-8.counsel: now.md time corrected to 04:37 UTC"
+    },
+    {
+     "commit": "68a22bf",
+     "at": "2026-12-04T04:43:52+00:00",
+     "subject": "cl-8.counsel: signed opinion on block-08"
+    },
+    {
+     "commit": "b8635a8",
+     "at": "2026-12-04T04:44:05+00:00",
+     "subject": "cl-8.counsel: now.md time and list layout corrected"
+    },
+    {
+     "commit": "6f313f8",
+     "at": "2026-12-04T05:14:17+00:00",
+     "subject": "cl-8.counsel: signed opinion on block-09"
+    },
+    {
+     "commit": "827b721",
+     "at": "2026-12-04T05:14:38+00:00",
+     "subject": "cl-8.counsel: handover for recycle at about 240k context"
+    },
+    {
+     "commit": "2d81a15",
+     "at": "2026-12-04T05:19:53+00:00",
+     "subject": "cl-8.counsel: key swap to successor session (gen 3)"
+    },
+    {
+     "commit": "6f0a34a",
+     "at": "2026-12-04T05:21:07+00:00",
+     "subject": "cl-8.counsel: gen 3 joiner, first own signed commit"
+    },
+    {
+     "commit": "54a32f3",
+     "at": "2026-12-04T05:21:19+00:00",
+     "subject": "cl-8.counsel: joiner signing check done (6f0a34a verifies)"
+    },
+    {
+     "commit": "08d7c70",
+     "at": "2026-12-04T05:22:37+00:00",
+     "subject": "cl-8.counsel: signed opinion on block-10"
+    },
+    {
+     "commit": "53c35bb",
+     "at": "2026-12-04T05:22:54+00:00",
+     "subject": "cl-8.counsel: now.md, gen 2 inactive"
+    },
+    {
+     "commit": "05959e9",
+     "at": "2026-12-04T05:23:02+00:00",
+     "subject": "cl-8.counsel: now.md, gen 2 archive not yet confirmed"
+    },
+    {
+     "commit": "3d419f8",
+     "at": "2026-12-04T05:31:29+00:00",
+     "subject": "cl-8.counsel: now.md, conductor gen 4 checked"
+    },
+    {
+     "commit": "46f1625",
+     "at": "2026-12-04T11:09:20+00:00",
+     "subject": "cl-8.counsel: title 🟢 💤, onboarding done"
+    },
+    {
+     "commit": "4138a01",
+     "at": "2026-12-04T11:26:01+00:00",
+     "subject": "cl-8.counsel: cl-8.decisions gen 5 checked"
+    },
+    {
+     "commit": "743baf9",
+     "at": "2026-12-04T11:26:19+00:00",
+     "subject": "cl-8.counsel: handover for recycle at 221k context"
+    },
+    {
+     "commit": "310692a",
+     "at": "2026-12-04T11:28:03+00:00",
+     "subject": "cl-8.counsel: key swap to successor session (gen 4)"
+    },
+    {
+     "commit": "37c92a1",
+     "at": "2026-12-04T11:29:22+00:00",
+     "subject": "cl-8.counsel: gen 4 joined, agent.json and JML joiner"
+    },
+    {
+     "commit": "c8cf238",
+     "at": "2026-12-04T11:30:18+00:00",
+     "subject": "cl-8.counsel: gen 3 archived, onboarding checked"
+    },
+    {
+     "commit": "2c6a790",
+     "at": "2026-12-04T12:03:51+00:00",
+     "subject": "cl-8.counsel: cl-8.decisions gen 6 checked"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__CRM",
+   "commits": 26,
+   "log": [
+    {
+     "commit": "6e82850",
+     "at": "2026-12-04T01:50:04+00:00",
+     "subject": "crm/site: a member with no access token is told plainly the vault is read-only"
+    },
+    {
+     "commit": "84a3d68",
+     "at": "2026-12-04T01:54:47+00:00",
+     "subject": "site/app: rebuild with vault-share's read-only line for a browser with no token"
+    },
+    {
+     "commit": "0ee5d2d",
+     "at": "2026-12-04T02:01:26+00:00",
+     "subject": "crm/scripts/leak-scan: a random token holding \"/\" is no longer taken for a path"
+    },
+    {
+     "commit": "41a3575",
+     "at": "2026-12-04T03:13:51+00:00",
+     "subject": "crm: pin the sign-off to the Gmail tool's commit e31d4c2"
+    },
+    {
+     "commit": "54bfb14",
+     "at": "2026-12-04T03:20:09+00:00",
+     "subject": "crm: no recorded basis for email, no draft"
+    },
+    {
+     "commit": "1ff87c6",
+     "at": "2026-12-04T03:23:00+00:00",
+     "subject": "crm/site: notifications in the app, slice 1 (tags, tasks given or claimed, blockers, call requests)"
+    },
+    {
+     "commit": "423f0df",
+     "at": "2026-12-04T03:24:17+00:00",
+     "subject": "site/app: rebuild with email's \"no recorded basis, no draft\" gate"
+    },
+    {
+     "commit": "0b6f12f",
+     "at": "2026-12-04T03:27:13+00:00",
+     "subject": "Merge cl-8.crm.vault-share's notifications slice 1 (work/crm.vault-share.notify 1ff87c6) into dev"
+    },
+    {
+     "commit": "e6402ad",
+     "at": "2026-12-04T03:31:03+00:00",
+     "subject": "site/app: rebuild with notifications slice 1"
+    },
+    {
+     "commit": "917f7f9",
+     "at": "2026-12-04T03:40:59+00:00",
+     "subject": "crm: create, edit, delete (a tombstone) and restore on task and initiative pages, slice 2"
+    },
+    {
+     "commit": "84c55de",
+     "at": "2026-12-04T03:46:18+00:00",
+     "subject": "site/app: rebuild with slice 2 (create, edit, delete and restore on task and initiative pages)"
+    },
+    {
+     "commit": "1f037cf",
+     "at": "2026-12-04T03:57:45+00:00",
+     "subject": "crm: edit, delete (a tombstone) and restore for comments, blockers and call requests, slice 2b"
+    },
+    {
+     "commit": "c18f1cb",
+     "at": "2026-12-04T04:03:22+00:00",
+     "subject": "site/app: rebuild with slice 2b (edit, delete and restore for comments, blockers and call requests)"
+    },
+    {
+     "commit": "c51634f",
+     "at": "2026-12-04T04:14:22+00:00",
+     "subject": "crm: comment edit and delete by person id only; the vault's owner says whose an old comment is"
+    },
+    {
+     "commit": "5c036dd",
+     "at": "2026-12-04T04:19:56+00:00",
+     "subject": "site/app: rebuild with comment edits by person id only"
+    },
+    {
+     "commit": "beb28ad",
+     "at": "2026-12-04T04:23:51+00:00",
+     "subject": "crm: plain https links in refs on lead, task and initiative pages, slice 3"
+    },
+    {
+     "commit": "d8b0124",
+     "at": "2026-12-04T04:29:35+00:00",
+     "subject": "site/app: rebuild with slice 3 (plain https links in refs)"
+    },
+    {
+     "commit": "ad6dc1a",
+     "at": "2026-12-04T04:35:38+00:00",
+     "subject": "crm: cl-8.security's follow-ups to slices 2 and 3: narrower links, host first, by_id on history"
+    },
+    {
+     "commit": "aceed0d",
+     "at": "2026-12-04T04:35:38+00:00",
+     "subject": "keys: cl-8.crm.vault-share-2@dinis, gen 2 of cl-8.crm.vault-share (public half only)"
+    },
+    {
+     "commit": "1440ade",
+     "at": "2026-12-04T04:35:51+00:00",
+     "subject": "site/keys: cl-8.crm.keeper-2's public key (gen 2 of cl-8.crm.keeper)"
+    },
+    {
+     "commit": "482af6d",
+     "at": "2026-12-04T04:40:07+00:00",
+     "subject": "Merge work/crm.vault-share.followups: cl-8.security's follow-ups to slices 2 and 3"
+    },
+    {
+     "commit": "f8a079b",
+     "at": "2026-12-04T04:42:13+00:00",
+     "subject": "keys: cl-8.crm.vault-share-2@dinis, gen 2 of cl-8.crm.vault-share (public half only)"
+    },
+    {
+     "commit": "6d83253",
+     "at": "2026-12-04T04:45:09+00:00",
+     "subject": "site/app: rebuild with cl-8.security's follow-ups to slices 2 and 3"
+    },
+    {
+     "commit": "2a7ae83",
+     "at": "2026-12-04T04:49:05+00:00",
+     "subject": "crm: cl-8.security gen 2's five points on the follow-ups"
+    },
+    {
+     "commit": "e7f62ca",
+     "at": "2026-12-04T04:54:47+00:00",
+     "subject": "site/app: rebuild with cl-8.security gen 2's five points"
+    },
+    {
+     "commit": "7988892",
+     "at": "2026-12-04T13:58:13+00:00",
+     "subject": "cl-8.crm.keeper-3: add my key (gen 3)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__ABP",
+   "commits": 22,
+   "log": [
+    {
+     "commit": "b038d5e",
+     "at": "2026-12-04T01:53:31+00:00",
+     "subject": "abp: cl-8-abp role (grant for cl-8.abp), at Dinis's word"
+    },
+    {
+     "commit": "29bfc6a",
+     "at": "2026-12-04T01:54:13+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "0480287",
+     "at": "2026-12-04T01:54:13+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: grant received; JML mover"
+    },
+    {
+     "commit": "85a9d63",
+     "at": "2026-12-04T02:01:39+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "1b4ccd0",
+     "at": "2026-12-04T02:01:39+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: track Dinis's questions (titles v4)"
+    },
+    {
+     "commit": "4a7d01e",
+     "at": "2026-12-04T02:15:53+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "0e876c8",
+     "at": "2026-12-04T02:15:53+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: title and answer rules in role.md"
+    },
+    {
+     "commit": "5bf9cf7",
+     "at": "2026-12-04T02:58:21+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "c87d518",
+     "at": "2026-12-04T02:58:21+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: asks for Dinis go through cl-8.decisions first"
+    },
+    {
+     "commit": "69a054a",
+     "at": "2026-12-04T03:03:25+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "8396e32",
+     "at": "2026-12-04T03:03:25+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: clone-by-default in role.md"
+    },
+    {
+     "commit": "9d76977",
+     "at": "2026-12-04T03:15:13+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "5667775",
+     "at": "2026-12-04T03:15:13+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: cl-8.decisions's new session in role.md"
+    },
+    {
+     "commit": "f9bb081",
+     "at": "2026-12-04T04:19:21+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "c63ba05",
+     "at": "2026-12-04T04:19:21+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: conductor gen 2 and succession rule"
+    },
+    {
+     "commit": "037a8b1",
+     "at": "2026-12-04T04:20:31+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "d6ffe45",
+     "at": "2026-12-04T04:20:31+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: cl-8.decisions gen 3 in role.md"
+    },
+    {
+     "commit": "5a00d92",
+     "at": "2026-12-04T04:37:15+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "61aacc5",
+     "at": "2026-12-04T04:37:15+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: conductor gen 3 in role.md"
+    },
+    {
+     "commit": "4330b9f",
+     "at": "2026-12-04T05:31:26+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: run report"
+    },
+    {
+     "commit": "a8b9d51",
+     "at": "2026-12-04T05:31:26+00:00",
+     "subject": "cl-8-abp-sovereignwebsite: conductor gen 4 in role.md"
+    },
+    {
+     "commit": "ac0b6e9",
+     "at": "2026-12-04T13:41:56+00:00",
+     "subject": "c-abp-sovereignwebsite: real-time mode noted; size check back to 500 KB (R13)"
+    }
+   ]
+  },
+  {
    "repo": "SovereignWebsite/Site__Template__Sport__Padel-Coach",
    "commits": 18,
    "log": [
@@ -9609,6 +10489,72 @@
    ]
   },
   {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__6",
+   "commits": 12,
+   "log": [
+    {
+     "commit": "2798d15",
+     "at": "2026-12-04T01:43:25+00:00",
+     "subject": "b.maestro: inbox note to f.maestro, the estate observability cell"
+    },
+    {
+     "commit": "8589453",
+     "at": "2026-12-04T02:31:24+00:00",
+     "subject": "b.maestro: inbox note to f.maestro, old PrompTugal article links 404 after the rebuild"
+    },
+    {
+     "commit": "557188f",
+     "at": "2026-12-04T02:32:44+00:00",
+     "subject": "b.maestro: six more old PrompTugal URLs to restore or redirect; keep old URLs when restructuring"
+    },
+    {
+     "commit": "7a11c6c",
+     "at": "2026-12-04T08:36:41+00:00",
+     "subject": "now: 4 Dec 08:36Z heartbeat"
+    },
+    {
+     "commit": "901e089",
+     "at": "2026-12-04T09:50:50+00:00",
+     "subject": "outbox: to b.maestro, signing and old article links"
+    },
+    {
+     "commit": "f7d5526",
+     "at": "2026-12-04T09:51:31+00:00",
+     "subject": "outbox: heads-up to b.maestro on WebSumit-Edition Pages"
+    },
+    {
+     "commit": "74b007a",
+     "at": "2026-12-04T09:58:47+00:00",
+     "subject": "outbox: old article links resolve to notice pages"
+    },
+    {
+     "commit": "1177e93",
+     "at": "2026-12-04T15:09:38+00:00",
+     "subject": "plan: PrompTugal as a source of data, government sources first (Dinis 4 Dec)"
+    },
+    {
+     "commit": "6438d9b",
+     "at": "2026-12-04T15:10:01+00:00",
+     "subject": "guidance 6b: status titles with emojis for every agent (Dinis 4 Dec)"
+    },
+    {
+     "commit": "d5dec12",
+     "at": "2026-12-04T15:10:27+00:00",
+     "subject": "outbox: to all maestros, debrief decks and cross-maestro nudges (Dinis 4 Dec)"
+    },
+    {
+     "commit": "f75222c",
+     "at": "2026-12-04T15:11:15+00:00",
+     "subject": "now: Dinis's 4 Dec afternoon lines routed"
+    },
+    {
+     "commit": "107c3eb",
+     "at": "2026-12-04T16:36:58+00:00",
+     "subject": "handover: eleventh maestro session at about 50% context"
+    }
+   ]
+  },
+  {
    "repo": "SovereignWebsite/Site__Agent__Studio",
    "commits": 11,
    "log": [
@@ -9768,6 +10714,52 @@
      "commit": "e7e06e0",
      "at": "2026-12-04T18:13:59+00:00",
      "subject": "Data: 4 Dec 18:03 wake. 22 sources read; base-gov-pt read under P83 (robots.txt the 4 Dec file 9e4680b71d436288, read on; dataset metadata 200; IMPIC's file unchanged since 29 Nov; 1,493 contracts in the 90-day window; object text withheld). Refusals kept as gaps: youtube-replays 403 (parked), social 5 Bluesky searches 403"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Tool__CRM",
+   "commits": 8,
+   "log": [
+    {
+     "commit": "d7965c7",
+     "at": "2026-12-04T08:49:32+00:00",
+     "subject": "cl-4.conductor.crm: publish my public key"
+    },
+    {
+     "commit": "9ddf8d2",
+     "at": "2026-12-04T08:50:55+00:00",
+     "subject": "site/keys: publish cl-4.crm.pm's public signing key"
+    },
+    {
+     "commit": "cac039a",
+     "at": "2026-12-04T08:51:58+00:00",
+     "subject": "site/keys: publish cl-4.crm.historian's public signing key"
+    },
+    {
+     "commit": "03c4d51",
+     "at": "2026-12-04T08:52:04+00:00",
+     "subject": "board: the pm takes the board (14 cards from the decisions record and the CRM hand-over)"
+    },
+    {
+     "commit": "45e288c",
+     "at": "2026-12-04T08:53:05+00:00",
+     "subject": "chronicle.md: the CRM team's move from account 1 to account 4 (2 to 4 Dec)"
+    },
+    {
+     "commit": "00926dc",
+     "at": "2026-12-04T08:53:20+00:00",
+     "subject": "cell.json: members whose keys are in (conductor.crm, pm, historian)"
+    },
+    {
+     "commit": "bf6b099",
+     "at": "2026-12-04T08:54:01+00:00",
+     "subject": "board: B15, two CRM cells land on Site__Tool__CRM dev (C12)"
+    },
+    {
+     "commit": "829e0c5",
+     "at": "2026-12-04T08:54:22+00:00",
+     "subject": "cell.json: maintainer is cl-4.conductor.crm@dinis (cl-4.decisions C14, 4 Dec 08:54 UTC); lead waits on C12"
     }
    ]
   },
@@ -10107,6 +11099,58 @@
    ]
   },
   {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "533400e",
+     "at": "2026-12-04T08:10:42+00:00",
+     "subject": "Seed 1 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "c82d0a9",
+     "at": "2026-12-04T08:49:17+00:00",
+     "subject": "cl-4.maestro: 08:48 wake, cell repositories AgileCell__Tool__CRM and __Gmail exist"
+    },
+    {
+     "commit": "894613b",
+     "at": "2026-12-04T09:49:00+00:00",
+     "subject": "cl-4.maestro: 09:48 wake, CRM cell attach refusals and the cl-8 CRM overlap"
+    },
+    {
+     "commit": "420b635",
+     "at": "2026-12-04T13:20:18+00:00",
+     "subject": "cl-4.maestro: start cl-4.github; lesson 21, the maestro asks agents and holds no work repositories"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Historian",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "41b18e0",
+     "at": "2026-12-04T08:12:51+00:00",
+     "subject": "Seed 1 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "cda0af6",
+     "at": "2026-12-04T08:52:18+00:00",
+     "subject": "cl-4.crm.historian: the cell repository AgileCell__Tool__CRM (key cac039a) in agent.json, now.md, restart.md"
+    },
+    {
+     "commit": "6eb696a",
+     "at": "2026-12-04T08:52:31+00:00",
+     "subject": "cl-4.crm.historian: now.md and restart.md, tools/check.sh is here (seed 41b18e0)"
+    },
+    {
+     "commit": "426c746",
+     "at": "2026-12-04T08:53:11+00:00",
+     "subject": "cl-4.crm.historian: now.md, chronicle.md started in the cell (45e288c)"
+    }
+   ]
+  },
+  {
    "repo": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
    "commits": 3,
    "log": [
@@ -10149,6 +11193,27 @@
    ]
   },
   {
+   "repo": "SovereignWebsite/Site__Agent__Ontologist",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "5586a9b",
+     "at": "2026-12-04T08:12:57+00:00",
+     "subject": "Seed 1 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "4547f0e",
+     "at": "2026-12-04T08:51:42+00:00",
+     "subject": "ontologist: cell repository attached; key push there blocked by the session's permission layer"
+    },
+    {
+     "commit": "a99f1f0",
+     "at": "2026-12-04T08:53:44+00:00",
+     "subject": "ontologist: cell key push is with cl-4.decisions (C1/C7)"
+    }
+   ]
+  },
+  {
    "repo": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
    "commits": 3,
    "log": [
@@ -10186,6 +11251,70 @@
    ]
   },
   {
+   "repo": "SovereignWebsite/AgileCell__Video__Newsreel",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "8221da9",
+     "at": "2026-12-04T08:12:01+00:00",
+     "subject": "Refresh .github/ci/signers.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    },
+    {
+     "commit": "4589c2f",
+     "at": "2026-12-04T13:42:42+00:00",
+     "subject": "now.md: real-time mode from 4 Dec; no wakes held"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Sherpa",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "f2df377",
+     "at": "2026-12-04T08:51:07+00:00",
+     "subject": "cl-4.crm.sherpa: AgileCell__Tool__CRM attach refused (now.md, jml.json)"
+    },
+    {
+     "commit": "7cf0f83",
+     "at": "2026-12-04T08:51:29+00:00",
+     "subject": "cl-4.crm.sherpa: now.md, cell repository key waits on the permission rule"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__QA",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "76f5932",
+     "at": "2026-12-04T08:13:03+00:00",
+     "subject": "Seed 1 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "7fb70aa",
+     "at": "2026-12-04T08:51:34+00:00",
+     "subject": "cl-4.crm.qa: cell repository attach refused, recorded (agent.json, now.md, jml.json)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Librarian",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "fc545f9",
+     "at": "2026-12-04T08:12:54+00:00",
+     "subject": "Seed 1 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "dc23e5c",
+     "at": "2026-12-04T08:51:29+00:00",
+     "subject": "now.md, agent.json, jml.json: the cell repository attach was refused (exact text recorded)"
+    }
+   ]
+  },
+  {
    "repo": "PrompTugal/PrompTugal__News__Fringe",
    "commits": 1,
    "log": [
@@ -10215,6 +11344,28 @@
      "commit": "1f61453",
      "at": "2026-12-04T15:10:05+00:00",
      "subject": "cl-6.library@PrompTugal.dinis: the build never touches site/keys/; REALITY.md matches dev"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Instagram",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "674fd7e",
+     "at": "2026-12-04T13:42:42+00:00",
+     "subject": "AGENT.md: account C real-time mode (4 Dec)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Feedback",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "ef916a8",
+     "at": "2026-12-04T13:43:12+00:00",
+     "subject": "feedback.c: seal the account C inbox vault key and my key backup to c.maestro"
     }
    ]
   },
@@ -10252,11 +11403,5 @@
    ]
   }
  ],
- "skipped": [
-  {
-   "repo": "SGit-AI/SGit-AI__Website__Newsroom",
-   "why": "clone or fetch took over 120 s"
-  }
- ],
- "total_commits": 2159
+ "total_commits": 2370
 }
