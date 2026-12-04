@@ -23,8 +23,13 @@
       "state": "checking",
       "at": "2026-12-04T17:37Z",
       "note": "Start here measured (Playwright, 1280 wide); four film cells with no approved version marked 'check'"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T17:39Z",
+      "note": "critic confirmed 03321bf ready for Dinis (critic-3.md final section, b7454ee); awaiting Dinis's sign-off and two questions in request.json"
     }
   ],
-  "updated": "2026-12-04T17:37Z",
+  "updated": "2026-12-04T17:39Z",
   "published": "site/examples/"
 }
