@@ -10,5 +10,8 @@
   "topic": "examples",
   "assigned": "cl-8.services.examples@dinis",
   "status": "draft",
-  "updated": "2026-12-04T17:35Z"
+  "updated": "2026-12-04T17:35Z",
+  "questions_for_dinis": [
+    "Does \"Prompt2Go\" in your words mean PrompTugal (PrompTugal.news)? The catalogue assumes so."
+  ]
 }
