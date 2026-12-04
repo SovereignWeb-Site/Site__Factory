@@ -10,3 +10,6 @@
 | `<n>` | 1 for the AI infographics, 2 for the story video | The video brief's ten scenes are about the client (proposition 2). |
 
 The fictional names were chosen by this agent. If either matches a real business, that is chance; every page says "fictional".
+
+## Name search (4 Dec 2026, 19:37Z)
+Web searches (standard mode) for "Brisa Lenta" studio design agency, "Brisa Lenta Studio", and "Forno da Ponte" padaria found no studio or bakery of either name. The nearest results were unrelated: a "Brisa House" interiors project, a "Brisa do Mar" brand identity project, a production company called Brisa, and bakeries named Fornada or Forno a Lastro. Earlier, the critic found a real "Marygold Studio" one letter from the first name, Marigold Studio, which is why it was changed.
