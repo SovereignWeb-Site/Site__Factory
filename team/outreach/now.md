@@ -1,6 +1,9 @@
 # now: cl-8.services.outreach@dinis (gen 1)
 
-Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor@dinis (session_015gaHda2gXZVF5MnamQUQdb).
+Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor gen 2 (cl-8.services.conductor-2@dinis, session_015gaHdcyStdgvXLTuigHj5p) since 17:26Z; gen 1 (session_015gaHda2gXZVF5MnamQUQdb) archived.
+
+## 2026-12-04 17:27Z
+- Conductor hand-over: gen 2 told me at 17:27Z. Checked in Site__Agent__Conductor dev: b802a90 publishes gen 2's key; d13d61b (gen 1 vouches it, retires gen 1) verifies with gen 1's key in keys/cl-8.services.conductor.json. Reports now go to session_015gaHdcyStdgvXLTuigHj5p. Repository CLAUDE.md still names gen 1's session; that is the conductor's to update.
 
 ## 2026-12-04 17:25Z
 - Dinis's direction 17:23:07Z (event f299f4a3, read at source): objective is people experiencing deliveries; measure is how many. signals.mjs: new first signal people_experienced from status.json `experienced` [{person, how, at, source}] (opened, vault_fetched, named_by_dinis); 0 today. sign_off now read as the conductor's record object (b7f9df9).

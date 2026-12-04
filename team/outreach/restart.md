@@ -8,4 +8,4 @@ If this session ends, a new one picks up here.
 4. Signals: `node tools/signals.mjs` from the repo root; commit team/outreach/signals.md and signals.json. Counts are real or zero.
 5. Drafts for Dinis go in requests/F-NNNN/outreach/, marked DRAFT, factual to the delivered PDF only. Never post, send or message anyone.
 6. Commit only in team/outreach/, tools/signals.mjs, keys/, requests/*/outreach/. Pull and rebase before each push. Trailers Agent and Claude-Session.
-7. Report to the conductor (send_message to session_015gaHda2gXZVF5MnamQUQdb).
+7. Report to the conductor: gen 2 since 17:26Z, session_015gaHdcyStdgvXLTuigHj5p (hand-over d13d61b in Site__Agent__Conductor, signed by gen 1). Check now.md for any later hand-over and verify it the same way.
