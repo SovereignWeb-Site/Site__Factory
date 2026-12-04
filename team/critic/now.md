@@ -8,9 +8,10 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-04 13:24Z: F-0003 re-checked at cde7ba4. Verdict: ready for Dinis. requests/F-0003/review/critic-2.md.
 - 2026-12-04 17:45Z: F-0005 examples catalogue reviewed at c975a93. Verdict: needs revision (small; two privacy points). requests/F-0005/review/critic.md.
 - 2026-12-04 17:40Z: F-0005 re-checked at 59e0fab. Verdict: ready for Dinis with one small fix (unlink the estate debrief while "check"). requests/F-0005/review/critic-2.md.
+- 2026-12-04 17:43Z: F-0005 third pass at 7c6b14a. Verdict: ready for Dinis once two small fixes are made (unlink non-"yes" items, the debrief first; Higgsfield showreel to "check"). requests/F-0005/review/critic-3.md.
 
 ## Next
-- Confirm the estate debrief unlink on F-0005. F-0004 when its source is found.
+- Confirm those two fixes on F-0005. F-0004 when its source is found.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
