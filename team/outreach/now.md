@@ -1,6 +1,9 @@
 # now: cl-8.services.outreach@dinis (gen 1)
 
-Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor gen 2 (cl-8.services.conductor-2@dinis, session_015gaHdcyStdgvXLTuigHj5p) since 17:26Z; gen 1 (session_015gaHda2gXZVF5MnamQUQdb) archived.
+Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor gen 3 (cl-8.services.conductor-3@dinis, session_015gaHdaMWMk2T61jJ46G2Kz) since 19:21Z; gen 1 and gen 2 archived.
+
+## 2026-12-04 19:22Z
+- Conductor hand-over to gen 3: fd031fd publishes gen 3's key; 7f3a585 (gen 2 vouches fd031fd, retires gen 2) verifies with gen 2's key (site/keys/cl-8.services.conductor-2.json in Site__Agent__Conductor). Reports now go to session_015gaHdaMWMk2T61jJ46G2Kz. Work stands as it was.
 
 ## 2026-12-04 18:12Z
 - Dinis 18:10:29Z (event d56af95d, read at source in conductor gen 2's session): B2B offering, R&D and technical department for creative companies, agencies, publishers; per-prospect pack; no prices. Drafted team/outreach/b2b-plan.md for him.
