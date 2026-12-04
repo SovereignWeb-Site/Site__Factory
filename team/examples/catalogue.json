@@ -3,29 +3,29 @@
   "title": "Examples catalogue: real deliverables the estate has made",
   "made_by": "cl-8.services.examples@dinis",
   "checked_at": "2026-12-04T17:29:48Z",
-  "how": "Each item was opened: its repository cloned (README, CNAME, latest commit on dev) and its public link fetched once (HTTP status at checked_at). Descriptions come from each repository's README. shareable: yes (no private person or client), needs consent (a private person or client; name and link withheld), after sign-off (Factory delivery awaiting Dinis), check (ask first), not found yet.",
+  "how": "Each item was opened: its repository cloned (README, CNAME, latest commit on dev) and its public link fetched once (HTTP status at checked_at). Descriptions come from each repository's README. shareable: yes (no private person or client), needs consent (a private person or client; name and link withheld), after sign-off (Factory delivery awaiting Dinis), check (ask first, or the link did not answer), not found yet.",
   "items": [
     {
       "kind": "pdf",
       "title": "Research briefing: service factories (F-0003)",
       "what": "The Factory's research briefing as a PDF, with its vault of sources and prompts.",
-      "link": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/site/deliveries/F-0003",
+      "link": "https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0003/briefing.pdf",
       "repo": "SovereignWeb-Site/Site__Factory",
       "commit": "cde7ba4",
       "commit_at": "2026-12-04T13:19:34Z",
       "shareable": "after sign-off",
-      "note": "Delivery awaiting Dinis's sign-off. The Factory's GitHub Pages site returned 404 at 17:29Z, so the link is to the repository."
+      "note": "Delivery awaiting Dinis's sign-off. The file is site/deliveries/F-0003/briefing.pdf; the Pages address answered 404 at 17:29Z."
     },
     {
       "kind": "infographic",
       "title": "Infographics about the Factory (F-0002)",
       "what": "Three infographics on what the Factory is, how a request flows and what a vault holds, with every prompt and model.",
-      "link": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/site/deliveries/F-0002",
+      "link": "https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0002/",
       "repo": "SovereignWeb-Site/Site__Factory",
       "commit": "14207a2",
       "commit_at": "2026-12-04T12:06:39Z",
       "shareable": "after sign-off",
-      "note": "Delivery awaiting Dinis's sign-off. Pages not live at 17:29Z."
+      "note": "Delivery awaiting Dinis's sign-off. The page is site/deliveries/F-0002/index.html; the Pages address answered 404 at 17:29Z."
     },
     {
       "kind": "site",
@@ -34,7 +34,7 @@
       "link": "https://promptugal.news/",
       "repo": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
       "commit": "6ae8e47",
-      "commit_at": null,
+      "commit_at": "2026-12-04T04:11:47Z",
       "shareable": "yes"
     },
     {
@@ -125,7 +125,8 @@
       "repo": "SovereignWebsite/AgileCell__Video__Estate-Debrief",
       "commit": "8b7b01c",
       "commit_at": "2026-12-04T08:12:34Z",
-      "shareable": "yes"
+      "shareable": "check",
+      "note": "Its public debrief page lists repositories that name people and clients held back here; ask before showing it."
     },
     {
       "kind": "agent visualisation",
@@ -135,8 +136,8 @@
       "repo": "SovereignWebsite/AgileCell__Observability__Estate",
       "commit": "b8871db",
       "commit_at": "2026-12-04T02:50:47Z",
-      "shareable": "yes",
-      "note": "Did not answer at 17:29Z; check before linking."
+      "shareable": "check",
+      "note": "Did not answer at 17:29Z or 17:36Z; unlinked until it does."
     },
     {
       "kind": "music",
@@ -146,7 +147,8 @@
       "repo": "SovereignWebsite/Site__Platform__Suno",
       "commit": "8874090",
       "commit_at": "2026-12-04T16:54:37Z",
-      "shareable": "yes"
+      "shareable": "after sign-off",
+      "note": "The page says: \"Draft: first version, 23 November 2026, not yet signed off by Dinis Cruz.\""
     },
     {
       "kind": "music",
@@ -206,19 +208,19 @@
       "repo": "SovereignWebsite/Site__Sport__Padel",
       "commit": "8ecce2d",
       "commit_at": "2026-12-04T11:43:51Z",
-      "shareable": "yes",
-      "note": "Links to coaches' own sites; those are listed below as needing consent to be shown as examples."
+      "shareable": "needs consent",
+      "note": "Names and links real coaches' own sites; their consent to be shown as a Factory example is not on record here."
     },
     {
       "kind": "video",
       "title": "Padel plays",
       "what": "A film of the padel hub's plays in action, with the coach's talk and subtitles, landscape and portrait.",
-      "link": "https://padel-plays.video.cells.sovereignweb.site/",
-      "repo": "SovereignWebsite/AgileCell__Video__Padel-Plays",
-      "commit": "4611d8e",
-      "commit_at": "2026-12-04T08:13:00Z",
+      "link": null,
+      "repo": null,
+      "commit": null,
+      "commit_at": null,
       "shareable": "needs consent",
-      "note": "Features a real coach; consent to use it as a Factory example is not on record here."
+      "note": "Features a real coach; consent to use it as a Factory example is not on record here. Link and repository withheld."
     },
     {
       "kind": "site",
@@ -308,5 +310,13 @@
       "shareable": "not found yet",
       "note": "Originals not found; see requests/F-0004/delivery/search.md."
     }
-  ]
+  ],
+  "start_here": [
+    "PrompTugal.news",
+    "PrompTugal.news showreel",
+    "The history of Agile",
+    "Padel coach template"
+  ],
+  "revised_at": "2026-12-04T17:37Z",
+  "revised_after": "requests/F-0005/review/critic.md (b71a1d9)"
 }
