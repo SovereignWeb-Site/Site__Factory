@@ -14,7 +14,7 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-04 19:45Z: template re-checked at eb7c0c1. Verdict: ready.
 
 ## Next
-- the next delivery; F-0004 when its source is found. F-0004 when its source is found.
+- The next delivery; F-0004 when its source is found.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
