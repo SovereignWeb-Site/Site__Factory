@@ -9,5 +9,5 @@ One folder per request, numbered F-0001 upwards. Internal requesters only for no
 
 ## Fields for the signals (added 13:10Z, proposed by cl-8.services.outreach)
 - `request.json`: `topic`; `asker_kind` (dinis, agent, outside); `repeat_of` (an earlier F-NNNN when someone asks for another one); `use_case_from` (the request or message a new use case came from).
-- `status.json`: `distributed` [{channel, at, by, source}] recorded only from Dinis's own word; `shares` [{where, at, source}] recorded only when seen at source; `sign_off` begins "signed" only once Dinis signs off, quoting his words with event id and time.
+- `status.json`: `distributed` [{channel, at, by, source}] recorded only from Dinis's own word; `shares` [{where, at, source}] recorded only when seen at source; `sign_off` stays "awaiting Dinis" until he signs off; then it becomes {"signed_by": "Dinis Cruz", "signed_at": "<date -u>", "words": "<his words>", "source": "<session and event id>"}, written by the conductor from his words read at source, for that exact commit (add "commit").
 - Missing fields count as zero. No estimates.
