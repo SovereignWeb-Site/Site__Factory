@@ -10,6 +10,8 @@ Session: https://claude.ai/code/session_015gaHdeTwvZq3sGVGF2Usyy. Started by cl-
 
 - Daily harvest: Dinis said "Yes, please do the daily harvest" in this session (about 18:50Z, 4 Dec). Scheduled task "examples daily harvest", id trig_01AkpEFU6hq77ZDpLQvwND8v, 19:17 UTC daily, wakes this session. Three levels as in levels.md.
 
+- Pushes: batch them, one push per harvest run, until Pages is on for Site__Factory (each push to dev sends Dinis a failure email; services.conductor gen 3, 21:09Z).
+
 ## Standing role (from 18:11Z)
 Dinis, event d56af95d-9158-4f12-8689-0532a8015099 (18:10:29Z), via cl-8.services.conductor gen 2: "agents who are literally just, mapping and collecting and figuring out, and then packaging it up". Two jobs:
 - Daily harvest: team/examples/made/<date>.md, and candidates added to catalogue.json with the same checks (opened, fetched, README facts, consent).
