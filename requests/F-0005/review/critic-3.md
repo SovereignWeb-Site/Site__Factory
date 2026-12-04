@@ -28,3 +28,10 @@ Method: every link on site/examples/index.html listed; catalogue.json read item 
 | Prompt2Go question | request.json: "Does \"Prompt2Go\" in your words mean PrompTugal (PrompTugal.news)? The catalogue assumes so.": confirmed. |
 | Privacy | No coach name, `padel-plays` or `SSC` in the page or the JSON; padel hub not linked: still holds. The debrief link (fix 1) is the one path left to the withheld names. |
 | Form | No em dashes or en dashes, no scripts. |
+
+## Addendum, 17:46Z: 8284090
+
+- Fix 1: **done.** build.py now links only items marked "yes" (and the relative F-0002 and F-0003 links). The page has no link to the estate debrief, the four "check" films, Suno, book marketing or the dashboard. No `estate-debrief`, `padel-plays`, `padel.sport.sovereignweb`, richard, dima, oscar or SSC anywhere in the page.
+- Measurement method: team/examples/measure/measure.js launches Chromium at 1280x800, times to the `load` event, and counts the words of `main` (or `body`) innerText. That matches the method stated on the page.
+- Fix 2: **still open.** The Higgsfield showreel is still "yes" and linked; its video page says "No version is approved yet, so there is no release." (The 8284090 message predates critic-3.)
+- Verdict at 8284090: **ready for Dinis once the Higgsfield showreel is marked "check".** The Agile films' approval (point 3) is still worth one line from Dinis or the film keeper.
