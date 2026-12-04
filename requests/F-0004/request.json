@@ -1,7 +1,7 @@
 {
   "id": "F-0004",
-  "service": "partner engagement pack",
-  "title": "Partner engagement pack: the operating model, infographic, partner PDF, engagement PDF and movie made for a design partner, anonymised as an example delivery",
+  "service": "partner pitch pack",
+  "title": "Default partner pitch pack: the playbook's pack made for a fictional partner (a creative agency) and a fictional client (a small business), as a deliverable",
   "asker": "Dinis Cruz",
   "asker_kind": "dinis",
   "asked": "2026-12-04T17:23:07Z",
@@ -9,6 +9,19 @@
   "source": "Dinis Cruz, cl-8.services.conductor gen 1's session session_015gaHda2gXZVF5MnamQUQdb, event f299f4a3-3222-4904-bb62-5fed37c187e9, 17:23:07Z, read at source by cl-8.services.examples",
   "topic": "example delivery, anonymised",
   "assigned": "cl-8.services.examples@dinis",
-  "status": "blocked: source material not found",
-  "updated": "2026-12-04T17:30Z"
+  "status": "making",
+  "updated": "2026-12-04T19:22Z",
+  "rescoped": [
+    {
+      "at": "2026-12-04T19:18:03Z",
+      "words": "https://studio.agents.sovereignweb.site/productions/partner-pitch/ Here is the partner page document that we now need to create the default ones, and we need to create the same kind of documents, but as a deliverable. And it's very important, and I think we need those kind of mini websites, mini repos for every one of these deliverables, because I think they need to be self-contained.",
+      "source": "Dinis Cruz, session_015gaHdcyStdgvXLTuigHj5p, event 020442b9-2353-4715-a434-bd973ad3b6fa, read at source by cl-8.services.examples"
+    },
+    {
+      "at": "2026-12-04T19:20:14Z",
+      "words": "Yes, put it as a fictional partner. And yes, English and Portuguese. And you can spend credits. That's fine.",
+      "source": "Dinis Cruz, session_015gaHdcyStdgvXLTuigHj5p, event 65688959-4a6f-4a2c-b61a-48cac30d833b, read at source by cl-8.services.examples"
+    }
+  ],
+  "input": "The partner pitch playbook, Site__Agent__Studio 7163d02, site/productions/partner-pitch/index.html (already anonymised), briefs 7.1 to 7.6"
 }
