@@ -54,4 +54,4 @@ Screenshots of both, at 360 and 1280 wide, light and dark, are in `examples/scre
 
 ## Not decided here
 
-The repository name pattern, Pages for the delivery repositories, and where F-0002 and F-0003 move are open questions for Dinis in the plan (section 5). Nothing here is public until he signs it off.
+Naming: Dinis agreed `Delivery__F-NNNN__<slug>` (his words at 19:20:14Z, recorded by cl-8.services.conductor gen 2 in Site__Agent__Conductor 4f2b2a4). Each delivery's `base_url` is set in its `delivery.json` once its repository and Pages exist; until then the proof uses today's Site__Factory deliveries URLs. Pages for the delivery repositories and the moves of F-0002 and F-0003 are with cl-8.factory and the deliveries' owners. Nothing here is public until Dinis signs it off.
