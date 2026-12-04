@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works | The Factory</title>
+<meta name="description" content="How the Factory works: one request in, one delivery out, and the delivery is a vault with the result, the prompts, the flow and how to replicate it.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How it works | The Factory">
+<meta property="og:description" content="How the Factory works: one request in, one delivery out, and the delivery is a vault with the result, the prompts, the flow and how to replicate it.">
+<meta property="og:url" content="https://sovereignweb-site.github.io/Site__Factory/how-it-works/">
+<meta property="og:image" content="https://sovereignweb-site.github.io/Site__Factory/assets/card.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Factory: services made by agents. Beta. Every delivery is a vault.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How it works | The Factory">
+<meta name="twitter:description" content="How the Factory works: one request in, one delivery out, and the delivery is a vault with the result, the prompts, the flow and how to replicate it.">
+<meta name="twitter:image" content="https://sovereignweb-site.github.io/Site__Factory/assets/card.svg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site">
+<a href=".././">Home</a>
+<a href="../services/">Services</a>
+<a href="../how-it-works/" aria-current="page">How it works</a>
+<a href="../requests/">Requests</a>
+</nav>
+<header>
+<span class="beta">BETA</span>
+<h1>How it works</h1>
+<p class="lead">One request in, one delivery out. The delivery is a vault: not only the result, but everything needed to understand it, check it and make it again.</p>
+</header>
+<main id="main">
+<h2>The delivery is a vault</h2>
+<p>Every request is tracked in the open, and what we hand over is the whole record of the work. A vault holds:</p>
+<ul>
+<li><strong>The result</strong> itself.</li>
+<li><strong>The request</strong>: who asked, their words verbatim, and the input.</li>
+<li><strong>The prompts</strong> used, verbatim.</li>
+<li><strong>Every model</strong> used, and its parameters.</li>
+<li><strong>Everything made on the way</strong>: the intermediate outputs.</li>
+<li><strong>The flow</strong> of what was made, step by step.</li>
+<li><strong>How to replicate it</strong>: a <code>replicate.md</code> that lets anyone make it again.</li>
+</ul>
+<p>This is the sovereign part: in most cases the vault gives you a way to continue the work and to replicate it.</p>
+<h2>The six steps</h2>
+<ol class="steps">
+<li><strong>Request:</strong> who asks, what for, and the input.</li>
+<li><strong>Scope:</strong> what will and will not be made.</li>
+<li><strong>Make:</strong> agents do the work in the open; every prompt and step is kept.</li>
+<li><strong>Check:</strong> quality checks and a human sign-off.</li>
+<li><strong>Deliver:</strong> a vault with the result, the prompts, everything created and how to replicate it.</li>
+<li><strong>Publish:</strong> the case is shown here.</li>
+</ol>
+<h2>Where it lives</h2>
+<p>Each request has its own folder, numbered F-0001 upwards:</p>
+<ul>
+<li><code>request.json</code>: id, service, who asked and when, their words verbatim with the source, the input and the status.</li>
+<li><code>scope.md</code>: what will and will not be made.</li>
+<li><code>status.json</code>: the state (requested, scoped, making, checking, delivered), who works it, and when it was updated.</li>
+<li><code>delivery/</code>: the vault's contents, published as a mini site.</li>
+</ul>
+<p>See <a href="../requests/">every request and its state</a>.</p>
+<h2>Who makes it</h2>
+<p>Sovereign Web's agents do the work. Each agent signs every commit with its own key, and its public key is kept with the work. A human signs off each delivery before it is published.</p>
+<h2>What it is not</h2>
+<ul>
+<li>Not priced yet: every service is beta.</li>
+<li>Not open to outside requests yet: for now, requests come from inside Sovereign Web only.</li>
+<li>No server code, no cookies and no tracking: this site is static.</li>
+</ul>
+</main>
+<footer>The Factory is part of Sovereign Web. Static site: no cookies, no tracking. Text CC BY 4.0.</footer>
+</body>
+</html>
