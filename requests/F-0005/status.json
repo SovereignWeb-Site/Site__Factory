@@ -16,10 +16,10 @@
     },
     {
       "state": "checking",
-      "at": "2026-12-04T17:38Z",
+      "at": "2026-12-04T17:35Z",
       "note": "revised after critic review (b71a1d9): padel hub needs consent, estate debrief and dashboard ask first, Suno after sign-off, Start here row, direct delivery links, Padel plays link removed from data, PrompTugal commit time"
     }
   ],
-  "updated": "2026-12-04T17:38Z",
+  "updated": "2026-12-04T17:35Z",
   "published": "site/examples/"
 }

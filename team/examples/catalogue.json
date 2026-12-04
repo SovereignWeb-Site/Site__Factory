@@ -137,7 +137,7 @@
       "commit": "b8871db",
       "commit_at": "2026-12-04T02:50:47Z",
       "shareable": "check",
-      "note": "Did not answer at 17:29Z or 17:36Z; unlinked until it does."
+      "note": "Did not answer at 17:29Z or 17:35Z; unlinked until it does."
     },
     {
       "kind": "music",
@@ -317,6 +317,6 @@
     "The history of Agile",
     "Padel coach template"
   ],
-  "revised_at": "2026-12-04T17:37Z",
+  "revised_at": "2026-12-04T17:35Z",
   "revised_after": "requests/F-0005/review/critic.md (b71a1d9)"
 }
