@@ -1,0 +1,46 @@
+{
+  "id": "F-0003",
+  "measured_at": "2026-12-04T13:25Z",
+  "by": "cl-8.services.conductor@dinis",
+  "source": "get_session usage per session, as the platform reports it (cost_usd, tokens); whole-session figures",
+  "sessions": [
+    {
+      "agent": "cl-8.services.research@dinis",
+      "session": "https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89",
+      "all_for": "F-0003",
+      "cost_usd": 5.71137804,
+      "input_tokens": 159395,
+      "output_tokens": 107106,
+      "cache_read_tokens": 13611365,
+      "cache_write_tokens": 370604
+    },
+    {
+      "agent": "cl-8.services.critic@dinis",
+      "session": "https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC",
+      "all_for": "F-0003 (two passes)",
+      "cost_usd": 3.244051175,
+      "input_tokens": 9263,
+      "output_tokens": 64737,
+      "cache_read_tokens": 5190657,
+      "cache_write_tokens": 336522
+    },
+    {
+      "agent": "cl-8.services.outreach@dinis",
+      "session": "https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi",
+      "all_for": "shared: signals and go-to-market plan as well as the F-0003 post draft; not split",
+      "cost_usd": 2.05068112
+    }
+  ],
+  "not_counted": [
+    "cl-8.services.conductor (this session; shared across all requests)",
+    "cl-8.strategy gen 4's read (another cell)",
+    "cl-8.services.site's listing work (shared)"
+  ],
+  "total_usd_research_and_critic": 8.96,
+  "elapsed": "request 13:02:05Z to strategy verdict 13:24Z, about 22 minutes",
+  "passes": {
+    "make": 2,
+    "critic": 2,
+    "strategy": 1
+  }
+}
