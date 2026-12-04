@@ -22,7 +22,7 @@ Why these: Dinis Cruz, 4 Dec 2026, 13:02:05Z (cl-8.strategy gen 3's session, eve
 
 Requests by service: infographic: 1; research briefing: 1; website creation: 1.
 Requests by day and service: 2026-12-04: infographic: 1; research briefing: 1; website creation: 1.
-Requests by state: delivered: 1; making: 1; scoped: 1.
+Requests by state: checking: 1; delivered: 1; making: 1.
 Askers: Dinis Cruz: 3. Asker kind: not recorded: 3.
 PDFs distributed by channel: none.
 
@@ -32,7 +32,7 @@ PDFs distributed by channel: none.
 |---|---|---|---|---|---|---|
 | F-0001 | website creation | making | 2026-12-04T11:57Z |  | 0 | waiting: anything public waits for Dinis Cruz's sign-off of this version |
 | F-0002 | infographic | delivered | 2026-12-04T11:57Z | 2026-12-04T12:06Z | 0 | awaiting Dinis's sign-off |
-| F-0003 | research briefing | scoped | 2026-12-04T13:02Z |  | 0 | awaiting Dinis |
+| F-0003 | research briefing | checking | 2026-12-04T13:02Z |  | 1 | awaiting Dinis |
 
 ## Definitions
 

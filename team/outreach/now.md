@@ -2,6 +2,9 @@
 
 Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor@dinis (session_015gaHda2gXZVF5MnamQUQdb).
 
+## 2026-12-04 13:24Z
+- F-0003 LinkedIn draft v1 filled from briefing.pdf (cde7ba4, sha256 7aa14725...) after critic-2 (e0dfae8); every line checked against a PDF page or the vault; word joiners stripped; three closing-line options for Dinis (route for 'available on request' left to him). Still DRAFT; Dinis posts.
+
 ## 2026-12-04 13:10Z
 - Conductor accepted the signal fields; they are in requests/README.md (bf7d2a7), with asker_kind values dinis, agent, outside. signals.mjs definitions aligned to them. Counts unchanged.
 

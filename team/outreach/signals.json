@@ -37,7 +37,7 @@
     "states": {
       "making": 1,
       "delivered": 1,
-      "scoped": 1
+      "checking": 1
     },
     "deliveries": {
       "total": 1,
@@ -133,10 +133,12 @@
       "asker": "Dinis Cruz",
       "asker_kind": "not recorded",
       "asked": "2026-12-04T13:02Z",
-      "state": "scoped",
+      "state": "checking",
       "delivered_at": null,
       "sign_off": "awaiting Dinis",
-      "pdfs": [],
+      "pdfs": [
+        "requests/F-0003/delivery/briefing.pdf"
+      ],
       "repeat_of": null,
       "use_case_from": null
     }
