@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-04T19:23Z",
+  "updated": "2026-12-04T19:24Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -15,7 +15,7 @@
   ],
   "cracks_means": "made or half-made with no delivery, or no live owner, or waiting on Dinis in a session he may not return to",
   "coverage": "Read at source: list_sessions (all pages, 4 Dec), last user and result events of the media, padel, services, factory, send, maestro and decisions sessions, and every cl-8 area's now.md and agent.json in Site__Agent__Conductor dev. Asks earlier than the pages read, and sessions outside cl-8, may be missing.",
-  "numbering_note": "F-0004 and F-0005 are held by cl-8.services.examples (not yet on dev at 2026-12-04T19:23Z); new requests start at F-0006.",
+  "numbering_note": "F-0004 and F-0005 are held by cl-8.services.examples (not yet on dev at 2026-12-04T19:24Z); new requests start at F-0006.",
   "items": [
     {
       "id": "padel-movie-drafts",
@@ -107,10 +107,10 @@
       "state": "packaged",
       "cracks": false,
       "made": "site/examples/ (requests/F-0005, status checking, updated 18:30Z). Critic verdict \"ready for Dinis\" (requests/F-0005/review/critic-3.md). Dinis's question on the two Agile films answered (row agile-films).",
-      "missing": "Dinis's sign-off; his answer on Prompt2Go (asked in requests/F-0005/request.json); Pages off.",
-      "next": "Examples records Dinis's 19:21:52Z answer in F-0005; Dinis signs off.",
+      "missing": "Dinis's sign-off; Pages off. The Prompt2Go question is answered: \"PrompTugal that is correct\" (Dinis, event 31026252-11d6-4ed6-8561-9b425bf64d70, 19:18:33Z, read at source in services conductor gen 2's session).",
+      "next": "Examples records Dinis's 19:18:33Z and 19:21:52Z answers in F-0005; Dinis signs off.",
       "next_who": "cl-8.services.examples gen 1, Dinis",
-      "needs_dinis": "Sign off F-0005; the Prompt2Go question in its request.json."
+      "needs_dinis": "Sign off F-0005."
     },
     {
       "id": "agile-films",
@@ -201,7 +201,7 @@
       "conductor": "cl-8.services.conductor@dinis gen 3",
       "state": "making",
       "cracks": false,
-      "made": "Research gen 2 started; request folder not yet on dev at 2026-12-04T19:23Z.",
+      "made": "Research gen 2 started; request folder not yet on dev at 2026-12-04T19:24Z.",
       "missing": "Request folder, the briefing PDF and vault, critic pass; then infographics and a slide deck (brief).",
       "next": "Research gen 2 files F-0011 and drafts.",
       "next_who": "cl-8.services.research gen 2",
