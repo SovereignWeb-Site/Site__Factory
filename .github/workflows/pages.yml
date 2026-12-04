@@ -1,5 +1,7 @@
 name: Pages
-# Deploys site/ to GitHub Pages on every push to dev and by hand.
+# On every push to dev (and by hand): check the site, then deploy site/ to GitHub Pages, but only when Pages is on.
+# While Pages is off the deploy jobs are skipped cleanly (no failure, no email). Once Pages is turned on
+# (source: GitHub Actions) the next push deploys by itself: nothing to set or remember.
 on:
   push:
     branches: [dev]
@@ -12,7 +14,41 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
+  check:
+    # Runs on every push: the committed pages must match tools/build.mjs, and tools/check.mjs must pass.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/build.mjs
+      - name: The committed pages match the build
+        run: |
+          git diff --exit-code -- site || { echo "::error::site/ is out of date: run node tools/build.mjs and commit"; exit 1; }
+      - run: node tools/check.mjs
+  pages-on:
+    # Asks GitHub whether Pages is on for this repository. 200 = on, 404 = off; anything else fails loudly.
+    runs-on: ubuntu-latest
+    outputs:
+      on: ${{ steps.ask.outputs.on }}
+    steps:
+      - id: ask
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' \
+            -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages")
+          echo "GET /repos/${{ github.repository }}/pages: $code"
+          case "$code" in
+            200) echo "on=true" >> "$GITHUB_OUTPUT" ;;
+            404) echo "on=false" >> "$GITHUB_OUTPUT"; echo "::notice::Pages is off for this repository: deploy skipped." ;;
+            *) echo "::error::unexpected answer $code from the Pages API"; exit 1 ;;
+          esac
   deploy:
+    needs: [check, pages-on]
+    if: needs.pages-on.outputs.on == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -20,8 +56,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
