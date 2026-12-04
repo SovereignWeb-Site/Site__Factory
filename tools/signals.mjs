@@ -1,0 +1,154 @@
+// Counts the Factory's daily signals from this repository only: requests/F-NNNN/request.json and status.json,
+// and the files in requests/F-NNNN/delivery/. Nothing is estimated: a signal with no record counts zero.
+// Usage, from the repository root:  node tools/signals.mjs
+// Writes team/outreach/signals.json and team/outreach/signals.md. No dependencies. Kept by cl-8.services.outreach@dinis.
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = process.cwd();
+const REQ = path.join(ROOT, 'requests');
+const OUT = path.join(ROOT, 'team', 'outreach');
+
+const readJson = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return null; } };
+const walk = d => fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap(e => {
+  const p = path.join(d, e.name);
+  return e.isDirectory() ? walk(p) : [p];
+}) : [];
+const day = t => (typeof t === 'string' && /^\d{4}-\d{2}-\d{2}/.test(t)) ? t.slice(0, 10) : null;
+const inc = (o, k, n = 1) => { o[k] = (o[k] || 0) + n; return o; };
+const asList = v => Array.isArray(v) ? v : [];
+
+// The definitions. Each signal says exactly what it counts and from which field.
+const DEFINITIONS = {
+  requests_by_day_and_service: 'Requests asked, by the UTC day of request.json "asked" and by request.json "service". Every folder requests/F-NNNN/ with a request.json counts once.',
+  deliveries_by_day: 'Requests whose status.json "state" is "delivered", by the UTC day of the "delivered" entry in status.json "history" (or status.json "updated" if there is no history). A delivery awaiting Dinis\'s sign-off still counts here; signed_off counts the ones he has signed off.',
+  signed_off: 'Delivered requests whose status.json "sign_off" starts with "signed" (for example "signed off by Dinis Cruz, <time>"). "awaiting" does not count.',
+  pdfs_delivered: 'Delivered requests with at least one .pdf file inside requests/F-NNNN/delivery/. Counted once per request, by delivery day. Files are counted separately in pdf_files.',
+  pdfs_distributed: 'Entries in status.json "distributed" (a list of {channel, at, by, source}), each recorded only from Dinis\'s own word that he sent or posted that delivery. By day of "at" and by "channel". The Factory sends nothing itself.',
+  sites_made: 'Delivered requests whose request.json "service" is "website creation", by delivery day.',
+  topics: 'Distinct topics: request.json "topic" if present, otherwise request.json "title". Counted as topics asked (all requests) and topics delivered (delivered requests).',
+  repeat_asks: 'Requests whose request.json "repeat_of" names an earlier request (F-NNNN) and whose asker received that earlier delivery: the "can I have another one?" signal. Recorded only with the asker\'s words and a source in request.json "words" and "source".',
+  use_cases_sent_back: 'Requests whose request.json "use_case_from" names an earlier delivery that prompted it ("can you look at this?"), with the asker\'s words and source.',
+  shares: 'Entries in status.json "shares" (a list of {where, at, source}), each a public post by someone other than the Factory that shares or talks about the delivery, with its link. Recorded only when seen at source.',
+  askers: 'Requests by request.json "asker", and by request.json "asker_kind" ("internal" or "outside"; missing means not recorded). All requests so far are internal (requests/README.md).'
+};
+
+const ids = fs.readdirSync(REQ).filter(n => /^F-\d{4}$/.test(n)).sort();
+const rows = [];
+for (const id of ids) {
+  const r = readJson(path.join(REQ, id, 'request.json'));
+  if (!r) continue;
+  const s = readJson(path.join(REQ, id, 'status.json')) || {};
+  const state = s.state || r.status || 'unknown';
+  const delivered = state === 'delivered';
+  const hist = asList(s.history).find(h => h && h.state === 'delivered');
+  const deliveredAt = delivered ? ((hist && hist.at) || s.updated || null) : null;
+  const pdfs = walk(path.join(REQ, id, 'delivery')).filter(f => f.toLowerCase().endsWith('.pdf')).map(f => path.relative(ROOT, f));
+  rows.push({
+    id, service: r.service || 'unknown', title: r.title || '', topic: r.topic || r.title || '',
+    asker: r.asker || 'unknown', asker_kind: r.asker_kind || 'not recorded',
+    asked: r.asked || null, state, delivered_at: deliveredAt,
+    sign_off: s.sign_off || null, signed_off: typeof s.sign_off === 'string' && /^signed/i.test(s.sign_off),
+    pdfs, repeat_of: r.repeat_of || null, use_case_from: r.use_case_from || null,
+    distributed: asList(s.distributed), shares: asList(s.shares)
+  });
+}
+
+const sig = {
+  requests: { total: rows.length, by_day: {}, by_service: {}, by_day_and_service: {} },
+  states: {},
+  deliveries: { total: 0, by_day: {} },
+  signed_off: { total: 0 },
+  pdfs_delivered: { total: 0, by_day: {}, pdf_files: 0 },
+  pdfs_distributed: { total: 0, by_day: {}, by_channel: {} },
+  sites_made: { total: 0, by_day: {} },
+  topics: { asked: 0, delivered: 0, list_asked: [], list_delivered: [] },
+  repeat_asks: { total: 0, by_day: {}, requests: [] },
+  use_cases_sent_back: { total: 0, by_day: {}, requests: [] },
+  shares: { total: 0, by_day: {} },
+  askers: { by_asker: {}, by_kind: {} }
+};
+const topicsAsked = new Set(), topicsDelivered = new Set();
+for (const x of rows) {
+  const d = day(x.asked) || 'unknown';
+  inc(sig.requests.by_day, d); inc(sig.requests.by_service, x.service);
+  sig.requests.by_day_and_service[d] = inc(sig.requests.by_day_and_service[d] || {}, x.service);
+  inc(sig.states, x.state);
+  inc(sig.askers.by_asker, x.asker); inc(sig.askers.by_kind, x.asker_kind);
+  topicsAsked.add(x.topic);
+  if (x.repeat_of) { sig.repeat_asks.total++; inc(sig.repeat_asks.by_day, d); sig.repeat_asks.requests.push(x.id); }
+  if (x.use_case_from) { sig.use_cases_sent_back.total++; inc(sig.use_cases_sent_back.by_day, d); sig.use_cases_sent_back.requests.push(x.id); }
+  for (const e of x.distributed) { sig.pdfs_distributed.total++; inc(sig.pdfs_distributed.by_day, day(e.at) || 'unknown'); inc(sig.pdfs_distributed.by_channel, e.channel || 'unknown'); }
+  for (const e of x.shares) { sig.shares.total++; inc(sig.shares.by_day, day(e.at) || 'unknown'); }
+  if (x.state !== 'delivered') continue;
+  const dd = day(x.delivered_at) || 'unknown';
+  sig.deliveries.total++; inc(sig.deliveries.by_day, dd);
+  if (x.signed_off) sig.signed_off.total++;
+  topicsDelivered.add(x.topic);
+  if (x.pdfs.length) { sig.pdfs_delivered.total++; inc(sig.pdfs_delivered.by_day, dd); sig.pdfs_delivered.pdf_files += x.pdfs.length; }
+  if (x.service === 'website creation') { sig.sites_made.total++; inc(sig.sites_made.by_day, dd); }
+}
+sig.topics.asked = topicsAsked.size; sig.topics.delivered = topicsDelivered.size;
+sig.topics.list_asked = [...topicsAsked]; sig.topics.list_delivered = [...topicsDelivered];
+
+const result = {
+  made_by: 'tools/signals.mjs (cl-8.services.outreach@dinis)',
+  source: 'this repository only: requests/F-NNNN/request.json, status.json and delivery/ files',
+  rule: 'Counts are real or zero, never estimated. A signal with no record in this repository counts zero.',
+  definitions: DEFINITIONS,
+  signals: sig,
+  requests: rows.map(({ id, service, topic, asker, asker_kind, asked, state, delivered_at, sign_off, pdfs, repeat_of, use_case_from }) =>
+    ({ id, service, topic, asker, asker_kind, asked, state, delivered_at, sign_off, pdfs, repeat_of, use_case_from }))
+};
+// No run timestamp, so the output changes only when the requests change. The commit records when it was made.
+fs.mkdirSync(OUT, { recursive: true });
+fs.writeFileSync(path.join(OUT, 'signals.json'), JSON.stringify(result, null, 2) + '\n');
+
+const kv = o => Object.keys(o).length ? Object.entries(o).sort().map(([k, v]) => `${k}: ${v}`).join('; ') : 'none';
+const md = `# The Factory's signals
+
+Made by \`node tools/signals.mjs\` from this repository only (requests/F-NNNN/request.json, status.json and delivery/). Do not edit by hand: change the requests, run the tool, commit both files. Counts are real or zero, never estimated.
+
+Why these: Dinis Cruz, 4 Dec 2026, 13:02:05Z (cl-8.strategy gen 3's session, event fec4ff56): "the signal that we want to see is fundamentally the signal of how many of these can we do a day ... How many PDFs can I distribute? How many websites can I do? And how many topics and areas?" and "we know we have a product when somebody goes, oh, can I have another one?"
+
+## Counts
+
+| Signal | Total | By day |
+|---|---|---|
+| Requests asked | ${sig.requests.total} | ${kv(sig.requests.by_day)} |
+| Deliveries made | ${sig.deliveries.total} | ${kv(sig.deliveries.by_day)} |
+| Deliveries signed off by Dinis | ${sig.signed_off.total} | |
+| PDFs delivered (requests) | ${sig.pdfs_delivered.total} (${sig.pdfs_delivered.pdf_files} files) | ${kv(sig.pdfs_delivered.by_day)} |
+| PDFs distributed | ${sig.pdfs_distributed.total} | ${kv(sig.pdfs_distributed.by_day)} |
+| Sites made | ${sig.sites_made.total} | ${kv(sig.sites_made.by_day)} |
+| Topics asked | ${sig.topics.asked} | |
+| Topics delivered | ${sig.topics.delivered} | |
+| Repeat asks ("can I have another one?") | ${sig.repeat_asks.total} | ${kv(sig.repeat_asks.by_day)} |
+| Use cases sent back ("can you look at this?") | ${sig.use_cases_sent_back.total} | ${kv(sig.use_cases_sent_back.by_day)} |
+| Shares by others | ${sig.shares.total} | ${kv(sig.shares.by_day)} |
+
+Requests by service: ${kv(sig.requests.by_service)}.
+Requests by day and service: ${Object.keys(sig.requests.by_day_and_service).sort().map(d => `${d}: ${kv(sig.requests.by_day_and_service[d])}`).join(' | ') || 'none'}.
+Requests by state: ${kv(sig.states)}.
+Askers: ${kv(sig.askers.by_asker)}. Asker kind: ${kv(sig.askers.by_kind)}.
+PDFs distributed by channel: ${kv(sig.pdfs_distributed.by_channel)}.
+
+## Requests read
+
+| Request | Service | State | Asked | Delivered | PDFs | Sign-off |
+|---|---|---|---|---|---|---|
+${rows.map(x => `| ${x.id} | ${x.service} | ${x.state} | ${x.asked || ''} | ${x.delivered_at || ''} | ${x.pdfs.length} | ${x.sign_off || ''} |`).join('\n')}
+
+## Definitions
+
+${Object.entries(DEFINITIONS).map(([k, v]) => `- **${k}**: ${v}`).join('\n')}
+
+## Fields this needs in each request (proposed to the conductor, who owns requests/README.md)
+
+- request.json: \`topic\` (short, for counting topics), \`asker_kind\` ("internal" or "outside"), \`repeat_of\` (F-NNNN, only with the asker's words), \`use_case_from\` (F-NNNN, only with the asker's words).
+- status.json: \`sign_off\` beginning "signed" once Dinis signs off; \`distributed\`: [{channel, at, by, source}] only from Dinis's word; \`shares\`: [{where, at, source}] only when seen at source.
+
+Until these fields exist, the signals they feed count zero. That is the true count, not a gap to fill by guessing.
+`;
+fs.writeFileSync(path.join(OUT, 'signals.md'), md);
+console.log(`signals: ${rows.length} requests, ${sig.deliveries.total} delivered, ${sig.pdfs_delivered.total} with PDFs; wrote team/outreach/signals.json and signals.md`);

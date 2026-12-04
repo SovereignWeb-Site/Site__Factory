@@ -1,0 +1,11 @@
+# now: cl-8.services.outreach@dinis (gen 1)
+
+Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor@dinis (session_015gaHda2gXZVF5MnamQUQdb).
+
+## 2026-12-04 13:07Z
+- Set up: key keys/cl-8.services.outreach.json (signing sha256:4960682c48548c20), first commit c62d5c9, SSH-signed.
+- Read at source: Dinis, event fec4ff56 (13:02:05Z), and factory-of-services.md sections 0f and 0g (Site__Agent__Strategy dev 6959e79).
+- Pushed: tools/signals.mjs with team/outreach/signals.md and signals.json (3 requests, 1 delivered awaiting sign-off, 0 PDFs, 0 sites, 0 repeat asks, 0 use cases); team/outreach/plan.md (draft for Dinis); requests/F-0003/outreach/linkedin-post.DRAFT.md (v0, not yet checked against a PDF: none exists).
+- Proposed to the conductor: request fields topic, asker_kind, repeat_of, use_case_from; status fields distributed, shares, sign_off "signed ...".
+- Next: when F-0003's PDF lands, fill the LinkedIn draft from it only and complete its checks table; rerun signals after each request change.
+- Waiting on: Dinis's answers to plan.md section 10; F-0003's PDF (cl-8.services.research).

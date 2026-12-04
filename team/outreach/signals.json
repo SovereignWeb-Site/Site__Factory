@@ -1,0 +1,144 @@
+{
+  "made_by": "tools/signals.mjs (cl-8.services.outreach@dinis)",
+  "source": "this repository only: requests/F-NNNN/request.json, status.json and delivery/ files",
+  "rule": "Counts are real or zero, never estimated. A signal with no record in this repository counts zero.",
+  "definitions": {
+    "requests_by_day_and_service": "Requests asked, by the UTC day of request.json \"asked\" and by request.json \"service\". Every folder requests/F-NNNN/ with a request.json counts once.",
+    "deliveries_by_day": "Requests whose status.json \"state\" is \"delivered\", by the UTC day of the \"delivered\" entry in status.json \"history\" (or status.json \"updated\" if there is no history). A delivery awaiting Dinis's sign-off still counts here; signed_off counts the ones he has signed off.",
+    "signed_off": "Delivered requests whose status.json \"sign_off\" starts with \"signed\" (for example \"signed off by Dinis Cruz, <time>\"). \"awaiting\" does not count.",
+    "pdfs_delivered": "Delivered requests with at least one .pdf file inside requests/F-NNNN/delivery/. Counted once per request, by delivery day. Files are counted separately in pdf_files.",
+    "pdfs_distributed": "Entries in status.json \"distributed\" (a list of {channel, at, by, source}), each recorded only from Dinis's own word that he sent or posted that delivery. By day of \"at\" and by \"channel\". The Factory sends nothing itself.",
+    "sites_made": "Delivered requests whose request.json \"service\" is \"website creation\", by delivery day.",
+    "topics": "Distinct topics: request.json \"topic\" if present, otherwise request.json \"title\". Counted as topics asked (all requests) and topics delivered (delivered requests).",
+    "repeat_asks": "Requests whose request.json \"repeat_of\" names an earlier request (F-NNNN) and whose asker received that earlier delivery: the \"can I have another one?\" signal. Recorded only with the asker's words and a source in request.json \"words\" and \"source\".",
+    "use_cases_sent_back": "Requests whose request.json \"use_case_from\" names an earlier delivery that prompted it (\"can you look at this?\"), with the asker's words and source.",
+    "shares": "Entries in status.json \"shares\" (a list of {where, at, source}), each a public post by someone other than the Factory that shares or talks about the delivery, with its link. Recorded only when seen at source.",
+    "askers": "Requests by request.json \"asker\", and by request.json \"asker_kind\" (\"internal\" or \"outside\"; missing means not recorded). All requests so far are internal (requests/README.md)."
+  },
+  "signals": {
+    "requests": {
+      "total": 3,
+      "by_day": {
+        "2026-12-04": 3
+      },
+      "by_service": {
+        "website creation": 1,
+        "infographic": 1,
+        "research briefing": 1
+      },
+      "by_day_and_service": {
+        "2026-12-04": {
+          "website creation": 1,
+          "infographic": 1,
+          "research briefing": 1
+        }
+      }
+    },
+    "states": {
+      "making": 1,
+      "delivered": 1,
+      "scoped": 1
+    },
+    "deliveries": {
+      "total": 1,
+      "by_day": {
+        "2026-12-04": 1
+      }
+    },
+    "signed_off": {
+      "total": 0
+    },
+    "pdfs_delivered": {
+      "total": 0,
+      "by_day": {},
+      "pdf_files": 0
+    },
+    "pdfs_distributed": {
+      "total": 0,
+      "by_day": {},
+      "by_channel": {}
+    },
+    "sites_made": {
+      "total": 0,
+      "by_day": {}
+    },
+    "topics": {
+      "asked": 3,
+      "delivered": 1,
+      "list_asked": [
+        "The Factory sets itself up: environment, workflow and the first live version of its website",
+        "Infographics that explain the Factory and its common workflow",
+        "Research briefing: the use of service factories (what others are doing), as a PDF Dinis can post on LinkedIn"
+      ],
+      "list_delivered": [
+        "Infographics that explain the Factory and its common workflow"
+      ]
+    },
+    "repeat_asks": {
+      "total": 0,
+      "by_day": {},
+      "requests": []
+    },
+    "use_cases_sent_back": {
+      "total": 0,
+      "by_day": {},
+      "requests": []
+    },
+    "shares": {
+      "total": 0,
+      "by_day": {}
+    },
+    "askers": {
+      "by_asker": {
+        "Dinis Cruz": 3
+      },
+      "by_kind": {
+        "not recorded": 3
+      }
+    }
+  },
+  "requests": [
+    {
+      "id": "F-0001",
+      "service": "website creation",
+      "topic": "The Factory sets itself up: environment, workflow and the first live version of its website",
+      "asker": "Dinis Cruz",
+      "asker_kind": "not recorded",
+      "asked": "2026-12-04T11:57Z",
+      "state": "making",
+      "delivered_at": null,
+      "sign_off": "waiting: anything public waits for Dinis Cruz's sign-off of this version",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": null
+    },
+    {
+      "id": "F-0002",
+      "service": "infographic",
+      "topic": "Infographics that explain the Factory and its common workflow",
+      "asker": "Dinis Cruz",
+      "asker_kind": "not recorded",
+      "asked": "2026-12-04T11:57Z",
+      "state": "delivered",
+      "delivered_at": "2026-12-04T12:06Z",
+      "sign_off": "awaiting Dinis's sign-off",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": null
+    },
+    {
+      "id": "F-0003",
+      "service": "research briefing",
+      "topic": "Research briefing: the use of service factories (what others are doing), as a PDF Dinis can post on LinkedIn",
+      "asker": "Dinis Cruz",
+      "asker_kind": "not recorded",
+      "asked": "2026-12-04T13:02Z",
+      "state": "scoped",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": null
+    }
+  ]
+}
