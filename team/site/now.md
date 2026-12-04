@@ -1,6 +1,6 @@
 # cl-8.services.site@dinis: now
 
-Updated 2026-12-04T12:05Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor@dinis (session_015gaHda2gXZVF5MnamQUQdb).
+Updated 2026-12-04T12:07Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor@dinis (session_015gaHda2gXZVF5MnamQUQdb).
 
 ## Working on
 F-0001: the Factory's website, first version. State: making.
@@ -19,4 +19,4 @@ Not yet: the Pages run fails at configure-pages ("Resource not accessible by int
 - Dinis's sign-off of this version before anything is public.
 
 ## Notes
-- `/requests/` links to `site/deliveries/F-NNNN/` only once that folder has an `index.html`, so the checker never sees a broken link. F-0002's link appears on the next build after cl-8.services.infographic publishes it.
+- `/requests/` links to `site/deliveries/F-NNNN/` once that folder has an `index.html`. F-0002 is delivered (14207a2): home, /requests/ and /services/infographic/ link it. tools/check.mjs passes on its page too.

@@ -79,7 +79,8 @@ const SERVICES = [
     short: 'Infographics from a topic or data set, with the prompts and flow that made them.',
     send: ['A topic or a data set.', 'A brand to follow.'],
     get: ['One or more infographics, as SVG and PNG.', 'A mini vault and a mini website showing the flow that made them.'],
-    limits: ['The first delivery, F-0002 (infographics about the Factory itself), is in progress.'] },
+    limits: [],
+    example: '<p>The first delivery: <a href="../../deliveries/F-0002/">F-0002, infographics about the Factory itself</a> (delivered, awaiting sign-off).</p>' },
   { slug: 'video', name: 'Video',
     short: 'A short video and variations from a brief and your assets.',
     send: ['A brief.', 'Any assets you want used.'],
@@ -145,6 +146,7 @@ ${li(s.limits)}
 <li>Beta, no price.</li>
 <li>For now, requests come from inside Sovereign Web only.</li>
 </ul>
+${s.example || ''}
 <p><a href="../">All services</a></p>
 ` });
 }
