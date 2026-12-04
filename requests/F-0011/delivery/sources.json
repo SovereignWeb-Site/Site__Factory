@@ -187,7 +187,8 @@
       "quotes": [
         "AI Digital Labs is the consulting and innovation arm of AI Digital",
         "The Labs help agencies and brands accelerate AI adoption through strategy, enablement, and production-grade innovation."
-      ]
+      ],
+      "note": "The page shows the date 05.03.2026, which could be 5 March or 3 May; not used."
     },
     {
       "id": "S18",
@@ -431,7 +432,7 @@
       "quotes": [
         "technical jobs take a median 75 days to first fill compared to 60 days for business roles"
       ],
-      "note": "Ashby is an applicant tracking vendor; data from its customers. Not specific to AI roles."
+      "note": "Ashby is an applicant tracking vendor; data from its customers. Not specific to AI roles. The quote is the chart's alt text; the body text agrees: technical roles take longer to fill than business roles (about 15 days)."
     },
     {
       "id": "S43",
@@ -481,7 +482,7 @@
         "At least 30% of generative AI (GenAI) projects will be abandoned after proof of concept by the end of 2025",
         "ranging from US$5 million to US$20 million"
       ],
-      "note": "Second-hand: Gartner's own pages refused our requests (HTTP 403). A prediction made in 2024, and an enterprise-scale cost."
+      "note": "Second-hand: Gartner's own pages refused our requests (HTTP 403). A prediction made in 2024, and an enterprise-scale cost. Past its date (end of 2025); kept for scale. A later Gartner article on the outcome (gartner.com/en/articles/genai-project-failure) could not be read."
     },
     {
       "id": "S47",
@@ -530,14 +531,14 @@
     },
     {
       "id": "S51",
-      "title": "Zapier, AI vendor lock-in survey (1 Apr 2026)",
+      "title": "Zapier, AI vendor lock-in survey (undated page)",
       "url": "https://zapier.com/blog/ai-vendor-lock-in-survey/",
       "read": "2026-12-04",
       "found_by": "own",
       "quotes": [
         "81% say they're at least a little concerned about their organization's dependency on specific AI vendors"
       ],
-      "note": "Zapier sells integration tools; 500 US enterprise executives."
+      "note": "Zapier sells integration tools; 500 US enterprise executives. The fetched page shows no date."
     }
   ],
   "internal": [
