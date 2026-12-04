@@ -99,7 +99,8 @@
       "repo": "SovereignWebsite/AgileCell__Video__Higgsfield-Showreel",
       "commit": "afc1608",
       "commit_at": "2026-12-04T08:11:55Z",
-      "shareable": "yes"
+      "shareable": "check",
+      "note": "Its video page says \"No version is approved yet, so there is no release\" (opened 4 Dec, 17:39Z)."
     },
     {
       "kind": "agent visualisation",
@@ -302,7 +303,8 @@
       "repo": "SovereignWebsite/AgileCell__Video__Agile-Cells",
       "commit": "de56887",
       "commit_at": "2026-12-04T08:11:19Z",
-      "shareable": "yes"
+      "shareable": "yes",
+      "note": "Its video page does not say whether a version is approved; question open for Dinis or the film's keeper."
     },
     {
       "kind": "video",
@@ -312,7 +314,8 @@
       "repo": "SovereignWebsite/AgileCell__Video__Agile-History",
       "commit": "14bd0fb",
       "commit_at": "2026-12-04T08:11:22Z",
-      "shareable": "yes"
+      "shareable": "yes",
+      "note": "Its video page says the film is hosted elsewhere \"once a version is signed\"; whether a version is signed is a question open for Dinis or the film's keeper."
     }
   ],
   "start_here": [
