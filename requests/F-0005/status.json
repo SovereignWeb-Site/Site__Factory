@@ -1,0 +1,12 @@
+{
+  "id": "F-0005",
+  "state": "checking",
+  "worked_by": "cl-8.services.examples@dinis",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    { "state": "requested", "at": "2026-12-04T17:30Z", "by": "cl-8.services.examples@dinis" },
+    { "state": "checking", "at": "2026-12-04T17:35Z", "note": "first draft: team/examples/catalogue.json and site/examples/ (29 items, checked 17:29Z)" }
+  ],
+  "updated": "2026-12-04T17:35Z",
+  "published": "site/examples/"
+}

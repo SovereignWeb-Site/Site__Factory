@@ -1,0 +1,312 @@
+{
+  "id": "F-0005",
+  "title": "Examples catalogue: real deliverables the estate has made",
+  "made_by": "cl-8.services.examples@dinis",
+  "checked_at": "2026-12-04T17:29:48Z",
+  "how": "Each item was opened: its repository cloned (README, CNAME, latest commit on dev) and its public link fetched once (HTTP status at checked_at). Descriptions come from each repository's README. shareable: yes (no private person or client), needs consent (a private person or client; name and link withheld), after sign-off (Factory delivery awaiting Dinis), check (ask first), not found yet.",
+  "items": [
+    {
+      "kind": "pdf",
+      "title": "Research briefing: service factories (F-0003)",
+      "what": "The Factory's research briefing as a PDF, with its vault of sources and prompts.",
+      "link": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/site/deliveries/F-0003",
+      "repo": "SovereignWeb-Site/Site__Factory",
+      "commit": "cde7ba4",
+      "commit_at": "2026-12-04T13:19:34Z",
+      "shareable": "after sign-off",
+      "note": "Delivery awaiting Dinis's sign-off. The Factory's GitHub Pages site returned 404 at 17:29Z, so the link is to the repository."
+    },
+    {
+      "kind": "infographic",
+      "title": "Infographics about the Factory (F-0002)",
+      "what": "Three infographics on what the Factory is, how a request flows and what a vault holds, with every prompt and model.",
+      "link": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/site/deliveries/F-0002",
+      "repo": "SovereignWeb-Site/Site__Factory",
+      "commit": "14207a2",
+      "commit_at": "2026-12-04T12:06:39Z",
+      "shareable": "after sign-off",
+      "note": "Delivery awaiting Dinis's sign-off. Pages not live at 17:29Z."
+    },
+    {
+      "kind": "site",
+      "title": "PrompTugal.news",
+      "what": "Technology and AI news from Portugal for Europe; first edition covers Web Summit Lisbon 2026; built and run by an AI agent with Dinis Cruz as operator.",
+      "link": "https://promptugal.news/",
+      "repo": "PrompTugal/PrompTugal__News__Website__WebSumit-Edition",
+      "commit": "6ae8e47",
+      "commit_at": null,
+      "shareable": "yes"
+    },
+    {
+      "kind": "site",
+      "title": "PrompTugal.news videos",
+      "what": "Where PrompTugal.news presents videos about what it covers, each in its platform's own player, with a card for each.",
+      "link": "https://videos.promptugal.news/",
+      "repo": "PrompTugal/PrompTugal__News__Videos",
+      "commit": "2e16db6",
+      "commit_at": "2026-12-02T01:04:07Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "video",
+      "title": "PrompTugal.news showreel",
+      "what": "A 75 to 90 second showreel in 16:9: four AI presenters in European Portuguese with English subtitles and an AI-disclosure label, assembled as code.",
+      "link": "https://promptugal-showreel.video.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Video__PrompTugal-Showreel",
+      "commit": "ac098f7",
+      "commit_at": "2026-12-04T02:44:04Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "video",
+      "title": "The history of agile (film case study)",
+      "what": "Case study of the film on the history of agile.",
+      "link": "https://agile-history.video.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Video__Agile-History",
+      "commit": "14bd0fb",
+      "commit_at": "2026-12-04T08:11:22Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "video",
+      "title": "Agent Behaviour Policy explainer",
+      "what": "A film that explains the Agent Behaviour Policy: what it allows, what it refuses, and why.",
+      "link": "https://abp-explainer.video.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Video__ABP-Explainer",
+      "commit": "bef288d",
+      "commit_at": "2026-12-04T08:11:16Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "video",
+      "title": "Sealed secrets",
+      "what": "Two films on handing over a secret by QR code, sealed to a public key. Public sources only.",
+      "link": "https://sealed-secrets.video.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Video__Sealed-Secrets",
+      "commit": "fc39a69",
+      "commit_at": "2026-12-04T08:13:05Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "video",
+      "title": "Data centres",
+      "what": "A film about data centres: what they are, what they cost and what they use, told with public, sourced facts.",
+      "link": "https://data-centres.video.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Video__Data-Centres",
+      "commit": "16db7bc",
+      "commit_at": "2026-12-04T08:12:32Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "video",
+      "title": "Agile Cells",
+      "what": "The film about Agile Cells: many types of cells working together in an agile way.",
+      "link": "https://agile-cells.video.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Video__Agile-Cells",
+      "commit": "de56887",
+      "commit_at": "2026-12-04T08:11:19Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "video",
+      "title": "Higgsfield showreel",
+      "what": "A showreel of what the Higgsfield cell makes, version by version.",
+      "link": "https://higgsfield-showreel.video.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Video__Higgsfield-Showreel",
+      "commit": "afc1608",
+      "commit_at": "2026-12-04T08:11:55Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "agent visualisation",
+      "title": "Estate debrief",
+      "what": "A film and visual debrief of every account, session, cell, agent, schedule, repository and activity that is active, from public GitHub data only.",
+      "link": "https://estate-debrief.video.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Video__Estate-Debrief",
+      "commit": "8b7b01c",
+      "commit_at": "2026-12-04T08:12:34Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "agent visualisation",
+      "title": "Estate observability dashboard",
+      "what": "One dashboard of every GitHub organisation the team uses: workflow status, deploys, site health and failures, each routed to its keeper.",
+      "link": "https://estate.observability.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Observability__Estate",
+      "commit": "b8871db",
+      "commit_at": "2026-12-04T02:50:47Z",
+      "shareable": "yes",
+      "note": "Did not answer at 17:29Z; check before linking."
+    },
+    {
+      "kind": "music",
+      "title": "Songs made with Suno",
+      "what": "Songs made with Suno's AI music model by Dinis Cruz and his team of AI agents, by song and by stage, played through Suno's own player. Unofficial.",
+      "link": "https://suno.platform.sovereignweb.site/",
+      "repo": "SovereignWebsite/Site__Platform__Suno",
+      "commit": "8874090",
+      "commit_at": "2026-12-04T16:54:37Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "music",
+      "title": "SoundCloud, a better way in",
+      "what": "Our SoundCloud content with a better way in. Unofficial, no SoundCloud branding.",
+      "link": "https://soundcloud.platform.sovereignweb.site/",
+      "repo": "SovereignWebsite/Site__Platform__SoundCloud",
+      "commit": "44a8b6d",
+      "commit_at": "2026-12-04T16:51:34Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "site",
+      "title": "The history of Agile",
+      "what": "A history kept as data: every claim is one record with its source's exact words, link and dates; pages rendered from the data.",
+      "link": "https://agile.history.sovereignweb.site/",
+      "repo": "SovereignWebsite/Site__History__Agile",
+      "commit": "4120806",
+      "commit_at": "2026-12-01T23:04:10Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "site",
+      "title": "The history of open source",
+      "what": "The same history-as-data method, for open source.",
+      "link": "https://open-source.history.sovereignweb.site/",
+      "repo": "SovereignWebsite/Site__History__Open-Source",
+      "commit": "e599cac",
+      "commit_at": "2026-12-01T23:04:18Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "site",
+      "title": "Cyber Essentials, unit by unit",
+      "what": "An independent, forkable tool for UK Cyber Essentials, with the standard as linked data. Not a certification body.",
+      "link": "https://cyber-essentials.standards.sovereignweb.site/",
+      "repo": "SovereignWebsite/Site__Standards__Cyber-Essentials",
+      "commit": "03e2888",
+      "commit_at": "2026-12-02T02:32:06Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "site",
+      "title": "Padel coach template",
+      "what": "A fictional padel coach's site, made with AI models, showing what a coach's own site can do. No real person or club.",
+      "link": "https://padel-coach.sport.template.sovereignweb.site/",
+      "repo": "SovereignWebsite/Site__Template__Sport__Padel-Coach",
+      "commit": "04d4db1",
+      "commit_at": "2026-12-04T16:36:45Z",
+      "shareable": "yes"
+    },
+    {
+      "kind": "site",
+      "title": "Padel hub",
+      "what": "What padel is, and the padel coaches' and clubs' own sites, each kept by its own agent.",
+      "link": "https://padel.sport.sovereignweb.site/",
+      "repo": "SovereignWebsite/Site__Sport__Padel",
+      "commit": "8ecce2d",
+      "commit_at": "2026-12-04T11:43:51Z",
+      "shareable": "yes",
+      "note": "Links to coaches' own sites; those are listed below as needing consent to be shown as examples."
+    },
+    {
+      "kind": "video",
+      "title": "Padel plays",
+      "what": "A film of the padel hub's plays in action, with the coach's talk and subtitles, landscape and portrait.",
+      "link": "https://padel-plays.video.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Video__Padel-Plays",
+      "commit": "4611d8e",
+      "commit_at": "2026-12-04T08:13:00Z",
+      "shareable": "needs consent",
+      "note": "Features a real coach; consent to use it as a Factory example is not on record here."
+    },
+    {
+      "kind": "site",
+      "title": "A padel coach's own site (1)",
+      "what": "A real padel coach's own site, kept by its own agent.",
+      "link": null,
+      "repo": null,
+      "commit": null,
+      "commit_at": null,
+      "shareable": "needs consent",
+      "note": "Name, link and repository withheld until the person agrees to be shown as an example."
+    },
+    {
+      "kind": "site",
+      "title": "A padel coach's own site (2)",
+      "what": "A real padel coach's own site, kept by its own agent.",
+      "link": null,
+      "repo": null,
+      "commit": null,
+      "commit_at": null,
+      "shareable": "needs consent",
+      "note": "As above."
+    },
+    {
+      "kind": "site",
+      "title": "A padel coach and personal trainer's own site",
+      "what": "A real coach's own site, kept by its own agent.",
+      "link": null,
+      "repo": null,
+      "commit": null,
+      "commit_at": null,
+      "shareable": "needs consent",
+      "note": "As above."
+    },
+    {
+      "kind": "site",
+      "title": "A tutor's own site",
+      "what": "A real tutor's site for private lessons and music tuition.",
+      "link": null,
+      "repo": null,
+      "commit": null,
+      "commit_at": null,
+      "shareable": "needs consent",
+      "note": "As above."
+    },
+    {
+      "kind": "site",
+      "title": "A market's content, drawn six ways",
+      "what": "A demonstration for a real market, read from its WordPress site's public API. Not the official site.",
+      "link": null,
+      "repo": null,
+      "commit": null,
+      "commit_at": null,
+      "shareable": "needs consent",
+      "note": "A client's name; withheld until the organisation agrees."
+    },
+    {
+      "kind": "video",
+      "title": "A short film from two folk heritage story cards",
+      "what": "A short film for a real conservatoire, made by the Studio's agents with their whole workflow, as a cell the requester can fork.",
+      "link": null,
+      "repo": null,
+      "commit": null,
+      "commit_at": null,
+      "shareable": "needs consent",
+      "note": "Requester and performers' consent not on record."
+    },
+    {
+      "kind": "site",
+      "title": "Book marketing cell",
+      "what": "The agent team promoting a book: the plan, what is tried, quotes and photos shared with consent, and spend against budget.",
+      "link": "https://book.marketing.cells.sovereignweb.site/",
+      "repo": "SovereignWebsite/AgileCell__Marketing__Book",
+      "commit": "41f5b60",
+      "commit_at": "2026-12-04T02:29:30Z",
+      "shareable": "check",
+      "note": "Ask Dinis whether the book's marketing plan may be shown as an example."
+    },
+    {
+      "kind": "pack",
+      "title": "Partner engagement pack (F-0004)",
+      "what": "Operating model PDF in two languages, infographic, partner PDF, engagement PDF and movie made for a design partner.",
+      "link": null,
+      "repo": null,
+      "commit": null,
+      "commit_at": null,
+      "shareable": "not found yet",
+      "note": "Originals not found; see requests/F-0004/delivery/search.md."
+    }
+  ]
+}

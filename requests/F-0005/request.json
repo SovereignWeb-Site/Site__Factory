@@ -1,0 +1,14 @@
+{
+  "id": "F-0005",
+  "service": "examples catalogue",
+  "title": "Examples catalogue: real deliverables the estate has made, each with its public link, commit, one line on what it is, and whether it can be shared as is",
+  "asker": "Dinis Cruz",
+  "asker_kind": "dinis",
+  "asked": "2026-12-04T17:23:07Z",
+  "words": "We need to show examples after example after examples. [...] I was even thinking even something as interesting like music or those videos, those are quite cool, right? [...] And I think what we need is to have example after example after example of real world stuff that we've done with Prompt2Go, that we've done with this website, that we've done with visualizing, how we understand the agents, how we manage the agents, all that stuff, right? Because I think the phase that we're in now is we need people to experience it.",
+  "source": "Dinis Cruz, cl-8.services.conductor gen 1's session session_015gaHda2gXZVF5MnamQUQdb, event f299f4a3-3222-4904-bb62-5fed37c187e9, 17:23:07Z, read at source by cl-8.services.examples",
+  "topic": "examples",
+  "assigned": "cl-8.services.examples@dinis",
+  "status": "draft",
+  "updated": "2026-12-04T17:35Z"
+}
