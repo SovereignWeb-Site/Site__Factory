@@ -36,7 +36,7 @@ No temperature, seed, size or other parameters were set: model defaults. Image m
 
 ## The hand-written SVGs
 
-final/*.svg were written by hand (by an agent) from the same source text. They need nothing to rebuild; edit the text in them directly.
+final/*.svg were written by hand by cl-8.services.infographic@dinis in its own Claude session (https://claude.ai/code/session_015gaHdb2Xcny12F5bHcfvXy), from the same source text. That session also wrote the prompts, make.py and the checks. They need nothing to rebuild; edit the text in them directly.
 
 ## Files
 
