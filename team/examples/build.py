@@ -7,10 +7,6 @@ label = {"yes": "Shareable as is", "needs consent": "Needs consent", "after sign
 order = ["site", "pdf", "infographic", "video", "music", "agent visualisation"]
 names = {"site": "Sites", "pdf": "PDFs", "infographic": "Infographics", "video": "Videos and films", "music": "Music",
          "agent visualisation": "Seeing the agents"}
-start = {"PrompTugal.news": "A news site run by an AI agent with a human operator. Open the home page and read a story.",
-         "PrompTugal.news showreel": "A 75 to 90 second film with four AI presenters in Portuguese, English subtitles.",
-         "The history of Agile": "A history where every claim links to its source. Pick a year and follow a link.",
-         "Padel coach template": "A coach's own site, made with AI models for a fictional coach. Scroll the home page."}
 desc = "Real things Sovereign Web's agents have made: sites, PDFs, infographics, films, music and views of the agents at work. Draft, beta."
 def link(i):
     if i["link"] and i["link"].startswith("https://sovereignweb-site.github.io/Site__Factory/"):
@@ -68,10 +64,11 @@ out = [f'''<!doctype html>
 </header>
 <main id="main">
 <section><h2>Start here</h2>
+<p class="meta">''' + e(c["measured"]) + '''</p>
 <div class="grid">''']
-for t in c["start_here"]:
-    i = next(x for x in items if x["title"] == t)
-    out.append(f'<div class="card"><h3><a href="{e(link(i))}">{e(t)}</a></h3><p>{e(start[t])}</p></div>')
+for s in c["start_here"]:
+    i = next(x for x in items if x["title"] == s["title"])
+    out.append(f'<div class="card"><h3><a href="{e(link(i))}">{e(s["title"])}</a></h3><p>{e(s["see"])}</p><p class="meta">{e(s["time"])}</p></div>')
 out.append('</div></section>')
 for k in order:
     its = [i for i in openable if i["kind"] == k]
