@@ -76,7 +76,8 @@ for k in order:
     out.append(f'<section><h2>{names[k]}</h2>\n<div class="grid">')
     for i in its:
         t = e(i["title"])
-        if link(i) and not (i["shareable"] == "check" and "did not answer" in (i.get("note") or "").lower()):
+        # link only what can be shared as is, plus the Factory's own deliveries (relative links)
+        if link(i) and (i["shareable"] == "yes" or not link(i).startswith("http")):
             t = f'<a href="{e(link(i))}">{t}</a>'
         out.append(f'<div class="card"><h3>{t}</h3><p>{e(i["what"])}</p><p><span class="tag">{label[i["shareable"]]}</span></p>{small(i)}</div>')
     out.append('</div></section>')
