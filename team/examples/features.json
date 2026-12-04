@@ -74,8 +74,7 @@
       "example": "Agile Cells, the film",
       "link": "https://agile-cells.video.cells.sovereignweb.site/video/",
       "evidence": "catalogue.json; the film's video page",
-      "shareable": "yes",
-      "note": "Whether a version is approved is a question open for Dinis."
+      "shareable": "yes"
     },
     {
       "feature": "History kept as data",

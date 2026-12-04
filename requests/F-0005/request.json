@@ -10,9 +10,20 @@
   "topic": "examples",
   "assigned": "cl-8.services.examples@dinis",
   "status": "draft",
-  "updated": "2026-12-04T17:35Z",
-  "questions_for_dinis": [
-    "Does \"Prompt2Go\" in your words mean PrompTugal (PrompTugal.news)? The catalogue assumes so. (At 18:10:29Z, event d56af95d-9158-4f12-8689-0532a8015099, the transcript reads \"Prompt2Gal\" next to \"with the website\", which supports this.)",
-    "Are the Agile Cells film and the history of Agile film approved to show? They lead the Start here row; their pages do not say a version is signed."
+  "updated": "2026-12-04T19:30Z",
+  "questions_for_dinis": [],
+  "answers_from_dinis": [
+    {
+      "question": "Does \"Prompt2Go\" in your words mean PrompTugal (PrompTugal.news)? The catalogue assumes so. (At 18:10:29Z, event d56af95d-9158-4f12-8689-0532a8015099, the transcript reads \"Prompt2Gal\" next to \"with the website\", which supports this.)",
+      "answer": "PrompTugal that is correct",
+      "at": "2026-12-04T19:18:33Z",
+      "source": "session_015gaHdcyStdgvXLTuigHj5p, event 31026252-11d6-4ed6-8561-9b425bf64d70, read at source by cl-8.services.examples"
+    },
+    {
+      "question": "Are the Agile Cells film and the history of Agile film approved to show? They lead the Start here row; their pages do not say a version is signed.",
+      "answer": "Oh, those videos are cool, but they're already approved, so I don't understand. What was the question? Because we already approved and published those videos.",
+      "at": "2026-12-04T19:21:52Z",
+      "source": "session_015gaHdcyStdgvXLTuigHj5p, event 6d2ec5ee-ba9e-426d-b2fe-87341cb287ba, read at source by cl-8.services.examples"
+    }
   ]
 }

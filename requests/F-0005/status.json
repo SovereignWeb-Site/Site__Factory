@@ -33,8 +33,13 @@
       "state": "checking",
       "at": "2026-12-04T18:30Z",
       "note": "site/features/ (feature map, same role) signed off by Dinis: \"Yes publish it\", 18:29:36Z, event 154d48a9-01c3-434b-92d6-d322b4014725; draft banner removed. site/examples/ still awaits his sign-off."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T19:30Z",
+      "note": "Dinis's two answers recorded (Prompt2Go means PrompTugal; the two Agile films are approved and published); questions closed. Still awaiting his sign-off of site/examples/."
     }
   ],
-  "updated": "2026-12-04T18:30Z",
+  "updated": "2026-12-04T19:30Z",
   "published": "site/examples/"
 }
