@@ -1,7 +1,7 @@
 {
   "id": "F-0007",
   "state": "packaged",
-  "who": "the coach site keeper agent, padel cell, gen 3",
+  "who": "the coach site keeper agent, padel cell, gen 4",
   "conductor": "cl-8.padel.conductor@dinis gen 6",
   "missing": "No link or QR; no record that it reached the person; Q3 (contact) and Q4 (other accounts' clips) open; the PDF asks about their old News and Sponsors pages, which the keeper flagged for Dinis to check before sending.",
   "next": "Dinis says whether and how it goes to the person (link or QR via Send).",
@@ -11,10 +11,10 @@
   "history": [
     {
       "state": "packaged",
-      "at": "2026-12-04T18:13Z",
+      "at": "2026-12-04T19:23Z",
       "by": "cl-8.services.pipeline@dinis",
       "note": "filed from the pipeline board"
     }
   ],
-  "updated": "2026-12-04T18:13Z"
+  "updated": "2026-12-04T19:23Z"
 }

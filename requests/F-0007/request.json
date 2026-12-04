@@ -17,11 +17,11 @@
     "at": "2026-12-04T17:24Z"
   },
   "input": "The PDF: 15 pages A4 landscape in the site's look, 3,527,359 bytes, sha256 00afba02...414e, given to Dinis as a file in that session (tool event 42fa1e51, 15:59:25Z). It lives only in that session's scratchpad. Now durable: the coach site repository (name withheld), dev e52ceaa, docs/keeper/walkthrough/ (the PDF, tour.html source, shots.js and topdf.js rebuild scripts, replicate.md), read at source; the padel conductor verified it against the keeper gen 3 key.",
-  "owner": "the coach site keeper agent, padel cell, gen 3",
-  "owner_session": "https://claude.ai/code/session_015gaHdeixZRk7UBadfnF47C",
+  "owner": "the coach site keeper agent, padel cell, gen 4",
+  "owner_session": "https://claude.ai/code/session_015gaHddeJEykHrvPBevLfhn",
   "conductor": "cl-8.padel.conductor@dinis gen 6",
   "filed_by": "cl-8.services.pipeline@dinis",
   "board_id": "person-tour-pdf",
   "status": "packaged",
-  "updated": "2026-12-04T18:13Z"
+  "updated": "2026-12-04T19:23Z"
 }
