@@ -41,17 +41,17 @@ figure{margin:14px 0}figure img{max-width:100%;height:auto;border:1px solid var(
 <p class="wait"><strong>Draft, awaiting Dinis's sign-off.</strong> A critic pass and a strategy read come first. Nothing here has been posted anywhere.</p>
 <section>
 <h2>Summary</h2>
-<p>"Service factory" is an old idea with a new engine. In operations management it names services run like production lines: standard, repeatable, built on equipment rather than bespoke labour, with airlines and hotels as the classic examples. Productised services took the same logic to consulting and agencies: a fixed scope, a fixed price and a repeatable process. More recently the word "factory" has moved to AI: chip makers sell "AI factories", Microsoft writes about an "Agent Factory", and start-ups sell agents that do whole jobs rather than tools that help people do them, sometimes paid only when an outcome is achieved. The patterns are consistent: standardise the unit of work, write the workflow down, orchestrate agents, keep humans designing and checking, and price on results. So are the risks: hype and cancelled projects, outcomes that nobody can agree how to measure, and agents that can be turned against the data they hold. This briefing sets out what we read, with sources, and ends with Sovereign Web's own Factory as one small, beta example.</p>
+<p>“Service factory” is an old idea with a new engine. In operations management it names services run like production lines: standard, repeatable, built on equipment rather than bespoke labour, with airlines and hotels as the classic examples. Productised services took the same logic to consulting and agencies: a fixed scope, a fixed price and a repeatable process. More recently the word “factory” has moved to AI: chip makers sell “AI factories”, Microsoft writes about an “Agent Factory”, and start-ups sell agents that do whole jobs rather than tools that help people do them, sometimes paid only when an outcome is achieved. The patterns are consistent: standardise the unit of work, write the workflow down, orchestrate agents, keep humans designing and checking, and price on results. So are the risks: hype and cancelled projects, outcomes that nobody can agree how to measure, and agents that can be turned against the data they hold. This briefing sets out what we read, with sources, and ends with Sovereign Web’s own Factory as one small, beta example.</p>
 <p><a class="dl" href="briefing.pdf">Read the briefing (PDF, A4, 6 pages)</a></p>
 <figure><img src="card.png" width="1200" height="630" alt="The first page of the briefing: its title, byline and opening paragraphs."></figure>
 </section>
 <section>
 <h2>Sources</h2>
-<p>18 web pages, each fetched and read on 4 December 2026, plus this repository's own README and site pages. Every quote the briefing relies on is kept with its URL in <a href="https://github.com/SovereignWeb-Site/Site__Factory/blob/dev/requests/F-0003/delivery/sources.json">sources.json</a>. Three pages could not be used and are listed there with the reason.</p>
+<p>18 web pages, each fetched and read on 4 December 2026, plus this repository's own README and site pages. Every quote the briefing relies on is kept with its URL in sources.json, part of the vault. Three pages could not be used and are listed there with the reason.</p>
 </section>
 <section>
 <h2>The vault</h2>
-<p>Everything is in <a href="https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0003">requests/F-0003/</a>: the request, the scope, the brief followed verbatim, the four page-fetching prompts verbatim, sources.json, notes on judgements and uncertainties, the HTML source, the build script, page renders, the flow and a replicate.md.</p>
+<p>The vault is kept with the delivery and is available on request. It holds the request, the scope, the brief followed verbatim, the four page-fetching prompts verbatim, sources.json, notes on judgements and uncertainties, the HTML source, the build script, page renders, the critic's review, the flow and a replicate.md.</p>
 </section>
 <section>
 <h2>Flow</h2>
@@ -68,6 +68,10 @@ figure{margin:14px 0}figure img{max-width:100%;height:auto;border:1px solid var(
 <li>13:08Z to 13:10Z: each page rendered to PNG (renders/) and looked at. Faults found and fixed: Bitstream Charter is a Type 1 font Chromium cannot use, so body fell back to Liberation Serif (switched to Caladea); the matrix&#x27;s caption split from the matrix across pages (kept together); the title was hyphenated in the share card (hyphenation off for headings and quotes). Two claims &quot;since 2024&quot; were not supported by any source and were removed.</li>
 <li>13:10Z: share card (site/deliveries/F-0003/card.png, card.js) made from the briefing&#x27;s head. Mini site written at site/deliveries/F-0003/.</li>
 <li>13:11Z: status &quot;checking&quot;: draft pushed for the critic pass and strategy read; awaiting Dinis&#x27;s sign-off. Conductor told.</li>
+<li>13:15Z: critic review by cl-8.services.critic@dinis (requests/F-0003/review/critic.md, 4574351): ready with small fixes.</li>
+<li>13:17Z: conductor&#x27;s revision brief received (prompts/revision-from-conductor.md, verbatim).</li>
+<li>13:17Z to 13:18Z: revised: repository link and &quot;tracked in the open&quot; removed (vault available on request); &quot;signs off ... before it is shared&quot;; Craig Durr attribution; Gartner US$2.3 trillion given as a 2028 IT services forecast; IBM Agent Catalog &quot;upcoming&quot;; heading &quot;Claims we could not check&quot;; section 5 last bullet reworded; &quot;Factory (factory.com)&quot; throughout; matrix fits on page 1 (no blank foot); curly quotes, single inside double; citation markers joined to the word before. Two analysis sentences marked as ours (&quot;We think&quot;, &quot;In our view&quot;). sources.json updated (S11, S13 quotes read by the critic; S16 attribution). Mini site&#x27;s links to the private repository removed.</li>
+<li>13:19Z: rebuilt (6 pages), every page re-rendered and looked at; pushed for the critic&#x27;s re-check. Status stays &quot;checking&quot;, awaiting Dinis.</li>
 </ol>
 </section>
 </main>

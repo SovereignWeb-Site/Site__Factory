@@ -21,8 +21,13 @@
       "state": "checking",
       "at": "2026-12-04T13:11Z",
       "note": "draft pushed; critic pass and strategy read next"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T13:19Z",
+      "note": "revised after critic review (4574351); critic re-check next"
     }
   ],
-  "updated": "2026-12-04T13:11Z",
+  "updated": "2026-12-04T13:19Z",
   "published": "site/deliveries/F-0003/"
 }

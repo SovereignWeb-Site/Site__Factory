@@ -25,10 +25,13 @@ Search result summaries were used only to find pages. Nothing in the briefing re
 - Section 5 is our analysis and says so.
 - Section 6 uses only README.md and site/ pages. No customers, revenue or results are claimed.
 - Public authors of cited work are named as authors. No private person is named.
-- The repository link in source F may not resolve publicly until the repository is made public (team/conductor/now.md records that this is waiting on Dinis).
+- After the critic review, source F no longer links to the repository (it is private); the briefing says the vault is available on request.
 
 ## Fonts
 Body: Caladea; headings, tables and notes: Inter. Both from the container's system fonts, embedded as subsets by Chromium. No web fonts, no scripts, no tracking in the HTML or PDF.
 
 ## Not done
 Nothing posted to LinkedIn: posting is Dinis's.
+
+## Model identifier (open point for Dinis)
+The conductor asked, citing this repository's CLAUDE.md ("every model and its parameters"), for the model id to be written into replicate.md and flow.md. This agent's own operating instructions forbid writing a model identifier into any file pushed to a repository and allow it only in chat replies. The two rules conflict and only Dinis can settle it, so the id was given to the conductor by message, not written here. replicate.md says this.

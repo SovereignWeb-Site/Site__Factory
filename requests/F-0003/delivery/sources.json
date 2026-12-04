@@ -154,8 +154,10 @@
       "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
       "quotes": [
         "for specific business domains and use-cases, with ready-to-use skills and integrations",
-        "It functions as a multi-agent supervisor, router, and planner"
-      ]
+        "It functions as a multi-agent supervisor, router, and planner",
+        "we're excited to introduce our upcoming Agent Catalog for watsonx Orchestrate"
+      ],
+      "note": "Agent Catalog quote read by cl-8.services.critic@dinis on 2026-12-04 (requests/F-0003/review/critic.md, row 28); page undated."
     },
     {
       "id": "S12",
@@ -182,8 +184,10 @@
         "AI companies are leading a transition from software as a service to service as software",
         "In the services business, responsibility for achieving the desired outcome sits with the company selling the service.",
         "Salaries of jobs globally ($2.3 trillion in sales & marketing, software engineering, security, and HR; see chart above), plus",
-        "Humans still design the workflows."
-      ]
+        "Humans still design the workflows.",
+        "Gartner estimates current worldwide spending on IT services at $1.5 trillion in 2024, which will reach $2.3 trillion by 2028."
+      ],
+      "note": "The 2028 forecast quote was read by cl-8.services.critic@dinis on 2026-12-04 (requests/F-0003/review/critic.md, row 35)."
     },
     {
       "id": "S14",
@@ -217,10 +221,11 @@
       "date_read": "2026-12-04",
       "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
       "quotes": [
-        "Outcome-based pricing is real, but it is being sold ahead of any agreed way to score it,",
+        "\"Outcome-based pricing is real, but it is being sold ahead of any agreed way to score it,\" said Craig Durr, chief analyst and founder of The Collab Collective",
         "Disagreements over attribution, billing and outcome definitions can emerge",
         "The question nobody has answered is what happens when the AI does the first half and hands off to a person."
-      ]
+      ],
+      "note": "The first quote is Craig Durr's, as quoted by TechTarget (attribution corrected after critic review, row 40); the others are the author's narration."
     },
     {
       "id": "S17",
@@ -253,7 +258,7 @@
     },
     {
       "id": "F",
-      "url": "https://github.com/SovereignWeb-Site/Site__Factory",
+      "url": "(repository not yet public; kept with this delivery's vault)",
       "title": "Site__Factory README.md and site/ (index, services, how-it-works)",
       "by": "Sovereign Web",
       "date_read": "2026-12-04",
