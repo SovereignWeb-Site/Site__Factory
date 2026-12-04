@@ -15,7 +15,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 function page({ rel, title, desc, h1, lead, body }) {
   const up = rel ? '../'.repeat(rel.split('/').filter(Boolean).length) : '';
   const full = title === 'The Factory' ? title : `${title} | The Factory`;
-  const nav = [['', 'Home'], ['services/', 'Services'], ['how-it-works/', 'How it works'], ['requests/', 'Requests']]
+  const nav = [['', 'Home'], ['services/', 'Services'], ['how-it-works/', 'How it works'], ['requests/', 'Requests'], ['pipeline/', 'Pipeline'], ['examples/', 'Examples']]
     .map(([p, n]) => `<a href="${up}${p || './'}"${p === rel ? ' aria-current="page"' : ''}>${n}</a>`).join('\n');
   return `<!doctype html>
 <html lang="en-GB">
@@ -202,6 +202,12 @@ export function isSigned(so) {
   return typeof so === 'string' && /^signed by\b/i.test(so.trim());
 }
 
+// Titles that name a private person are not shown until consent to name them is recorded
+// (CLAUDE.md: name no private person without consent). A request may also give its own public_title.
+const WITHHELD = {
+  'F-0007': "A guided-tour PDF of a person's website (name withheld until consent to name them is recorded)",
+};
+
 // Requests list, from requests/F-NNNN/
 const reqDir = path.join(ROOT, 'requests');
 const rows = fs.readdirSync(reqDir).filter(d => /^F-\d{4}$/.test(d)).sort().map(id => {
@@ -210,7 +216,7 @@ const rows = fs.readdirSync(reqDir).filter(d => /^F-\d{4}$/.test(d)).sort().map(
   const st = fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, 'utf8')) : {};
   const svc = SERVICES.find(s => s.name.toLowerCase() === String(r.service).toLowerCase());
   const delivered = fs.existsSync(path.join(SITE, 'deliveries', id, 'index.html'));
-  return { id, service: r.service, svc, title: r.title, state: st.state || r.status, updated: st.updated || r.updated, delivered, signed: isSigned(st.sign_off) };
+  return { id, service: r.service, svc, title: WITHHELD[id] || r.public_title || r.title, state: st.state || r.status, updated: st.updated || r.updated, delivered, signed: isSigned(st.sign_off) };
 });
 out['requests/index.html'] = page({
   rel: 'requests/', title: 'Requests', h1: 'Requests',
