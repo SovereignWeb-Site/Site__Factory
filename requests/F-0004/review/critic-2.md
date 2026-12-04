@@ -10,7 +10,7 @@ Method: grep of requests/F-0004, team/examples and site/ (text files) and pdftot
 
 | # | Fix | Now |
 |---|---|---|
-| 1 | Real partner in the folder | request.json `words`: "what we just did for the, I think, [the partner's name, withheld], basically the design company", with a `redacted` note. search-for-originals.md names no repository, agent or session. No "evolution" anywhere in requests/F-0004, team/examples or site/, nor in any result PDF. team/examples/withheld.txt now holds sha256 hashes only. Earlier dev commits still hold the names; noted in checks.md as Dinis's call. **Done.** (One nit: a hash of a guessable public repository name can be confirmed by anyone who guesses it. That is fine for a list that only has to avoid naming, which is all it has to do.) |
+| 1 | Real partner in the folder | request.json `words`: "what we just did for the, I think, [the partner's name, withheld], basically the design company", with a `redacted` note. search-for-originals.md names no repository, agent or session. The real partner's name appears nowhere in requests/F-0004, team/examples or site/, nor in any result PDF. team/examples/withheld.txt now holds sha256 hashes only. Earlier dev commits still hold the names; noted in checks.md as Dinis's call. **Done.** (One nit: a hash of a guessable public repository name can be confirmed by anyone who guesses it. That is fine for a list that only has to avoid naming, which is all it has to do.) |
 | 2 | Dinis's voice | Page: "Proposition 1 is written for Dinis Cruz to send; he has not yet approved its wording." **Done.** |
 | 3 | Status | The page now says made, awaiting the critic and Dinis's sign-off. **Done.** |
 | 4 | Placeholder sign-off.json | Deleted. **Done.** |
@@ -21,3 +21,7 @@ Method: grep of requests/F-0004, team/examples and site/ (text files) and pdftot
 | 9 | AI image notes | Size and the copyright symbol noted. **Done.** |
 | 10 | Why public | Page: "The playbook says to keep a pack in an encrypted vault, off any public site. That is for a real partner and client; this one is fictional and was asked for as a public example." **Done.** |
 | 11 | Promises to clients | Open repository now a choice; "late-night" removed. **Done.** |
+
+## Note, 19:50Z
+
+At the conductor's request, this critic's own reviews no longer name the real partner (critic.md and this file) or the withheld F-0005 people and work (F-0005 critic.md, critic-2.md, critic-3.md); the names are redacted in the current tree. Earlier commits of these files still hold them, like the maker's; rewriting dev history is Dinis's call.

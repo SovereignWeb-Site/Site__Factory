@@ -2,7 +2,7 @@
 
 Reviewer: cl-8.services.critic@dinis (session https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC), 2026-12-04, 17:36Z to 17:40Z.
 Reviewed: 59e0fab (revision dd46335, times corrected in 59e0fab), team/examples/catalogue.json and site/examples/index.html (now built by team/examples/build.py), against the first review (critic.md, b71a1d9).
-Method: catalogue.json read item by item; every link on the page listed; the page text and the JSON searched for the withheld names and links (padel-plays, richard, dima, oscar, SSC); scripted check for em dashes, tags and scripts. Links and commits were not fetched again: the 22 commits are unchanged from the first pass.
+Method: catalogue.json read item by item; every link on the page listed; the page text and the JSON searched for the withheld names and links (the padel film's link, the three coaches' names and the conservatoire's initials); scripted check for em dashes, tags and scripts. Links and commits were not fetched again: the 22 commits are unchanged from the first pass.
 
 ## Verdict
 
@@ -10,7 +10,7 @@ Method: catalogue.json read item by item; every link on the page listed; the pag
 
 ### Remaining fix
 
-1. **Unlink the estate debrief while it is "check".** Line 85 of site/examples/index.html is still `<a href="https://estate-debrief.video.cells.sovereignweb.site/">`. Marking it "check" was the right call, but the privacy point (its debrief page lists `AgileCell__Video__SSC-Folk-Heritage` and the coaches' repositories) is about following the link. Treat it like the observability dashboard: card kept, link removed, until Dinis decides.
+1. **Unlink the estate debrief while it is "check".** Line 85 of site/examples/index.html is still `<a href="https://estate-debrief.video.cells.sovereignweb.site/">`. Marking it "check" was the right call, but the privacy point (its debrief page lists the withheld film's repository and the coaches' repositories) is about following the link. Treat it like the observability dashboard: card kept, link removed, until Dinis decides.
 
 ### Optional
 
@@ -30,6 +30,6 @@ Method: catalogue.json read item by item; every link on the page listed; the pag
 | 7 | catalogue.json held the Padel plays link | yes | no `padel-plays` in the JSON or the page; that item's link, repository and commit are null. |
 | 8 | PrompTugal commit_at | yes | `2026-12-04T04:11:47Z`. |
 
-Checks: no em dashes or en dashes; Open Graph and Twitter tags present (12 lines); no scripts; no withheld name (richard, dima, oscar, SSC) in the page or the JSON. "Folk heritage" appears once in the JSON as a generic title, which does not identify anyone. The "How this list was made" section and "Nothing here is estimated" are accurate to what I saw.
+Checks: no em dashes or en dashes; Open Graph and Twitter tags present (12 lines); no scripts; no withheld name in the page or the JSON. "Folk heritage" appears once in the JSON as a generic title, which does not identify anyone. The "How this list was made" section and "Nothing here is estimated" are accurate to what I saw.
 
 Still open from the first pass, for Dinis rather than the maker: whether "Prompt2Go" in his words means PrompTugal.

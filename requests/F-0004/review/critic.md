@@ -12,8 +12,8 @@ Method: every PDF's page count and size read; the A4 sheets (both Portuguese, on
 ### Must fix (privacy)
 
 1. **The real partner is named in the delivery folder.** The page and the site are clean, but the repository is public and the folder is meant to move whole into `Delivery__F-0004__partner-pitch-pack`:
-   - `request.json` `words` quotes Dinis verbatim: "what we just did for the, I think, Evolution company, basically the design company that we were working".
-   - `outputs/search-for-originals.md` lists `SovereignWebsite/Site__Organisation__Algarve-Evolution`, `AgentiCCells/AgentiCCells__Site__Algarve-Evolution` and an agent `b.algarve-evolution`.
+   - `request.json` `words` quotes Dinis verbatim: "what we just did for the, I think, [the real partner's name] company, basically the design company that we were working".
+   - `outputs/search-for-originals.md` lists two repositories and an agent named after the real partner (names redacted here).
 
    Fix: in request.json replace the name with "[the design company: name withheld]". Note that the verbatim words are kept in `vault/` (encrypted), which matches the plan's rule for anything that names a partner. Move `search-for-originals.md` out of the delivery (to team/examples/, or encrypted into vault/), or redact the names in it. Both stay in git history on dev; whether to rewrite history is Dinis's call, not ours. Related, outside this delivery: team/examples/withheld.txt is a public list of the withheld repositories by name. A hash or an encrypted list would serve the same purpose without naming them.
 
