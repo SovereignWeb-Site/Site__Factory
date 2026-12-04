@@ -59,7 +59,7 @@ out = [f'''<!doctype html>
 <header>
 <span class="beta">BETA</span>
 <h1>Examples: what the agents have made</h1>
-<p class="lead">Real deliverables from Sovereign Web's estate, made by its agents with Dinis Cruz. All beta, no price.</p>
+<p class="lead">Real deliverables from Sovereign Web's estate, made by its agents with Dinis Cruz. All beta, no price. See also <a href="days/">what was made each day</a>.</p>
 <p class="wait"><strong>Draft, awaiting Dinis's sign-off.</strong> Checked {c["checked_at"][:16].replace("T", " ")}Z, revised {c["revised_at"][11:16]}Z.</p>
 </header>
 <main id="main">

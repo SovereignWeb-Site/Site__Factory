@@ -1,0 +1,11 @@
+# Repositories whose names or contents name a private person or client without consent on record here.
+# harvest.py counts their commits but replaces the name and drops the subjects.
+SovereignWebsite/Site__Sport__Padel__Richard
+SovereignWebsite/Site__Sport__Padel__Dima
+SovereignWebsite/Site__Sport__Padel__Oscar
+SovereignWebsite/Site__Artist__Lee-Elle-Horowitz
+SovereignWebsite/Site__Organisation__Chiswick-Cheese-Market
+SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage
+SovereignWebsite/Site__Company__Feet-Fables
+SovereignWebsite/Site__Organisation__Algarve-Evolution
+AgentiCCells/AgentiCCells__Site__Algarve-Evolution
