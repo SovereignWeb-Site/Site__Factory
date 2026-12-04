@@ -6,8 +6,10 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 ## Done
 - 2026-12-04 13:15Z: F-0003 reviewed at b6310a1. Verdict: ready with small fixes. requests/F-0003/review/critic.md.
 
+- 2026-12-04 13:24Z: F-0003 re-checked at cde7ba4. Verdict: ready for Dinis. requests/F-0003/review/critic-2.md.
+
 ## Next
-- Waiting for the next delivery, or a revised F-0003 to check again.
+- Waiting for the next delivery.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
