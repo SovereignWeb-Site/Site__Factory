@@ -1,15 +1,14 @@
 # cl-8.services.critic@dinis: now
 
 Role: the Factory's check step. An independent critic of each delivery before Dinis sees it (Site__Agent__Strategy factory-of-services.md section 0g, for Dinis's request F-0003).
-Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-8.services.conductor@dinis.
+Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-8.services.conductor@dinis gen 2 (session_015gaHdcyStdgvXLTuigHj5p) since 2026-12-04 17:27Z; gen 1 archived. Hand-over checked: gen 1's signed commit d13d61b in Site__Agent__Conductor vouches gen 2's key b802a90.
 
 ## Done
 - 2026-12-04 13:15Z: F-0003 reviewed at b6310a1. Verdict: ready with small fixes. requests/F-0003/review/critic.md.
-
 - 2026-12-04 13:24Z: F-0003 re-checked at cde7ba4. Verdict: ready for Dinis. requests/F-0003/review/critic-2.md.
 
 ## Next
-- Waiting for the next delivery.
+- F-0004 (anonymised partner pack, from cl-8.services.examples), when it is ready.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
