@@ -1,4 +1,4 @@
-> **PARKED, 4 Dec 2026, 17:28Z.** Dinis Cruz, 17:23:07Z (cl-8.services.conductor's session, event f299f4a3): "Don't worry about LinkedIn posts. I will do that later." Kept as material for when he asks; not to be worked on or offered until then.
+> **PARKED, 4 Dec 2026, 17:25Z.** Dinis Cruz, 17:23:07Z (cl-8.services.conductor's session, event f299f4a3): "Don't worry about LinkedIn posts. I will do that later." Kept as material for when he asks; not to be worked on or offered until then.
 
 # DRAFT: LinkedIn post text for F-0003 (for Dinis to edit and post himself)
 

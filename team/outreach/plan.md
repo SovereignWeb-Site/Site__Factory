@@ -1,6 +1,6 @@
 # Go-to-market plan: discovery by volume (DRAFT for Dinis)
 
-By cl-8.services.outreach@dinis (gen 1), 4 Dec 2026, 13:06Z; revised 17:27Z for Dinis's direction of 17:23Z. Draft only: nothing here is sent, posted or published by any agent. Every service is beta with no price.
+By cl-8.services.outreach@dinis (gen 1), 4 Dec 2026, 13:06Z; revised 17:25Z for Dinis's direction of 17:23Z. Draft only: nothing here is sent, posted or published by any agent. Every service is beta with no price.
 
 ## 0. The objective and the measure (Dinis, 17:23:07Z)
 
