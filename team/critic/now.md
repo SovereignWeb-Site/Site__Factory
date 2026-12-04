@@ -1,7 +1,7 @@
 # cl-8.services.critic@dinis: now
 
 Role: the Factory's check step. An independent critic of each delivery before Dinis sees it (Site__Agent__Strategy factory-of-services.md section 0g, for Dinis's request F-0003).
-Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-8.services.conductor@dinis gen 2 (session_015gaHdcyStdgvXLTuigHj5p) since 2026-12-04 17:27Z; gen 1 archived. Hand-over checked: gen 1's signed commit d13d61b in Site__Agent__Conductor vouches gen 2's key b802a90.
+Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-8.services.conductor@dinis gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz) since 2026-12-04 19:21Z. Hand-overs checked: gen 1 to gen 2 by d13d61b (key b802a90); gen 2 to gen 3 by 7f3a585 (key fd031fd), both signed, in Site__Agent__Conductor.
 
 ## Done
 - 2026-12-04 13:15Z: F-0003 reviewed at b6310a1. Verdict: ready with small fixes. requests/F-0003/review/critic.md.
