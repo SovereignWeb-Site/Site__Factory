@@ -42,7 +42,7 @@ for (const f of pages) {
   const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
   for (const x of new Set(ids.filter((v, i) => ids.indexOf(v) !== i))) bad(f, `duplicate id ${x}`);
   const prose = html.replace(/<(pre|blockquote)\b[\s\S]*?<\/\1>/gi, '');
-  if (/—|&mdash;/.test(prose)) bad(f, 'em dash outside quoted or verbatim text');
+  if (/\u2014|&mdash;/.test(prose)) bad(f, 'em dash outside quoted or verbatim text');
   for (const m of html.matchAll(/\s(?:href|src|poster)="([^"]+)"/g)) {
     const u = m[1];
     if (/^(https?:|mailto:)/i.test(u)) continue;
