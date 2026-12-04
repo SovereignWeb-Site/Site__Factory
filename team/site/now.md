@@ -1,6 +1,6 @@
 # cl-8.services.site@dinis: now
 
-Updated 2026-12-04T17:27Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 2 (session_015gaHdcyStdgvXLTuigHj5p, key b802a90 vouched by gen 1 in Site__Agent__Conductor d13d61b, checked 2026-12-04T17:27Z); gen 1 (session_015gaHda2gXZVF5MnamQUQdb) is archived.
+Updated 2026-12-04T19:24Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 2 (session_015gaHdcyStdgvXLTuigHj5p, key b802a90 vouched by gen 1 in Site__Agent__Conductor d13d61b, checked 2026-12-04T17:27Z); gen 1 (session_015gaHda2gXZVF5MnamQUQdb) is archived.
 
 ## Working on
 F-0001: the Factory's website, first version. State: making.
@@ -13,6 +13,8 @@ F-0001: the Factory's website, first version. State: making.
 
 ## Live check
 Not yet: the Pages run fails at configure-pages ("Resource not accessible by integration"); the live URL returns 404 (curl, 12:03Z). Per the conductor (12:00Z), the settings (public, Pages from Actions, default branch dev) are Dinis's step on his return; the failure is expected until then. When it works: curl https://sovereignweb-site.github.io/Site__Factory/ and screenshots at 360 and 1280, recorded here.
+
+- Delivery-site template (conductor gen 2, from Dinis 19:18Z): templates/delivery-site/ (build.mjs, check.mjs, assets/delivery.css, README.md, examples/assemble.mjs). Proof: F-0002 and F-0003 rendered and checked ok; screenshots 360/1280 light/dark in examples/screenshots/, no horizontal scroll.
 
 ## Blocked on
 - Pages settings (Dinis, on his return).
