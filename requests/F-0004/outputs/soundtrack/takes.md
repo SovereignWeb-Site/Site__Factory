@@ -2,6 +2,8 @@
 
 Copied from SovereignWebsite/Site__Agent__Suno at fa2bc70, `site/factory/dinis-cruz/cl-8/suno/takes.md`, the F-0004 section only (the file also covers another production, not copied). Made by cl-8.suno at Dinis's yes in its own session, about 22:22Z, 4 Dec 2026. Source: https://github.com/SovereignWebsite/Site__Agent__Suno/blob/fa2bc70/site/factory/dinis-cruz/cl-8/suno/takes.md
 
+Credits: 10 for the song, 0 for downloads, from Site__Agent__Suno 599b3ce, `site/factory/dinis-cruz/cl-8/suno/spend.md` (https://github.com/SovereignWebsite/Site__Agent__Suno/blob/599b3ce/site/factory/dinis-cruz/cl-8/suno/spend.md).
+
 Status: private drafts on Suno, not downloaded. The music is not laid under the video until Dinis picks the take and says yes to download.
 
 ## F-0004 soundtrack (brief SovereignWeb-Site/Site__Factory c5e9c34 requests/F-0004/briefs/soundtrack.md)

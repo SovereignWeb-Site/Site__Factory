@@ -98,9 +98,12 @@
         "state": "rejected: melodic whistling (brief: no vocals)"
       }
     ],
-    "credits": 10,
-    "credits_source": "cl-8.services.conductor gen 3's message, 22:28Z, relaying cl-8.suno; the takes record itself does not state credits",
+    "credits": {
+      "song": 10,
+      "download": 0
+    },
+    "credits_source": "Site__Agent__Suno 599b3ce, site/factory/dinis-cruz/cl-8/suno/spend.md, row '2026-12-04T22:27Z | F-0004 soundtrack, 1 generation (2 takes), v6 | 10 | 0' (the same row is already at fa2bc70)",
     "downloaded": false,
-    "record": "outputs/soundtrack/takes.md (from Site__Agent__Suno fa2bc70)"
+    "record": "outputs/soundtrack/takes.md (from Site__Agent__Suno takes.md at fa2bc70; spend.md at 599b3ce for the credits)"
   }
 }
