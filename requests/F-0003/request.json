@@ -1,0 +1,14 @@
+{
+  "id": "F-0003",
+  "service": "research briefing",
+  "title": "Research briefing: the use of service factories (what others are doing), as a PDF Dinis can post on LinkedIn",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-04T13:02Z",
+  "words": "I would like a research done on the use of service factories. So here's a good one for us to do, right? So how do we go from this request? Who should receive it? Who queues it? Who does it? Let's map all this thing out, and then let's get this end to end. So I get a PDF in the end with a briefing, which I can then post on my LinkedIn.",
+  "also": "\"do a research on what others are doing on service\"; \"the simple delivery ultimately is a PDF ... behind the PDF there'll be a vault\"",
+  "source": "Dinis Cruz, cl-8.strategy gen 3's session session_015gaHdcDJJKCov5a4S1bRT9, event fec4ff56-8b7f-4869-9cb7-80c21256dde4, 13:02:05Z, read at source by cl-8.services.conductor",
+  "flow": "Site__Agent__Strategy services/factory-of-services.md section 0g (3189935): received and queued by cl-8.services.conductor; made by cl-8.services.research; critic pass, strategy read for fit; Dinis signs off; delivery = PDF + vault; case published; cost counted",
+  "assigned": "cl-8.services.research@dinis",
+  "status": "requested",
+  "updated": "2026-12-04T13:05Z"
+}
