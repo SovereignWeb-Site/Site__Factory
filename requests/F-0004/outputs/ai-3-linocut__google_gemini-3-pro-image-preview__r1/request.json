@@ -1,0 +1,20 @@
+{
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "started": "2026-12-04T19:27:50Z",
+  "body": {
+    "model": "google/gemini-3-pro-image-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Make one linocut-style infographic: bold carved print look, two or three ink colours (blue-grey, marigold, off-white), strong shapes, five panels in a row each with a simple carved symbol (a shield, a handshake, a ruler and pencil, a paintbrush, an open door).\n\nUse only the exact English text given below, spelled exactly as written, in a clear sans-serif or matching display font. Add no other words, numbers, logos, prices or brand marks. Any people shown are invented and generic. Landscape 16:9, high quality.\n\nTitle: \"The factory behind your clients' sites\"\nSmall label under the title: \"Fictional example. Draft for discussion.\"\n\nFive labelled parts, each with one short label:\n1. \"Open, not rented\"\n2. \"You keep the client\"\n3. \"You keep the design\"\n4. \"Your team stays creative\"\n5. \"Nobody is locked in\"\n"
+      }
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "usage": {
+      "include": true
+    }
+  }
+}

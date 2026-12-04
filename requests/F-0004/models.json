@@ -1,0 +1,79 @@
+{
+  "request": "F-0004",
+  "agent_session": "https://claude.ai/code/session_015gaHdeTwvZq3sGVGF2Usyy (cl-8.services.examples: wrote the propositions, the Portuguese, the build and the video code)",
+  "external_models": [
+    {
+      "piece": "ai-1-editorial",
+      "model": "google/gemini-3-pro-image-preview",
+      "provider_route": "OpenRouter chat completions",
+      "parameters": {
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "usage": {
+          "include": true
+        }
+      },
+      "prompt": "prompts/ai-1-editorial.txt",
+      "started": "2026-12-04T19:27:50Z",
+      "seconds": 19.3,
+      "prompt_tokens": 200,
+      "completion_tokens": 2408,
+      "cost_usd": 0.1383822,
+      "output": "outputs/ai-1-editorial__google_gemini-3-pro-image-preview__r1/image-1.jpg"
+    },
+    {
+      "piece": "ai-2-storybook-map",
+      "model": "google/gemini-3-pro-image-preview",
+      "provider_route": "OpenRouter chat completions",
+      "parameters": {
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "usage": {
+          "include": true
+        }
+      },
+      "prompt": "prompts/ai-2-storybook-map.txt",
+      "started": "2026-12-04T19:27:50Z",
+      "seconds": 20.1,
+      "prompt_tokens": 207,
+      "completion_tokens": 2070,
+      "cost_usd": 0.13691106,
+      "output": "outputs/ai-2-storybook-map__google_gemini-3-pro-image-preview__r1/image-1.jpg"
+    },
+    {
+      "piece": "ai-3-linocut",
+      "model": "google/gemini-3-pro-image-preview",
+      "provider_route": "OpenRouter chat completions",
+      "parameters": {
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "usage": {
+          "include": true
+        }
+      },
+      "prompt": "prompts/ai-3-linocut.txt",
+      "started": "2026-12-04T19:27:50Z",
+      "seconds": 17.8,
+      "prompt_tokens": 208,
+      "completion_tokens": 2203,
+      "cost_usd": 0.13795848,
+      "output": "outputs/ai-3-linocut__google_gemini-3-pro-image-preview__r1/image-1.jpg"
+    }
+  ],
+  "total_external_cost_usd": 0.413252,
+  "credits": {
+    "higgsfield": 0,
+    "suno": 0,
+    "note": "No Higgsfield or Suno access in this session, so none spent; the AI infographics were made through OpenRouter instead."
+  },
+  "no_model": [
+    "decks, code infographics and A4 PDFs (src/build.js, Playwright)",
+    "story video (src/video.html, src/render-video.js, Playwright and ffmpeg)"
+  ]
+}

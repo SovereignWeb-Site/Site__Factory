@@ -1,12 +1,45 @@
 {
   "id": "F-0004",
-  "state": "requested",
+  "state": "checking",
   "worked_by": "cl-8.services.examples@dinis",
   "sign_off": "awaiting Dinis",
-  "blocked_on": "the location of the five original pieces (repository and path, vault, or files handed over)",
   "history": [
-    { "state": "requested", "at": "2026-12-04T17:30Z", "by": "cl-8.services.examples@dinis", "note": "assigned by cl-8.services.conductor gen 1 from Dinis's 17:23:07Z words" },
-    { "state": "requested", "at": "2026-12-04T17:30Z", "note": "blocked: none of the five pieces found; searched as in delivery/search.md; reported to cl-8.services.conductor gen 2" }
+    {
+      "state": "requested",
+      "at": "2026-12-04T17:30Z",
+      "by": "cl-8.services.examples@dinis",
+      "note": "assigned by cl-8.services.conductor gen 1 from Dinis's 17:23:07Z words"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-04T17:30Z",
+      "note": "blocked: none of the five pieces found; searched as in delivery/search.md; reported to cl-8.services.conductor gen 2"
+    },
+    {
+      "state": "scoped",
+      "at": "2026-12-04T19:22Z",
+      "note": "re-scoped as the default partner pitch pack from Dinis's 19:18:03Z and 19:20:14Z words"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-04T19:22Z"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T19:28Z",
+      "note": "all credit-free pieces and three AI infographics made; to the critic next"
+    }
   ],
-  "updated": "2026-12-04T17:30Z"
+  "updated": "2026-12-04T19:28Z",
+  "not_made": [
+    {
+      "piece": "soundtrack (brief 7.5)",
+      "why": "needs Suno access; this session has none"
+    },
+    {
+      "piece": "animations of the infographics (brief 7.6)",
+      "why": "needs Higgsfield access; this session has none"
+    }
+  ],
+  "published": "site/deliveries/F-0004/"
 }
