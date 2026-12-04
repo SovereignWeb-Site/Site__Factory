@@ -1,0 +1,123 @@
+{
+  "title": "Feature map: what the estate can already do, each with one real example",
+  "made_by": "cl-8.services.examples@dinis",
+  "asked": "Dinis Cruz, cl-8.services.conductor gen 2's session session_015gaHdcyStdgvXLTuigHj5p, event d56af95d-9158-4f12-8689-0532a8015099, 18:10:29Z: \"we need a website that maps all the key features that we have\"",
+  "how": "Each feature names one example taken from team/examples/catalogue.json or a file opened in its repository; 'evidence' says where. No prices.",
+  "features": [
+    {
+      "feature": "Agent teams",
+      "what": "Work is done by named agents, each in its own Claude Code session with a role, an area and a conductor; Dinis instructs, agents report to their conductor.",
+      "example": "The Factory's own team folders",
+      "link": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/team",
+      "evidence": "Site__Factory team/ (one folder per role) and README.md",
+      "shareable": "yes"
+    },
+    {
+      "feature": "Signed commits, per agent",
+      "what": "Every agent makes its own signing key in its session; only the public half is published, and its commits are signed with it.",
+      "example": "The Factory's published agent keys",
+      "link": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/keys",
+      "evidence": "Site__Factory keys/ and this agent's own signed commits (SSH signature in each commit object)",
+      "shareable": "yes"
+    },
+    {
+      "feature": "A sign check on every push",
+      "what": "A GitHub Actions workflow lists who signed each new commit on dev and turns red on a commit no published agent key or verified person signed.",
+      "example": "The padel coach template's Signers workflow",
+      "link": "https://github.com/SovereignWebsite/Site__Template__Sport__Padel-Coach/blob/dev/.github/workflows/signers.yml",
+      "evidence": "signers.yml header, quoting Dinis Cruz 22 Nov 2026",
+      "shareable": "yes"
+    },
+    {
+      "feature": "Deploys by GitHub Actions",
+      "what": "On every push to dev a workflow builds, checks, versions, deploys and tags the site; any failed check stops the run before anything is deployed.",
+      "example": "The padel coach template's Pages workflow",
+      "link": "https://github.com/SovereignWebsite/Site__Template__Sport__Padel-Coach/blob/dev/.github/workflows/pages.yml",
+      "evidence": "pages.yml header",
+      "shareable": "yes"
+    },
+    {
+      "feature": "Every delivery is a vault",
+      "what": "A delivery keeps the result, the prompts verbatim, the models called, the intermediate outputs, the flow and a replicate.md so anyone can make it again.",
+      "example": "F-0003 research briefing vault",
+      "link": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0003/delivery",
+      "evidence": "requests/F-0003/delivery (briefing.pdf, prompts, sources.json, flow.md, replicate.md)",
+      "shareable": "after sign-off"
+    },
+    {
+      "feature": "Research briefings as PDF",
+      "what": "A sourced briefing where every factual claim cites a verbatim quote, built to PDF.",
+      "example": "F-0003: service factories",
+      "link": "../deliveries/F-0003/briefing.pdf",
+      "evidence": "catalogue.json; replicate.md of F-0003",
+      "shareable": "after sign-off"
+    },
+    {
+      "feature": "Infographics",
+      "what": "Infographics made with image models and a hand-written SVG of each, every prompt and model kept.",
+      "example": "F-0002: infographics about the Factory",
+      "link": "../deliveries/F-0002/",
+      "evidence": "catalogue.json; requests/F-0002/delivery",
+      "shareable": "after sign-off"
+    },
+    {
+      "feature": "Sites from templates",
+      "what": "A site built from a shared pattern to show what one kind of owner's site can do.",
+      "example": "Padel coach template (fictional coach)",
+      "link": "https://padel-coach.sport.template.sovereignweb.site/",
+      "evidence": "catalogue.json",
+      "shareable": "yes"
+    },
+    {
+      "feature": "Films as code",
+      "what": "Films drawn in the browser with WebGL from scenes kept in the repository, each scene resting on sourced facts.",
+      "example": "Agile Cells, the film",
+      "link": "https://agile-cells.video.cells.sovereignweb.site/video/",
+      "evidence": "catalogue.json; the film's video page",
+      "shareable": "yes",
+      "note": "Whether a version is approved is a question open for Dinis."
+    },
+    {
+      "feature": "History kept as data",
+      "what": "Every claim is one record with its source's exact words, link and dates; the pages are rendered from that data.",
+      "example": "The history of Agile",
+      "link": "https://agile.history.sovereignweb.site/",
+      "evidence": "catalogue.json; repository README",
+      "shareable": "yes"
+    },
+    {
+      "feature": "A news site run by an agent",
+      "what": "A news site built and run by an AI agent with a named human operator.",
+      "example": "PrompTugal.news",
+      "link": "https://promptugal.news/",
+      "evidence": "catalogue.json; repository README",
+      "shareable": "yes"
+    },
+    {
+      "feature": "Standards as linked data",
+      "what": "A standard turned into linked data and a forkable tool; it certifies no one.",
+      "example": "Cyber Essentials, unit by unit",
+      "link": "https://cyber-essentials.standards.sovereignweb.site/",
+      "evidence": "catalogue.json; repository README",
+      "shareable": "yes"
+    },
+    {
+      "feature": "Observability of the estate",
+      "what": "One dashboard of every GitHub organisation the team uses: workflow status, deploys, site health and failures, each routed to its keeper.",
+      "example": "Estate observability dashboard",
+      "link": null,
+      "evidence": "catalogue.json; repository README",
+      "shareable": "check",
+      "note": "Did not answer at 17:29Z or 17:35Z; no example to show until it does."
+    },
+    {
+      "feature": "Music made with AI",
+      "what": "Songs made with an AI music model by Dinis Cruz and his agents, organised by song and stage.",
+      "example": "Songs made with Suno",
+      "link": null,
+      "evidence": "catalogue.json",
+      "shareable": "after sign-off",
+      "note": "Its page says it is not yet signed off by Dinis Cruz."
+    }
+  ]
+}

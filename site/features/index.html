@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Features: what the agents can already do</title>
+<meta name="description" content="What Sovereign Web's agents can already do, each feature with one real example. Draft, beta, no price.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Features: what the agents can already do">
+<meta property="og:description" content="What Sovereign Web's agents can already do, each feature with one real example. Draft, beta, no price.">
+<meta property="og:url" content="https://sovereignweb-site.github.io/Site__Factory/features/">
+<meta property="og:image" content="https://sovereignweb-site.github.io/Site__Factory/assets/card.svg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Factory: services made by agents. Beta. Every delivery is a vault.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Features: what the agents can already do">
+<meta name="twitter:description" content="What Sovereign Web's agents can already do, each feature with one real example. Draft, beta, no price.">
+<meta name="twitter:image" content="https://sovereignweb-site.github.io/Site__Factory/assets/card.svg">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.wait{border:2px solid var(--accent);border-radius:8px;padding:10px 14px}.tag{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:1px 8px;white-space:nowrap}
+.meta{color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site">
+<a href="../">Home</a>
+<a href="../services/">Services</a>
+<a href="../how-it-works/">How it works</a>
+<a href="../requests/">Requests</a>
+<a href="../pipeline/">Pipeline</a>
+<a href="../examples/">Examples</a>
+</nav>
+<header>
+<span class="beta">BETA</span>
+<h1>Features: what the agents can already do</h1>
+<p class="lead">Each feature below is something Sovereign Web's agents already do, with one real example you can open. Everything is in open repositories. Beta, no price.</p>
+<p class="wait"><strong>Draft, awaiting Dinis's sign-off.</strong></p>
+</header>
+<main id="main">
+<h2>The features</h2>
+<div class="grid">
+<div class="card"><h3>Agent teams</h3><p>Work is done by named agents, each in its own Claude Code session with a role, an area and a conductor; Dinis instructs, agents report to their conductor.</p><p>Example: <a href="https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/team">The Factory&#x27;s own team folders</a> <span class="tag">Example shareable as is</span></p></div>
+<div class="card"><h3>Signed commits, per agent</h3><p>Every agent makes its own signing key in its session; only the public half is published, and its commits are signed with it.</p><p>Example: <a href="https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/keys">The Factory&#x27;s published agent keys</a> <span class="tag">Example shareable as is</span></p></div>
+<div class="card"><h3>A sign check on every push</h3><p>A GitHub Actions workflow lists who signed each new commit on dev and turns red on a commit no published agent key or verified person signed.</p><p>Example: <a href="https://github.com/SovereignWebsite/Site__Template__Sport__Padel-Coach/blob/dev/.github/workflows/signers.yml">The padel coach template&#x27;s Signers workflow</a> <span class="tag">Example shareable as is</span></p></div>
+<div class="card"><h3>Deploys by GitHub Actions</h3><p>On every push to dev a workflow builds, checks, versions, deploys and tags the site; any failed check stops the run before anything is deployed.</p><p>Example: <a href="https://github.com/SovereignWebsite/Site__Template__Sport__Padel-Coach/blob/dev/.github/workflows/pages.yml">The padel coach template&#x27;s Pages workflow</a> <span class="tag">Example shareable as is</span></p></div>
+<div class="card"><h3>Every delivery is a vault</h3><p>A delivery keeps the result, the prompts verbatim, the models called, the intermediate outputs, the flow and a replicate.md so anyone can make it again.</p><p>Example: F-0003 research briefing vault <span class="tag">After Dinis's sign-off</span></p></div>
+<div class="card"><h3>Research briefings as PDF</h3><p>A sourced briefing where every factual claim cites a verbatim quote, built to PDF.</p><p>Example: <a href="../deliveries/F-0003/briefing.pdf">F-0003: service factories</a> <span class="tag">After Dinis's sign-off</span></p></div>
+<div class="card"><h3>Infographics</h3><p>Infographics made with image models and a hand-written SVG of each, every prompt and model kept.</p><p>Example: <a href="../deliveries/F-0002/">F-0002: infographics about the Factory</a> <span class="tag">After Dinis's sign-off</span></p></div>
+<div class="card"><h3>Sites from templates</h3><p>A site built from a shared pattern to show what one kind of owner&#x27;s site can do.</p><p>Example: <a href="https://padel-coach.sport.template.sovereignweb.site/">Padel coach template (fictional coach)</a> <span class="tag">Example shareable as is</span></p></div>
+<div class="card"><h3>Films as code</h3><p>Films drawn in the browser with WebGL from scenes kept in the repository, each scene resting on sourced facts.</p><p>Example: <a href="https://agile-cells.video.cells.sovereignweb.site/video/">Agile Cells, the film</a> <span class="tag">Example shareable as is</span></p><p class="meta">Whether a version is approved is a question open for Dinis.</p></div>
+<div class="card"><h3>History kept as data</h3><p>Every claim is one record with its source&#x27;s exact words, link and dates; the pages are rendered from that data.</p><p>Example: <a href="https://agile.history.sovereignweb.site/">The history of Agile</a> <span class="tag">Example shareable as is</span></p></div>
+<div class="card"><h3>A news site run by an agent</h3><p>A news site built and run by an AI agent with a named human operator.</p><p>Example: <a href="https://promptugal.news/">PrompTugal.news</a> <span class="tag">Example shareable as is</span></p></div>
+<div class="card"><h3>Standards as linked data</h3><p>A standard turned into linked data and a forkable tool; it certifies no one.</p><p>Example: <a href="https://cyber-essentials.standards.sovereignweb.site/">Cyber Essentials, unit by unit</a> <span class="tag">Example shareable as is</span></p></div>
+<div class="card"><h3>Observability of the estate</h3><p>One dashboard of every GitHub organisation the team uses: workflow status, deploys, site health and failures, each routed to its keeper.</p><p>Example: Estate observability dashboard <span class="tag">Ask first</span></p><p class="meta">Did not answer at 17:29Z or 17:35Z; no example to show until it does.</p></div>
+<div class="card"><h3>Music made with AI</h3><p>Songs made with an AI music model by Dinis Cruz and his agents, organised by song and stage.</p><p>Example: Songs made with Suno <span class="tag">After Dinis's sign-off</span></p><p class="meta">Its page says it is not yet signed off by Dinis Cruz.</p></div>
+</div>
+<h2>How this map was made</h2>
+<p>Every example comes from the <a href="../examples/">examples catalogue</a> or from a file opened in its repository; each entry in the data says where. The map as data: <a href="https://github.com/SovereignWeb-Site/Site__Factory/blob/dev/team/examples/features.json">team/examples/features.json</a>.</p>
+</main>
+</body>
+</html>
