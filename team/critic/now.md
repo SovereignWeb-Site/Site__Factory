@@ -11,9 +11,10 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-04 17:43Z: F-0005 third pass at 7c6b14a. Verdict: ready for Dinis once two small fixes are made (unlink non-"yes" items, the debrief first; Higgsfield showreel to "check"). requests/F-0005/review/critic-3.md.
 - 2026-12-04 17:40Z: F-0005 confirmed at 03321bf. Verdict: ready for Dinis. requests/F-0005/review/critic-3.md (final section).
 - 2026-12-04 19:40Z: delivery-site template (05e395c, 8686fa5, 61d585c) reviewed. Verdict: ready with small fixes (share card as PNG; real card size). team/critic/reviews/delivery-site-template.md.
+- 2026-12-04 19:45Z: template re-checked at eb7c0c1. Verdict: ready.
 
 ## Next
-- Re-check the template when revised; the next delivery; F-0004 when its source is found. F-0004 when its source is found.
+- the next delivery; F-0004 when its source is found. F-0004 when its source is found.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.

@@ -47,3 +47,19 @@ Method: read all three scripts and the stylesheet. Ran the proof myself (Node 22
 
 - The 1280 screenshots in examples/ against my own renders, beyond a look (mine matched in layout).
 - Dark mode in my own render; the stylesheet has a `prefers-color-scheme: dark` block, and the maker's dark screenshots are in examples/.
+
+## Re-check, 19:45Z: eb7c0c1
+
+I re-ran the proof myself (assemble, build and check on F-0002 and F-0003): both print "ok".
+
+| Fix | Result |
+|---|---|
+| 1. Default card | F-0002's drawn card is now `card.png`, PNG 1200 x 630 (looked at: clear title, "Awaiting sign-off" in its corner). check.mjs fails a page whose og:image is an SVG ("og:image is an SVG, which share previews do not show"): tested. **Done.** |
+| 2. Card size | F-0003 now uses its own 1200 x 630 card.png. Both pages state 1200 and 630, read from the file. Changing og:image:height to 600 makes check.mjs fail: tested. **Done.** |
+| 3. Outputs | F-0002's outputs/ now holds all 36 files (it held 6). README says the whole outputs/ moves with a delivery, and empty run folders warn. **Done.** |
+| 4. Sub-cent costs | "under US$0.01", per the maker's test; not re-tested by me. |
+| 5. Em dash entities | A `&#8212;` in the lede makes check.mjs fail: tested. **Done.** |
+| 6. Banner wording | Now "It is shown marked as awaiting sign-off, and shared only after it is signed off.", in step with how-it-works. **Done.** |
+| Plan notes | A sign-off.json without `source` makes check.mjs fail: tested. README notes vault/ is never read. **Done.** |
+
+**Verdict at eb7c0c1: ready.** Nothing left from this review. The template can move to `Template__Delivery-Site` as it is.
