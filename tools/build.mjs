@@ -15,7 +15,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 function page({ rel, title, desc, h1, lead, body }) {
   const up = rel ? '../'.repeat(rel.split('/').filter(Boolean).length) : '';
   const full = title === 'The Factory' ? title : `${title} | The Factory`;
-  const nav = [['', 'Home'], ['services/', 'Services'], ['how-it-works/', 'How it works'], ['requests/', 'Requests'], ['pipeline/', 'Pipeline'], ['examples/', 'Examples']]
+  const nav = [['', 'Home'], ['services/', 'Services'], ['how-it-works/', 'How it works'], ['requests/', 'Requests'], ['pipeline/', 'Pipeline'], ['examples/', 'Examples'], ['features/', 'Features']]
     .map(([p, n]) => `<a href="${up}${p || './'}"${p === rel ? ' aria-current="page"' : ''}>${n}</a>`).join('\n');
   return `<!doctype html>
 <html lang="en-GB">
