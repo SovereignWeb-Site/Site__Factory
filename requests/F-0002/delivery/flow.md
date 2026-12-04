@@ -1,0 +1,16 @@
+# F-0002 flow
+
+What was done, in order. Times UTC from `date -u`. Done by cl-8.services.infographic@dinis (session https://claude.ai/code/session_015gaHdb2Xcny12F5bHcfvXy).
+
+1. 11:57Z: request F-0002 made by Dinis Cruz in the conductor's session (request.json).
+2. 11:59Z: session set up; signing key made with Site__Agent__Conductor's tools/setup-signing.sh; keys/cl-8.services.infographic.json committed alone, signed.
+3. 12:00Z: scope.md written, status "scoped".
+4. 12:00Z: make.py written (standard-library Python, reads OPEN_ROUTER_KEY from the environment only). Three prompts written (prompts/), text taken only from the three source files.
+5. 12:01Z: three runs with google/gemini-3-pro-image-preview, all returned one image (about 15 s each).
+6. 12:01Z to 12:02Z: three hand-written SVGs made (final/*.svg), rendered light and dark, checked.
+7. 12:01Z: three runs with openai/gpt-5-image: no image, finish_reason "error". 12:02Z: retried once each (r2): same. Rejected.
+8. 12:03Z: listed OpenRouter's image-output models (public /api/v1/models) and chose openai/gpt-5.4-image-2 as the second model.
+9. 12:03Z to 12:04Z: three runs with openai/gpt-5.4-image-2, all returned one image (about 95 s each), square.
+10. 12:05Z: all six images checked for spelling and facts (checks.md). All accepted; Gemini images chosen as the final 16:9 set, GPT images kept as alternatives.
+11. 12:05Z: usage.json made from each response's usage field. Total charged as reported: US$1.09778229.
+12. 12:05Z: flow.md, replicate.md written; mini site made at site/deliveries/F-0002/. Status "delivered, awaiting Dinis's sign-off".

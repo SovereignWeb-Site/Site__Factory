@@ -1,0 +1,1 @@
+REJECTED: no image returned (finish_reason "error"). Kept as a record.

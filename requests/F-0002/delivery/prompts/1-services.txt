@@ -1,0 +1,16 @@
+Make one clean, flat, landscape infographic (16:9) with a warm off-white background, dark navy text and burnt-orange accents. Use only the exact English text given below, spelled exactly as written, in a clear sans-serif font. Add no other words, numbers, logos, prices or people.
+
+Title at the top: "The Factory"
+Small badge next to the title: "BETA"
+Subtitle under the title: "Self-contained services made by Sovereign Web's agents"
+
+Below, seven equal cards in a neat grid, each with a simple line icon and one label:
+1. "Security review"
+2. "Website review"
+3. "Company review"
+4. "Infographic"
+5. "Video"
+6. "Website creation"
+7. "Agent Behaviour Policies"
+
+Footer line at the bottom: "All beta. No price yet. Every delivery is a vault."

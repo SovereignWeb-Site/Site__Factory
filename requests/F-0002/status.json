@@ -1,11 +1,32 @@
 {
   "id": "F-0002",
-  "state": "scoped",
+  "state": "delivered",
   "worked_by": "cl-8.services.infographic@dinis",
   "sign_off": "awaiting Dinis's sign-off",
   "history": [
-    {"state": "requested", "at": "2026-12-04T11:57Z"},
-    {"state": "scoped", "at": "2026-12-04T12:00Z"}
+    {
+      "state": "requested",
+      "at": "2026-12-04T11:57Z"
+    },
+    {
+      "state": "scoped",
+      "at": "2026-12-04T12:00Z"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-04T12:01Z"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T12:05Z"
+    },
+    {
+      "state": "delivered",
+      "at": "2026-12-04T12:06Z",
+      "note": "awaiting Dinis's sign-off"
+    }
   ],
-  "updated": "2026-12-04T12:00Z"
+  "updated": "2026-12-04T12:06Z",
+  "published": "site/deliveries/F-0002/",
+  "cost_usd_reported_by_openrouter": 1.09778229
 }

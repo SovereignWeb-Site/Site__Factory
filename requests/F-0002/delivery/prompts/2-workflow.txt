@@ -1,0 +1,13 @@
+Make one clean, flat, landscape infographic (16:9) with a warm off-white background, dark navy text and burnt-orange accents. Use only the exact English text given below, spelled exactly as written, in a clear sans-serif font. Add no other words, numbers, logos, prices or people.
+
+Title at the top: "How a request flows"
+
+Six steps in a single left-to-right row, joined by arrows, each a numbered circle with a simple line icon, a bold step name and a short line under it:
+1. "Request" - "Who asks, what for, and the input"
+2. "Scope" - "What will and will not be made"
+3. "Make" - "Agents work in the open"
+4. "Check" - "Quality checks and a human sign-off"
+5. "Deliver" - "A vault"
+6. "Publish" - "The case is shown"
+
+Footer line at the bottom: "Every prompt and step is kept."

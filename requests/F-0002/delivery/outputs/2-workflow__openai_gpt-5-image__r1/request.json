@@ -1,0 +1,20 @@
+{
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "started": "2026-12-04T12:01:36Z",
+  "body": {
+    "model": "openai/gpt-5-image",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Make one clean, flat, landscape infographic (16:9) with a warm off-white background, dark navy text and burnt-orange accents. Use only the exact English text given below, spelled exactly as written, in a clear sans-serif font. Add no other words, numbers, logos, prices or people.\n\nTitle at the top: \"How a request flows\"\n\nSix steps in a single left-to-right row, joined by arrows, each a numbered circle with a simple line icon, a bold step name and a short line under it:\n1. \"Request\" - \"Who asks, what for, and the input\"\n2. \"Scope\" - \"What will and will not be made\"\n3. \"Make\" - \"Agents work in the open\"\n4. \"Check\" - \"Quality checks and a human sign-off\"\n5. \"Deliver\" - \"A vault\"\n6. \"Publish\" - \"The case is shown\"\n\nFooter line at the bottom: \"Every prompt and step is kept.\"\n"
+      }
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "usage": {
+      "include": true
+    }
+  }
+}

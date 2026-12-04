@@ -1,0 +1,20 @@
+{
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "started": "2026-12-04T12:01:36Z",
+  "body": {
+    "model": "openai/gpt-5-image",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Make one clean, flat, landscape infographic (16:9) with a warm off-white background, dark navy text and burnt-orange accents. Use only the exact English text given below, spelled exactly as written, in a clear sans-serif font. Add no other words, numbers, logos, prices or people.\n\nTitle at the top: \"The Factory\"\nSmall badge next to the title: \"BETA\"\nSubtitle under the title: \"Self-contained services made by Sovereign Web's agents\"\n\nBelow, seven equal cards in a neat grid, each with a simple line icon and one label:\n1. \"Security review\"\n2. \"Website review\"\n3. \"Company review\"\n4. \"Infographic\"\n5. \"Video\"\n6. \"Website creation\"\n7. \"Agent Behaviour Policies\"\n\nFooter line at the bottom: \"All beta. No price yet. Every delivery is a vault.\"\n"
+      }
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "usage": {
+      "include": true
+    }
+  }
+}

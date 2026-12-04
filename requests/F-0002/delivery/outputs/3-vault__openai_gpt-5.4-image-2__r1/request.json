@@ -1,0 +1,20 @@
+{
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "started": "2026-12-04T12:03:02Z",
+  "body": {
+    "model": "openai/gpt-5.4-image-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Make one clean, flat, landscape infographic (16:9) with a warm off-white background, dark navy text and burnt-orange accents. Use only the exact English text given below, spelled exactly as written, in a clear sans-serif font. Add no other words, numbers, logos, prices or people.\n\nTitle at the top: \"A delivery is a vault\"\nSubtitle: \"Not just the result\"\n\nIn the centre, a simple open vault or strongbox. Around it, five labelled items, each with a simple line icon:\n1. \"The result\"\n2. \"The prompts\"\n3. \"Everything made on the way\"\n4. \"The flow\"\n5. \"How to replicate it\"\n\nFooter line at the bottom: \"Anyone can make it again.\"\n"
+      }
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "usage": {
+      "include": true
+    }
+  }
+}
