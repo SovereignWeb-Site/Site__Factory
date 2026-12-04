@@ -4,6 +4,7 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 
 ## 2026-12-04T17:32Z
 - Board: team/pipeline/board.json (16 items) and site/pipeline/ (awaiting sign-off). Flow: team/pipeline/flow.md.
-- Requests filed: F-0006 padel movie drafts, F-0007 Richard guided-tour PDF, F-0008 tracking-model video, F-0009 padel coaches row, F-0010 Lambda film and design pages. F-0004 and F-0005 left to cl-8.services.examples.
+- Requests filed: F-0006 padel movie drafts, F-0007 guided-tour PDF of a person's website (name withheld until consent), F-0008 tracking-model video, F-0009 padel coaches row, F-0010 Lambda film and design pages. F-0004 and F-0005 left to cl-8.services.examples.
 - Not regenerated: site/requests/ (tools/build.mjs, the site agent's page) will list F-0006 to F-0010 when it next runs.
 - Gaps: asks earlier than the event pages read; sessions outside cl-8; the hub trailer v0.2 ask not found at source.
+- 17:34Z: conductor gen 2's fixes: private person's name withheld in the page, board.json, requests F-0006 to F-0010 and flow.md (as 89362f9); session links removed from the public page (agent names instead); nav adds Pipeline and Examples.

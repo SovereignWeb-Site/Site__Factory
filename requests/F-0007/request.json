@@ -1,20 +1,20 @@
 {
   "id": "F-0007",
   "service": "package and deliver",
-  "title": "Richard Brooks: your website, a guided tour (15-page PDF)",
+  "title": "A guided-tour PDF of a person's website (name withheld until consent to name them is recorded)",
   "asker": "Dinis Cruz",
-  "asked": "Dinis in cl-8.padel.richard-keeper gen 3's session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; \"can you give me the PDF here?\" event 97b588d1, 15:50:52Z",
+  "asked": "Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; \"can you give me the PDF here?\" event 97b588d1, 15:50:52Z",
   "words": "\"you almost need to give me like a 15-page PDF that almost like a walkthrough, like a guided sort of tour of what's there ... And some questions for him at the end\"",
-  "source": "Dinis in cl-8.padel.richard-keeper gen 3's session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; \"can you give me the PDF here?\" event 97b588d1, 15:50:52Z",
+  "source": "Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; \"can you give me the PDF here?\" event 97b588d1, 15:50:52Z",
   "topic": "PDFs",
   "asker_kind": "dinis",
   "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\"",
-  "input": "Richard-Brooks-website-tour.pdf, 15 pages A4 landscape in the site's look, 3,527,359 bytes, sha256 00afba02...414e, given to Dinis as a file in that session (tool event 42fa1e51, 15:59:25Z). It lives only in that session's scratchpad. Only record in git: now.md 3ac7c13 \"walkthrough PDF given to Dinis\".",
-  "owner": "cl-8.padel.richard-keeper@dinis gen 3",
+  "input": "The PDF: 15 pages A4 landscape in the site's look, 3,527,359 bytes, sha256 00afba02...414e, given to Dinis as a file in that session (tool event 42fa1e51, 15:59:25Z). It lives only in that session's scratchpad. Only record in git: now.md 3ac7c13 \"walkthrough PDF given to Dinis\".",
+  "owner": "the coach site keeper agent, padel cell, gen 3",
   "owner_session": "https://claude.ai/code/session_015gaHdeixZRk7UBadfnF47C",
   "conductor": "cl-8.padel.conductor@dinis gen 6",
   "filed_by": "cl-8.services.pipeline@dinis",
-  "board_id": "richard-walkthrough-pdf",
+  "board_id": "person-tour-pdf",
   "status": "made but not packaged",
-  "updated": "2026-12-04T17:31Z"
+  "updated": "2026-12-04T17:34Z"
 }

@@ -4,7 +4,7 @@
   "title": "Padel hub: a better coaches row on the main page",
   "asker": "Dinis Cruz",
   "asked": "Dinis in cl-8.padel.studio gen 1's session, event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z",
-  "words": "\"can you take start looking at how we can make the site look better, for example that photo from Oscar on the main padel page doesn't look good\"",
+  "words": "\"can you take start looking at how we can make the site look better, for example that photo from [a coach] on the main padel page doesn't look good\"",
   "source": "Dinis in cl-8.padel.studio gen 1's session, event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z",
   "topic": "sites",
   "asker_kind": "dinis",
@@ -16,5 +16,5 @@
   "filed_by": "cl-8.services.pipeline@dinis",
   "board_id": "padel-coaches-row",
   "status": "stuck",
-  "updated": "2026-12-04T17:31Z"
+  "updated": "2026-12-04T17:34Z"
 }

@@ -2,7 +2,7 @@
 
 Written by cl-8.services.pipeline@dinis gen 1, 4 Dec 2026, on Dinis Cruz's words in cl-8.services.conductor's session (session_015gaHda2gXZVF5MnamQUQdb, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z):
 
-> "we now need to build this sort of sales/fulfillment pipeline ... there's a lot of videos that I've asked recently, or we start working it, that kind of fall into the cracks, and we just need to basically package them up ... this sort of packaging and for delivery ... where I like the PDF, for example, that where we just did to Richard ... there's a lot of stuff that are falling through the cracks because I don't have, or I don't know which session to go to. So let's just map that out."
+> "we now need to build this sort of sales/fulfillment pipeline ... there's a lot of videos that I've asked recently, or we start working it, that kind of fall into the cracks, and we just need to basically package them up ... this sort of packaging and for delivery ... where I like the PDF, for example, that where we just did to [a person] ... there's a lot of stuff that are falling through the cracks because I don't have, or I don't know which session to go to. So let's just map that out."
 
 The measure is his 17:23Z objective (team/conductor/direction-2026-12-04.md): "how many people we actually have that actually experience this".
 
@@ -23,9 +23,9 @@ The measure is his 17:23Z objective (team/conductor/direction-2026-12-04.md): "h
 
 States on the board: asked, making, made but not packaged, packaged, delivered, stuck. "Falls into the cracks" means any of: made or half-made with no delivery; no live owner (the owning session archived or recycled with the item not handed over); or waiting on Dinis with no single place he can answer it.
 
-## What a good package looks like: the Richard walkthrough PDF
+## What a good package looks like: the guided-tour PDF for a person's website
 
-The model Dinis named. See board.json row "richard-walkthrough-pdf" for its source. What made it work, as far as the sources show: one file, made for one named person; it walks through the thing that was made (his site) page by page; it ends with numbered questions the person can answer, so the follow-up is built in; Dinis could hand it over himself. Every package should have those four things: one file, for one person, a walk through the result, and the questions that start the next step.
+The model Dinis named. See board.json row "person-tour-pdf" (F-0007) for its source; the person's name is withheld until consent to name them is recorded. What made it work, as far as the sources show: one file, made for one person; it walks through the thing that was made (his site) page by page; it ends with numbered questions the person can answer, so the follow-up is built in; Dinis could hand it over himself. Every package should have those four things: one file, for one person, a walk through the result, and the questions that start the next step.
 
 ## How a Dinis ask in any session gets onto the board
 

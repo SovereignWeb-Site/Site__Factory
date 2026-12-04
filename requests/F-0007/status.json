@@ -1,20 +1,20 @@
 {
   "id": "F-0007",
   "state": "made but not packaged",
-  "who": "cl-8.padel.richard-keeper@dinis gen 3",
+  "who": "the coach site keeper agent, padel cell, gen 3",
   "conductor": "cl-8.padel.conductor@dinis gen 6",
-  "missing": "Not in git or a vault; no replicate.md or build steps; no link or QR; no record that it reached Richard; Q3 (contact) and Q4 (other accounts' clips) open; the PDF asks about his old News and Sponsors pages, which the keeper flagged for Dinis to check before sending.",
-  "next": "Keeper puts the PDF, its build script and replicate.md in a vault before the session ends; Dinis says whether and how it goes to Richard (link or QR via Send).",
-  "next_who": "cl-8.padel.richard-keeper gen 3, then Dinis",
-  "needs_dinis": "Has the PDF gone to Richard? Check the News and Sponsors question; answer Q3 and Q4.",
+  "missing": "Not in git or a vault; no replicate.md or build steps; no link or QR; no record that it reached the person; Q3 (contact) and Q4 (other accounts' clips) open; the PDF asks about their old News and Sponsors pages, which the keeper flagged for Dinis to check before sending.",
+  "next": "Keeper puts the PDF, its build script and replicate.md in a vault before the session ends; Dinis says whether and how it goes to the person (link or QR via Send).",
+  "next_who": "the coach site keeper agent (gen 3), then Dinis",
+  "needs_dinis": "Has the PDF gone to the person? Check the News and Sponsors question; answer Q3 and Q4.",
   "sign_off": "awaiting Dinis",
   "history": [
     {
       "state": "made but not packaged",
-      "at": "2026-12-04T17:31Z",
+      "at": "2026-12-04T17:34Z",
       "by": "cl-8.services.pipeline@dinis",
       "note": "filed from the pipeline board"
     }
   ],
-  "updated": "2026-12-04T17:31Z"
+  "updated": "2026-12-04T17:34Z"
 }
