@@ -10,10 +10,13 @@ for line in sys.stdin:
     r = line.strip()
     if not r: continue
     d = os.path.join(work, r.replace("/", "__"))
-    if not os.path.isdir(d):
-        subprocess.run(["git", "clone", "-q", "--bare", f"--shallow-since={since}", "--no-single-branch", f"https://github.com/{r}", d], timeout=120, capture_output=True)
-    else:
-        subprocess.run(["git", "-C", d, "fetch", "-q", "--all"], timeout=120, capture_output=True)
+    try:
+        if not os.path.isdir(d):
+            subprocess.run(["git", "clone", "-q", "--bare", f"--shallow-since={since}", "--no-single-branch", f"https://github.com/{r}", d], timeout=120, capture_output=True)
+        else:
+            subprocess.run(["git", "-C", d, "fetch", "-q", "--all"], timeout=120, capture_output=True)
+    except subprocess.TimeoutExpired:
+        out.setdefault("skipped", []).append({"repo": r, "why": "clone or fetch took over 120 s"}); continue
     log = subprocess.run(["git", "-C", d, "log", "--all", f"--since={since}", f"--until={until}", "--format=%h%x09%cI%x09%s"], capture_output=True, text=True).stdout
     seen, commits = set(), []
     for l in log.splitlines():
@@ -23,8 +26,17 @@ for line in sys.stdin:
     commits.sort(key=lambda c: c["at"])
     if commits: out["repos"].append({"repo": r, "commits": len(commits), "log": commits})
 withheld = {l.strip() for l in open("team/examples/withheld.txt") if l.strip() and not l.startswith("#")}
+import re
+tokens = set()
+for w in withheld:
+    last = w.split("__")[-1]
+    tokens.add(last.replace("-", "[- ]?"))
+    tokens.update(t for t in last.split("-") if len(t) > 3 and t not in {"Site", "Folk", "Market", "Cheese", "Heritage", "Evolution"})
+name_re = re.compile(r"\b(" + "|".join(sorted(tokens, key=len, reverse=True)) + r")\b", re.I)
 n = 0
 for x in out["repos"]:
+    for c in x["log"]:
+        c["subject"] = name_re.sub("[withheld]", c["subject"])
     if x["repo"] in withheld:
         n += 1; x["repo"] = f"withheld {n} (needs consent)"; x["log"] = []
 out["repos"].sort(key=lambda x: -x["commits"])
