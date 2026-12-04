@@ -29,11 +29,11 @@
     },
     {
       "state": "checking",
-      "at": "2026-12-04T19:47Z",
+      "at": "2026-12-04T19:46Z",
       "note": "critic: ready for Dinis (critic-2.md a6ca925; re-check of a0714da onwards, f1f57e9); leftover fixed in 8eef6e8. Awaiting Dinis; infographics and deck next"
     }
   ],
-  "updated": "2026-12-04T19:47Z",
+  "updated": "2026-12-04T19:46Z",
   "published": "site/deliveries/F-0011/",
   "cost_usd_reported_by_openrouter": 0.5249376,
   "cost_note": "OpenRouter usage field for the ChatGPT pass only; this agent's own session is counted by the conductor from get_session"
