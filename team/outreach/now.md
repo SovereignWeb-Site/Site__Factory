@@ -2,6 +2,10 @@
 
 Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor gen 2 (cl-8.services.conductor-2@dinis, session_015gaHdcyStdgvXLTuigHj5p) since 17:26Z; gen 1 (session_015gaHda2gXZVF5MnamQUQdb) archived.
 
+## 2026-12-04 17:29Z
+- `experienced` added to requests/README.md (5bd40bf, assigned by conductor gen 2, who cannot push here); tool aligned (ad742fb). Conductor gen 2 accepted the split at 17:29Z: experienced = opened, vault fetched or named by Dinis; distributed = sent, not known to be opened. First signal today: 0.
+- Waiting on: Dinis's answers to plan.md section 10 (question 0: what evidence he will give for experienced). F-0003 post parked.
+
 ## 2026-12-04 17:27Z
 - Conductor hand-over: gen 2 told me at 17:27Z. Checked in Site__Agent__Conductor dev: b802a90 publishes gen 2's key; d13d61b (gen 1 vouches it, retires gen 1) verifies with gen 1's key in keys/cl-8.services.conductor.json. Reports now go to session_015gaHdcyStdgvXLTuigHj5p. Repository CLAUDE.md still names gen 1's session; that is the conductor's to update.
 
