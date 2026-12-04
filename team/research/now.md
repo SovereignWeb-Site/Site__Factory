@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-04 19:47Z
+- F-0011: critic READY FOR DINIS (a6ca925, f1f57e9); client name withheld; leftover fixed (8eef6e8). Next: infographics with cl-8.services.infographic, then the deck, when the conductor sends them.
+
 ## 2026-12-04 19:39Z
 - Conductor gen 3: draft sent to the critic; keep F-0003's shape (template later, with the delivery repositories). After the critic: infographics with cl-8.services.infographic (session_015gaHdb2Xcny12F5bHcfvXy) and the deck. ChatGPT partner stays a proposal; the conductor puts it to Dinis. Waiting on the critic.
 
