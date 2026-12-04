@@ -1,0 +1,20 @@
+{
+  "id": "F-0010",
+  "state": "made but not packaged",
+  "who": "cl-8.aws.lambda@dinis gen 4",
+  "conductor": "cl-8.aws.conductor@dinis gen 5",
+  "missing": "Confirm the live deploy; a recording of the film as a video file; a PDF walk-through; the fuller studio film brief was never sent.",
+  "next": "Owner confirms the deploy; Dinis answers the two carried questions (images sooner; brief the studio for the fuller film).",
+  "next_who": "cl-8.aws.lambda gen 4, Dinis",
+  "needs_dinis": "Make the images before 7 Dec? Send the studio a brief for the fuller animated film?",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "made but not packaged",
+      "at": "2026-12-04T17:31Z",
+      "by": "cl-8.services.pipeline@dinis",
+      "note": "filed from the pipeline board"
+    }
+  ],
+  "updated": "2026-12-04T17:31Z"
+}

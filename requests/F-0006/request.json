@@ -1,0 +1,20 @@
+{
+  "id": "F-0006",
+  "service": "package and deliver",
+  "title": "Padel explainer videos: three silent drafts (bandeja, lob, left or right side)",
+  "asker": "Dinis Cruz",
+  "asked": "Dinis in cl-8.maestro's session, about 04:34Z, quoted in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/cl-8.padel-movie.conductor.md (dev 43eb018)",
+  "words": "\"let's create videos like this, and eventually I'll get the guys to narrate it ... let's create these really powerful videos and see if we can get some good traction on Instagram\"",
+  "source": "Dinis in cl-8.maestro's session, about 04:34Z, quoted in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/cl-8.padel-movie.conductor.md (dev 43eb018)",
+  "topic": "videos and music",
+  "asker_kind": "dinis",
+  "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\"",
+  "input": "Bandeja draft 2 (42 s), lob draft 2 (39 s), sides draft 3 (33 s), silent, wording checked by the padel cell; render code in Site__Agent__Conductor (423dad4, ef0b3fd, b229685). The MP4s lived only in gen 1's scratchpad and went when it was archived (gen 1 result d60218d7, 11:09Z).",
+  "owner": "cl-8.padel-movie.conductor@dinis gen 2",
+  "owner_session": "https://claude.ai/code/session_015gaHddWJGpefSjq2FFMHqq",
+  "conductor": "cl-8.padel-movie.conductor@dinis (reports to cl-8.maestro gen 8)",
+  "filed_by": "cl-8.services.pipeline@dinis",
+  "board_id": "padel-movie-drafts",
+  "status": "made but not packaged",
+  "updated": "2026-12-04T17:31Z"
+}
