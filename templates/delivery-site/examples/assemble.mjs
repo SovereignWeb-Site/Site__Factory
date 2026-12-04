@@ -24,11 +24,7 @@ const lead = f => unesc((fs.readFileSync(path.join(ROOT, f), 'utf8').match(/<p c
   for (const f of ['flow.md', 'replicate.md', 'checks.md', 'make.py']) cp(`${V}/${f}`, path.join(D, f));
   cp(`${V}/prompts`, path.join(D, 'prompts'));
   cp(`${V}/final`, path.join(D, 'result'));
-  // outputs: names and rejection notes only (the full runs stay in Site__Factory)
-  for (const o of fs.readdirSync(path.join(ROOT, V, 'outputs'))) {
-    fs.mkdirSync(path.join(D, 'outputs', o), { recursive: true });
-    const rej = path.join(ROOT, V, 'outputs', o, 'REJECTED.txt'); if (fs.existsSync(rej)) fs.copyFileSync(rej, path.join(D, 'outputs', o, 'REJECTED.txt'));
-  }
+  cp(`${V}/outputs`, path.join(D, 'outputs')); // every run, rejected ones included
   // models.json from usage.json (as OpenRouter reported it) and the request bodies (parameters)
   const usage = j(`${V}/usage.json`); const byModel = {};
   for (const r of usage.runs) {
@@ -74,6 +70,7 @@ const lead = f => unesc((fs.readFileSync(path.join(ROOT, f), 'utf8').match(/<p c
   cp(`${V}/briefing.pdf`, path.join(D, 'result/briefing.pdf'));
   cp(`${V}/renders`, path.join(D, 'outputs/renders'));
   cp(`${V}/renders/page-1.png`, path.join(D, 'result/preview.png'));
+  cp('site/deliveries/F-0003/card.png', path.join(D, 'card.png')); // its 1200 by 630 share card (made by card.js)
   // checks.md: the reviews, in order
   const reviews = ['critic.md', 'critic-2.md', 'strategy.md'].filter(f => fs.existsSync(path.join(ROOT, R, 'review', f)));
   put(path.join(D, 'checks.md'), '# F-0003 checks\n\n' + reviews.map(f => fs.readFileSync(path.join(ROOT, R, 'review', f), 'utf8').replace(/^# /m, '## ').replace(/^(#{2,5}) /gm, (m, h, o) => o === 0 ? m : '#' + h + ' ').trim()).join('\n\n') + '\n');
@@ -88,7 +85,7 @@ const lead = f => unesc((fs.readFileSync(path.join(ROOT, f), 'utf8').match(/<p c
     id: 'F-0003', title: 'Research briefing on service factories',
     summary: lead('site/deliveries/F-0003/index.html').replace(/ Beta\.$/, ''),
     base_url: `${FACTORY}deliveries/F-0003/`, factory_url: FACTORY,
-    card: 'result/preview.png', card_alt: 'The first page of the briefing: its title, byline and opening paragraphs.',
+    card: 'card.png', card_alt: 'Service factories: from the production line to agent-made services. A research briefing by the Factory. Beta.',
     result: [{ file: 'result/briefing.pdf', kind: 'pdf', title: 'Read the briefing (PDF, A4, 6 pages)', preview: 'result/preview.png', alt: 'The first page of the briefing: its title, byline and opening paragraphs.' }],
   });
 }

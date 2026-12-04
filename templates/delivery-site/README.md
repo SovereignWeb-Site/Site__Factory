@@ -18,7 +18,7 @@ Until `sign-off.json` exists, the page carries an "Awaiting sign-off" banner abo
 
 | File | Needed | What |
 |---|---|---|
-| `delivery.json` | yes | `id`, `title`, `summary`, `base_url` (the site's public address, for the cards), `factory_url`, `repository`, `card` and `card_alt` (optional: otherwise a card is drawn), `result_intro`, `result` (list below), `result_groups` (optional: `[{title, note, files}]`). |
+| `delivery.json` | yes | `id`, `title`, `summary`, `base_url` (the site's public address, for the cards), `factory_url`, `repository`, `card` and `card_alt` (optional: a PNG or JPEG, best 1200 by 630; otherwise a card is drawn and rendered to PNG with Playwright), `result_intro`, `result` (list below), `result_groups` (optional: `[{title, note, files}]`). |
 | `request.json` | yes | As in Site__Factory `requests/README.md`: `asker`, `asked`, `words` (verbatim), `source`, `service`, `input`. |
 | `status.json` | yes | `state`, `updated`, `history` `[{state, at, note}]`. |
 | `models.json` | yes | `external` `[{model, via, parameters, runs, rejected, prompt_tokens, completion_tokens, cost_usd, note}]`, `agent_sessions` `[{agent, session, for, cost_usd}]`, `total_cost_usd`, `cost_note`. Leave a cost out when it was not measured: the page says "not recorded". |
@@ -26,7 +26,8 @@ Until `sign-off.json` exists, the page carries an "Awaiting sign-off" banner abo
 | `prompts/` | should | Every prompt, verbatim, as text files. Shown in full. |
 | `outputs/` | should | Everything made on the way, one folder per run; a `REJECTED.txt` in a run marks it rejected. Listed by name. |
 | `result/` | yes | The deliverable's files. |
-| `sign-off.json` | at sign-off | `{signed_by, signed_at, commit, words, source}`, written from the signer's own words read at source. |
+| `sign-off.json` | at sign-off | `{signed_by, signed_at, commit, words, source}`, written from the signer's own words read at source; `source` (with the event id) is required. |
+| `vault/` | if needed | Encrypted only, for anything that names a partner, client or private person. build.mjs never reads it, so nothing in it is published. |
 
 A `result` item: `{file, kind: "image" | "video" | "pdf" | "file", title, alt, caption, preview, width, height}`. Images and previews need `alt`.
 
@@ -37,7 +38,7 @@ node build.mjs <delivery-dir>               # writes <delivery-dir>/site/
 node check.mjs <delivery-dir>/site          # must print ok
 ```
 
-Node 18 or later, no packages. `check.mjs` checks the tags (absolute card URLs), no scripts or external resources, links and anchors, alt text, one h1 and headings in order, no em dashes outside quoted or verbatim text, the result first and the sections in order, and the banner exactly when `sign-off.json` is missing.
+Node 18 or later, no packages. If Playwright is installed, build.mjs renders the drawn share card to PNG (share previews do not show SVG); without it, give a raster `card`. `check.mjs` checks the tags (absolute card URLs; the card a raster image inside the site, its stated size its real size), no scripts or external resources, links and anchors, alt text, one h1 and headings in order, no em dashes outside quoted or verbatim text, the result first and the sections in order, and the banner exactly when `sign-off.json` is missing. It warns when a run folder in `outputs/` holds no output, since the page says everything made on the way is kept.
 
 ## The proof: F-0002 and F-0003
 
@@ -50,7 +51,7 @@ for f in F-0002 F-0003; do
 done
 ```
 
-Screenshots of both, at 360 and 1280 wide, light and dark, are in `examples/screenshots/` (1280 ones scaled to 640 to keep the repository small). Both pages passed `check.mjs` and had no horizontal scroll at either width.
+F-0002's whole `outputs/` is copied, so the page's "everything made on the way" is true; when a delivery moves to its own repository, its whole `outputs/` must move with it. Screenshots of both, at 360 and 1280 wide, light and dark, are in `examples/screenshots/` (1280 ones scaled to 640 to keep the repository small). Both pages passed `check.mjs` and had no horizontal scroll at either width.
 
 ## Not decided here
 

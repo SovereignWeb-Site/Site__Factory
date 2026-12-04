@@ -10,10 +10,15 @@
 //   outputs/        everything made on the way (listed by name)
 //   sign-off.json   {signed_by, signed_at, commit, words, source}; until it exists the page carries
 //                   an "awaiting sign-off" banner
-// No dependencies (Node 18 or later). Static output: HTML, CSS, SVG and the delivery's own files.
+// No packages needed (Node 18 or later). The default share card is drawn as SVG and rendered to a 1200 by 630 PNG
+// with Playwright when it is installed (share previews do not show SVG); without Playwright, give delivery.json a
+// raster `card`. vault/ is never read: nothing in it is published.
+// Static output: HTML, CSS, SVG and the delivery's own files.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+import { imageSize } from './imgsize.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -93,8 +98,20 @@ fs.copyFileSync(path.join(HERE, 'assets', 'delivery.css'), path.join(OUT, 'deliv
 // ---- share card (SVG, made here, no external fonts)
 const words = s => { const w = String(s).split(/\s+/); const ls = ['']; for (const x of w) { if ((ls[ls.length - 1] + ' ' + x).trim().length > 34 && ls.length < 3) ls.push(x); else ls[ls.length - 1] = (ls[ls.length - 1] + ' ' + x).trim(); } return ls; };
 const cardLines = words(title);
-fs.writeFileSync(path.join(OUT, 'card.svg'), `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#101311"/><text x="80" y="120" font-family="Helvetica,Arial,sans-serif" font-size="34" fill="#8fe0b4">${esc(id)} · a Factory delivery · beta</text>${cardLines.map((l, k) => `<text x="80" y="${240 + k * 84}" font-family="Georgia,serif" font-size="72" fill="#ecebe6">${esc(l)}</text>`).join('')}<text x="80" y="560" font-family="Helvetica,Arial,sans-serif" font-size="30" fill="${signoff ? '#8fe0b4' : '#ffc857'}">${signoff ? 'Signed off' : 'Awaiting sign-off'}</text></svg>\n`);
-const card = d.card ? copy(d.card) : 'card.svg';
+const cardSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#101311"/><text x="80" y="120" font-family="Helvetica,Arial,sans-serif" font-size="34" fill="#8fe0b4">${esc(id)} · a Factory delivery · beta</text>${cardLines.map((l, k) => `<text x="80" y="${240 + k * 84}" font-family="Georgia,serif" font-size="72" fill="#ecebe6">${esc(l)}</text>`).join('')}<text x="80" y="560" font-family="Helvetica,Arial,sans-serif" font-size="30" fill="${signoff ? '#8fe0b4' : '#ffc857'}">${signoff ? 'Signed off' : 'Awaiting sign-off'}</text></svg>\n`;
+fs.writeFileSync(path.join(OUT, 'card.svg'), cardSvg);
+let card = d.card ? copy(d.card) : null;
+if (!card) {
+  try {
+    const req = createRequire(import.meta.url); let pw;
+    try { pw = req('playwright'); } catch { pw = req(req.resolve('playwright', { paths: [process.cwd(), '/usr/lib/node_modules', '/usr/local/lib/node_modules'] })); }
+    const b = await pw.chromium.launch(); const p = await b.newPage({ viewport: { width: 1200, height: 630 } });
+    await p.setContent(`<!doctype html><html><body style="margin:0">${cardSvg}</body></html>`);
+    await p.screenshot({ path: path.join(OUT, 'card.png') }); await b.close(); card = 'card.png';
+  } catch (e) { card = 'card.svg'; console.warn('warning: Playwright not found, so the share card is SVG, which share previews do not show: give delivery.json a PNG or JPEG `card`'); }
+}
+const cardSize = card.endsWith('.svg') ? { width: 1200, height: 630 } : imageSize(path.join(OUT, card)) || {};
+
 const cardAlt = d.card_alt || `${title}. ${signoff ? 'Signed off.' : 'Awaiting sign-off.'}`;
 
 // ---- sections
@@ -134,7 +151,8 @@ if (fs.existsSync(pdir)) {
   }).join('\n');
 }
 if (models) {
-  const money = v => (v === undefined || v === null || v === '') ? '<span class="meta">not recorded</span>' : `US$${Number(v).toFixed(2)}`;
+  const money = v => (v === undefined || v === null || v === '') ? '<span class="meta">not recorded</span>'
+    : (Number(v) > 0 && Number(v) < 0.005) ? 'under US$0.01' : `US$${Number(v).toFixed(2)}`;
   if ((models.external || []).length) {
     how += `<h3>Models called</h3>\n<div class="table"><table><thead><tr><th scope="col">Model</th><th scope="col">Via</th><th scope="col">Parameters</th><th scope="col">Runs</th><th scope="col">Tokens in / out</th><th scope="col">Cost</th></tr></thead><tbody>${models.external.map(m => `<tr><td><code>${esc(m.model)}</code>${m.note ? `<br><span class="meta">${inline(m.note)}</span>` : ''}</td><td>${esc(m.via || '')}</td><td>${m.parameters && Object.keys(m.parameters).length ? Object.entries(m.parameters).map(([k, v]) => `<code>${esc(k)}=${esc(typeof v === 'object' ? JSON.stringify(v) : v)}</code>`).join(' ') : '<span class="meta">defaults</span>'}</td><td>${esc(m.runs ?? '')}${m.rejected ? ` <span class="meta">(${esc(m.rejected)} rejected)</span>` : ''}</td><td>${esc(m.prompt_tokens ?? '')} / ${esc(m.completion_tokens ?? '')}</td><td>${money(m.cost_usd)}</td></tr>`).join('')}</tbody></table></div>`;
   } else how += `<h3>Models called</h3>\n<p>No external model was called.</p>`;
@@ -147,6 +165,7 @@ if (models) {
 const odir = path.join(SRC, 'outputs');
 if (fs.existsSync(odir)) {
   const os_ = fs.readdirSync(odir).filter(f => !f.startsWith('.')).sort();
+  for (const o of os_) { const p = path.join(odir, o); if (fs.statSync(p).isDirectory()) { const inside = fs.readdirSync(p); if (!inside.length || inside.every(x => x === 'REJECTED.txt')) console.warn(`warning: outputs/${o} holds no output (only ${inside.length ? 'REJECTED.txt' : 'nothing'}): the page says everything made on the way is kept`); } }
   how += `<h3>Everything made on the way</h3>\n<p>${os_.length} intermediate output${os_.length === 1 ? '' : 's'}, rejected ones included, kept in the delivery's <code>outputs/</code>${d.repository ? ` (<a href="${esc(d.repository)}">the repository</a>)` : ''}:</p>\n<ul class="cols">${os_.map(f => `<li><code>${esc(f)}</code>${fs.existsSync(path.join(odir, f, 'REJECTED.txt')) ? ' <span class="meta">rejected</span>' : ''}</li>`).join('')}</ul>`;
 }
 section('how', 'How it was made', how);
@@ -174,7 +193,7 @@ const hist = (st.history || []).map(h => `<li><strong>${esc(h.state)}</strong> $
 section('state', 'State and sign-off', `<p>State: <span class="status s-${esc(st.state || 'unknown')}">${esc(st.state || 'unknown')}</span>${st.updated ? ` <span class="meta">updated ${esc(st.updated)}</span>` : ''}</p>
 ${hist ? `<ol class="history">${hist}</ol>` : ''}
 ${signoff ? `<p class="ok">Signed off by ${esc(signoff.signed_by)} on ${esc(signoff.signed_at)}${signoff.commit ? `, for commit <code>${esc(signoff.commit)}</code>` : ''}.</p>${signoff.words ? `<blockquote class="words"><p>${inline(signoff.words)}</p></blockquote>` : ''}${signoff.source ? `<p class="meta">Source: ${inline(signoff.source)}</p>` : ''}`
-  : `<p class="wait">Awaiting sign-off. Until it is signed off this delivery is shown here only, and not shared anywhere else.</p>`}`);
+  : `<p class="wait">Awaiting sign-off. Until it is signed off, this delivery is shown marked as awaiting sign-off, and shared only after it is signed off.</p>`}`);
 
 // ---- page
 const nav = [['result', 'Result'], ['request', 'Request'], ['how', 'How it was made'], ['flow', 'Flow'], ['replicate', 'Replicate'], ['checks', 'Checks'], ['state', 'Sign-off']]
@@ -192,8 +211,8 @@ const html = `<!doctype html>
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${esc(base)}">
 <meta property="og:image" content="${esc(base + card)}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="${cardSize.width}">
+<meta property="og:image:height" content="${cardSize.height}">
 <meta property="og:image:alt" content="${esc(cardAlt)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(`${id}: ${title}`)}">
@@ -210,7 +229,7 @@ ${nav.map(([k, n]) => `<a href="#${k}">${n}</a>`).join('\n')}
 <p class="kicker">${esc(id)} · ${esc(req.service || 'delivery')} · <span class="beta">beta</span></p>
 <h1>${esc(title)}</h1>
 ${summary ? `<p class="lede">${inline(summary)}</p>` : ''}
-${signoff ? '' : `<p class="wait banner" role="note"><strong>Awaiting sign-off.</strong> This delivery has not been signed off yet: it is shown here only, and not shared anywhere else until it is.</p>`}
+${signoff ? '' : `<p class="wait banner" role="note"><strong>Awaiting sign-off.</strong> This delivery has not been signed off yet. It is shown marked as awaiting sign-off, and shared only after it is signed off.</p>`}
 </header>
 <main id="main">
 ${S.join('\n')}

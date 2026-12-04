@@ -8,6 +8,7 @@
 // Exits 1 on any problem. No dependencies.
 import fs from 'node:fs';
 import path from 'node:path';
+import { imageSize } from './imgsize.mjs';
 
 const SITE = path.resolve(process.argv[2] || 'site');
 const SRC = path.resolve(process.argv[3] || path.dirname(SITE));
@@ -17,7 +18,7 @@ const problems = []; const bad = (f, m) => problems.push(`${path.relative(SITE, 
 const META = ['description', 'og:type', 'og:title', 'og:description', 'og:url', 'og:image', 'og:image:alt',
   'twitter:card', 'twitter:title', 'twitter:description', 'twitter:image', 'viewport'];
 const signed = fs.existsSync(path.join(SRC, 'sign-off.json'));
-if (signed) { try { const s = JSON.parse(fs.readFileSync(path.join(SRC, 'sign-off.json'), 'utf8')); if (!s.signed_by || !s.signed_at) bad(SITE, 'sign-off.json needs signed_by and signed_at'); } catch { bad(SITE, 'sign-off.json is not valid JSON'); } }
+if (signed) { try { const s = JSON.parse(fs.readFileSync(path.join(SRC, 'sign-off.json'), 'utf8')); if (!s.signed_by || !s.signed_at || !s.source) bad(SITE, 'sign-off.json needs signed_by, signed_at and source (where the signer\'s words are, with the event id)'); } catch { bad(SITE, 'sign-off.json is not valid JSON'); } }
 
 for (const f of pages) {
   const html = fs.readFileSync(f, 'utf8');
@@ -42,7 +43,7 @@ for (const f of pages) {
   const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]);
   for (const x of new Set(ids.filter((v, i) => ids.indexOf(v) !== i))) bad(f, `duplicate id ${x}`);
   const prose = html.replace(/<(pre|blockquote)\b[\s\S]*?<\/\1>/gi, '');
-  if (/\u2014|&mdash;/.test(prose)) bad(f, 'em dash outside quoted or verbatim text');
+  if (/\u2014|&mdash;|&#8212;|&#x2014;/i.test(prose)) bad(f, 'em dash outside quoted or verbatim text');
   for (const m of html.matchAll(/\s(?:href|src|poster)="([^"]+)"/g)) {
     const u = m[1];
     if (/^(https?:|mailto:)/i.test(u)) continue;
@@ -69,7 +70,24 @@ else {
   const banner = /class="[^"]*\bbanner\b[^"]*"[^>]*>[\s\S]*?awaiting sign-off/i.test(top);
   if (!signed && !banner) bad(index, 'no sign-off.json, so the page must show the "awaiting sign-off" banner before the first section');
   if (signed && banner) bad(index, 'sign-off.json exists, but the page still shows the "awaiting sign-off" banner');
+  // share card: a raster image whose stated size is its real size
+  const meta = k => (html.match(new RegExp(`<meta property="${k}" content="([^"]*)"`)) || [])[1];
+  const img = meta('og:image') || '';
+  if (/\.svg$/i.test(img)) bad(index, 'og:image is an SVG, which share previews do not show: use a PNG or JPEG card');
+  else if (img) {
+    const url = meta('og:url') || '';
+    const cand = img.startsWith(url) ? path.join(SITE, decodeURI(img.slice(url.length))) : null;
+    if (cand && !fs.existsSync(cand)) bad(index, `og:image file not found in the site: ${img}`);
+    if (!cand) bad(index, `og:image must be inside this site (start with og:url ${url}): ${img}`);
+    else if (fs.existsSync(cand)) { const sz = imageSize(cand); if (!sz) bad(index, `og:image is not a PNG, JPEG, GIF or WebP: ${img}`);
+      else if (String(sz.width) !== meta('og:image:width') || String(sz.height) !== meta('og:image:height')) bad(index, `og:image is ${sz.width} by ${sz.height}, but the page says ${meta('og:image:width')} by ${meta('og:image:height')}`); }
+  }
   if (!/class="results"[\s\S]*?(<img|<video|class="dl")/.test(html)) bad(index, 'the result section shows no result (image, video or download)');
+}
+const odir = path.join(SRC, 'outputs');
+if (fs.existsSync(odir)) for (const o of fs.readdirSync(odir)) {
+  const p = path.join(odir, o); if (!fs.statSync(p).isDirectory()) continue; const inside = fs.readdirSync(p);
+  if (!inside.length || inside.every(x => x === 'REJECTED.txt')) console.warn(`warning: outputs/${o} holds no output (only ${inside.length ? 'REJECTED.txt' : 'nothing'}); the page says everything made on the way is kept`);
 }
 for (const f of files.filter(f => /\.(css|svg)$/.test(f))) {
   const t = fs.readFileSync(f, 'utf8');
