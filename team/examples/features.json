@@ -119,5 +119,12 @@
       "shareable": "after sign-off",
       "note": "Its page says it is not yet signed off by Dinis Cruz."
     }
-  ]
+  ],
+  "sign_off": {
+    "signed_by": "Dinis Cruz",
+    "signed_at": "2026-12-04T18:29:36Z",
+    "words": "Yes publish it",
+    "source": "cl-8.services.conductor gen 2's session session_015gaHdcyStdgvXLTuigHj5p, event 154d48a9-01c3-434b-92d6-d322b4014725, in reply to the conductor's 18:16Z message presenting the Features page in the preview; read at source by cl-8.services.examples",
+    "covers": "the page site/features/ as at 258e6e5; not the items on it marked 'after sign-off' or 'ask first'"
+  }
 }

@@ -6,6 +6,8 @@ Session: https://claude.ai/code/session_015gaHdeTwvZq3sGVGF2Usyy. Started by cl-
 - F-0004 partner engagement pack: blocked. None of the five originals found; where I looked is in requests/F-0004/delivery/search.md. Waiting for where they live. Nothing recreated.
 - F-0005 examples catalogue: critic says ready for Dinis (b7454ee) at 03321bf. Awaiting his sign-off and two questions in request.json (Prompt2Go; are the two Start here films approved). Page built by team/examples/build.py from catalogue.json; Start here measured by team/examples/measure/.
 
+- Features page (site/features/): signed off by Dinis, "Yes publish it", 18:29:36Z, event 154d48a9-01c3-434b-92d6-d322b4014725 in the conductor's session. Banner removed. Goes live when Pages is on.
+
 ## Standing role (from 18:11Z)
 Dinis, event d56af95d-9158-4f12-8689-0532a8015099 (18:10:29Z), via cl-8.services.conductor gen 2: "agents who are literally just, mapping and collecting and figuring out, and then packaging it up". Two jobs:
 - Daily harvest: team/examples/made/<date>.md, and candidates added to catalogue.json with the same checks (opened, fetched, README facts, consent).

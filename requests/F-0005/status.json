@@ -28,8 +28,13 @@
       "state": "checking",
       "at": "2026-12-04T17:39Z",
       "note": "critic confirmed 03321bf ready for Dinis (critic-3.md final section, b7454ee); awaiting Dinis's sign-off and two questions in request.json"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T18:30Z",
+      "note": "site/features/ (feature map, same role) signed off by Dinis: \"Yes publish it\", 18:29:36Z, event 154d48a9-01c3-434b-92d6-d322b4014725; draft banner removed. site/examples/ still awaits his sign-off."
     }
   ],
-  "updated": "2026-12-04T17:39Z",
+  "updated": "2026-12-04T18:30Z",
   "published": "site/examples/"
 }
