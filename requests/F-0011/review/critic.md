@@ -29,7 +29,7 @@ The landscape table is careful and fair to the named firms: "not stated" is defi
 5. **One example in section 4 has an open approval question.** "Agile Cells, the film" is listed as shareable "yes", which matches catalogue.json. But F-0005's request.json asks Dinis: "Are the Agile Cells film and the history of Agile film approved to show?" Mark it "yes (approval asked)" or pick another example until he answers.
 6. Small: the Ashby figure "technical jobs take a median 75 days to first fill" is on the page only as a chart's alt text. The body text says "Technical roles require more time to fill (~15 days) than business roles", which agrees. Fine to keep; sources.json could note it.
 7. Small: in sources.json and the sources list, S51 (Zapier) is dated "1 Apr 2026", but the fetched page shows no date. S17 (AI Digital) shows "05.03.2026", which is ambiguous. Neither date is used in the argument.
-8. Small, privacy, for the conductor: request.json `words` keeps Dinis's "kind of what we're doing with the Fit guys". If "the Fit guys" names a client (I cannot tell), it is the same case as F-0004's partner and should be withheld in the public file. It is not in the briefing.
+8. Small, privacy, for the conductor: request.json `words` kept a short phrase that may name a client (redacted here). If it names a client (I cannot tell), it is the same case as F-0004's partner and should be withheld in the public file. It is not in the briefing.
 
 ## Fact check
 

@@ -6,7 +6,7 @@ Method: the new PDF's text searched for each fixed passage and for the removed o
 
 ## Verdict
 
-**Ready for Dinis.** Fixes 1 to 7 are made; fix 8 (a possible client name in request.json's verbatim words) is with the conductor.
+**Ready for Dinis.** Fixes 1 to 8 are made (8 at a0714da).
 
 | # | Fix | Now |
 |---|---|---|
@@ -16,6 +16,12 @@ Method: the new PDF's text searched for each fixed passage and for the removed o
 | 4 | Tone on the model | Summary: "only 36 of its 53 quotes were on the pages it cited, several of them only a word or two". Section 7: about one quoted claim in three not on its page, "9 of the 36 found were three words or fewer (such as "studios")", "So it can widen a search; it cannot be a source." "good at this kind of work" is gone. **Done.** |
 | 5 | Agile Cells film | "yes (approval asked of Dinis)". **Done.** |
 | 6, 7 | Ashby alt text; S51 and S17 dates | Noted in sources.json; S51 is now an "undated page". **Done.** |
-| 8 | "the Fit guys" in request.json | With the conductor. |
+| 8 | A possible client name in request.json | Withheld at a0714da ("[client name withheld]", with a redaction note), on the conductor's word. **Done.** |
 
 Layout: ten pages, no overflow seen. One nit: page 6 ends about half empty because the offering box moved whole to page 7; harmless. No em or en dashes.
+
+## Addendum, 19:52Z: a0714da
+
+- request.json `words` now reads "[client name withheld]", with a `redacted` note. The phrase appears nowhere in request.json, the PDF or these reviews.
+- Agile Cells film: now "yes (approved and published, Dinis, 19:21:52Z)", citing R9. I read the event at source (get_event, session_015gaHdcyStdgvXLTuigHj5p, 6d2ec5ee-ba9e-426d-b2fe-87341cb287ba, from Dinis's phone): "Oh, those videos are cool, but they're already approved, so I don't understand. What was the question? Because we already approved and published those videos." Confirmed. The same words answer F-0005's open question on the two Agile films.
+- **Verdict at a0714da: ready for Dinis.**
