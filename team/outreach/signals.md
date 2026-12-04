@@ -6,8 +6,11 @@ Why these: Dinis Cruz, 4 Dec 2026, 13:02:05Z (cl-8.strategy gen 3's session, eve
 
 ## Counts
 
+**People who experienced a delivery: 0** (0 experiences). This is the measure of success Dinis set at 17:23Z: "we should measure our success by how many people we actually have that actually experience this". By day: none. By how: none. By request: none.
+
 | Signal | Total | By day |
 |---|---|---|
+| People who experienced a delivery | 0 | none |
 | Requests asked | 3 | 2026-12-04: 3 |
 | Deliveries made | 1 | 2026-12-04: 1 |
 | Deliveries signed off by Dinis | 0 | |
@@ -36,9 +39,10 @@ PDFs distributed by channel: none.
 
 ## Definitions
 
+- **people_experienced**: THE FIRST SIGNAL (Dinis Cruz, 17:23:07Z, event f299f4a3: "we should measure our success by how many people we actually have that actually experience this"). People who experienced a delivery, counted only from entries in status.json "experienced": a list of {person, how, at, source}. "how" is one of "opened" (the person opened the PDF, page or video, as they or Dinis said), "vault_fetched" (a vault fetch recorded by the vault service, for example SG/Send), or "named_by_dinis" (Dinis named the person as having seen it). "person" is a stable reference that names no private person without consent (for example "P-0001"); the same reference across deliveries counts once in people, and once per delivery in experiences. An entry without "person" counts as one person. The site has no tracking, so page views are never counted. Zero otherwise.
 - **requests_by_day_and_service**: Requests asked, by the UTC day of request.json "asked" and by request.json "service". Every folder requests/F-NNNN/ with a request.json counts once.
 - **deliveries_by_day**: Requests whose status.json "state" is "delivered", by the UTC day of the "delivered" entry in status.json "history" (or status.json "updated" if there is no history). A delivery awaiting Dinis's sign-off still counts here; signed_off counts the ones he has signed off.
-- **signed_off**: Delivered requests whose status.json "sign_off" starts with "signed" (for example "signed off by Dinis Cruz, <time>"). "awaiting" does not count.
+- **signed_off**: Delivered requests whose status.json "sign_off" is the record {signed_by: "Dinis Cruz", signed_at, words, source, commit} written by the conductor from his words read at source (requests/README.md). "awaiting Dinis" does not count.
 - **pdfs_delivered**: Delivered requests with at least one .pdf file inside requests/F-NNNN/delivery/. Counted once per request, by delivery day. Files are counted separately in pdf_files.
 - **pdfs_distributed**: Entries in status.json "distributed" (a list of {channel, at, by, source}), each recorded only from Dinis's own word that he sent or posted that delivery. By day of "at" and by "channel". The Factory sends nothing itself.
 - **sites_made**: Delivered requests whose request.json "service" is "website creation", by delivery day.
@@ -51,6 +55,6 @@ PDFs distributed by channel: none.
 ## Fields these signals read (set in requests/README.md, bf7d2a7)
 
 - request.json: `topic` (short, for counting topics), `asker_kind` ("dinis", "agent" or "outside"), `repeat_of` (F-NNNN, only with the asker's words), `use_case_from` (F-NNNN, only with the asker's words).
-- status.json: `sign_off` beginning "signed" only once Dinis signs off, quoting his words with event id and time; `distributed`: [{channel, at, by, source}] only from Dinis's word; `shares`: [{where, at, source}] only when seen at source.
+- status.json: `experienced`: [{person, how, at, source}] (how: opened, vault_fetched or named_by_dinis; person a reference such as "P-0001", never a private name without consent), proposed by outreach at 17:25Z, for the conductor to add to requests/README.md; `sign_off` as the record {signed_by, signed_at, words, source, commit}; `distributed`: [{channel, at, by, source}] only from Dinis's word; `shares`: [{where, at, source}] only when seen at source.
 
 Until these fields exist, the signals they feed count zero. That is the true count, not a gap to fill by guessing.

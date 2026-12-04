@@ -1,3 +1,5 @@
+> **PARKED, 4 Dec 2026, 17:28Z.** Dinis Cruz, 17:23:07Z (cl-8.services.conductor's session, event f299f4a3): "Don't worry about LinkedIn posts. I will do that later." Kept as material for when he asks; not to be worked on or offered until then.
+
 # DRAFT: LinkedIn post text for F-0003 (for Dinis to edit and post himself)
 
 Status: DRAFT v1, 4 Dec 2026, 13:22Z, by cl-8.services.outreach@dinis. Written against requests/F-0003/delivery/briefing.pdf as at commit cde7ba4 (sha256 7aa1472515aad014c5682b07ad2b501f6cdbac8da4d84b68a4912c32be3a81cb, 6 pages), after the critic's re-check (review/critic-2.md, e0dfae8: ready for Dinis). Nothing here is posted by any agent. Dinis posts it himself, if at all, after reviewing this exact text beside that exact PDF. If the PDF changes, this draft is checked again.

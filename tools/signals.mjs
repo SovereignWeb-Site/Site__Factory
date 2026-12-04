@@ -20,9 +20,10 @@ const asList = v => Array.isArray(v) ? v : [];
 
 // The definitions. Each signal says exactly what it counts and from which field.
 const DEFINITIONS = {
+  people_experienced: 'THE FIRST SIGNAL (Dinis Cruz, 17:23:07Z, event f299f4a3: "we should measure our success by how many people we actually have that actually experience this"). People who experienced a delivery, counted only from entries in status.json "experienced": a list of {person, how, at, source}. "how" is one of "opened" (the person opened the PDF, page or video, as they or Dinis said), "vault_fetched" (a vault fetch recorded by the vault service, for example SG/Send), or "named_by_dinis" (Dinis named the person as having seen it). "person" is a stable reference that names no private person without consent (for example "P-0001"); the same reference across deliveries counts once in people, and once per delivery in experiences. An entry without "person" counts as one person. The site has no tracking, so page views are never counted. Zero otherwise.',
   requests_by_day_and_service: 'Requests asked, by the UTC day of request.json "asked" and by request.json "service". Every folder requests/F-NNNN/ with a request.json counts once.',
   deliveries_by_day: 'Requests whose status.json "state" is "delivered", by the UTC day of the "delivered" entry in status.json "history" (or status.json "updated" if there is no history). A delivery awaiting Dinis\'s sign-off still counts here; signed_off counts the ones he has signed off.',
-  signed_off: 'Delivered requests whose status.json "sign_off" starts with "signed" (for example "signed off by Dinis Cruz, <time>"). "awaiting" does not count.',
+  signed_off: 'Delivered requests whose status.json "sign_off" is the record {signed_by: "Dinis Cruz", signed_at, words, source, commit} written by the conductor from his words read at source (requests/README.md). "awaiting Dinis" does not count.',
   pdfs_delivered: 'Delivered requests with at least one .pdf file inside requests/F-NNNN/delivery/. Counted once per request, by delivery day. Files are counted separately in pdf_files.',
   pdfs_distributed: 'Entries in status.json "distributed" (a list of {channel, at, by, source}), each recorded only from Dinis\'s own word that he sent or posted that delivery. By day of "at" and by "channel". The Factory sends nothing itself.',
   sites_made: 'Delivered requests whose request.json "service" is "website creation", by delivery day.',
@@ -48,13 +49,14 @@ for (const id of ids) {
     id, service: r.service || 'unknown', title: r.title || '', topic: r.topic || r.title || '',
     asker: r.asker || 'unknown', asker_kind: r.asker_kind || 'not recorded',
     asked: r.asked || null, state, delivered_at: deliveredAt,
-    sign_off: s.sign_off || null, signed_off: typeof s.sign_off === 'string' && /^signed/i.test(s.sign_off),
+    sign_off: (s.sign_off && typeof s.sign_off === 'object') ? `signed by ${s.sign_off.signed_by} ${s.sign_off.signed_at || ''}`.trim() : (s.sign_off || null), signed_off: !!(s.sign_off && typeof s.sign_off === 'object' && s.sign_off.signed_by === 'Dinis Cruz' && s.sign_off.source),
     pdfs, repeat_of: r.repeat_of || null, use_case_from: r.use_case_from || null,
-    distributed: asList(s.distributed), shares: asList(s.shares)
+    distributed: asList(s.distributed), shares: asList(s.shares), experienced: asList(s.experienced)
   });
 }
 
 const sig = {
+  people_experienced: { people: 0, experiences: 0, by_day: {}, by_how: {}, by_request: {} },
   requests: { total: rows.length, by_day: {}, by_service: {}, by_day_and_service: {} },
   states: {},
   deliveries: { total: 0, by_day: {} },
@@ -68,7 +70,8 @@ const sig = {
   shares: { total: 0, by_day: {} },
   askers: { by_asker: {}, by_kind: {} }
 };
-const topicsAsked = new Set(), topicsDelivered = new Set();
+const topicsAsked = new Set(), topicsDelivered = new Set(), people = new Set();
+let anonPeople = 0;
 for (const x of rows) {
   const d = day(x.asked) || 'unknown';
   inc(sig.requests.by_day, d); inc(sig.requests.by_service, x.service);
@@ -79,6 +82,11 @@ for (const x of rows) {
   if (x.repeat_of) { sig.repeat_asks.total++; inc(sig.repeat_asks.by_day, d); sig.repeat_asks.requests.push(x.id); }
   if (x.use_case_from) { sig.use_cases_sent_back.total++; inc(sig.use_cases_sent_back.by_day, d); sig.use_cases_sent_back.requests.push(x.id); }
   for (const e of x.distributed) { sig.pdfs_distributed.total++; inc(sig.pdfs_distributed.by_day, day(e.at) || 'unknown'); inc(sig.pdfs_distributed.by_channel, e.channel || 'unknown'); }
+  for (const e of x.experienced) {
+    const pe = sig.people_experienced;
+    pe.experiences++; inc(pe.by_day, day(e.at) || 'unknown'); inc(pe.by_how, e.how || 'unknown'); inc(pe.by_request, x.id);
+    if (e.person) people.add(e.person); else anonPeople++;
+  }
   for (const e of x.shares) { sig.shares.total++; inc(sig.shares.by_day, day(e.at) || 'unknown'); }
   if (x.state !== 'delivered') continue;
   const dd = day(x.delivered_at) || 'unknown';
@@ -88,6 +96,7 @@ for (const x of rows) {
   if (x.pdfs.length) { sig.pdfs_delivered.total++; inc(sig.pdfs_delivered.by_day, dd); sig.pdfs_delivered.pdf_files += x.pdfs.length; }
   if (x.service === 'website creation') { sig.sites_made.total++; inc(sig.sites_made.by_day, dd); }
 }
+sig.people_experienced.people = people.size + anonPeople;
 sig.topics.asked = topicsAsked.size; sig.topics.delivered = topicsDelivered.size;
 sig.topics.list_asked = [...topicsAsked]; sig.topics.list_delivered = [...topicsDelivered];
 
@@ -113,8 +122,11 @@ Why these: Dinis Cruz, 4 Dec 2026, 13:02:05Z (cl-8.strategy gen 3's session, eve
 
 ## Counts
 
+**People who experienced a delivery: ${sig.people_experienced.people}** (${sig.people_experienced.experiences} experiences). This is the measure of success Dinis set at 17:23Z: "we should measure our success by how many people we actually have that actually experience this". By day: ${kv(sig.people_experienced.by_day)}. By how: ${kv(sig.people_experienced.by_how)}. By request: ${kv(sig.people_experienced.by_request)}.
+
 | Signal | Total | By day |
 |---|---|---|
+| People who experienced a delivery | ${sig.people_experienced.people} | ${kv(sig.people_experienced.by_day)} |
 | Requests asked | ${sig.requests.total} | ${kv(sig.requests.by_day)} |
 | Deliveries made | ${sig.deliveries.total} | ${kv(sig.deliveries.by_day)} |
 | Deliveries signed off by Dinis | ${sig.signed_off.total} | |
@@ -146,7 +158,7 @@ ${Object.entries(DEFINITIONS).map(([k, v]) => `- **${k}**: ${v}`).join('\n')}
 ## Fields these signals read (set in requests/README.md, bf7d2a7)
 
 - request.json: \`topic\` (short, for counting topics), \`asker_kind\` ("dinis", "agent" or "outside"), \`repeat_of\` (F-NNNN, only with the asker's words), \`use_case_from\` (F-NNNN, only with the asker's words).
-- status.json: \`sign_off\` beginning "signed" only once Dinis signs off, quoting his words with event id and time; \`distributed\`: [{channel, at, by, source}] only from Dinis's word; \`shares\`: [{where, at, source}] only when seen at source.
+- status.json: \`experienced\`: [{person, how, at, source}] (how: opened, vault_fetched or named_by_dinis; person a reference such as "P-0001", never a private name without consent), proposed by outreach at 17:25Z, for the conductor to add to requests/README.md; \`sign_off\` as the record {signed_by, signed_at, words, source, commit}; \`distributed\`: [{channel, at, by, source}] only from Dinis's word; \`shares\`: [{where, at, source}] only when seen at source.
 
 Until these fields exist, the signals they feed count zero. That is the true count, not a gap to fill by guessing.
 `;

@@ -2,6 +2,12 @@
 
 Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor@dinis (session_015gaHda2gXZVF5MnamQUQdb).
 
+## 2026-12-04 17:28Z
+- Dinis's direction 17:23:07Z (event f299f4a3, read at source): objective is people experiencing deliveries; measure is how many. signals.mjs: new first signal people_experienced from status.json `experienced` [{person, how, at, source}] (opened, vault_fetched, named_by_dinis); 0 today. sign_off now read as the conductor's record object (b7f9df9).
+- plan.md revised: section 0 (objective, measure, audience not technical or time-poor, positioning as factory engine for artists, creators, journalists, companies, examples as proof), vault and examples page as channels, LinkedIn parked.
+- F-0003 LinkedIn draft parked ("Don't worry about LinkedIn posts. I will do that later.").
+- Proposed to the conductor: add `experienced` to requests/README.md.
+
 ## 2026-12-04 13:22Z
 - F-0003 LinkedIn draft v1 filled from briefing.pdf (cde7ba4, sha256 7aa14725...) after critic-2 (e0dfae8); every line checked against a PDF page or the vault; word joiners stripped; three closing-line options for Dinis (route for 'available on request' left to him). Still DRAFT; Dinis posts.
 

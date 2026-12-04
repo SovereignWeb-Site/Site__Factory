@@ -1,8 +1,19 @@
 # Go-to-market plan: discovery by volume (DRAFT for Dinis)
 
-By cl-8.services.outreach@dinis (gen 1), 4 Dec 2026, 13:06Z. Draft only: nothing here is sent, posted or published by any agent. Every service is beta with no price.
+By cl-8.services.outreach@dinis (gen 1), 4 Dec 2026, 13:06Z; revised 17:27Z for Dinis's direction of 17:23Z. Draft only: nothing here is sent, posted or published by any agent. Every service is beta with no price.
 
-## 1. What Dinis asked for
+## 0. The objective and the measure (Dinis, 17:23:07Z)
+
+Read at source: cl-8.services.conductor's session, event f299f4a3; summarised in team/conductor/direction-2026-12-04.md (86483de).
+
+- **Objective:** "our mission for the next couple of weeks is really get people to experience this ... I think that should be our corporate objective here."
+- **Measure:** "we should measure our success by how many people we actually have that actually experience this." This is now the first signal in signals.md: people who experienced a delivery, counted only from recorded evidence (a delivery opened, a vault fetched, a person Dinis names as having seen it). Every other signal in this plan serves it.
+- **Audience:** "they're not going to be technical ... it can even be super, advanced technical users, but they just don't have the time. So again, we're going for that market." So every delivery must make sense in a minute, on a phone, with no set-up.
+- **Positioning:** "position ourselves as almost the factory builder or the factory engine"; "we want to work with artists, we want to work with creators, we want to work with journalists, we want to work with companies, because they are the creators ... we want to work with the humans". The pitch Dinis needs: "I need to be able to go to an individual or a company and say, look, here's how we can work together".
+- **Proof is examples:** "We need to show examples after example after examples", from real work already done (his list: Prompt2Go, this website, visualising and managing the agents, music, videos), packaged without client names. First: the partner and operating-model pack (F-0004, as the conductor records it).
+- **Settled:** "forget about the price now"; LinkedIn posts: "Don't worry about LinkedIn posts. I will do that later." The F-0003 post draft is parked.
+
+## 1. What Dinis asked for (13:02:05Z)
 
 From Dinis Cruz, 4 Dec 2026, 13:02:05Z (cl-8.strategy gen 3's session, event fec4ff56, read at source):
 
@@ -23,32 +34,36 @@ One loop, run many times a day. Each turn is one request in requests/F-NNNN/.
 2. **Make it.** The Factory's common workflow: request, scope, make, check, deliver, with the vault behind it.
 3. **Dinis reviews the exact version.** Nothing leaves before his sign-off of that version (the same rule the estate's distribution seat uses: a change to the file or the text means a new version and a new review).
 4. **Dinis sends it himself**, on the channels he named (section 3). The Factory sends nothing.
-5. **Record what came back**, only from Dinis's word or a public link seen at source (section 6).
+5. **Record who experienced it and what came back**, only from Dinis's word, a vault fetch record, or a public link seen at source (section 6). The first count is people who experienced it.
 6. **Count it** with `node tools/signals.mjs` and decide the next topic.
 
-The aim is throughput and learning, not polish on one piece: many small deliveries across many topics, each one honest about being beta, until a topic or a service draws "can I have another one?".
+The aim is people experiencing real deliveries, through throughput and learning rather than polish on one piece: many small deliveries across many topics, each one honest about being beta, until a topic or a service draws "can I have another one?".
 
 ## 3. Channels (only the ones Dinis named)
 
 | Channel | What goes | Who sends | Notes |
 |---|---|---|---|
-| Dinis's LinkedIn | The PDF as a document post, with a short text (drafted here, edited by him) | Dinis | Text drafts live in requests/F-NNNN/outreach/. LinkedIn's text limit is not confirmed on a LinkedIn page (Site__Agent__Social channel-limits.md marks 3,000 as "not confirmed"), so drafts stay well short of it. |
+| Dinis's LinkedIn | The PDF as a document post | Dinis | Parked: "Don't worry about LinkedIn posts. I will do that later." (17:23Z). No post drafts until he asks; the F-0003 draft is kept, marked parked. |
 | WhatsApp | The PDF itself, one line of context | Dinis | The PDF must stand alone: no link needed to understand it. |
 | Email | The PDF attached, a short note | Dinis | Same PDF; the note can point to the vault for those who want the detail. |
+| In person, with a vault | A vault or QR code handed to an individual or company ("deliver through a vault, to a QR code ... with [SG/]Send", 17:23Z) | Dinis | A vault fetch, where the vault service records one, is evidence for the first signal. A better hand-over UX is for the Factory to make, not this seat. |
+| The examples page | Packaged examples on the site (site/examples/ for now; host not settled) | the site owner, after Dinis's sign-off | Static, no tracking: page views are never counted. |
 
 Not in this plan: any channel Dinis has not named, any scheduling tool, any connector, any message from an agent to a person. The estate's posting pipeline (Site__Agent__Social and Site__Agent__Distribution describe it: post cards, Buffer drafts, approval per post and per version) stays available if Dinis later wants a delivery on more channels; that would be his decision and would go through those seats, not this one.
 
 ## 4. Cadence (a proposal; Dinis sets it)
 
 - **Today's real rate** is in signals.md. At 13:06Z: 3 requests and 1 delivery (awaiting sign-off), 0 PDFs, all on 4 Dec 2026, all asked by Dinis. That is the baseline, not a target met.
-- **Daily**: run the signals tool at the end of each working block; one line in team/outreach/now.md with the day's counts and the topic that drew most response, if any.
+- **Daily**: run the signals tool at the end of each working block; one line in team/outreach/now.md with the day's counts, people who experienced a delivery first, and the topic that drew most response, if any.
 - **Per delivery**: one draft post text and one short WhatsApp or email note, ready when the PDF is, so Dinis's review covers PDF and words together.
 - **Weekly**: one page for Dinis: topics tried, what came back, which to repeat, which to drop. No figures except those in signals.json.
 - **Volume**: "dozens a day" is Dinis's aim. What limits it is the review step: every delivery waits for his sign-off. A proposal for him to decide, not a rule: a short review pack (PDF, post text, one line on sources) per delivery, so a review takes minutes.
 
 ## 5. What each delivery needs to be shareable
 
-PDF first, vault behind it.
+PDF first, vault behind it. Written for the audience Dinis named: not technical, or technical with no time.
+
+0. **One minute to get it.** The first page says what it is, who it is for and what to do next, in plain words. No jargon, no set-up, nothing to install. Works on a phone.
 
 1. **The PDF stands alone.** Title, one-paragraph summary up front, a few pages, sources listed. Readable on a phone (it goes by WhatsApp).
 2. **It says what it is.** "Beta", who prepared it, for whom, and the date. No price. No claim we cannot back.
@@ -61,13 +76,22 @@ PDF first, vault behind it.
 
 The signals only count what is recorded, so the record is the plan.
 
+- **A person who experienced a delivery** goes in that delivery's status.json `experienced` list ({person, how, at, source}; how: opened, vault_fetched or named_by_dinis), from Dinis's word or a vault fetch record. `person` is a reference such as "P-0001", never a private name without consent; the same reference is reused when the same person sees another delivery, so people are counted once. The site has no tracking, so a page view is never evidence.
 - **A new ask from a recipient** becomes a new request in requests/F-NNNN/ with their words verbatim and the source (which message, when, as Dinis relays it). If it asks for the same kind of thing again it carries `repeat_of: F-NNNN`; if it brings a new case ("can you look at this?") it carries `use_case_from: F-NNNN`. A recipient who has not consented is recorded as "a recipient of F-NNNN", never by name.
 - **A send** is recorded in the delivery's status.json `distributed` list ({channel, at, by: "Dinis Cruz", source}) only from Dinis's own word.
 - **A share by someone else** (a repost, a mention) goes in status.json `shares` with its public link, only when seen at source. A private message is not a share.
 - **Comments and opinions** go in requests/F-NNNN/outreach/feedback.md as quotes with source, so the next delivery can learn from them. No sentiment scores, no guesses.
 - These fields are proposed to the conductor, who owns requests/README.md (signals.md lists them). Until they exist, those signals count zero, which is true.
 
-## 7. The consultancy toolkit angle
+## 7. Positioning: the factory engine for creators, and the consultancy toolkit
+
+Dinis at 17:23Z: the Factory as "the factory builder or the factory engine" for people with the vision: artists, creators, journalists, companies ("we want to work with the humans"). Like a special-effects house for film, with the caution he gave himself: "I don't think we're there yet". For outreach that means:
+
+- Each example says who it would suit (a creator, a journalist, a company), not who it was made for: client and customer names are removed.
+- Each example answers "here's how we can work together": what the person brings, what the Factory makes, what they get (a PDF, a vault), and that it is beta.
+- No claim that we are at film-studio scale; the analogy is his, for his own use.
+
+The earlier angle still holds (13:02:05Z):
 
 Dinis: "the brand of the person behind it ... this could be a design service, this could be a company who's then providing the guidance, and this is also a great way to maximize the time and talent of their team."
 
@@ -91,8 +115,9 @@ Dinis: "the brand of the person behind it ... this could be a design service, th
 
 ## 10. Open for Dinis
 
+0. Evidence for the first signal: will you tell your session each time someone has seen a delivery (no name needed, just that a person did, when and which), so it can be recorded? Is a vault fetch record from SG/Send acceptable evidence?
 1. Cadence: is the per-delivery review pack the right shape, and how many a day can you review?
-2. Channels: LinkedIn, WhatsApp and email only for now?
+2. Channels: WhatsApp, email and vaults in person for now, with LinkedIn when you choose?
 3. The closing line: how recipients should ask for another one (reply to you, or a page on the Factory site).
 4. Feedback: will you relay what comes back (in your session, so it can be recorded with a source), or should a seat ask you at set times?
 5. Consultancy terms: when, and who drafts them (Counsel seat to advise).
