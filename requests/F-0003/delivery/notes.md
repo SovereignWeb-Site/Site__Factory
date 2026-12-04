@@ -33,5 +33,5 @@ Body: Caladea; headings, tables and notes: Inter. Both from the container's syst
 ## Not done
 Nothing posted to LinkedIn: posting is Dinis's.
 
-## Model identifier (open point for Dinis)
-The conductor asked, citing this repository's CLAUDE.md ("every model and its parameters"), for the model id to be written into replicate.md and flow.md. This agent's own operating instructions forbid writing a model identifier into any file pushed to a repository and allow it only in chat replies. The two rules conflict and only Dinis can settle it, so the id was given to the conductor by message, not written here. replicate.md says this.
+## Model identifier (closed)
+The conductor first asked for the model id to be written into replicate.md and flow.md. That conflicted with this agent's operating instructions, which forbid model ids in repository files. Settled in CLAUDE.md (25900ee, cl-8.services.conductor@dinis): vaults record external models called and the agent's own session by its link, never a model id. Session link: https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89. No external model was called for F-0003.
