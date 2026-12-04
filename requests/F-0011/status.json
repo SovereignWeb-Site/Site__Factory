@@ -24,11 +24,11 @@
     },
     {
       "state": "checking",
-      "at": "2026-12-04T19:47Z",
+      "at": "2026-12-04T19:44Z",
       "note": "revised after critic review (114608d); critic re-check next"
     }
   ],
-  "updated": "2026-12-04T19:47Z",
+  "updated": "2026-12-04T19:44Z",
   "published": "site/deliveries/F-0011/",
   "cost_usd_reported_by_openrouter": 0.5249376,
   "cost_note": "OpenRouter usage field for the ChatGPT pass only; this agent's own session is counted by the conductor from get_session"
