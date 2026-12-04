@@ -25,3 +25,4 @@
   9. Image size and the copyright symbol noted above and on the page.
   10. scope.md says why this pack is public.
   11. "Everyone can see every step" became "Every step can be kept in an open repository, if the bakery wants it"; "late-night fixes" became "fixes".
+- Round 2 (29f8b85): review/critic-2.md, 74f5339, "ready for Dinis". Two nits left as they are: the deck footer's second line touches the arc on slide 4; a comma before "e damos-lhe".
