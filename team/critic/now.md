@@ -14,9 +14,10 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-04 19:45Z: template re-checked at eb7c0c1. Verdict: ready.
 - 2026-12-04 19:55Z: F-0004 default partner pitch pack reviewed at cd0cc07. Verdict: ready with small fixes after one must-fix (the real partner named in request.json and outputs/search-for-originals.md). requests/F-0004/review/critic.md.
 - 2026-12-04 19:45Z: F-0004 re-checked at 29f8b85. Verdict: ready for Dinis. requests/F-0004/review/critic-2.md.
+- 2026-12-04 20:05Z: F-0011 engine-room briefing reviewed at 89a4881. Verdict: ready with small fixes; all 92 quotes on their pages. requests/F-0011/review/critic.md.
 
 ## Next
-- The next delivery.
+- Re-check F-0011 when revised; the next delivery.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
