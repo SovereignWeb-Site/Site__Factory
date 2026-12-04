@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   check:
-    # Runs on every push: the committed pages must match tools/build.mjs, and tools/check.mjs must pass.
+    # Runs on every push: tools/check.mjs must pass on the freshly built site; stale committed pages only warn.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,9 +23,9 @@ jobs:
         with:
           node-version: 22
       - run: node tools/build.mjs
-      - name: The committed pages match the build
+      - name: The committed pages match the build (a warning only; the deploy builds afresh)
         run: |
-          git diff --exit-code -- site || { echo "::error::site/ is out of date: run node tools/build.mjs and commit"; exit 1; }
+          git diff --quiet -- site || echo "::warning::site/ in the commit is older than tools/build.mjs makes it: run node tools/build.mjs and commit"
       - run: node tools/check.mjs
   pages-on:
     # Asks GitHub whether Pages is on for this repository. 200 = on, 404 = off; anything else fails loudly.
@@ -55,6 +55,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/build.mjs && node tools/check.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
