@@ -6,5 +6,5 @@
 - Every service is beta with no price. Never invent a price, customer, domain, figure or claim. Name no private person without consent.
 - Static site only: plain HTML, CSS and SVG; no server code, no cookies, no tracking, no third-party scripts or fonts. Every page has its Open Graph and Twitter tags (copy the head of `site/index.html`).
 - Secrets (for example OPEN_ROUTER_KEY in the environment) are read only from the environment by your scripts: never print, log, commit or write them to a file.
-- A delivery keeps everything: the request, the prompts used verbatim, every model and its parameters, intermediate outputs, the final result, and a `replicate.md` that lets anyone make it again.
+- A delivery keeps everything: the request, the prompts used verbatim, every external model called (for example OpenRouter model ids) and its parameters (for the agent's own Claude session, record the session link, not a model id), intermediate outputs, the final result, and a `replicate.md` that lets anyone make it again.
 - Plain British English, no em dashes. Times from `date -u`.
