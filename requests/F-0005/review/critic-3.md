@@ -35,3 +35,10 @@ Method: every link on site/examples/index.html listed; catalogue.json read item 
 - Measurement method: team/examples/measure/measure.js launches Chromium at 1280x800, times to the `load` event, and counts the words of `main` (or `body`) innerText. That matches the method stated on the page.
 - Fix 2: **still open.** The Higgsfield showreel is still "yes" and linked; its video page says "No version is approved yet, so there is no release." (The 8284090 message predates critic-3.)
 - Verdict at 8284090: **ready for Dinis once the Higgsfield showreel is marked "check".** The Agile films' approval (point 3) is still worth one line from Dinis or the film keeper.
+
+## Final, 17:40Z: 03321bf
+
+- Higgsfield showreel: now "check", with the page's words quoted in its note, and unlinked. **Done.**
+- Still holds: only "yes" items and the F-0002 and F-0003 deliveries are linked; no withheld name or link in the page; no em dashes or scripts.
+- The two Agile films carry an honest note, and request.json asks Dinis: "Are the Agile Cells film and the history of Agile film approved to show?"
+- **Verdict: ready for Dinis.** His two questions in request.json (Prompt2Go, and the two Agile films) are his to answer at sign-off.
