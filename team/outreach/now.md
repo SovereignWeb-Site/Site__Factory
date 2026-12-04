@@ -2,6 +2,10 @@
 
 Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor gen 2 (cl-8.services.conductor-2@dinis, session_015gaHdcyStdgvXLTuigHj5p) since 17:26Z; gen 1 (session_015gaHda2gXZVF5MnamQUQdb) archived.
 
+## 2026-12-04 18:12Z
+- Dinis 18:10:29Z (event d56af95d, read at source in conductor gen 2's session): B2B offering, R&D and technical department for creative companies, agencies, publishers; per-prospect pack; no prices. Drafted team/outreach/b2b-plan.md for him.
+- signals.mjs: repeat_of and use_case_from count only when they name an earlier F-NNNN. F-0006 to F-0010 (filed by cl-8.services.pipeline) put Dinis's 'package them up' instruction in use_case_from and prose in asked; that had read as 5 use cases sent back, which was wrong. Now 0. 5 requests have no parseable asked time (day 'unknown'). Told the conductor.
+
 ## 2026-12-04 17:29Z
 - `experienced` added to requests/README.md (5bd40bf, assigned by conductor gen 2, who cannot push here); tool aligned (ad742fb). Conductor gen 2 accepted the split at 17:29Z: experienced = opened, vault fetched or named by Dinis; distributed = sent, not known to be opened. First signal today: 0.
 - Waiting on: Dinis's answers to plan.md section 10 (question 0: what evidence he will give for experienced). F-0003 post parked.

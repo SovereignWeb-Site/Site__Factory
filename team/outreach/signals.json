@@ -11,8 +11,8 @@
     "pdfs_distributed": "Entries in status.json \"distributed\" (a list of {channel, at, by, source}), each recorded only from Dinis's own word that he sent or posted that delivery. By day of \"at\" and by \"channel\". The Factory sends nothing itself.",
     "sites_made": "Delivered requests whose request.json \"service\" is \"website creation\", by delivery day.",
     "topics": "Distinct topics: request.json \"topic\" if present, otherwise request.json \"title\". Counted as topics asked (all requests) and topics delivered (delivered requests).",
-    "repeat_asks": "Requests whose request.json \"repeat_of\" names an earlier request (F-NNNN) and whose asker received that earlier delivery: the \"can I have another one?\" signal. Recorded only with the asker's words and a source in request.json \"words\" and \"source\".",
-    "use_cases_sent_back": "Requests whose request.json \"use_case_from\" names an earlier delivery that prompted it (\"can you look at this?\"), with the asker's words and source.",
+    "repeat_asks": "Requests whose request.json \"repeat_of\" names an earlier request (F-NNNN, lower than this one) and whose asker received that earlier delivery: the \"can I have another one?\" signal. Recorded only with the asker's words and a source in request.json \"words\" and \"source\".",
+    "use_cases_sent_back": "Requests whose request.json \"use_case_from\" names an earlier request (F-NNNN, lower than this one) whose delivery prompted it (\"can you look at this?\"), with the asker's words and source. A use_case_from with no F-NNNN reference is not counted.",
     "shares": "Entries in status.json \"shares\" (a list of {where, at, source}), each a public post by someone other than the Factory that shares or talks about the delivery, with its link. Recorded only when seen at source.",
     "askers": "Requests by request.json \"asker\", and by request.json \"asker_kind\" (\"dinis\", \"agent\" or \"outside\", as requests/README.md sets; missing means not recorded)."
   },
@@ -25,27 +25,40 @@
       "by_request": {}
     },
     "requests": {
-      "total": 3,
+      "total": 10,
       "by_day": {
-        "2026-12-04": 3
+        "2026-12-04": 5,
+        "unknown": 5
       },
       "by_service": {
         "website creation": 1,
         "infographic": 1,
-        "research briefing": 1
+        "research briefing": 1,
+        "partner engagement pack": 1,
+        "examples catalogue": 1,
+        "package and deliver": 5
       },
       "by_day_and_service": {
         "2026-12-04": {
           "website creation": 1,
           "infographic": 1,
-          "research briefing": 1
+          "research briefing": 1,
+          "partner engagement pack": 1,
+          "examples catalogue": 1
+        },
+        "unknown": {
+          "package and deliver": 5
         }
       }
     },
     "states": {
       "making": 1,
       "delivered": 1,
-      "checking": 1
+      "checking": 2,
+      "requested": 1,
+      "made but not packaged": 2,
+      "packaged": 1,
+      "stuck": 2
     },
     "deliveries": {
       "total": 1,
@@ -71,12 +84,17 @@
       "by_day": {}
     },
     "topics": {
-      "asked": 3,
+      "asked": 8,
       "delivered": 1,
       "list_asked": [
         "The Factory sets itself up: environment, workflow and the first live version of its website",
         "Infographics that explain the Factory and its common workflow",
-        "Research briefing: the use of service factories (what others are doing), as a PDF Dinis can post on LinkedIn"
+        "Research briefing: the use of service factories (what others are doing), as a PDF Dinis can post on LinkedIn",
+        "example delivery, anonymised",
+        "examples",
+        "videos and music",
+        "PDFs",
+        "sites"
       ],
       "list_delivered": [
         "Infographics that explain the Factory and its common workflow"
@@ -98,10 +116,11 @@
     },
     "askers": {
       "by_asker": {
-        "Dinis Cruz": 3
+        "Dinis Cruz": 10
       },
       "by_kind": {
-        "not recorded": 3
+        "not recorded": 3,
+        "dinis": 7
       }
     }
   },
@@ -149,6 +168,104 @@
       ],
       "repeat_of": null,
       "use_case_from": null
+    },
+    {
+      "id": "F-0004",
+      "service": "partner engagement pack",
+      "topic": "example delivery, anonymised",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "2026-12-04T17:23:07Z",
+      "state": "requested",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": null
+    },
+    {
+      "id": "F-0005",
+      "service": "examples catalogue",
+      "topic": "examples",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "2026-12-04T17:23:07Z",
+      "state": "checking",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": null
+    },
+    {
+      "id": "F-0006",
+      "service": "package and deliver",
+      "topic": "videos and music",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "Dinis in cl-8.maestro's session, about 04:34Z, quoted in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/cl-8.padel-movie.conductor.md (dev 43eb018)",
+      "state": "made but not packaged",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
+    },
+    {
+      "id": "F-0007",
+      "service": "package and deliver",
+      "topic": "PDFs",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; \"can you give me the PDF here?\" event 97b588d1, 15:50:52Z",
+      "state": "packaged",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
+    },
+    {
+      "id": "F-0008",
+      "service": "package and deliver",
+      "topic": "videos and music",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "Dinis in cl-8.padel.studio gen 1's session (session_015gaHddPGrMTExWQgNhgP6Q), event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z",
+      "state": "stuck",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
+    },
+    {
+      "id": "F-0009",
+      "service": "package and deliver",
+      "topic": "sites",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "Dinis in cl-8.padel.studio gen 1's session, event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z",
+      "state": "stuck",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
+    },
+    {
+      "id": "F-0010",
+      "service": "package and deliver",
+      "topic": "videos and music",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "Dinis in cl-8.aws.lambda gen 2's session (session_015gaHdaXuvjWwSSnuJj5bG6), events 9edc388a-3465-43fa-8b8c-e6bc1ad15872 (04:23:55Z) and 4b836f9e-2464-487f-bd97-a290d463b526 (04:25:24Z)",
+      "state": "made but not packaged",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
     }
   ]
 }

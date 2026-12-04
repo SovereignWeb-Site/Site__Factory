@@ -11,22 +11,22 @@ Why these: Dinis Cruz, 4 Dec 2026, 13:02:05Z (cl-8.strategy gen 3's session, eve
 | Signal | Total | By day |
 |---|---|---|
 | People who experienced a delivery | 0 | none |
-| Requests asked | 3 | 2026-12-04: 3 |
+| Requests asked | 10 | 2026-12-04: 5; unknown: 5 |
 | Deliveries made | 1 | 2026-12-04: 1 |
 | Deliveries signed off by Dinis | 0 | |
 | PDFs delivered (requests) | 0 (0 files) | none |
 | PDFs distributed | 0 | none |
 | Sites made | 0 | none |
-| Topics asked | 3 | |
+| Topics asked | 8 | |
 | Topics delivered | 1 | |
 | Repeat asks ("can I have another one?") | 0 | none |
 | Use cases sent back ("can you look at this?") | 0 | none |
 | Shares by others | 0 | none |
 
-Requests by service: infographic: 1; research briefing: 1; website creation: 1.
-Requests by day and service: 2026-12-04: infographic: 1; research briefing: 1; website creation: 1.
-Requests by state: checking: 1; delivered: 1; making: 1.
-Askers: Dinis Cruz: 3. Asker kind: not recorded: 3.
+Requests by service: examples catalogue: 1; infographic: 1; package and deliver: 5; partner engagement pack: 1; research briefing: 1; website creation: 1.
+Requests by day and service: 2026-12-04: examples catalogue: 1; infographic: 1; partner engagement pack: 1; research briefing: 1; website creation: 1 | unknown: package and deliver: 5.
+Requests by state: checking: 2; delivered: 1; made but not packaged: 2; making: 1; packaged: 1; requested: 1; stuck: 2.
+Askers: Dinis Cruz: 10. Asker kind: dinis: 7; not recorded: 3.
 PDFs distributed by channel: none.
 
 ## Requests read
@@ -36,6 +36,13 @@ PDFs distributed by channel: none.
 | F-0001 | website creation | making | 2026-12-04T11:57Z |  | 0 | waiting: anything public waits for Dinis Cruz's sign-off of this version |
 | F-0002 | infographic | delivered | 2026-12-04T11:57Z | 2026-12-04T12:06Z | 0 | awaiting Dinis's sign-off |
 | F-0003 | research briefing | checking | 2026-12-04T13:02Z |  | 1 | awaiting Dinis |
+| F-0004 | partner engagement pack | requested | 2026-12-04T17:23:07Z |  | 0 | awaiting Dinis |
+| F-0005 | examples catalogue | checking | 2026-12-04T17:23:07Z |  | 0 | awaiting Dinis |
+| F-0006 | package and deliver | made but not packaged | Dinis in cl-8.maestro's session, about 04:34Z, quoted in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/cl-8.padel-movie.conductor.md (dev 43eb018) |  | 0 | awaiting Dinis |
+| F-0007 | package and deliver | packaged | Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; "can you give me the PDF here?" event 97b588d1, 15:50:52Z |  | 0 | awaiting Dinis |
+| F-0008 | package and deliver | stuck | Dinis in cl-8.padel.studio gen 1's session (session_015gaHddPGrMTExWQgNhgP6Q), event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z |  | 0 | awaiting Dinis |
+| F-0009 | package and deliver | stuck | Dinis in cl-8.padel.studio gen 1's session, event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z |  | 0 | awaiting Dinis |
+| F-0010 | package and deliver | made but not packaged | Dinis in cl-8.aws.lambda gen 2's session (session_015gaHdaXuvjWwSSnuJj5bG6), events 9edc388a-3465-43fa-8b8c-e6bc1ad15872 (04:23:55Z) and 4b836f9e-2464-487f-bd97-a290d463b526 (04:25:24Z) |  | 0 | awaiting Dinis |
 
 ## Definitions
 
@@ -47,8 +54,8 @@ PDFs distributed by channel: none.
 - **pdfs_distributed**: Entries in status.json "distributed" (a list of {channel, at, by, source}), each recorded only from Dinis's own word that he sent or posted that delivery. By day of "at" and by "channel". The Factory sends nothing itself.
 - **sites_made**: Delivered requests whose request.json "service" is "website creation", by delivery day.
 - **topics**: Distinct topics: request.json "topic" if present, otherwise request.json "title". Counted as topics asked (all requests) and topics delivered (delivered requests).
-- **repeat_asks**: Requests whose request.json "repeat_of" names an earlier request (F-NNNN) and whose asker received that earlier delivery: the "can I have another one?" signal. Recorded only with the asker's words and a source in request.json "words" and "source".
-- **use_cases_sent_back**: Requests whose request.json "use_case_from" names an earlier delivery that prompted it ("can you look at this?"), with the asker's words and source.
+- **repeat_asks**: Requests whose request.json "repeat_of" names an earlier request (F-NNNN, lower than this one) and whose asker received that earlier delivery: the "can I have another one?" signal. Recorded only with the asker's words and a source in request.json "words" and "source".
+- **use_cases_sent_back**: Requests whose request.json "use_case_from" names an earlier request (F-NNNN, lower than this one) whose delivery prompted it ("can you look at this?"), with the asker's words and source. A use_case_from with no F-NNNN reference is not counted.
 - **shares**: Entries in status.json "shares" (a list of {where, at, source}), each a public post by someone other than the Factory that shares or talks about the delivery, with its link. Recorded only when seen at source.
 - **askers**: Requests by request.json "asker", and by request.json "asker_kind" ("dinis", "agent" or "outside", as requests/README.md sets; missing means not recorded).
 

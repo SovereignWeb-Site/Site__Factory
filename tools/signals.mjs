@@ -28,14 +28,17 @@ const DEFINITIONS = {
   pdfs_distributed: 'Entries in status.json "distributed" (a list of {channel, at, by, source}), each recorded only from Dinis\'s own word that he sent or posted that delivery. By day of "at" and by "channel". The Factory sends nothing itself.',
   sites_made: 'Delivered requests whose request.json "service" is "website creation", by delivery day.',
   topics: 'Distinct topics: request.json "topic" if present, otherwise request.json "title". Counted as topics asked (all requests) and topics delivered (delivered requests).',
-  repeat_asks: 'Requests whose request.json "repeat_of" names an earlier request (F-NNNN) and whose asker received that earlier delivery: the "can I have another one?" signal. Recorded only with the asker\'s words and a source in request.json "words" and "source".',
-  use_cases_sent_back: 'Requests whose request.json "use_case_from" names an earlier delivery that prompted it ("can you look at this?"), with the asker\'s words and source.',
+  repeat_asks: 'Requests whose request.json "repeat_of" names an earlier request (F-NNNN, lower than this one) and whose asker received that earlier delivery: the "can I have another one?" signal. Recorded only with the asker\'s words and a source in request.json "words" and "source".',
+  use_cases_sent_back: 'Requests whose request.json "use_case_from" names an earlier request (F-NNNN, lower than this one) whose delivery prompted it ("can you look at this?"), with the asker\'s words and source. A use_case_from with no F-NNNN reference is not counted.',
   shares: 'Entries in status.json "shares" (a list of {where, at, source}), each a public post by someone other than the Factory that shares or talks about the delivery, with its link. Recorded only when seen at source.',
   askers: 'Requests by request.json "asker", and by request.json "asker_kind" ("dinis", "agent" or "outside", as requests/README.md sets; missing means not recorded).'
 };
 
 const ids = fs.readdirSync(REQ).filter(n => /^F-\d{4}$/.test(n)).sort();
 const rows = [];
+// repeat_of and use_case_from count only when they name an earlier request (F-NNNN) whose delivery prompted this one.
+// Free text with no such reference (for example an instruction to package something) is not a use case sent back.
+const refersToEarlier = (v, id) => (String(v).match(/F-\d{4}/g) || []).some(r => r < id);
 for (const id of ids) {
   const r = readJson(path.join(REQ, id, 'request.json'));
   if (!r) continue;
@@ -79,8 +82,8 @@ for (const x of rows) {
   inc(sig.states, x.state);
   inc(sig.askers.by_asker, x.asker); inc(sig.askers.by_kind, x.asker_kind);
   topicsAsked.add(x.topic);
-  if (x.repeat_of) { sig.repeat_asks.total++; inc(sig.repeat_asks.by_day, d); sig.repeat_asks.requests.push(x.id); }
-  if (x.use_case_from) { sig.use_cases_sent_back.total++; inc(sig.use_cases_sent_back.by_day, d); sig.use_cases_sent_back.requests.push(x.id); }
+  if (x.repeat_of && refersToEarlier(x.repeat_of, x.id)) { sig.repeat_asks.total++; inc(sig.repeat_asks.by_day, d); sig.repeat_asks.requests.push(x.id); }
+  if (x.use_case_from && refersToEarlier(x.use_case_from, x.id)) { sig.use_cases_sent_back.total++; inc(sig.use_cases_sent_back.by_day, d); sig.use_cases_sent_back.requests.push(x.id); }
   for (const e of x.distributed) { sig.pdfs_distributed.total++; inc(sig.pdfs_distributed.by_day, day(e.at) || 'unknown'); inc(sig.pdfs_distributed.by_channel, e.channel || 'unknown'); }
   for (const e of x.experienced) {
     const pe = sig.people_experienced;
