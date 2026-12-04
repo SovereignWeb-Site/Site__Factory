@@ -27,3 +27,14 @@ A shape that fits the Factory's rules:
 6. **Who it reports to.** The services conductor, by send_message, once per run: what changed and what it cost.
 
 Open for Dinis: whether he wants this seat (the briefing does not assume it), how often it runs, and which topics come first (the landscape in this request is the obvious first one).
+
+## Left out on purpose
+
+- **Competitors' published prices.** The ChatGPT pass returned published prices (KoobrikLabs' pricing page; Horizon Labs' hourly rate, which we could not find on the page). The KoobrikLabs figures were on the page when we checked. They are left out of the briefing: Dinis said "let's not put prices now on this", and a list of others' prices next to an unpriced offer invites a comparison we cannot make. They stay in chatgpt/run-1-output.md and chatgpt/verification.json for Dinis.
+- **Claims we could not check.** RAND's "more than 80 percent of AI projects fail" (RAND refused our browser with HTTP 403) and Gartner's own pages (HTTP 403). Gartner figures are used only second-hand and say so.
+- **Firms' own performance claims** (for example KoobrikLabs' client results, Kinisys's "10 x faster delivery" and "60 % lower cost", which it calls targets). Not verified and not repeated.
+- **Fathm** was in the ChatGPT list; its quote was not on the page cited, and we had no other verified quote, so it is not in the table.
+
+## Searches
+
+Our own sub-agents' queries are in research/research-competitors.json and research/research-costs.json ("searches"). The model's searches are not listed by OpenRouter; its usage field reports 18 web search requests.

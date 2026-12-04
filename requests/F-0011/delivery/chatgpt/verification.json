@@ -1,0 +1,532 @@
+[
+ {
+  "id": "C01",
+  "firm": "KoobrikLabs",
+  "url": "https://koobriklabs.com/",
+  "quote": "studios",
+  "http": 200,
+  "error": null,
+  "chars": 4324,
+  "found": true
+ },
+ {
+  "id": "C02",
+  "firm": "KoobrikLabs",
+  "url": "https://koobriklabs.com/pricing/",
+  "quote": "scripts, briefs and client data stay in accounts you control",
+  "http": 200,
+  "error": null,
+  "chars": 6401,
+  "found": true
+ },
+ {
+  "id": "C03",
+  "firm": "KoobrikLabs",
+  "url": "https://koobriklabs.com/",
+  "quote": "automate the busy work of cutting and transferring comic cels",
+  "http": 200,
+  "error": null,
+  "chars": 4324,
+  "found": false
+ },
+ {
+  "id": "C04",
+  "firm": "Ability AI",
+  "url": "https://www.ability.ai/",
+  "quote": "You can self-host the open-source platform inside your own infrastructure",
+  "http": 200,
+  "error": null,
+  "chars": 9042,
+  "found": false
+ },
+ {
+  "id": "C05",
+  "firm": "Ability AI",
+  "url": "https://www.ability.ai/",
+  "quote": "your agents live in your GitHub",
+  "http": 200,
+  "error": null,
+  "chars": 9042,
+  "found": false
+ },
+ {
+  "id": "C06",
+  "firm": "Ability AI",
+  "url": "https://www.ability.ai/agents-for-marketing",
+  "quote": "You own the systems",
+  "http": 200,
+  "error": null,
+  "chars": 5758,
+  "found": false
+ },
+ {
+  "id": "C07",
+  "firm": "Ability AI",
+  "url": "https://www.ability.ai/agents-for-marketing",
+  "quote": "14 specialized subagents for parallel task execution",
+  "http": 200,
+  "error": null,
+  "chars": 5758,
+  "found": true
+ },
+ {
+  "id": "C08",
+  "firm": "Ability AI",
+  "url": "https://www.ability.ai/solutions",
+  "quote": "Automate newsletters, trend discovery, and multi-channel distribution",
+  "http": 200,
+  "error": null,
+  "chars": 4322,
+  "found": false
+ },
+ {
+  "id": "C09",
+  "firm": "Kartel",
+  "url": "https://www.kartel.ai/security/",
+  "quote": "AI generation runs entirely within client-isolated infrastructure",
+  "http": 200,
+  "error": null,
+  "chars": 3259,
+  "found": true
+ },
+ {
+  "id": "C10",
+  "firm": "Kartel",
+  "url": "https://www.kartel.ai/security/",
+  "quote": "All deliverables are client-owned IP",
+  "http": 200,
+  "error": null,
+  "chars": 3259,
+  "found": true
+ },
+ {
+  "id": "C11",
+  "firm": "Kartel",
+  "url": "https://www.kartel.ai/security/",
+  "quote": "LoRA models are client IP",
+  "http": 200,
+  "error": null,
+  "chars": 3259,
+  "found": true
+ },
+ {
+  "id": "C12",
+  "firm": "Kartel",
+  "url": "https://kartel.ai/pricing/",
+  "quote": "Resizes one master file into every retail and social size",
+  "http": 200,
+  "error": null,
+  "chars": 3886,
+  "found": false
+ },
+ {
+  "id": "C13",
+  "firm": "Ophelin",
+  "url": "https://ophelin.com/solutions/enterprise/",
+  "quote": "flexible deployment options",
+  "http": 200,
+  "error": null,
+  "chars": 3035,
+  "found": true
+ },
+ {
+  "id": "C14",
+  "firm": "Ophelin",
+  "url": "https://ophelin.com/solutions/agencies/",
+  "quote": "Workflow optimization with AI",
+  "http": 200,
+  "error": null,
+  "chars": 4074,
+  "found": true
+ },
+ {
+  "id": "C15",
+  "firm": "Contender",
+  "url": "https://wearecontender.ai/shadowbox",
+  "quote": "Secure GPUs and storage, only yours",
+  "http": 200,
+  "error": null,
+  "chars": 2194,
+  "found": true
+ },
+ {
+  "id": "C16",
+  "firm": "Contender",
+  "url": "https://wearecontender.ai/pricing",
+  "quote": "custom models your brand owns",
+  "http": 200,
+  "error": null,
+  "chars": 5483,
+  "found": true
+ },
+ {
+  "id": "C17",
+  "firm": "Contender",
+  "url": "https://wearecontender.ai/studio",
+  "quote": "Directed, not automated",
+  "http": 200,
+  "error": null,
+  "chars": 1988,
+  "found": true
+ },
+ {
+  "id": "C18",
+  "firm": "Comfy",
+  "url": "https://comfy.org/contact/",
+  "quote": "Cloud or in-house deployment with data ownership",
+  "http": 200,
+  "error": null,
+  "chars": 2287,
+  "found": false
+ },
+ {
+  "id": "C19",
+  "firm": "Comfy",
+  "url": "https://blog.comfy.org/p/forward-deployed-creatives",
+  "quote": "delivered and they",
+  "http": 200,
+  "error": null,
+  "chars": 6825,
+  "found": true
+ },
+ {
+  "id": "C20",
+  "firm": "Comfy",
+  "url": "https://comfy.org/cli/",
+  "quote": "batch runs, CI, shell pipelines",
+  "http": 200,
+  "error": null,
+  "chars": 7427,
+  "found": false
+ },
+ {
+  "id": "C21",
+  "firm": "AInVFX",
+  "url": "https://www.ainvfx.com/consulting/",
+  "quote": "open-source or commercial",
+  "http": 200,
+  "error": null,
+  "chars": 3155,
+  "found": true
+ },
+ {
+  "id": "C22",
+  "firm": "Vidia",
+  "url": "https://www.vidia.tools/",
+  "quote": "Locally on your GPU or on any cloud",
+  "http": 200,
+  "error": null,
+  "chars": 2542,
+  "found": true
+ },
+ {
+  "id": "C23",
+  "firm": "Vidia",
+  "url": "https://www.vidia.tools/",
+  "quote": "queueing, live progress, GPU orchestration",
+  "http": 200,
+  "error": null,
+  "chars": 2542,
+  "found": true
+ },
+ {
+  "id": "C24",
+  "firm": "Emergent Studio",
+  "url": "https://www.emergent.solutions/services",
+  "quote": "edge system commissioning",
+  "http": 200,
+  "error": null,
+  "chars": 1847,
+  "found": true
+ },
+ {
+  "id": "C25",
+  "firm": "Emergent Studio",
+  "url": "https://www.emergent.solutions/",
+  "quote": "third-party automation integrations",
+  "http": 200,
+  "error": null,
+  "chars": 2341,
+  "found": false
+ },
+ {
+  "id": "C26",
+  "firm": "PopTech Studio",
+  "url": "https://poptechstudio.ai/services/ai-agency/",
+  "quote": "custom AI agents, agentic workflows and business process automation",
+  "http": 200,
+  "error": null,
+  "chars": 11187,
+  "found": true
+ },
+ {
+  "id": "C27",
+  "firm": "Fathm",
+  "url": "https://www.fathm.co/about",
+  "quote": "generative AI, automation, and Rich Communication Services",
+  "http": 200,
+  "error": null,
+  "chars": 4518,
+  "found": false
+ },
+ {
+  "id": "C28",
+  "firm": "Ingram Technologies",
+  "url": "https://ingram.tech/agents",
+  "quote": "Deployed in your own stack, or hosted in our EU cloud",
+  "http": 200,
+  "error": null,
+  "chars": 5406,
+  "found": false
+ },
+ {
+  "id": "C29",
+  "firm": "Ingram Technologies",
+  "url": "https://ingram.tech/agents",
+  "quote": "You own what we ship",
+  "http": 200,
+  "error": null,
+  "chars": 5406,
+  "found": false
+ },
+ {
+  "id": "C30",
+  "firm": "Ingram Technologies",
+  "url": "https://ingram.tech/",
+  "quote": "reconcile and report on your numbers with an audit trail",
+  "http": 200,
+  "error": null,
+  "chars": 5220,
+  "found": true
+ },
+ {
+  "id": "C31",
+  "firm": "MagenticLabs",
+  "url": "https://magnasearchgroup.com/labs/how-we-work/",
+  "quote": "running software inside your environment",
+  "http": 200,
+  "error": null,
+  "chars": 3531,
+  "found": true
+ },
+ {
+  "id": "C32",
+  "firm": "MagenticLabs",
+  "url": "https://magnasearchgroup.com/labs/how-we-work/",
+  "quote": "build new automations",
+  "http": 200,
+  "error": null,
+  "chars": 3531,
+  "found": false
+ },
+ {
+  "id": "C33",
+  "firm": "Agentic Giants",
+  "url": "https://www.agenticgiants.com/services/custom-ai-software-engineering",
+  "quote": "inside your own cloud boundary",
+  "http": 200,
+  "error": null,
+  "chars": 7511,
+  "found": true
+ },
+ {
+  "id": "C34",
+  "firm": "Agentic Giants",
+  "url": "https://www.agenticgiants.com/services/custom-ai-software-engineering",
+  "quote": "All code, models, prompts, eval sets, and docs are yours",
+  "http": 200,
+  "error": null,
+  "chars": 7511,
+  "found": true
+ },
+ {
+  "id": "C35",
+  "firm": "Agentic Giants",
+  "url": "https://www.agenticgiants.com/services/custom-ai-software-engineering",
+  "quote": "git pushing to your GitHub org from week one",
+  "http": 200,
+  "error": null,
+  "chars": 7511,
+  "found": true
+ },
+ {
+  "id": "C36",
+  "firm": "Agentic Giants",
+  "url": "https://www.agenticgiants.com/services/custom-ai-software-engineering",
+  "quote": "same CI checks, same deployment pipeline",
+  "http": 200,
+  "error": null,
+  "chars": 7511,
+  "found": true
+ },
+ {
+  "id": "C37",
+  "firm": "Kinisys",
+  "url": "https://www.kinisys.in/",
+  "quote": "Production deploy on your cloud",
+  "http": 200,
+  "error": null,
+  "chars": 14563,
+  "found": true
+ },
+ {
+  "id": "C38",
+  "firm": "Kinisys",
+  "url": "https://www.kinisys.in/",
+  "quote": "100% of the IP is yours",
+  "http": 200,
+  "error": null,
+  "chars": 14563,
+  "found": true
+ },
+ {
+  "id": "C39",
+  "firm": "Kinisys",
+  "url": "https://www.kinisys.in/",
+  "quote": "Code in your GitHub from commit one",
+  "http": 200,
+  "error": null,
+  "chars": 14563,
+  "found": true
+ },
+ {
+  "id": "C40",
+  "firm": "Kinisys",
+  "url": "https://www.kinisys.in/",
+  "quote": "Automated tests & CI/CD",
+  "http": 200,
+  "error": null,
+  "chars": 14563,
+  "found": true
+ },
+ {
+  "id": "C41",
+  "firm": "Kinisys",
+  "url": "https://www.kinisys.in/",
+  "quote": "AI agents do the building",
+  "http": 200,
+  "error": null,
+  "chars": 14563,
+  "found": true
+ },
+ {
+  "id": "C42",
+  "firm": "Leadsourcing",
+  "url": "https://leadsourcing.co/",
+  "quote": "You keep everything we build",
+  "http": 200,
+  "error": null,
+  "chars": 4675,
+  "found": true
+ },
+ {
+  "id": "C43",
+  "firm": "Leadsourcing",
+  "url": "https://leadsourcing.co/",
+  "quote": "Four agents, one growth engine",
+  "http": 200,
+  "error": null,
+  "chars": 4675,
+  "found": false
+ },
+ {
+  "id": "C44",
+  "firm": "Leadsourcing",
+  "url": "https://leadsourcing.co/",
+  "quote": "AI Engine Room",
+  "http": 200,
+  "error": null,
+  "chars": 4675,
+  "found": true
+ },
+ {
+  "id": "F01",
+  "firm": "Incumbently",
+  "url": "https://www.incumbently.com/research/machine-learning-engineer-salary",
+  "quote": "The median salary midpoint in machine learning engineer job postings is $205,000",
+  "http": 200,
+  "error": null,
+  "chars": 14469,
+  "found": true
+ },
+ {
+  "id": "F02",
+  "firm": "Penguin Random House via Built In",
+  "url": "https://www.builtinnyc.com/job/senior-ai-solutions-engineer-data-science-penguin-random-house-open-remote/11603426",
+  "quote": "The salary range for this position is $180,000 to $220,000",
+  "http": 200,
+  "error": null,
+  "chars": 10151,
+  "found": true
+ },
+ {
+  "id": "F03",
+  "firm": "SHRM",
+  "url": "https://www.shrm.org/topics-tools/research/recruiting-benchmarking",
+  "quote": "median of 39 calendar days",
+  "http": 200,
+  "error": null,
+  "chars": 4381,
+  "found": true
+ },
+ {
+  "id": "F04",
+  "firm": "KoobrikLabs",
+  "url": "https://koobriklabs.com/pricing/",
+  "quote": "One-week sprint",
+  "http": 200,
+  "error": null,
+  "chars": 6401,
+  "found": true
+ },
+ {
+  "id": "F05",
+  "firm": "KoobrikLabs",
+  "url": "https://koobriklabs.com/pricing/",
+  "quote": "At least one real AI workflow, agent or project live",
+  "http": 200,
+  "error": null,
+  "chars": 6401,
+  "found": true
+ },
+ {
+  "id": "F06",
+  "firm": "Horizon Labs",
+  "url": "https://www.horizon-labs.co/agency",
+  "quote": "within 2-6 months",
+  "http": 200,
+  "error": null,
+  "chars": 4255,
+  "found": false
+ },
+ {
+  "id": "F07",
+  "firm": "Project NANDA (mirror)",
+  "url": "https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf",
+  "quote": "~67% of the time",
+  "http": null,
+  "error": "pdf",
+  "chars": 0,
+  "found": ""
+ },
+ {
+  "id": "F08",
+  "firm": "Gartner",
+  "url": "https://www.gartner.com/en/articles/genai-project-failure",
+  "quote": "at least 50% of generative AI projects were abandoned after proof of concept",
+  "http": 403,
+  "error": null,
+  "chars": 147,
+  "found": false
+ },
+ {
+  "id": "F09",
+  "firm": "FT Strategies",
+  "url": "https://programmes.ftstrategies.com/insights/ai-news-build-or-buy",
+  "quote": "build or buy",
+  "http": 200,
+  "error": null,
+  "chars": 3065,
+  "found": true
+ }
+]

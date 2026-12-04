@@ -1,0 +1,669 @@
+{
+  "generated_at": "2026-12-04T19:27:12Z",
+  "method_caveat": "Pages were read with the WebFetch tool, which passes page text through a summarising model; quotes are those it returned in quotation marks as verbatim. Spot-check exact wording against the live page before publishing. 'not_stated' means not on the pages read, not that the firm lacks it.",
+  "firms": [
+    {
+      "name": "AI Digital Labs (AI Digital)",
+      "category": "a",
+      "urls_read": [
+        {
+          "url": "https://aidigital.com/blog/ai-digital-unveils-dual-engine-ai-model----already-live-already-delivering",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "AI Digital Labs is the consulting and innovation arm of AI Digital",
+        "url": "https://aidigital.com/blog/ai-digital-unveils-dual-engine-ai-model----already-live-already-delivering"
+      },
+      "serves_quote": {
+        "quote": "The Labs help agencies and brands accelerate AI adoption through strategy, enablement, and production-grade innovation.",
+        "url": "https://aidigital.com/blog/ai-digital-unveils-dual-engine-ai-model----already-live-already-delivering"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "not_stated": true
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "not_stated": true
+      },
+      "agent_teams": {
+        "not_stated": true
+      },
+      "notes": "Page is a company blog post. Page calls its Elevate platform \"proprietary\"."
+    },
+    {
+      "name": "Razorfish Beta Lab (Publicis Groupe agency)",
+      "category": "a/d",
+      "urls_read": [
+        {
+          "url": "https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "an innovation hub that explores the intersection of new ideas and emerging technologies.",
+        "url": "https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/"
+      },
+      "serves_quote": {
+        "quote": "brands stay relevant in a rapidly changing world.",
+        "url": "https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "not_stated": true
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "not_stated": true
+      },
+      "agent_teams": {
+        "quote": "The CIP has created custom agents modeled after character personas.",
+        "url": "https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/"
+      }
+    },
+    {
+      "name": "Superside",
+      "category": "a",
+      "urls_read": [
+        {
+          "url": "https://superside.com/ai-creative-partner",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "Superside fuses next-gen AI and top global talent to bring your biggest ideas to life.",
+        "url": "https://superside.com/ai-creative-partner"
+      },
+      "serves_quote": {
+        "quote": "Creative support for 400+ top global brands",
+        "url": "https://superside.com/ai-creative-partner"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "not_stated": true
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "not_stated": true
+      },
+      "agent_teams": {
+        "not_stated": true
+      }
+    },
+    {
+      "name": "Monks",
+      "category": "a",
+      "urls_read": [
+        {
+          "url": "https://www.monks.com/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "AI embedded across your business, from strategy to scale",
+        "url": "https://www.monks.com/"
+      },
+      "serves_quote": {
+        "quote": "Transforming brands",
+        "url": "https://www.monks.com/"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "not_stated": true
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "quote": "Data, AI, & Automation",
+        "url": "https://www.monks.com/"
+      },
+      "agent_teams": {
+        "quote": "Your always-on agents for last-mile intelligence — rapid, real, and powered by monks.flow",
+        "url": "https://www.monks.com/"
+      },
+      "notes": "Automation quote is a service heading. Agent quote contains an em dash because it is verbatim."
+    },
+    {
+      "name": "Launchcodex",
+      "category": "a/c",
+      "urls_read": [
+        {
+          "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "White label marketing, dev, and AI services for modern agencies",
+        "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/"
+      },
+      "serves_quote": {
+        "quote": "Perfect for agencies that want",
+        "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "quote": "We deliver source files, exports, and notes.",
+        "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/"
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "quote": "Automated checks for brand consistency, accessibility, and platform specs",
+        "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/"
+      },
+      "agent_teams": {
+        "not_stated": true
+      },
+      "notes": "Also: \"You retain, we stay invisible\". No explicit IP or lock-in terms seen."
+    },
+    {
+      "name": "DEV.co",
+      "category": "a/c/e",
+      "urls_read": [
+        {
+          "url": "https://dev.co/marketing-agencies",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "A development partner built for how agencies actually work.",
+        "url": "https://dev.co/marketing-agencies"
+      },
+      "serves_quote": {
+        "quote": "Your clients ask for things your team was never staffed to build",
+        "url": "https://dev.co/marketing-agencies"
+      },
+      "sovereignty": {
+        "quote": "Self-hosted Llama, Mistral, Qwen",
+        "url": "https://dev.co/marketing-agencies"
+      },
+      "no_lock_in": {
+        "quote": "Senior engineers, fixed scope, code you own.",
+        "url": "https://dev.co/marketing-agencies"
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "quote": "Automated suites, load, E2E",
+        "url": "https://dev.co/marketing-agencies"
+      },
+      "agent_teams": {
+        "quote": "Multi-step autonomous agents",
+        "url": "https://dev.co/marketing-agencies"
+      },
+      "notes": "Sovereignty, automation and agent quotes are list items under service headings (Private LLM Development, QA & Software Testing, AI Agent Development). CI not mentioned."
+    },
+    {
+      "name": "DataRoot Labs",
+      "category": "c",
+      "urls_read": [
+        {
+          "url": "https://datarootlabs.com/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        },
+        {
+          "url": "https://venturebeat.com/ai/external-ai-rd-labs-are-becoming-a-competitive-advantage-for-innovation/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "Form a dedicated DRL team that works with your technical leads and priorities.",
+        "url": "https://datarootlabs.com/"
+      },
+      "serves_quote": {
+        "quote": "Choose the focus: a research question, a product or sustained R&D capacity.",
+        "url": "https://datarootlabs.com/"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "quote": "The agreement specifies what you own, what you may use and any restrictions attached to the technologies involved.",
+        "url": "https://datarootlabs.com/"
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "quote": "Production MLOps and LLM operations",
+        "url": "https://datarootlabs.com/"
+      },
+      "agent_teams": {
+        "quote": "Agents that work with your tools, private data and human oversight.",
+        "url": "https://datarootlabs.com/"
+      },
+      "notes": "Not creative-sector specific on pages read. Header: \"Independent AI R&D Center\". Handover: \"We plan handover around your team reproducing the results and running the agreed system in its own environment.\" Toolbox lists \"GitHub Actions\". VentureBeat piece is sponsored content by DataRoot Labs."
+    },
+    {
+      "name": "Bridged Media",
+      "category": "b/e",
+      "urls_read": [
+        {
+          "url": "https://bridged.media",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "providing decision frameworks, operating systems, and measurement practices.",
+        "url": "https://bridged.media"
+      },
+      "serves_quote": {
+        "quote": "Our framework focuses on editorial, audience, and subscription environments.",
+        "url": "https://bridged.media"
+      },
+      "sovereignty": {
+        "quote": "We've released an open-source library of AI agents developed in collaboration with over 100 news publishers.",
+        "url": "https://bridged.media"
+      },
+      "no_lock_in": {
+        "quote": "Reduce external dependency over time.",
+        "url": "https://bridged.media"
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "not_stated": true
+      },
+      "agent_teams": {
+        "quote": "These agents are field-tested across real editorial, audience, and subscription workflows.",
+        "url": "https://bridged.media"
+      },
+      "notes": "Sovereignty field holds an open-source statement; self-hosting and open models not stated. Library named \"bridged-agents\" but no repository link seen."
+    },
+    {
+      "name": "Bright Sites (Flow CMS)",
+      "category": "b",
+      "urls_read": [
+        {
+          "url": "https://www.brightsites.co.uk/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "Flow, AI-powered CMS",
+        "url": "https://www.brightsites.co.uk/"
+      },
+      "serves_quote": {
+        "quote": "Trusted by +200 quality digital publishers",
+        "url": "https://www.brightsites.co.uk/"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "not_stated": true
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "quote": "Seamlessly integrate AI into your newsroom while automating boring, repetitive tasks",
+        "url": "https://www.brightsites.co.uk/"
+      },
+      "agent_teams": {
+        "not_stated": true
+      }
+    },
+    {
+      "name": "Symbolic.ai",
+      "category": "b",
+      "urls_read": [
+        {
+          "url": "https://www.symbolic.ai/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "Research sources, draft and edit content, check claims against sources",
+        "url": "https://www.symbolic.ai/"
+      },
+      "serves_quote": {
+        "quote": "Symbolic is an AI publishing platform for newsrooms, corporate communications teams, and publishers.",
+        "url": "https://www.symbolic.ai/"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "not_stated": true
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "not_stated": true
+      },
+      "agent_teams": {
+        "not_stated": true
+      },
+      "notes": "Also: \"It smart routes to the best model for each task\"."
+    },
+    {
+      "name": "Sourcefabric (Superdesk)",
+      "category": "b/e",
+      "urls_read": [
+        {
+          "url": "https://www.sourcefabric.org/blog/7-essential-open-source-tools-for-modern-newsrooms-mid-year-2026-4mk3ka4y",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "learn more about our open-source newsroom tools for modern publishing workflows",
+        "url": "https://www.sourcefabric.org/blog/7-essential-open-source-tools-for-modern-newsrooms-mid-year-2026-4mk3ka4y"
+      },
+      "serves_quote": {
+        "quote": "Several major news agencies are now using Superdesk as their digital newsroom system",
+        "url": "https://www.sourcefabric.org/blog/7-essential-open-source-tools-for-modern-newsrooms-mid-year-2026-4mk3ka4y"
+      },
+      "sovereignty": {
+        "quote": "Because it is self-hosted, newsrooms can adapt it to their own processes without relying on proprietary systems.",
+        "url": "https://www.sourcefabric.org/blog/7-essential-open-source-tools-for-modern-newsrooms-mid-year-2026-4mk3ka4y"
+      },
+      "no_lock_in": {
+        "not_stated": true
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "not_stated": true
+      },
+      "agent_teams": {
+        "not_stated": true
+      },
+      "notes": "Page is a blog post, not a product page. No AI mentioned. Lock-in mentioned only as a cited survey statistic, not a Sourcefabric claim."
+    },
+    {
+      "name": "FT Strategies",
+      "category": "b",
+      "urls_read": [
+        {
+          "url": "https://www.ftstrategies.com/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "Build the data, AI and technological capabilities required to drive innovation and growth.",
+        "url": "https://www.ftstrategies.com/"
+      },
+      "serves_quote": {
+        "quote": "Unlike traditional consultancies, we are a unique blend of media practitioners and strategy experts.",
+        "url": "https://www.ftstrategies.com/"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "not_stated": true
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "not_stated": true
+      },
+      "agent_teams": {
+        "not_stated": true
+      }
+    },
+    {
+      "name": "10up (Fueled)",
+      "category": "b/e",
+      "urls_read": [
+        {
+          "url": "https://fueled.com/blog/bringing-ai-to-rolling-stone/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "we’ve built the internal tools and expertise to help publishers and enterprises like PMC move fast",
+        "url": "https://fueled.com/blog/bringing-ai-to-rolling-stone/"
+      },
+      "serves_quote": {
+        "quote": "makes it easy for enterprise content teams to bring advanced AI capabilities",
+        "url": "https://fueled.com/blog/bringing-ai-to-rolling-stone/"
+      },
+      "sovereignty": {
+        "quote": "our open-source AI toolkit for WordPress",
+        "url": "https://fueled.com/blog/bringing-ai-to-rolling-stone/"
+      },
+      "no_lock_in": {
+        "not_stated": true
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "not_stated": true
+      },
+      "agent_teams": {
+        "not_stated": true
+      },
+      "notes": "Page is a case study (Penske Media / Rolling Stone). Sovereignty field holds an open-source statement only."
+    },
+    {
+      "name": "Lyzr",
+      "category": "b/e",
+      "urls_read": [
+        {
+          "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "Lyzr is the secure, governed generative AI platform",
+        "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/"
+      },
+      "serves_quote": {
+        "quote": "Global publishers and broadcast networks rely on Lyzr to power their AI strategies securely",
+        "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/"
+      },
+      "sovereignty": {
+        "quote": "Deploy on-premise or in your private cloud (VPC) for maximum data security and control.",
+        "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/"
+      },
+      "no_lock_in": {
+        "quote": "prevents vendor lock-in to a single ecosystem or provider.",
+        "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/"
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "quote": "Automate repetitive tasks and integrate AI directly into your existing tools.",
+        "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/"
+      },
+      "agent_teams": {
+        "quote": "Create autonomous agents for research, drafting, summarization, and content localization tasks.",
+        "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/"
+      },
+      "notes": "A platform vendor rather than an outsourced team."
+    },
+    {
+      "name": "WPP Open (WPP holding company)",
+      "category": "d",
+      "urls_read": [
+        {
+          "url": "https://www.wpp.com/open",
+          "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+          "ok": true
+        }
+      ],
+      "offer_quote": {
+        "quote": "WPP Open is the pioneering agentic marketing platform that transforms how marketing operates end to end",
+        "url": "https://www.wpp.com/open"
+      },
+      "serves_quote": {
+        "quote": "Enterprise is ideal for complex, managed services, delivered by WPP talent",
+        "url": "https://www.wpp.com/open"
+      },
+      "sovereignty": {
+        "not_stated": true
+      },
+      "no_lock_in": {
+        "quote": "Unlike platforms that lock clients into proprietary ecosystems, WPP Open is open and interoperable",
+        "url": "https://www.wpp.com/open"
+      },
+      "git_repos": {
+        "not_stated": true
+      },
+      "automation": {
+        "quote": "It automates the creation of tailored content variations",
+        "url": "https://www.wpp.com/open"
+      },
+      "agent_teams": {
+        "quote": "Powered by AI agents that work across your entire marketing process",
+        "url": "https://www.wpp.com/open"
+      },
+      "notes": "Also: \"clients retain control of their data\". Open-source models not stated."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "name": "Publicis Groupe (Marcel / Bodhi / CoreAI)",
+      "url": "https://news.microsoft.com/source/2026/04/08/microsoft-and-publicis-groupe-expand-their-strategic-partnership-to-power-the-future-of-agentic-marketing-for-businesses-worldwide/",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Own Publicis page failed (404); only a Microsoft press release was read. Quotes from it: \"Sapient’s Bodhi platform will then allow organizations to deploy and scale secure, enterprise-grade AI agents\"; \"Ten years ago with Microsoft we co-created Marcel, marketing’s first AI platform\". CoreAI not mentioned."
+    },
+    {
+      "name": "deepset (Haystack)",
+      "url": "https://deepset.ai/ai-in-publishing",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Both media/publishing URLs returned a generic page titled 'Enterprise AI That Runs in Production | Haystack by deepset' stating \"Built for financial services, healthcare, and public sector organizations\". Strong sovereignty quotes (\"Deploy on managed cloud, self-hosted, or hybrid\"; \"Swap between open-source and closed models without code changes.\") but no media audience on pages read."
+    },
+    {
+      "name": "Naviga",
+      "url": "https://www.navigaglobal.com/",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Publisher software vendor, not outsourced AI team. \"Naviga delivers end-to-end software solutions that help publishers and media companies thrive in a digital-first world\". Nothing on the five criteria except 'AI automation' feature label."
+    },
+    {
+      "name": "Arc XP",
+      "url": "https://www.arcxp.com/",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Platform vendor. \"Arc XP's AI handles tagging, translation, and structuring.\" All five criteria not stated."
+    },
+    {
+      "name": "United Robots",
+      "url": "https://www.unitedrobots.ai/",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Automated content vendor for publishers; offer quote weak (\"Data services like DataDesk and BillTracker which provide digests to the newsroom\"). All five criteria not stated."
+    },
+    {
+      "name": "Appunite",
+      "url": "https://appunite.com/ai-expertise",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Outsourced AI team (\"Embedded engineering teams that build production-ready AI\") but no media or creative clients named on page."
+    },
+    {
+      "name": "Insight Agent Labs",
+      "url": "https://hk.insight.com/en_HK/content-and-resources/2025/insight-agent-labs.html",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Microsoft Copilot 15-day engagement; \"agencies\" on page is ambiguous (may mean government agencies)."
+    },
+    {
+      "name": "Ensono Innovation Lab",
+      "url": "https://www.ensono.com/offerings/innovation-lab-rapid-ai-development-prototyping/",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Generic, no creative or media audience stated."
+    },
+    {
+      "name": "INNOQ",
+      "url": "https://www.innoq.com/en/blog/2026/07/beyond-claude-gpt-open-weights/",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Strong sovereignty/open-weights content but no media, publisher or creative clients mentioned."
+    },
+    {
+      "name": "American Journalism Project Product & AI Studio",
+      "url": "https://www.theajp.org/",
+      "read_at": "2026-12-04 (fetched between ~19:00 and 19:27 UTC)",
+      "reason": "Home page only names the Studio as a navigation label; no offer text found."
+    }
+  ],
+  "failed": [
+    {
+      "url": "https://www.shutterstock.com/studios/about/aiproduction",
+      "why": "HTTP 403 Forbidden"
+    },
+    {
+      "url": "https://www.wpp.com/en/wpp-open",
+      "why": "HTTP 404"
+    },
+    {
+      "url": "https://www.wpp.com/en/wpp-iq/wpp-open",
+      "why": "HTTP 404 (later read https://www.wpp.com/open successfully)"
+    },
+    {
+      "url": "https://www.publicisgroupe.com/en/coreai",
+      "why": "HTTP 404"
+    },
+    {
+      "url": "https://www.okaystudio.co/",
+      "why": "307 redirect to a GoDaddy domain-for-sale page; firm not confirmed as operating at that domain"
+    },
+    {
+      "url": "https://www.aimagination.ai/",
+      "why": "HTTP 503 Service Unavailable ([Ai]magination, McCann partner, not verified)"
+    },
+    {
+      "url": "https://www.glidepublishing.com/",
+      "why": "DNS failure (getaddrinfo EAI_AGAIN)"
+    },
+    {
+      "url": "https://www.deepset.ai/industries/media-and-publishing",
+      "why": "Fetched OK but content returned was generic deepset enterprise page, not media-specific"
+    }
+  ],
+  "searches": [
+    "AI studio for advertising agencies generative AI lab partner for agencies",
+    "AI for newsrooms technology partner publishers AI R&D consultancy",
+    "outsourced AI team \"AI R&D as a service\" company",
+    "open source self-hosted AI for publishers newsroom no vendor lock-in",
+    "generative AI production studio for brands and agencies \"AI-native\" studio",
+    "\"AI engineering partner\" for media companies publishers agents",
+    "\"innovation lab\" for agencies AI prototyping white-label agencies",
+    "Publicis CoreAI Marcel clients platform AI",
+    "AI consultancy for news publishers build custom AI tools journalism agency",
+    "WPP Open AI platform clients site:wpp.com",
+    "AI creative studio partner for agencies brands Silverside OR Superside OR Monks generative AI services",
+    "open-source AI agents engineering firm for media companies sovereign self-hosted LLM publishers Europe",
+    "AI development partner for marketing agencies \"you own the code\" white label",
+    "10up AI publishers WordPress agency AI services newsrooms"
+  ]
+}

@@ -1,0 +1,552 @@
+[
+ {
+  "id": "R01",
+  "firm": "AI Digital Labs (AI Digital)",
+  "url": "https://aidigital.com/blog/ai-digital-unveils-dual-engine-ai-model----already-live-already-delivering",
+  "quote": "AI Digital Labs is the consulting and innovation arm of AI Digital",
+  "http": 200,
+  "error": null,
+  "chars": 6546,
+  "found": true
+ },
+ {
+  "id": "R02",
+  "firm": "AI Digital Labs (AI Digital)",
+  "url": "https://aidigital.com/blog/ai-digital-unveils-dual-engine-ai-model----already-live-already-delivering",
+  "quote": "The Labs help agencies and brands accelerate AI adoption through strategy, enablement, and production-grade innovation.",
+  "http": 200,
+  "error": null,
+  "chars": 6546,
+  "found": true
+ },
+ {
+  "id": "R03",
+  "firm": "Razorfish Beta Lab (Publicis Groupe agency)",
+  "url": "https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/",
+  "quote": "an innovation hub that explores the intersection of new ideas and emerging technologies.",
+  "http": 200,
+  "error": null,
+  "chars": 6216,
+  "found": "near (trailing punctuation)"
+ },
+ {
+  "id": "R04",
+  "firm": "Razorfish Beta Lab (Publicis Groupe agency)",
+  "url": "https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/",
+  "quote": "brands stay relevant in a rapidly changing world.",
+  "http": 200,
+  "error": null,
+  "chars": 6216,
+  "found": true
+ },
+ {
+  "id": "R05",
+  "firm": "Razorfish Beta Lab (Publicis Groupe agency)",
+  "url": "https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/",
+  "quote": "The CIP has created custom agents modeled after character personas.",
+  "http": 200,
+  "error": null,
+  "chars": 6216,
+  "found": "near (trailing punctuation)"
+ },
+ {
+  "id": "R06",
+  "firm": "Superside",
+  "url": "https://superside.com/ai-creative-partner",
+  "quote": "Superside fuses next-gen AI and top global talent to bring your biggest ideas to life.",
+  "http": 200,
+  "error": null,
+  "chars": 8650,
+  "found": true
+ },
+ {
+  "id": "R07",
+  "firm": "Superside",
+  "url": "https://superside.com/ai-creative-partner",
+  "quote": "Creative support for 400+ top global brands",
+  "http": 200,
+  "error": null,
+  "chars": 8650,
+  "found": true
+ },
+ {
+  "id": "R08",
+  "firm": "Monks",
+  "url": "https://www.monks.com/",
+  "quote": "AI embedded across your business, from strategy to scale",
+  "http": 200,
+  "error": null,
+  "chars": 2967,
+  "found": true
+ },
+ {
+  "id": "R09",
+  "firm": "Monks",
+  "url": "https://www.monks.com/",
+  "quote": "Transforming brands",
+  "http": 200,
+  "error": null,
+  "chars": 2967,
+  "found": true
+ },
+ {
+  "id": "R10",
+  "firm": "Monks",
+  "url": "https://www.monks.com/",
+  "quote": "Data, AI, & Automation",
+  "http": 200,
+  "error": null,
+  "chars": 2967,
+  "found": false
+ },
+ {
+  "id": "R11",
+  "firm": "Monks",
+  "url": "https://www.monks.com/",
+  "quote": "Your always-on agents for last-mile intelligence \u2014 rapid, real, and powered by monks.flow",
+  "http": 200,
+  "error": null,
+  "chars": 2967,
+  "found": true
+ },
+ {
+  "id": "R12",
+  "firm": "Launchcodex",
+  "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/",
+  "quote": "White label marketing, dev, and AI services for modern agencies",
+  "http": 200,
+  "error": null,
+  "chars": 13188,
+  "found": true
+ },
+ {
+  "id": "R13",
+  "firm": "Launchcodex",
+  "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/",
+  "quote": "Perfect for agencies that want",
+  "http": 200,
+  "error": null,
+  "chars": 13188,
+  "found": true
+ },
+ {
+  "id": "R14",
+  "firm": "Launchcodex",
+  "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/",
+  "quote": "We deliver source files, exports, and notes.",
+  "http": 200,
+  "error": null,
+  "chars": 13188,
+  "found": true
+ },
+ {
+  "id": "R15",
+  "firm": "Launchcodex",
+  "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/",
+  "quote": "Automated checks for brand consistency, accessibility, and platform specs",
+  "http": 200,
+  "error": null,
+  "chars": 13188,
+  "found": true
+ },
+ {
+  "id": "R16",
+  "firm": "DEV.co",
+  "url": "https://dev.co/marketing-agencies",
+  "quote": "A development partner built for how agencies actually work.",
+  "http": 200,
+  "error": null,
+  "chars": 15966,
+  "found": true
+ },
+ {
+  "id": "R17",
+  "firm": "DEV.co",
+  "url": "https://dev.co/marketing-agencies",
+  "quote": "Your clients ask for things your team was never staffed to build",
+  "http": 200,
+  "error": null,
+  "chars": 15966,
+  "found": true
+ },
+ {
+  "id": "R18",
+  "firm": "DEV.co",
+  "url": "https://dev.co/marketing-agencies",
+  "quote": "Self-hosted Llama, Mistral, Qwen",
+  "http": 200,
+  "error": null,
+  "chars": 15966,
+  "found": false
+ },
+ {
+  "id": "R19",
+  "firm": "DEV.co",
+  "url": "https://dev.co/marketing-agencies",
+  "quote": "Senior engineers, fixed scope, code you own.",
+  "http": 200,
+  "error": null,
+  "chars": 15966,
+  "found": true
+ },
+ {
+  "id": "R20",
+  "firm": "DEV.co",
+  "url": "https://dev.co/marketing-agencies",
+  "quote": "Automated suites, load, E2E",
+  "http": 200,
+  "error": null,
+  "chars": 15966,
+  "found": false
+ },
+ {
+  "id": "R21",
+  "firm": "DEV.co",
+  "url": "https://dev.co/marketing-agencies",
+  "quote": "Multi-step autonomous agents",
+  "http": 200,
+  "error": null,
+  "chars": 15966,
+  "found": false
+ },
+ {
+  "id": "R22",
+  "firm": "DataRoot Labs",
+  "url": "https://datarootlabs.com/",
+  "quote": "Form a dedicated DRL team that works with your technical leads and priorities.",
+  "http": 200,
+  "error": null,
+  "chars": 8734,
+  "found": true
+ },
+ {
+  "id": "R23",
+  "firm": "DataRoot Labs",
+  "url": "https://datarootlabs.com/",
+  "quote": "Choose the focus: a research question, a product or sustained R&D capacity.",
+  "http": 200,
+  "error": null,
+  "chars": 8734,
+  "found": true
+ },
+ {
+  "id": "R24",
+  "firm": "DataRoot Labs",
+  "url": "https://datarootlabs.com/",
+  "quote": "The agreement specifies what you own, what you may use and any restrictions attached to the technologies involved.",
+  "http": 200,
+  "error": null,
+  "chars": 8734,
+  "found": false
+ },
+ {
+  "id": "R25",
+  "firm": "DataRoot Labs",
+  "url": "https://datarootlabs.com/",
+  "quote": "Production MLOps and LLM operations",
+  "http": 200,
+  "error": null,
+  "chars": 8734,
+  "found": true
+ },
+ {
+  "id": "R26",
+  "firm": "DataRoot Labs",
+  "url": "https://datarootlabs.com/",
+  "quote": "Agents that work with your tools, private data and human oversight.",
+  "http": 200,
+  "error": null,
+  "chars": 8734,
+  "found": false
+ },
+ {
+  "id": "R27",
+  "firm": "Bridged Media",
+  "url": "https://bridged.media",
+  "quote": "providing decision frameworks, operating systems, and measurement practices.",
+  "http": 200,
+  "error": null,
+  "chars": 5990,
+  "found": "near (trailing punctuation)"
+ },
+ {
+  "id": "R28",
+  "firm": "Bridged Media",
+  "url": "https://bridged.media",
+  "quote": "Our framework focuses on editorial, audience, and subscription environments.",
+  "http": 200,
+  "error": null,
+  "chars": 5990,
+  "found": "near (trailing punctuation)"
+ },
+ {
+  "id": "R29",
+  "firm": "Bridged Media",
+  "url": "https://bridged.media",
+  "quote": "We've released an open-source library of AI agents developed in collaboration with over 100 news publishers.",
+  "http": 200,
+  "error": null,
+  "chars": 5990,
+  "found": true
+ },
+ {
+  "id": "R30",
+  "firm": "Bridged Media",
+  "url": "https://bridged.media",
+  "quote": "Reduce external dependency over time.",
+  "http": 200,
+  "error": null,
+  "chars": 5990,
+  "found": "near (trailing punctuation)"
+ },
+ {
+  "id": "R31",
+  "firm": "Bridged Media",
+  "url": "https://bridged.media",
+  "quote": "These agents are field-tested across real editorial, audience, and subscription workflows.",
+  "http": 200,
+  "error": null,
+  "chars": 5990,
+  "found": "near (trailing punctuation)"
+ },
+ {
+  "id": "R32",
+  "firm": "Bright Sites (Flow CMS)",
+  "url": "https://www.brightsites.co.uk/",
+  "quote": "Flow, AI-powered CMS",
+  "http": 200,
+  "error": null,
+  "chars": 2253,
+  "found": true
+ },
+ {
+  "id": "R33",
+  "firm": "Bright Sites (Flow CMS)",
+  "url": "https://www.brightsites.co.uk/",
+  "quote": "Trusted by +200 quality digital publishers",
+  "http": 200,
+  "error": null,
+  "chars": 2253,
+  "found": true
+ },
+ {
+  "id": "R34",
+  "firm": "Bright Sites (Flow CMS)",
+  "url": "https://www.brightsites.co.uk/",
+  "quote": "Seamlessly integrate AI into your newsroom while automating boring, repetitive tasks",
+  "http": 200,
+  "error": null,
+  "chars": 2253,
+  "found": true
+ },
+ {
+  "id": "R35",
+  "firm": "Symbolic.ai",
+  "url": "https://www.symbolic.ai/",
+  "quote": "Research sources, draft and edit content, check claims against sources",
+  "http": 200,
+  "error": null,
+  "chars": 3828,
+  "found": true
+ },
+ {
+  "id": "R36",
+  "firm": "Symbolic.ai",
+  "url": "https://www.symbolic.ai/",
+  "quote": "Symbolic is an AI publishing platform for newsrooms, corporate communications teams, and publishers.",
+  "http": 200,
+  "error": null,
+  "chars": 3828,
+  "found": true
+ },
+ {
+  "id": "R37",
+  "firm": "Sourcefabric (Superdesk)",
+  "url": "https://www.sourcefabric.org/blog/7-essential-open-source-tools-for-modern-newsrooms-mid-year-2026-4mk3ka4y",
+  "quote": "learn more about our open-source newsroom tools for modern publishing workflows",
+  "http": 200,
+  "error": null,
+  "chars": 5234,
+  "found": true
+ },
+ {
+  "id": "R38",
+  "firm": "Sourcefabric (Superdesk)",
+  "url": "https://www.sourcefabric.org/blog/7-essential-open-source-tools-for-modern-newsrooms-mid-year-2026-4mk3ka4y",
+  "quote": "Several major news agencies are now using Superdesk as their digital newsroom system",
+  "http": 200,
+  "error": null,
+  "chars": 5234,
+  "found": true
+ },
+ {
+  "id": "R39",
+  "firm": "Sourcefabric (Superdesk)",
+  "url": "https://www.sourcefabric.org/blog/7-essential-open-source-tools-for-modern-newsrooms-mid-year-2026-4mk3ka4y",
+  "quote": "Because it is self-hosted, newsrooms can adapt it to their own processes without relying on proprietary systems.",
+  "http": 200,
+  "error": null,
+  "chars": 5234,
+  "found": true
+ },
+ {
+  "id": "R40",
+  "firm": "FT Strategies",
+  "url": "https://www.ftstrategies.com/",
+  "quote": "Build the data, AI and technological capabilities required to drive innovation and growth.",
+  "http": 200,
+  "error": null,
+  "chars": 6847,
+  "found": true
+ },
+ {
+  "id": "R41",
+  "firm": "FT Strategies",
+  "url": "https://www.ftstrategies.com/",
+  "quote": "Unlike traditional consultancies, we are a unique blend of media practitioners and strategy experts.",
+  "http": 200,
+  "error": null,
+  "chars": 6847,
+  "found": true
+ },
+ {
+  "id": "R42",
+  "firm": "10up (Fueled)",
+  "url": "https://fueled.com/blog/bringing-ai-to-rolling-stone/",
+  "quote": "we\u2019ve built the internal tools and expertise to help publishers and enterprises like PMC move fast",
+  "http": 200,
+  "error": null,
+  "chars": 3721,
+  "found": true
+ },
+ {
+  "id": "R43",
+  "firm": "10up (Fueled)",
+  "url": "https://fueled.com/blog/bringing-ai-to-rolling-stone/",
+  "quote": "makes it easy for enterprise content teams to bring advanced AI capabilities",
+  "http": 200,
+  "error": null,
+  "chars": 3721,
+  "found": true
+ },
+ {
+  "id": "R44",
+  "firm": "10up (Fueled)",
+  "url": "https://fueled.com/blog/bringing-ai-to-rolling-stone/",
+  "quote": "our open-source AI toolkit for WordPress",
+  "http": 200,
+  "error": null,
+  "chars": 3721,
+  "found": true
+ },
+ {
+  "id": "R45",
+  "firm": "Lyzr",
+  "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+  "quote": "Lyzr is the secure, governed generative AI platform",
+  "http": 200,
+  "error": null,
+  "chars": 12064,
+  "found": true
+ },
+ {
+  "id": "R46",
+  "firm": "Lyzr",
+  "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+  "quote": "Global publishers and broadcast networks rely on Lyzr to power their AI strategies securely",
+  "http": 200,
+  "error": null,
+  "chars": 12064,
+  "found": true
+ },
+ {
+  "id": "R47",
+  "firm": "Lyzr",
+  "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+  "quote": "Deploy on-premise or in your private cloud (VPC) for maximum data security and control.",
+  "http": 200,
+  "error": null,
+  "chars": 12064,
+  "found": true
+ },
+ {
+  "id": "R48",
+  "firm": "Lyzr",
+  "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+  "quote": "prevents vendor lock-in to a single ecosystem or provider.",
+  "http": 200,
+  "error": null,
+  "chars": 12064,
+  "found": true
+ },
+ {
+  "id": "R49",
+  "firm": "Lyzr",
+  "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+  "quote": "Automate repetitive tasks and integrate AI directly into your existing tools.",
+  "http": 200,
+  "error": null,
+  "chars": 12064,
+  "found": true
+ },
+ {
+  "id": "R50",
+  "firm": "Lyzr",
+  "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+  "quote": "Create autonomous agents for research, drafting, summarization, and content localization tasks.",
+  "http": 200,
+  "error": null,
+  "chars": 12064,
+  "found": true
+ },
+ {
+  "id": "R51",
+  "firm": "WPP Open (WPP holding company)",
+  "url": "https://www.wpp.com/open",
+  "quote": "WPP Open is the pioneering agentic marketing platform that transforms how marketing operates end to end",
+  "http": 200,
+  "error": null,
+  "chars": 5222,
+  "found": true
+ },
+ {
+  "id": "R52",
+  "firm": "WPP Open (WPP holding company)",
+  "url": "https://www.wpp.com/open",
+  "quote": "Enterprise is ideal for complex, managed services, delivered by WPP talent",
+  "http": 200,
+  "error": null,
+  "chars": 5222,
+  "found": false
+ },
+ {
+  "id": "R53",
+  "firm": "WPP Open (WPP holding company)",
+  "url": "https://www.wpp.com/open",
+  "quote": "Unlike platforms that lock clients into proprietary ecosystems, WPP Open is open and interoperable",
+  "http": 200,
+  "error": null,
+  "chars": 5222,
+  "found": false
+ },
+ {
+  "id": "R54",
+  "firm": "WPP Open (WPP holding company)",
+  "url": "https://www.wpp.com/open",
+  "quote": "It automates the creation of tailored content variations",
+  "http": 200,
+  "error": null,
+  "chars": 5222,
+  "found": false
+ },
+ {
+  "id": "R55",
+  "firm": "WPP Open (WPP holding company)",
+  "url": "https://www.wpp.com/open",
+  "quote": "Powered by AI agents that work across your entire marketing process",
+  "http": 200,
+  "error": null,
+  "chars": 5222,
+  "found": true
+ }
+]

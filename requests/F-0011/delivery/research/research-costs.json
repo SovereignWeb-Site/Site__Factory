@@ -1,0 +1,436 @@
+{
+ "generated_at": "2026-12-04T19:30Z",
+ "items": [
+  {
+   "topic": "salaries",
+   "figure": "US median annual wage, computer and information research scientists: $140,300 (May 2025)",
+   "quote": "The median annual wage for computer and information research scientists was $140,300 in May 2025.",
+   "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm",
+   "publisher": "US Bureau of Labor Statistics, Occupational Outlook Handbook",
+   "published": "page last modified 30 Nov 2026 (per page)",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Government statistic. BLS has no 'AI/ML engineer' occupation; this is the nearest SOC category. Read via WebFetch (summarising fetcher), not raw HTML."
+  },
+  {
+   "topic": "salaries",
+   "figure": "Stack Overflow 2025: AI/ML engineer median salary, United States: $189,500 (n=80)",
+   "quote": "{response:\"AI/ML engineer\",frequency:80,median_yearly_salary_usd:189500",
+   "url": "https://survey.stackoverflow.co/2025/work",
+   "publisher": "Stack Overflow (Developer Survey 2025)",
+   "published": "2025 (survey results published July 2025)",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Quote is the raw data field embedded in the page (US chart, total_respondents 5239). Self-reported; small n."
+  },
+  {
+   "topic": "salaries",
+   "figure": "Stack Overflow 2025: AI/ML engineer median salary, United Kingdom: $149,756 (USD; n=26)",
+   "quote": "{response:\"AI/ML engineer\",frequency:26,median_yearly_salary_usd:149756",
+   "url": "https://survey.stackoverflow.co/2025/work",
+   "publisher": "Stack Overflow (Developer Survey 2025)",
+   "published": "2025",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Raw data field, UK chart (total_respondents 1485). Only 26 UK AI/ML engineer responses: treat as indicative only; converted to USD by Stack Overflow."
+  },
+  {
+   "topic": "salaries",
+   "figure": "Stack Overflow 2025: AI/ML engineer median salary, global: $89,427 (n=345)",
+   "quote": "{response:\"AI/ML engineer\",frequency:345,median_yearly_salary_usd:89427,mean_yearly_salary_usd:116017.5594",
+   "url": "https://survey.stackoverflow.co/2025/work",
+   "publisher": "Stack Overflow (Developer Survey 2025)",
+   "published": "2025",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Raw data field, global chart."
+  },
+  {
+   "topic": "salaries",
+   "figure": "UK median advertised Machine Learning Engineer salary: £70,000 (6 months to 4 Dec 2026)",
+   "quote": "The median Machine Learning Engineer salary in the UK is £70,000 per year, according to job vacancies posted during the 6 months leading to 4 December 2026.",
+   "url": "https://www.itjobswatch.co.uk/jobs/uk/machine%20learning%20engineer.do",
+   "publisher": "IT Jobs Watch",
+   "published": "rolling, as at 4 Dec 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Based on advertised permanent vacancies, not paid salaries. Same table shows prior-year median £75,000 (-6.67% year on year). Rolling figure: will change."
+  },
+  {
+   "topic": "time_to_hire",
+   "figure": "Technical jobs: median 75 days to first fill vs 60 for business roles",
+   "quote": "Bar chart showing technical jobs take a median 75 days to first fill compared to 60 days for business roles",
+   "url": "https://www.ashbyhq.com/talent-trends-report/reports/recruiting-operations-benchmarks-talent-trends?view=full",
+   "publisher": "Ashby (2026 Talent Trends Report)",
+   "published": "7 May 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Quote is the chart's alt text. Data: 'over 54M applications and 93K jobs from January 2021 through March 2026' on Ashby's (ATS vendor) customers. Not AI-specific."
+  },
+  {
+   "topic": "time_to_hire",
+   "figure": "Senior roles take 37% longer to fill than junior ones",
+   "quote": "Senior roles take 37% longer to fill than junior level positions",
+   "url": "https://www.ashbyhq.com/talent-trends-report/reports/recruiting-operations-benchmarks-talent-trends?view=full",
+   "publisher": "Ashby (2026 Talent Trends Report)",
+   "published": "7 May 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Chart: 52 days junior, 63 mid-level, 71 senior (median days to first fill)."
+  },
+  {
+   "topic": "time_to_hire",
+   "figure": "IT and development/engineering roles: time to fill 56 days in UK & Ireland and in US & Canada (68 global)",
+   "quote": "Table: 'average metrics for all IT and Development/ engineering roles' - UK & Ireland: time to fill 56, time to hire 28; US & Canada: 56, 33; Global: 68, 33",
+   "url": "https://resources.workable.com/stories-and-insights/key-hiring-metrics-for-tech-industry",
+   "publisher": "Workable",
+   "published": "Sep 2023 (last modified 26 Sep 2023)",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Read via WebFetch, which reproduced the table; the 'quote' is the table, not a sentence. Dated (2023) and from an ATS vendor's own platform data."
+  },
+  {
+   "topic": "time_to_hire",
+   "figure": "35% of UK AI organisations had hard-to-fill AI vacancies",
+   "quote": "35% of organisations had AI vacancies they identified as hard to fill, the majority of these being due to a lack of work experience (31%), and secondly due to a lack of technical skills/knowledge (30%)",
+   "url": "https://assets.publishing.service.gov.uk/media/6960ef384343a0da370869b7/AI_Labour_Market_Survey_2025_report.pdf",
+   "publisher": "Gardiner & Theobald for the Department for Science, Innovation and Technology (AI Labour Market Survey 2025)",
+   "published": "28 Jan 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Sample: 119 organisations in the AI labour market. Report states findings are G&T views, not government policy. No time-to-hire or salary figure in this report."
+  },
+  {
+   "topic": "project_failure",
+   "figure": "95% of organisations getting zero return from GenAI",
+   "quote": "Despite $30–40 billion in enterprise investment into GenAI, this report uncovers a surprising result in that 95% of organizations are getting zero return.",
+   "url": "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf",
+   "publisher": "MIT NANDA (Challapally, Pease, Raskar, Chari), The GenAI Divide: State of AI in Business 2025",
+   "published": "July 2025",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Primary PDF (v0.1, 'Preliminary Findings'). Methodology: 300+ public initiatives, interviews with 52 organisations, 153 senior leader survey responses. Widely critiqued for small, self-reported sample."
+  },
+  {
+   "topic": "project_failure",
+   "figure": "Only 5% of integrated AI pilots extracting millions in value",
+   "quote": "Just 5% of integrated AI pilots are extracting millions in value, while the vast majority remain stuck with no measurable P&L impact.",
+   "url": "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf",
+   "publisher": "MIT NANDA",
+   "published": "July 2025",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": ""
+  },
+  {
+   "topic": "buy_vs_build",
+   "figure": "Externally partnered, customised tools reached deployment ~67% of the time vs ~33% for internal builds",
+   "quote": "In our sample, external partnerships with learning-capable, customized tools reached deployment ~67% of the time, compared to ~33% for internally built tools.",
+   "url": "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf",
+   "publisher": "MIT NANDA",
+   "published": "July 2025",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Exact wording is 'reached deployment', not 'succeed'. Report adds: 'these figures reflect self-reported outcomes and may not account for all confounding variables' and 'The correlation between external partnerships and success does not necessarily prove causation.' Its chart shows 66% (buy) vs 33% (build); based on 52 organisations."
+  },
+  {
+   "topic": "buy_vs_build",
+   "figure": "Strategic partnerships twice as likely to succeed as internal builds",
+   "quote": "Strategic partnerships are twice as likely to succeed as internal builds.",
+   "url": "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf",
+   "publisher": "MIT NANDA",
+   "published": "July 2025",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Also: 'Internal builds fail twice as often.' Fortune's paraphrase ('internal builds succeed only one-third as often') misstates the ratio; the report says ~33% vs ~67%."
+  },
+  {
+   "topic": "buy_vs_build",
+   "figure": "Mid-market top performers: 90 days pilot to full implementation vs nine months or longer for enterprises",
+   "quote": "Top performers reported average timelines of 90 days from pilot to full implementation. Enterprises, by comparison, took nine months or longer.",
+   "url": "https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf",
+   "publisher": "MIT NANDA",
+   "published": "July 2025",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Enterprises defined as over $100 million annual revenue. Relevant to mid-sized firms."
+  },
+  {
+   "topic": "project_failure",
+   "figure": "Fortune report of MIT: vendor purchases/partnerships succeed about 67% of the time",
+   "quote": "Purchasing AI tools from specialized vendors and building partnerships succeed about 67% of the time",
+   "url": "https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/",
+   "publisher": "Fortune (Sheryl Estrada)",
+   "published": "18 Aug 2025",
+   "read_at": "2026-12-04",
+   "primary": false,
+   "note": "Second-hand. Fortune gives sample as '150 interviews with leaders, a survey of 350 employees, and an analysis of 300 public AI deployments', which differs from the PDF's methodology (52 organisations, 153 leaders). Cite the PDF."
+  },
+  {
+   "topic": "project_failure",
+   "figure": "Gartner: at least 30% of GenAI projects to be abandoned after proof of concept by end of 2025",
+   "quote": "At least 30% of generative AI (GenAI) projects will be abandoned after proof of concept by the end of 2025, due to poor data quality, inadequate risk controls, escalating costs or unclear business value, according to Gartner.",
+   "url": "https://www.intelligentcio.com/north-america/2024/08/05/gartner-predicts-30-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025/",
+   "publisher": "Intelligent CIO (Amy Clewlow), reporting Gartner press release of 29 Jul 2024",
+   "published": "5 Aug 2024",
+   "read_at": "2026-12-04",
+   "primary": false,
+   "note": "Gartner primary page refused (HTTP 403). This is a prediction, not a measurement."
+  },
+  {
+   "topic": "costs",
+   "figure": "Gartner: GenAI deployment approaches cost US$5m to US$20m",
+   "quote": "However, these deployment approaches come with significant costs, ranging from US$5 million to US$20 million (see Figure 1).",
+   "url": "https://www.intelligentcio.com/north-america/2024/08/05/gartner-predicts-30-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025/",
+   "publisher": "Intelligent CIO, reporting Gartner",
+   "published": "5 Aug 2024",
+   "read_at": "2026-12-04",
+   "primary": false,
+   "note": "Enterprise-scale figure from Gartner (July 2024); not a small-firm figure. Gartner primary refused (403)."
+  },
+  {
+   "topic": "project_failure",
+   "figure": "Gartner: over 40% of agentic AI projects to be cancelled by end of 2027",
+   "quote": "(Reuters) -More than 40% of agentic artificial intelligence projects will be canceled by the end of 2027 due to escalating costs and unclear business value, according to a report by Gartner.",
+   "url": "https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says",
+   "publisher": "Reuters via The Star (Malaysia)",
+   "published": "25 Jun 2025",
+   "read_at": "2026-12-04",
+   "primary": false,
+   "note": "Gartner primary press release not fetched (Gartner refused other pages with 403). Prediction."
+  },
+  {
+   "topic": "project_failure",
+   "figure": "RAND: by some estimates more than 80% of AI projects fail, twice the rate of non-AI IT projects",
+   "quote": "By some estimates, more than 80 percent of AI projects fail. This is twice the already-high rate of failure in corporate information technology (IT) projects that do not involve AI.",
+   "url": "https://www.rand.org/pubs/research_reports/RRA2680-1.html",
+   "publisher": "RAND Corporation (Ryseff, De Bruhl, Newberry)",
+   "published": "13 Aug 2024",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "RAND itself hedges ('by some estimates'); it is not RAND's own measurement. Based on interviews with 65 data scientists and engineers. Read via WebFetch only (raw curl refused 403)."
+  },
+  {
+   "topic": "skills_gap",
+   "figure": "UK: 67% of AI-adopting businesses cite limited AI skills, expertise or knowledge as a barrier (78% of those planning to adopt)",
+   "quote": "Among businesses that had adopted AI, the most commonly selected barriers were limited skills, expertise or knowledge in using AI (67%), and limited knowledge of how AI could help the business (64%).",
+   "url": "https://assets.publishing.service.gov.uk/media/6ae202189bca21f1c5036e99/artificial-intelligence-adoption-research-report-2026.pdf",
+   "publisher": "Department for Business, Innovation, Science and Trade (Artificial intelligence adoption research 2026)",
+   "published": "29 Oct 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "UK government. 3,503 telephone interviews (CATI) with UK businesses plus 50 in-depth interviews. Planners: 'limited skills, expertise or knowledge in using AI was the most frequently mentioned factor preventing AI adoption (78%)'."
+  },
+  {
+   "topic": "buy_vs_build",
+   "figure": "UK: AI adoption mostly via purchased external software (63% for NLP/text generation; 64% for computer vision/image generation)",
+   "quote": "AI adoption was most likely through purchase of external software or ready-to-use systems, particularly for natural language processing and computer vision/image processing and generation (63% and 64% of users respectively).",
+   "url": "https://assets.publishing.service.gov.uk/media/6ae202189bca21f1c5036e99/artificial-intelligence-adoption-research-report-2026.pdf",
+   "publisher": "Department for Business, Innovation, Science and Trade",
+   "published": "29 Oct 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Same chart: in-house development 24% (NLP) and 21% (vision); outsourced to external providers 6% and 9%. In-house ML rose to 45% of users from 24% in 2025."
+  },
+  {
+   "topic": "skills_gap",
+   "figure": "UK AI labour market: 97% identified at least one skills gap; 57% a technical skills gap",
+   "quote": "97% of respondents surveyed identified at least one gap in skills in the AI labour market. 57% of businesses reported a technical skills gap",
+   "url": "https://assets.publishing.service.gov.uk/media/6960ef384343a0da370869b7/AI_Labour_Market_Survey_2025_report.pdf",
+   "publisher": "Gardiner & Theobald for DSIT",
+   "published": "28 Jan 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "119 organisations; G&T views, not government policy."
+  },
+  {
+   "topic": "skills_gap",
+   "figure": "IBM Global AI Adoption Index 2023: limited AI skills and expertise top barrier (33%)",
+   "quote": "The top barriers hindering successful AI adoption at enterprises both exploring or deploying AI are limited AI skills and expertise (33%), too much data complexity (25%), ethical concerns (23%)",
+   "url": "https://newsroom.ibm.com/2024-01-10-Data-Suggests-Growth-in-Enterprise-Adoption-of-AI-is-Due-to-Widespread-Deployment-by-Early-Adopters",
+   "publisher": "IBM (survey by Morning Consult)",
+   "published": "10 Jan 2024",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Large enterprises (over 1,000 employees); dated."
+  },
+  {
+   "topic": "skills_gap",
+   "figure": "Publishers: 53% cite skills problems in innovation (defining solutions or delivering them)",
+   "quote": "There is also a skills problem, with around half (53%) identifying challenges in either attracting product people who can help define the right solutions, or the technical and design talent to deliver them.",
+   "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-01/Newman%20-%20Trends%20and%20Predictions%202026%20FINAL.pdf",
+   "publisher": "Reuters Institute for the Study of Journalism (Nic Newman), Journalism and Technology Trends and Predictions 2026",
+   "published": "January 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Strategic sample of 280 news executives, 51 countries; this question base = 261. Same page: 62% cite lack of resources for innovation."
+  },
+  {
+   "topic": "skills_gap",
+   "figure": "Newsrooms: lack of internal technical skills or AI expertise is top barrier to wider AI adoption (61%)",
+   "quote": "The top three barriers to AI adoption are skills gaps (61%), cultural resistance and scepticism (52%) and unclear use cases (45%).",
+   "url": "https://www.ftstrategies.com/hubfs/PDF%20documents/FT%20Strategies%20%26%20WAN-IFRA%20%26%20Arc%20XP%20%7C%20Future%20Newsroom%20Study.pdf",
+   "publisher": "FT Strategies and WAN-IFRA (with Arc XP), Future Newsrooms Study 2026",
+   "published": "2026 (Press Gazette coverage 20 Jul 2026)",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "448 respondents, 86 countries. Chart label: 'Lack of internal technical skills or AI expertise 61%'. Separately, 61% of newsrooms offer no formal training for new skills (different 61%)."
+  },
+  {
+   "topic": "agencies",
+   "figure": "US marketing agencies: nine in 10 use generative AI, half use agentic AI",
+   "quote": "AI is now pervasive across US marketing agencies: Nine in 10 agencies use generative AI, and half use agentic AI for marketing execution.",
+   "url": "https://www.forrester.com/press-newsroom/forrester-nine-in-10-us-marketing-agencies-use-ai-to-cut-costs-at-the-expense-of-creativity/",
+   "publisher": "Forrester with 4As (The State Of AI Inside US Marketing Agencies, 2026), press release",
+   "published": "24 Jun 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Press release; sample size not stated on the page (full report is paywalled)."
+  },
+  {
+   "topic": "agencies",
+   "figure": "US agencies: lack of expertise (54%) a barrier for AI agents",
+   "quote": "For AI agents specifically, lack of expertise (54%) and data infrastructure gaps (51%) further complicate adoption.",
+   "url": "https://www.forrester.com/press-newsroom/forrester-nine-in-10-us-marketing-agencies-use-ai-to-cut-costs-at-the-expense-of-creativity/",
+   "publisher": "Forrester with 4As",
+   "published": "24 Jun 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Also: 'Sixty-one percent of agencies still classify AI as a “cost of business”'."
+  },
+  {
+   "topic": "vendor_lock_in",
+   "figure": "UK: 30% of AI-adopting businesses cite technical complexity / difficulty integrating and scaling (e.g. vendor lock-in) as a barrier; 39% of planners; 34% of non-users",
+   "quote": "AI projects are technically complex or difficult to integrate and scale (for example, due to vendor lock-in) 30% / 39% / 34%",
+   "url": "https://assets.publishing.service.gov.uk/media/6ae202189bca21f1c5036e99/artificial-intelligence-adoption-research-report-2026.pdf",
+   "publisher": "Department for Business, Innovation, Science and Trade",
+   "published": "29 Oct 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "Chart row (Figure 22) for using AI (base 1224) / planning (236) / neither (2043). Lock-in is only an example within a broader answer option, so this is not a pure lock-in figure. Quote reconstructs chart label plus values."
+  },
+  {
+   "topic": "vendor_lock_in",
+   "figure": "71% of senior executives say switching primary AI vendor or model would be difficult",
+   "quote": "The Calculus of AI Sovereignty study * reveals that 71% of respondents say switching their primary AI vendor or model would be difficult, highlighting significant operational constraints.",
+   "url": "https://newsroom.ibm.com/2026-06-17-ibm-study-limited-control-and-rising-dependencies-leave-enterprises-exposed-in-the-age-of-ai",
+   "publisher": "IBM Institute for Business Value with Oxford Economics",
+   "published": "17 Jun 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "1,000 senior executives, Feb-Apr 2026. Also 81% say a seven-day vendor outage would cause severe or critical disruption. IBM sells sovereignty products."
+  },
+  {
+   "topic": "vendor_lock_in",
+   "figure": "81% of US enterprise executives at least a little concerned about dependency on specific AI vendors; 29% very concerned",
+   "quote": "In our survey, 81% say they're at least a little concerned about their organization's dependency on specific AI vendors, and nearly a third (29%) say they're very concerned",
+   "url": "https://zapier.com/blog/ai-vendor-lock-in-survey/",
+   "publisher": "Zapier (Ryan Flanigan)",
+   "published": "1 Apr 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "500 US enterprise executives; survey dates not given. Vendor-run survey (Zapier sells integration/orchestration)."
+  },
+  {
+   "topic": "vendor_lock_in",
+   "figure": "94% of organisations concerned about vendor lock-in (end-user computing / cloud context)",
+   "quote": "The survey found that 94% of organizations are concerned about vendor lock-in, up from last year's already elevated anxiety around long-term viability and support.",
+   "url": "https://www.parallels.com/newsroom/news/press-releases/20260217-cloud-survey/",
+   "publisher": "Parallels (2026 State of Cloud Computing Survey)",
+   "published": "17 Feb 2026",
+   "read_at": "2026-12-04",
+   "primary": true,
+   "note": "540 IT professionals, US/UK/Germany, Nov 2025. About EUC/VDI/DaaS and cloud vendors, NOT AI vendors specifically; use with care. Vendor survey."
+  }
+ ],
+ "failed": [
+  {
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2024-07-29-gartner-predicts-30-percent-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025",
+   "why": "HTTP 403 via WebFetch (also with trailing-dot variant). Used Intelligent CIO report instead."
+  },
+  {
+   "url": "https://www.techrepublic.com/article/30-generative-ai-projects-fail-amid-high-costs-and-risks/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.computerweekly.com/news/366599232/Nearly-a-third-of-GenAI-projects-to-be-dropped-after-PoC",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.hpcwire.com/bigdatawire/this-just-in/gartner-predicts-30-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025/",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://webberwentzel.com/News/Documents/2025/MIT1757411281972.pdf",
+   "why": "HTTP 404 (mirror of MIT report); used mlq.ai copy instead"
+  },
+  {
+   "url": "https://www.levels.fyi/t/software-engineer/title/machine-learning-engineer/locations/united-states",
+   "why": "Empty page via WebFetch (JS-rendered); .md variant HTTP 403. No Levels.fyi figure recorded."
+  },
+  {
+   "url": "https://www.levels.fyi/t/software-engineer/title/machine-learning-engineer/locations/united-kingdom",
+   "why": "Empty page via WebFetch; .md variant HTTP 403"
+  },
+  {
+   "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+   "why": "HTTP 503 via WebFetch; curl stream reset / empty reply. No McKinsey figure recorded."
+  },
+  {
+   "url": "https://www.rand.org/pubs/research_reports/RRA2680-1.html",
+   "why": "Raw curl 403; WebFetch succeeded, so quote rests on the WebFetch extraction only"
+  },
+  {
+   "url": "https://www.aaaa.org/resource/the-state-of-generative-ai-inside-us-marketing-agencies-2025/",
+   "why": "Members-only teaser, no figures (published 16 Jun 2025)"
+  },
+  {
+   "url": "https://bima.co.uk/?p=85118",
+   "why": "Page returned no survey figures (BIMA agency AI training survey not verified)"
+  },
+  {
+   "url": "Glassdoor, Hays, Robert Walters salary guides",
+   "why": "Not attempted to fetch: no guide pages surfaced in search; not verified"
+  },
+  {
+   "url": "IPA (UK agencies) AI survey",
+   "why": "No IPA survey with AI figures found in search; not verified"
+  },
+  {
+   "url": "INMA",
+   "why": "Not searched separately; FT Strategies/WAN-IFRA and Reuters Institute used for publishers"
+  },
+  {
+   "url": "UK ONS ASHE salary data for AI roles",
+   "why": "Not attempted: ASHE has no AI/ML occupation; DSIT AI Labour Market Survey 2025 contains no salary figures"
+  },
+  {
+   "url": "Time to hire specifically for AI/ML roles",
+   "why": "Only blog/vendor-content figures found (e.g. 89 days via SHRM/KORE1, 100-130 days attributed to LinkedIn) with no primary source; not recorded"
+  }
+ ],
+ "searches": [
+  "MIT NANDA GenAI divide report 95% pilots purchased vendor partnerships succeed 67%",
+  "Gartner predicts 30% generative AI projects abandoned after proof of concept by end of 2025",
+  "RAND root causes of failure for artificial intelligence projects 80 percent",
+  "\"State of AI in Business 2025\" MIT NANDA pdf \"external partnerships\"",
+  "Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027",
+  "Levels.fyi machine learning engineer median total compensation United States",
+  "US Bureau of Labor Statistics computer and information research scientists median pay 2024",
+  "Stack Overflow Developer Survey 2025 salary machine learning engineer median",
+  "UK machine learning engineer salary 2025 salary guide Robert Walters OR Hays OR Harnham £",
+  "UK government AI sector study 2024 average salary AI roles DSIT",
+  "survey time to hire AI engineer days average time to fill machine learning roles 2025",
+  "Workable time to hire benchmark engineering days OR SHRM average time to fill 44 days benchmarking",
+  "Reuters Institute Journalism media and technology trends and predictions 2026 AI publishers percentage",
+  "IBM Global AI Adoption Index limited AI skills and expertise barrier percent",
+  "UK government AI adoption research businesses lack of skills barrier percent DSIT 2025",
+  "survey advertising agencies generative AI adoption percent agencies using AI 2025 Forrester OR IPA OR 4A's",
+  "survey percent organisations concerned vendor lock-in AI adoption barrier data sovereignty 2025",
+  "IBM Institute for Business Value AI sovereignty study switching AI vendor difficult percent newsroom",
+  "Parallels 2026 State of Cloud Computing report 94% vendor lock-in press release",
+  "IPA survey UK agencies AI skills training adoption 2025 percent of agencies",
+  "WAN-IFRA survey newsrooms generative AI skills lack of expertise percent 2025"
+ ],
+ "method_note": "Quotes checked against raw page text or pdftotext output where the item notes no exception; WebFetch-only items say so. Tools: WebSearch, WebFetch, curl, pdftotext."
+}

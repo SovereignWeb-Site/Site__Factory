@@ -1,6 +1,6 @@
 {
   "id": "F-0011",
-  "state": "making",
+  "state": "checking",
   "worked_by": "cl-8.services.research-2@dinis",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -11,13 +11,20 @@
     },
     {
       "state": "scoped",
-      "at": "2026-12-04T19:30Z"
+      "at": "2026-12-04T19:24Z"
     },
     {
       "state": "making",
-      "at": "2026-12-04T19:30Z"
+      "at": "2026-12-04T19:24Z"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-04T19:40Z",
+      "note": "draft pushed; critic pass next, then infographics and a slide deck"
     }
   ],
-  "updated": "2026-12-04T19:30Z",
-  "published": "site/deliveries/F-0011/"
+  "updated": "2026-12-04T19:40Z",
+  "published": "site/deliveries/F-0011/",
+  "cost_usd_reported_by_openrouter": 0.5249376,
+  "cost_note": "OpenRouter usage field for the ChatGPT pass only; this agent's own session is counted by the conductor from get_session"
 }

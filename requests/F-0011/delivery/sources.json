@@ -1,0 +1,607 @@
+{
+  "request": "F-0011",
+  "read_on": "2026-12-04",
+  "how": "Every page was loaded in Chromium (Playwright) on 4 Dec 2026 between 19:24Z and 19:37Z and its text searched for each quote below; only quotes found on the page are listed. PDFs were downloaded and read with pdftotext. 'found_by' says whether the page came from our own search (own) or from the ChatGPT pass (chatgpt). Verification records: chatgpt/verification.md and chatgpt/verification.json.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "KoobrikLabs, home page",
+      "url": "https://koobriklabs.com/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "AI software, strategy and implementation for creative companies.",
+        "One team for your AI and the IT underneath it, run by people who have run creative companies."
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "KoobrikLabs, pricing page",
+      "url": "https://koobriklabs.com/pricing/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "scripts, briefs and client data stay in accounts you control"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "Kartel, security page",
+      "url": "https://www.kartel.ai/security/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "AI generation runs entirely within client-isolated infrastructure",
+        "All deliverables are client-owned IP",
+        "LoRA models are client IP"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "Contender, Shadowbox page",
+      "url": "https://wearecontender.ai/shadowbox",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "Shadowbox is private AI generation with today's top models, running on secure GPUs and storage that are only yours."
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "Contender, pricing page",
+      "url": "https://wearecontender.ai/pricing",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "custom models your brand owns"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "Contender, studio page",
+      "url": "https://wearecontender.ai/studio",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "Directed, not automated"
+      ],
+      "note": "Read as a statement about creative production, not about tooling."
+    },
+    {
+      "id": "S07",
+      "title": "Comfy blog, Forward Deployed Creatives (4 Sep 2026)",
+      "url": "https://blog.comfy.org/p/forward-deployed-creatives",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "Comfy experts embedded with your team, building the workflows inside your environment, and training your team to own it!",
+        "the workflow(s) are delivered and they’re yours!"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "Vidia, home page",
+      "url": "https://www.vidia.tools/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "Vidia is a studio turning open AI research into tools that anyone can build on.",
+        "Locally on your GPU or on any cloud.",
+        "queueing, live progress, GPU orchestration"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "AInVFX, consulting page",
+      "url": "https://www.ainvfx.com/consulting/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "AI consulting for VFX and animation studios",
+        "open-source or commercial"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "Emergent, services page",
+      "url": "https://www.emergent.solutions/services",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "Emergent Studio is the turn-key creative and integration services arm of Emergent.",
+        "edge system commissioning"
+      ],
+      "note": "On-premises or edge deployment; not a statement on models."
+    },
+    {
+      "id": "S11",
+      "title": "Ophelin, agencies and studios page",
+      "url": "https://ophelin.com/solutions/agencies/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "White-label AI for your clients",
+        "Workflow optimization with AI"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Ophelin, enterprise page",
+      "url": "https://ophelin.com/solutions/enterprise/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "flexible deployment options"
+      ],
+      "note": "Enterprise offer only; the agencies page makes no such statement."
+    },
+    {
+      "id": "S13",
+      "title": "PopTech Studio, AI agency page",
+      "url": "https://poptechstudio.ai/services/ai-agency/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "custom AI agents, agentic workflows and business process automation"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "Launchcodex, white-label services for agencies",
+      "url": "https://launchcodex.com/services/partnerships/white-label-services-for-agencies/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "White label marketing, dev, and AI services for modern agencies",
+        "We deliver source files, exports, and notes.",
+        "Automated checks for brand consistency, accessibility, and platform specs"
+      ]
+    },
+    {
+      "id": "S15",
+      "title": "DEV.co, for marketing agencies",
+      "url": "https://dev.co/marketing-agencies",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "A development partner built for how agencies actually work.",
+        "Senior engineers, fixed scope, code you own."
+      ]
+    },
+    {
+      "id": "S16",
+      "title": "Superside, AI creative partner",
+      "url": "https://superside.com/ai-creative-partner",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "Superside fuses next-gen AI and top global talent to bring your biggest ideas to life."
+      ]
+    },
+    {
+      "id": "S17",
+      "title": "AI Digital, Labs announcement",
+      "url": "https://aidigital.com/blog/ai-digital-unveils-dual-engine-ai-model----already-live-already-delivering",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "AI Digital Labs is the consulting and innovation arm of AI Digital",
+        "The Labs help agencies and brands accelerate AI adoption through strategy, enablement, and production-grade innovation."
+      ]
+    },
+    {
+      "id": "S18",
+      "title": "Razorfish, Beta Lab",
+      "url": "https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "an innovation hub that explores the intersection of new ideas and emerging technologies",
+        "The CIP has created custom agents modeled after character personas"
+      ],
+      "note": "Agents here are a client-facing product (personas), not a delivery team."
+    },
+    {
+      "id": "S19",
+      "title": "Monks, home page",
+      "url": "https://www.monks.com/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "AI embedded across your business, from strategy to scale",
+        "Your always-on agents for last-mile intelligence"
+      ],
+      "note": "The quote on the page continues after an em dash; quoted only up to it."
+    },
+    {
+      "id": "S20",
+      "title": "WPP Open",
+      "url": "https://www.wpp.com/open",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "WPP Open is the pioneering agentic marketing platform that transforms how marketing operates end to end",
+        "Powered by AI agents that work across your entire marketing process"
+      ]
+    },
+    {
+      "id": "S21",
+      "title": "Bridged Media, home page",
+      "url": "https://bridged.media",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "providing decision frameworks, operating systems, and measurement practices",
+        "We've released an open-source library of AI agents developed in collaboration with over 100 news publishers.",
+        "Reduce external dependency over time"
+      ]
+    },
+    {
+      "id": "S22",
+      "title": "Lyzr, private GPT for media",
+      "url": "https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "Global publishers and broadcast networks rely on Lyzr to power their AI strategies securely",
+        "Deploy on-premise or in your private cloud (VPC) for maximum data security and control.",
+        "prevents vendor lock-in to a single ecosystem or provider.",
+        "Automate repetitive tasks and integrate AI directly into your existing tools.",
+        "Create autonomous agents for research, drafting, summarization, and content localization tasks."
+      ]
+    },
+    {
+      "id": "S23",
+      "title": "Fueled (10up), Bringing AI to Rolling Stone",
+      "url": "https://fueled.com/blog/bringing-ai-to-rolling-stone/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "our open-source AI toolkit for WordPress"
+      ]
+    },
+    {
+      "id": "S24",
+      "title": "Sourcefabric blog, open-source tools for newsrooms (mid-year 2026)",
+      "url": "https://www.sourcefabric.org/blog/7-essential-open-source-tools-for-modern-newsrooms-mid-year-2026-4mk3ka4y",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "Because it is self-hosted, newsrooms can adapt it to their own processes without relying on proprietary systems."
+      ],
+      "note": "About Superdesk, an open-source newsroom system; the page says nothing about AI."
+    },
+    {
+      "id": "S25",
+      "title": "Bright Sites, home page",
+      "url": "https://www.brightsites.co.uk/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "Flow, AI-powered CMS",
+        "Seamlessly integrate AI into your newsroom while automating boring, repetitive tasks"
+      ]
+    },
+    {
+      "id": "S26",
+      "title": "Symbolic, home page",
+      "url": "https://www.symbolic.ai/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "Symbolic is an AI publishing platform for newsrooms, corporate communications teams, and publishers."
+      ]
+    },
+    {
+      "id": "S27",
+      "title": "FT Strategies, home page",
+      "url": "https://www.ftstrategies.com/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "Build the data, AI and technological capabilities required to drive innovation and growth.",
+        "Unlike traditional consultancies, we are a unique blend of media practitioners and strategy experts."
+      ]
+    },
+    {
+      "id": "S28",
+      "title": "Agentic Giants, custom AI software engineering",
+      "url": "https://www.agenticgiants.com/services/custom-ai-software-engineering",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "Your repo, your infra, your IP: a senior squad ships alongside your team.",
+        "inside your own cloud boundary",
+        "All code, models, prompts, eval sets, and docs are yours",
+        "git pushing to your GitHub org from week one",
+        "same CI checks, same deployment pipeline"
+      ]
+    },
+    {
+      "id": "S29",
+      "title": "Kinisys, home page",
+      "url": "https://www.kinisys.in/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "using specialized AI agent fleets under senior engineer review",
+        "Production deploy on your cloud",
+        "100% of the IP is yours",
+        "Code in your GitHub from commit one",
+        "Automated tests & CI/CD",
+        "AI agents do the building"
+      ],
+      "note": "Its home page also states delivery targets ('10 x faster', '60 % lower cost') which it calls targets, not measured results; not used."
+    },
+    {
+      "id": "S30",
+      "title": "Ability AI, home page",
+      "url": "https://www.ability.ai/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "Trinity, open source under Apache 2.0, deployed by your own team.",
+        "Leave with them running on a platform you own",
+        "For integrators and agencies, with us behind every install."
+      ],
+      "note": "'Start from GitHub' refers to Ability AI's own open-source project, not delivery into a client's repository."
+    },
+    {
+      "id": "S31",
+      "title": "Ability AI, agents for marketing",
+      "url": "https://www.ability.ai/agents-for-marketing",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "14 specialized subagents for parallel task execution"
+      ],
+      "note": "Agents doing the client's marketing work, not the supplier's engineering."
+    },
+    {
+      "id": "S32",
+      "title": "Ingram Technologies, agents page",
+      "url": "https://ingram.tech/agents",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "They run on Ingram Cloud, our EU platform, or inside your own stack."
+      ]
+    },
+    {
+      "id": "S33",
+      "title": "DataRoot Labs, home page",
+      "url": "https://datarootlabs.com/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "Form a dedicated DRL team that works with your technical leads and priorities.",
+        "Production MLOps and LLM operations"
+      ]
+    },
+    {
+      "id": "S34",
+      "title": "MagenticLabs (Magna Search Group), how we work",
+      "url": "https://magnasearchgroup.com/labs/how-we-work/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "Some companies want AI results without building an AI team.",
+        "running software inside your environment"
+      ]
+    },
+    {
+      "id": "S35",
+      "title": "Leadsourcing, home page",
+      "url": "https://leadsourcing.co/",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "The AI Engine Room We build the engine. Your team runs it.",
+        "You keep everything we build"
+      ],
+      "note": "Uses the label 'AI Engine Room' for a narrow service: an outbound sales system for B2B teams."
+    },
+    {
+      "id": "S40",
+      "title": "IT Jobs Watch, Machine Learning Engineer (UK)",
+      "url": "https://www.itjobswatch.co.uk/jobs/uk/machine%20learning%20engineer.do",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "The median Machine Learning Engineer salary in the UK is £70,000 per year, according to job vacancies posted during the 6 months leading to 4 December 2026."
+      ]
+    },
+    {
+      "id": "S41",
+      "title": "Incumbently, machine learning engineer salary (Nov 2026)",
+      "url": "https://www.incumbently.com/research/machine-learning-engineer-salary",
+      "read": "2026-12-04",
+      "found_by": "chatgpt",
+      "quotes": [
+        "The median salary midpoint in machine learning engineer job postings is $205,000"
+      ],
+      "note": "Advertised pay ranges in US postings, not total employer cost."
+    },
+    {
+      "id": "S42",
+      "title": "Ashby, 2026 Talent Trends Report, recruiting operations benchmarks",
+      "url": "https://www.ashbyhq.com/talent-trends-report/reports/recruiting-operations-benchmarks-talent-trends?view=full",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "technical jobs take a median 75 days to first fill compared to 60 days for business roles"
+      ],
+      "note": "Ashby is an applicant tracking vendor; data from its customers. Not specific to AI roles."
+    },
+    {
+      "id": "S43",
+      "title": "AI Labour Market Survey 2025 (Gardiner & Theobald for DSIT, 28 Jan 2026)",
+      "url": "https://assets.publishing.service.gov.uk/media/6960ef384343a0da370869b7/AI_Labour_Market_Survey_2025_report.pdf",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "35% of organisations had AI vacancies they identified as hard to fill",
+        "97% of respondents surveyed identified at least one gap in skills in the AI labour market."
+      ],
+      "note": "119 organisations; the report says the findings are the authors' views, not government policy."
+    },
+    {
+      "id": "S44",
+      "title": "Artificial intelligence adoption research 2026 (UK government, 29 Oct 2026)",
+      "url": "https://assets.publishing.service.gov.uk/media/6ae202189bca21f1c5036e99/artificial-intelligence-adoption-research-report-2026.pdf",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "Among businesses that had adopted AI, the most commonly selected barriers were limited skills, expertise or knowledge in using AI (67%)",
+        "AI adoption was most likely through purchase of external software or ready-to-use systems"
+      ],
+      "note": "3,503 UK businesses."
+    },
+    {
+      "id": "S45",
+      "title": "MIT NANDA, The GenAI Divide: State of AI in Business 2025 (July 2025, preliminary; mirror copy)",
+      "url": "https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf",
+      "read": "2026-12-04",
+      "found_by": "own+chatgpt",
+      "quotes": [
+        "In our sample, external partnerships with learning-capable, customized tools reached deployment ~67% of the time, compared to ~33% for internally built tools.",
+        "these figures reflect self-reported outcomes and may not account for all confounding variables",
+        "95% of organizations are getting zero return",
+        "Top performers reported average timelines of 90 days from pilot to full implementation. Enterprises, by comparison, took nine months or longer."
+      ],
+      "note": "Original at mlq.ai now returns a web page, not the PDF; read from this mirror (26 pages). 52 organisations interviewed; the report says correlation 'does not necessarily prove causation'."
+    },
+    {
+      "id": "S46",
+      "title": "Intelligent CIO, reporting Gartner (5 Aug 2024)",
+      "url": "https://www.intelligentcio.com/north-america/2024/08/05/gartner-predicts-30-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "At least 30% of generative AI (GenAI) projects will be abandoned after proof of concept by the end of 2025",
+        "ranging from US$5 million to US$20 million"
+      ],
+      "note": "Second-hand: Gartner's own pages refused our requests (HTTP 403). A prediction made in 2024, and an enterprise-scale cost."
+    },
+    {
+      "id": "S47",
+      "title": "Reuters Institute, Journalism and Technology Trends and Predictions 2026",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-01/Newman%20-%20Trends%20and%20Predictions%202026%20FINAL.pdf",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "around half (53%) identifying challenges in either attracting product people who can help define the right solutions, or the technical and design talent to deliver them"
+      ],
+      "note": "Strategic sample of news executives."
+    },
+    {
+      "id": "S48",
+      "title": "FT Strategies and WAN-IFRA, Future Newsrooms Study 2026",
+      "url": "https://www.ftstrategies.com/hubfs/PDF%20documents/FT%20Strategies%20%26%20WAN-IFRA%20%26%20Arc%20XP%20%7C%20Future%20Newsroom%20Study.pdf",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "The top three barriers to AI adoption are skills gaps (61%)"
+      ],
+      "note": "448 responses from 86 countries."
+    },
+    {
+      "id": "S49",
+      "title": "Forrester press release (24 Jun 2026)",
+      "url": "https://www.forrester.com/press-newsroom/forrester-nine-in-10-us-marketing-agencies-use-ai-to-cut-costs-at-the-expense-of-creativity/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "Nine in 10 agencies use generative AI, and half use agentic AI for marketing execution.",
+        "For AI agents specifically, lack of expertise (54%) and data infrastructure gaps (51%) further complicate adoption."
+      ],
+      "note": "Press release; the full report is paywalled; sample size not given on the page."
+    },
+    {
+      "id": "S50",
+      "title": "IBM newsroom (17 Jun 2026)",
+      "url": "https://newsroom.ibm.com/2026-06-17-ibm-study-limited-control-and-rising-dependencies-leave-enterprises-exposed-in-the-age-of-ai",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "71% of respondents say switching their primary AI vendor or model would be difficult"
+      ],
+      "note": "IBM sells sovereignty products."
+    },
+    {
+      "id": "S51",
+      "title": "Zapier, AI vendor lock-in survey (1 Apr 2026)",
+      "url": "https://zapier.com/blog/ai-vendor-lock-in-survey/",
+      "read": "2026-12-04",
+      "found_by": "own",
+      "quotes": [
+        "81% say they're at least a little concerned about their organization's dependency on specific AI vendors"
+      ],
+      "note": "Zapier sells integration tools; 500 US enterprise executives."
+    }
+  ],
+  "internal": [
+    {
+      "id": "R1",
+      "title": "Site__Factory README.md and site/how-it-works/ (this repository)",
+      "what": "the vault, signed commits, six steps, beta and no price"
+    },
+    {
+      "id": "R2",
+      "title": "team/examples/features.json (14 features, page signed off by Dinis Cruz 18:29:36Z)",
+      "what": "feature map"
+    },
+    {
+      "id": "R3",
+      "title": "team/examples/catalogue.json (30 items, with sharing status)",
+      "what": "examples"
+    },
+    {
+      "id": "R4",
+      "title": "requests/F-0003/cost.json",
+      "what": "recorded cost and time of one research briefing"
+    },
+    {
+      "id": "R5",
+      "title": "Site__Template__Sport__Padel-Coach .github/workflows/pages.yml and signers.yml (fetched 19:25Z)",
+      "what": "deploy and sign-check workflows"
+    },
+    {
+      "id": "R6",
+      "title": "Dinis Cruz, event d56af95d-9158-4f12-8689-0532a8015099 (request.json)",
+      "what": "his words"
+    },
+    {
+      "id": "R7",
+      "title": "team/outreach/b2b-plan.md (cl-8.services.outreach, draft for Dinis, 18:12Z)",
+      "what": "per-prospect pack steps, segments"
+    },
+    {
+      "id": "R8",
+      "title": "site/services/ (seven services, beta, no price)",
+      "what": "service list; 'A static website handed over as a repository you keep'"
+    }
+  ],
+  "not_used": [
+    {
+      "url": "https://www.rand.org/pubs/research_reports/RRA2680-1.html",
+      "why": "HTTP 403 when we fetched it; quote could not be checked"
+    },
+    {
+      "url": "https://www.gartner.com/en/articles/genai-project-failure",
+      "why": "HTTP 403"
+    },
+    {
+      "url": "https://www.horizon-labs.co/agency",
+      "why": "quote given by ChatGPT not found on the page"
+    },
+    {
+      "url": "https://www.fathm.co/about",
+      "why": "quote given by ChatGPT not found on the page"
+    },
+    {
+      "url": "https://koobriklabs.com/pricing/ (price figures)",
+      "why": "found, but competitors' prices are left out of this briefing (see notes.md)"
+    }
+  ]
+}
