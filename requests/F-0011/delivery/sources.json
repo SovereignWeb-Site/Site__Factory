@@ -581,6 +581,11 @@
       "id": "R8",
       "title": "site/services/ (seven services, beta, no price)",
       "what": "service list; 'A static website handed over as a repository you keep'"
+    },
+    {
+      "id": "R9",
+      "title": "Dinis Cruz, event 6d2ec5ee-ba9e-426d-b2fe-87341cb287ba (19:21:52Z, cl-8.services.conductor gen 2's session), read at source: \"we already approved and published those videos\"",
+      "what": "Agile Cells films approved and published"
     }
   ],
   "not_used": [
