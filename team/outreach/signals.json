@@ -13,7 +13,7 @@
     "repeat_asks": "Requests whose request.json \"repeat_of\" names an earlier request (F-NNNN) and whose asker received that earlier delivery: the \"can I have another one?\" signal. Recorded only with the asker's words and a source in request.json \"words\" and \"source\".",
     "use_cases_sent_back": "Requests whose request.json \"use_case_from\" names an earlier delivery that prompted it (\"can you look at this?\"), with the asker's words and source.",
     "shares": "Entries in status.json \"shares\" (a list of {where, at, source}), each a public post by someone other than the Factory that shares or talks about the delivery, with its link. Recorded only when seen at source.",
-    "askers": "Requests by request.json \"asker\", and by request.json \"asker_kind\" (\"internal\" or \"outside\"; missing means not recorded). All requests so far are internal (requests/README.md)."
+    "askers": "Requests by request.json \"asker\", and by request.json \"asker_kind\" (\"dinis\", \"agent\" or \"outside\", as requests/README.md sets; missing means not recorded)."
   },
   "signals": {
     "requests": {

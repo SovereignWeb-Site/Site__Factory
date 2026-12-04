@@ -2,6 +2,9 @@
 
 Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor@dinis (session_015gaHda2gXZVF5MnamQUQdb).
 
+## 2026-12-04 13:10Z
+- Conductor accepted the signal fields; they are in requests/README.md (bf7d2a7), with asker_kind values dinis, agent, outside. signals.mjs definitions aligned to them. Counts unchanged.
+
 ## 2026-12-04 13:07Z
 - Set up: key keys/cl-8.services.outreach.json (signing sha256:4960682c48548c20), first commit c62d5c9, SSH-signed.
 - Read at source: Dinis, event fec4ff56 (13:02:05Z), and factory-of-services.md sections 0f and 0g (Site__Agent__Strategy dev 6959e79).

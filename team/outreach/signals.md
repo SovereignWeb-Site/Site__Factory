@@ -46,11 +46,11 @@ PDFs distributed by channel: none.
 - **repeat_asks**: Requests whose request.json "repeat_of" names an earlier request (F-NNNN) and whose asker received that earlier delivery: the "can I have another one?" signal. Recorded only with the asker's words and a source in request.json "words" and "source".
 - **use_cases_sent_back**: Requests whose request.json "use_case_from" names an earlier delivery that prompted it ("can you look at this?"), with the asker's words and source.
 - **shares**: Entries in status.json "shares" (a list of {where, at, source}), each a public post by someone other than the Factory that shares or talks about the delivery, with its link. Recorded only when seen at source.
-- **askers**: Requests by request.json "asker", and by request.json "asker_kind" ("internal" or "outside"; missing means not recorded). All requests so far are internal (requests/README.md).
+- **askers**: Requests by request.json "asker", and by request.json "asker_kind" ("dinis", "agent" or "outside", as requests/README.md sets; missing means not recorded).
 
-## Fields this needs in each request (proposed to the conductor, who owns requests/README.md)
+## Fields these signals read (set in requests/README.md, bf7d2a7)
 
-- request.json: `topic` (short, for counting topics), `asker_kind` ("internal" or "outside"), `repeat_of` (F-NNNN, only with the asker's words), `use_case_from` (F-NNNN, only with the asker's words).
-- status.json: `sign_off` beginning "signed" once Dinis signs off; `distributed`: [{channel, at, by, source}] only from Dinis's word; `shares`: [{where, at, source}] only when seen at source.
+- request.json: `topic` (short, for counting topics), `asker_kind` ("dinis", "agent" or "outside"), `repeat_of` (F-NNNN, only with the asker's words), `use_case_from` (F-NNNN, only with the asker's words).
+- status.json: `sign_off` beginning "signed" only once Dinis signs off, quoting his words with event id and time; `distributed`: [{channel, at, by, source}] only from Dinis's word; `shares`: [{where, at, source}] only when seen at source.
 
 Until these fields exist, the signals they feed count zero. That is the true count, not a gap to fill by guessing.
