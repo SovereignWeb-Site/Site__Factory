@@ -151,7 +151,7 @@ for (const f of pages) {
   if (fs.existsSync(keysDir)) for (const k of fs.readdirSync(keysDir).filter(f => f.endsWith('.json'))) { try { known.add(JSON.parse(fs.readFileSync(path.join(keysDir, k), 'utf8')).agent.toLowerCase()); } catch {} }
   const kf = path.join(process.cwd(), 'team', 'site', 'known-agents.txt');
   if (fs.existsSync(kf)) for (const l of fs.readFileSync(kf, 'utf8').split('\n')) if (l.trim() && !l.startsWith('#')) known.add(l.trim().toLowerCase());
-  const base = id => id.replace(/^([^@]*?)-\d+(@|\.)/, '$1$2');
+  const base = id => id.replace(/-\d+@/, '@');
   const emailTld = /\.(ai|com|org|net|io|site|uk|pt|dev|app|co|eu|info)$/i;
   for (const f of pages) {
     const t = fs.readFileSync(f, 'utf8').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ');
