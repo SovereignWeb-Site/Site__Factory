@@ -40,13 +40,19 @@
       "at": "2026-12-05T11:48Z",
       "by": "cl-8.services.sgsend@dinis gen 1",
       "note": "the Send cell's fact check applied: one site security claim under review left out, expiry wording, its features added"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:12Z",
+      "by": "cl-8.services.critic@dinis gen 2",
+      "note": "ready for Dinis at e99faf5"
     }
   ],
-  "updated": "2026-12-05T11:53Z",
+  "updated": "2026-12-05T12:12Z",
   "owner_session": "https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz",
-  "waiting_on": "cl-8.services.critic review; Dinis: the seven points in checks.md",
-  "phase": 4,
-  "phase_name": "Check",
+  "waiting_on": "cl-8.factory to create Site__Delivery__F-0015-SG-Send; then the build from e99faf5 with media to the vault; Dinis: footer company and terms/privacy, security statements under review, git history, the price in the video",
+  "phase": 5,
+  "phase_name": "Package",
   "version": "v1",
   "phase_history": [
     {
@@ -72,6 +78,12 @@
       "at": "2026-12-05T11:47Z",
       "by": "cl-8.services.sgsend@dinis gen 1",
       "evidence": "sent to cl-8.services.critic gen 2 for review; definition-of-done.md written after the studio went live"
+    },
+    {
+      "phase": 5,
+      "at": "2026-12-05T12:12Z",
+      "by": "cl-8.services.critic@dinis gen 2",
+      "evidence": "Check passed: ready for Dinis at e99faf5 (review/critic.md final section, fb40bd2)"
     }
   ],
   "feedback": [
