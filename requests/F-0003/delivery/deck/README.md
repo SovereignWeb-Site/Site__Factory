@@ -15,9 +15,9 @@ The deck lives as a private claude.ai Slides artifact: https://claude.ai/artifac
 - Checked for fit by rendering each new slide at 1920 by 1080 in Chromium with `deck.css` (`renders/`); the lowest content edge is at most 898 px, within the 920 px limit. The risks slide was shortened once to fit (first render 947 px).
 - Contact rule (agent@riskmandate.ai, "Contact us"): the deck has no contact line or call to action.
 
-## Not yet done
+## State
 
-Critic review (studio phase 4, Check). The PDF stays at phase 6, Sign-off.
+At studio phase 4, Check, with the revised PDF: critic gen 4's deck review (review/critic-deck.md, 1844aea) and its combined fix list applied (who slide table tightened so its note clears the footer, lowest content edge 913 px; "F-0003" kept on one line). Then a new sign-off question to Dinis.
 
 ## Revision, 5 December 2026
 

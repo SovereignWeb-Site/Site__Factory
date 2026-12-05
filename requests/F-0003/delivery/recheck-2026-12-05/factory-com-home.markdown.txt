@@ -1,0 +1,19 @@
+# Build Your Software Factory
+
+Factory is an agent-native software development platform for planning, building, reviewing, testing, and shipping production software. Droids work across the command line, desktop, web, mobile, Slack, Microsoft Teams, Jira, Linear, and CI so engineering teams can delegate complete tasks without replacing their existing tools.
+
+Teams use Factory to implement backlog work, review pull requests, generate tests, investigate incidents, maintain documentation, and automate recurring software delivery workflows. Factory supports multiple model providers, persistent Droid Computers, human approval checkpoints, analytics, and enterprise deployment controls.
+
+## When to use Factory
+
+- Use Factory when a software task can be defined with a clear outcome and verified in a repository, issue tracker, terminal, or CI pipeline.
+- Use the Droid CLI for interactive or headless engineering work, Missions for long-running multi-phase work, and Automations for event-driven or scheduled workflows.
+- Use Factory documentation for setup and product behavior, and the Public API for typed programmatic access to sessions, computers, automations, organization usage, service accounts, and wikis.
+
+## Start here
+
+- [Factory documentation](https://docs.factory.com/): Set up and use Factory products.
+- [Documentation index for agents](https://docs.factory.com/llms.txt): Find task-specific Markdown documentation.
+- [Factory Public API](https://docs.factory.com/api-reference): Authenticate and call the REST API.
+- [OpenAPI specification](https://factory.com/openapi.json): Discover typed API operations and JSON response schemas.
+- [Factory sitemap](https://factory.com/sitemap.xml): Discover public website pages.

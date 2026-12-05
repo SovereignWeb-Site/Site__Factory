@@ -79,7 +79,7 @@
         "services can “reindustrialize” by applying revised, progressive manufacturing technologies",
         "mass customization can be viewed as the convergence of service and manufacturing logic."
       ],
-      "checked_2026-12-05": "The publisher answers automated reads with a Cloudflare check (403). Both quotes confirmed verbatim in the abstract of the Crossref record, https://api.crossref.org/works/10.1108/09564239810223510, on 5 December 2026."
+      "checked_2026-12-05": "The publisher answers automated reads with a Cloudflare check (403). Both quotes confirmed verbatim in the abstract of the Crossref record, https://api.crossref.org/works/10.1108/09564239810223510, on 5 December 2026. A person with a browser has not re-checked the publisher page."
     },
     {
       "id": "S6",
@@ -137,7 +137,7 @@
         "Teams use Factory to implement backlog work, review pull requests, generate tests, investigate incidents"
       ],
       "title_as_read_2026-12-04": "Build Your Software Factory",
-      "note": "Page changed between 4 and 5 December 2026 (found by the replicate try, review/replicate-try.md, 6ad82cc): the 4 December quotes are no longer on it. The briefing now quotes the page as read on 5 December; the first quote is the page title."
+      "note": "Page changed between 4 and 5 December 2026 (found by the replicate try, review/replicate-try.md, 6ad82cc): the 4 December quotes are no longer on it. The briefing now quotes the page as read on 5 December; the first quote is the page title. On 5 December the 4 December quotes and title (\"Build Your Software Factory\") were still in the markdown version the site serves to agents (curl -H \"Accept: text/markdown\" https://factory.com/; saved in recheck-2026-12-05/factory-com-home.markdown.txt), but not in the HTML a browser sees, which is what the briefing now quotes."
     },
     {
       "id": "S10",
