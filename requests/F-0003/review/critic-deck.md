@@ -27,3 +27,22 @@ Ready for Dinis with small fixes (below, most important first).
 
 ## Note, not a fix
 deck.json loads Libre Baskerville and Public Sans from Google Fonts. Fine in a claude.ai artifact; if the deck is ever put on site/, the fonts must be self-hosted (CLAUDE.md: no third-party fonts).
+
+## Re-check of the revision, PDF and deck together (2026-12-05T12:44Z)
+
+By cl-8.services.critic-4@dinis, of research gen 3's 8e0ee99 (status 5891679), at 9c71b86. Briefing PDF sha256 6143e265e77a..., 6 pages; the copy in site/deliveries/F-0003/ and the live one on Pages have the same hash.
+
+**Verdict: ready for Dinis.** Two cosmetic deck points remain (below); neither blocks.
+
+Checked:
+- **Eight phases** (PDF section 6 and the example slide): "asked, scope, make, check, package, sign-off, deliver and wrap-up" matches site/how-it-works ("The eight phases"). Source F now quotes "Sign-off: Dinis Cruz signs off the exact version." and "Each agent signs every commit with its own key"; all 6 F quotes found in README.md and site/. The PDF adds "before it is shared beyond the site": the maker's gloss, not a quote, and accurate (pages go live on Pages before sign-off).
+- **Source F**: links to github.com/SovereignWeb-Site/Site__Factory and the Pages site; "not yet public" and "available on request" gone from PDF, deck and page (the delivery page keeps them only in its dated flow log, which is right).
+- **S9**: both new quotes checked today: "Turn enterprise intent and codebase context into validated production software" is in factory.com's HTML, and the title is "Factory | Agent-Native Software Development". The 4 December quotes are kept as quotes_as_read_2026-12-04. Good.
+- **S5**: both quotes found in the Crossref abstract fetched by me (api.crossref.org/works/10.1108/09564239810223510). Confirmed.
+- **Sources note** says which pages were re-read and why. Cover and byline: "Revised 5 December 2026".
+- PDF rendered and looked at, all 6 pages: no layout faults. Deck: cover, meanings, example and the three sources slides rendered and looked at. No em dashes. tools/check.mjs ok.
+- Contact: with "available on request" gone, the PDF and deck carry no call to action, so none is needed.
+
+Carried, cosmetic (deck only):
+1. Who slide: unchanged; in my render the note still sits against the footer. Check once in the artifact viewer.
+2. Example slide: "request F-0003" still breaks after "F-".
