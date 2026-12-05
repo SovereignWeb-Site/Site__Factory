@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.services.pipeline@dinis",
   "session": "https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:4d382733592893e8",
   "signing_fingerprint": "sha256:06350800b28a52d5",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBIiFJVRPCgrcwzIbR/8iGil57t3djHGyFb++776ivK6Xe7RhyeC12uLYdb1tju8eDR6NcnJhP/xK4UGsZhCVrpg=",
@@ -13,5 +13,10 @@
     "fingerprint": "sha256:4d382733592893e8",
     "signing_fingerprint": "sha256:06350800b28a52d5"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": {
+    "at": "2026-12-05T11:25Z",
+    "succeeded_by": "cl-8.services.pipeline-2@dinis (keys/cl-8.services.pipeline-2.json, b0644e8, verified against that key alone)",
+    "session": "https://claude.ai/code/session_015gaHddWgqxy6hm3S6iQMDs"
+  }
 }
