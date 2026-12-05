@@ -100,7 +100,10 @@ else {
   if (req.public_words !== true) {
     const said = []; const walkW = (v, k = '') => { if (typeof v === 'string' && /words/i.test(k) && v.length >= 40) said.push(v); else if (v && typeof v === 'object') for (const [kk, vv] of Object.entries(v)) walkW(vv, Array.isArray(v) ? k : kk); };
     walkW(req);
-    for (const w of said) { const probe = w.replace(/^["\[]|["\]]$/g, '').replace(/\s+/g, ' ').slice(0, 60).trim(); if (probe && text.includes(probe)) bad(index, `shows the asker's words ("${probe.slice(0, 40)}...") but request.json does not set "public_words": true`); }
+    // any 10 consecutive words of it, wherever the quote starts (lower case, punctuation and entities dropped)
+    const win = t => { const w = t.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean); const o = new Set(); for (let i = 0; i + 10 <= w.length; i++) o.add(w.slice(i, i + 10).join(' ')); return o; };
+    const pw = win(html);
+    for (const w of said) { const n = [...win(w)].filter(x => pw.has(x)).length; if (n) bad(index, `shows the asker's words (${n} ten-word window${n === 1 ? '' : 's'}) but request.json does not set "public_words": true`); }
   }
   if (showMedia && !/class="results"[\s\S]*?(<img|<video|class="dl")/.test(html)) bad(index, 'the result section shows no result (image, video or download)');
   if (!showMedia) {

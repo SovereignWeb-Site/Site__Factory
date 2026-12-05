@@ -105,20 +105,20 @@ for (const f of pages.filter(f => /^deliveries\/F-\d{4}\/index\.html$/.test(path
   }
 }
 // FAIL: no page anywhere under site/ may show a request's words (any request.json field named *words*, 40+
-// characters, nested ones too) unless that request.json sets "public_words": true. It has happened twice.
+// characters, nested ones too; any 10 consecutive words of it, wherever the quote starts) unless that
+// request.json sets "public_words": true. It has happened three times.
 const norm = t => t.replace(/<[^>]+>/g, ' ').replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/[\u201c\u201d]/g, '"').replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, ' ');
-const pageText = pages.map(f => [f, norm(fs.readFileSync(f, 'utf8'))]);
+const pageHashes = pages.map(f => [f, redactedHashes(fs.readFileSync(f, 'utf8'))]);
 const reqRoot = path.join(process.cwd(), 'requests');
 for (const id of fs.existsSync(reqRoot) ? fs.readdirSync(reqRoot).filter(d => /^F-\d{4}$/.test(d)) : []) {
   let req; try { req = JSON.parse(fs.readFileSync(path.join(reqRoot, id, 'request.json'), 'utf8')); } catch { continue; }
   if (req.public_words === true) continue;
   const said = []; const walkW = (v, k = '') => { if (typeof v === 'string' && /words/i.test(k) && v.length >= 40) said.push([k, v]); else if (v && typeof v === 'object') for (const [kk, vv] of Object.entries(v)) walkW(vv, Array.isArray(v) ? k : kk); };
   walkW(req);
+  // any 10-word window of the words, anywhere on a page (a quote can start mid-sentence)
   for (const [k, w] of said) {
-    let probe = norm(w).replace(/^["\[\s]+|["\]\s]+$/g, '');
-    probe = probe.replace(/^(https?:\/\/\S+\s*)+/, '').slice(0, 60).trim();
-    if (probe.length < 30) continue;
-    for (const [f, t] of pageText) if (t.includes(probe)) bad(f, `shows ${id} request.json "${k}" verbatim ("${probe.slice(0, 40)}..."), but that request does not set "public_words": true`);
+    const hs = redactedHashes(w); if (!hs.size) continue;
+    for (const [f, h] of pageHashes) { const n = [...hs].filter(x => h.has(x)).length; if (n) bad(f, `shows ${id} request.json "${k}" verbatim (${n} ten-word window${n === 1 ? '' : 's'}), but that request does not set "public_words": true`); }
   }
 }
 
