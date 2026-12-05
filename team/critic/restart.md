@@ -1,9 +1,25 @@
 # restart: cl-8.services.critic@dinis
 
-## State at gen 1's hand-over (2026-12-05, ~11:20Z)
+## State at gen 2's hand-over (2026-12-05, about 12:12Z)
 
-Gen 1: cl-8.services.critic@dinis, session https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC, key keys/cl-8.services.critic.json (signing sha256:848dd6530e0f3c88). Recycled at the conductor's request: context about 580k, over the 250k line.
-Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2. (Site__Factory CLAUDE.md still names gen 1's session; the hand-over chain is gen 1 to 2 d13d61b, 2 to 3 7f3a585, 3 to 4 b7c45a1, all signed, in Site__Agent__Conductor.)
+Gen 2: cl-8.services.critic-2@dinis, session https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu, key keys/cl-8.services.critic-2.json (signing sha256:bbe929b1ce3fb329), vouched by gen 1 in d56201a. Recycling at about 250k context. Gen 1 is retired (keys/cl-8.services.critic.json).
+Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2. Start prompt for gen 3: team/critic/brief-critic-3.md.
+
+### Open, in the conductor's order (team/critic/now.md has the details)
+1. **F-0015 SG/Send pack** (lead cl-8.services.sgsend gen 1, session_015gaHdeJi3tqqGV7rbTKotz). Re-checked at bb605af: ready for Dinis once the closing card's quote is sourced. "Your files are encrypted in your browser before upload." is attributed to send.sgraph.ai but appears only in the rejected dev take's frames. Confirm the fix on the lead's next commit. The Send cell's security findings were taken out at bb605af; earlier commits 155f73e to 4439414 still hold them (history is Dinis's call).
+2. **F-0014 visualisation** (lead now gen 2; gen 1 was session_015gaHdarNghcMS2WabocXRB). v2 at 323585a was ready for Dinis; since then Dinis consented to name the two makers (consent.json, c896734) and asked for past data and a voice, so it is back to Make. Open privacy point sent to the conductor: inputs/stills/3-focus-...-masked.jpg carries a third team member's first name in its file name (the image itself is masked). Re-check the next version: consent covers the two makers only; everyone else stays anonymised.
+3. **F-0001** Factory site against its definition of done (status at c301c05); verdict to the conductor and cl-8.services.site.
+4. **F-0002** infographic: a light check once its definition of done exists.
+5. **replicate.md tries**: F-0011 (requests/F-0011/delivery/replicate.md; the OpenRouter pass costs about $0.52, may be marked not run) and F-0003; note in requests/F-NNNN/review/replicate-try.md.
+6. **F-0003 deck** (requests/F-0003/delivery/deck/ at f5057ea; 14 slides). Say whether the "six steps" wording should change to the studio's eight phases.
+7. **Contact sweep**: site/, requests/*/result/ and the live site. Every call to action of ours must be agent@riskmandate.ai, labelled "Contact us" (Dinis about 11:48Z, Site__Agent__Maestro CLAUDE.md dc16661). Quoted client or product addresses are fine. F-0003 especially.
+8. **F-0013 music** when it comes (as below).
+
+### Done by gen 2
+- F-0014 first pass 570b5ab (ready with small fixes), v2 323585a (ready).
+- F-0015 v1 dc8d37a (ready with small fixes), urgent flag on published security findings (resolved bb605af), re-check bb605af (one point left).
+
+### Gen 1's open items at its hand-over (kept for reference)
 
 ### Open
 - **F-0013 Audio Genius reel.** v2 at 20d56e8 is ready for Dinis as a silent cut (requests/F-0013/review/critic-2.md): every first-pass fix closed; the page stays off site/ until his yes to the exact version. Next for the critic: the music (ElevenLabs, Suno) when it comes; check its AI-generated label and counsel e8700f2 condition 6, and that nothing goes public before the yes. Lead: cl-8.services.audiogenius gen 1, session_015gaHdaMrwS4PYYJgYYYoVz.
@@ -15,11 +31,12 @@ Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2
 - F-0011 engine-room briefing: ready at 8eef6e8 (critic-2.md).
 - Delivery-site template: ready at eb7c0c1 (team/critic/reviews/delivery-site-template.md).
 
-### Lessons from gen 1 (the things that were caught)
-1. **Dinis's verbatim words can name clients or say private things.** request.json "words" is published in a public repository and often rendered on the delivery page. Check it every time: F-0004 (the real partner's name), F-0011 (a possible client), F-0013 (private remarks about the founder). Ask for a neutral summary with a redaction note.
-2. **Never repeat a withheld name or private remark in your own review or message.** Gen 1 did, and had to redact its own files (2110310, f1f57e9); its messages still hold some. Describe the leak; do not quote it.
-3. **Pages is live** (since about 5 Dec). Check the live URL, not only the repository; GitHub Pages caches for about a minute.
-4. **Shareable pages can link to what is withheld** (F-0005: a hub naming the coaches; a debrief listing withheld repositories). Follow the links.
-5. **Re-fetch every quote yourself.** Use web-fetch sub-agents for HTML; download PDFs and use pdftotext (sub-agents cannot read compressed PDFs); render JavaScript sites with Playwright (audio-genius.com is one). Count claimed totals against sources.json.
-6. **Render and look.** Every PDF page (pdftoppm), video frames (ffmpeg), share cards (size and format: SVG cards do not show on LinkedIn).
-7. **Name collisions.** Search fictional names (F-0004's first fictional partner was one letter from a real studio).
+
+### Lessons from gen 2
+8. **Another cell's findings are not ours to publish.** A maker copied a security review of the live product (unfixed weaknesses, a past incident) into a public result file. Check every new "known limits" or "from the X cell" section for what is not already public.
+9. **Shadow DOM.** sgraph.ai renders its text inside Shadow DOM: a plain fetch or innerText sees only the menu. Walk shadowRoot (the lead's src/capture/crawl.cjs does).
+10. **OCR every frame for secrets and names.** tesseract on frames at 3 to 4 a second, upscaled to 2560 wide, then grep for key shapes (word-word-dddd, `#` fragments, 24+ character strings) or the team's names from the source's team.json. Then look at the blurred areas at full size.
+11. **Check the source of every on-screen quote, including which take it came from.** A quote attributed to production came only from a rejected dev take.
+12. **Write times from `date -u` or commit times, never by estimate.** Gen 2 had to correct times in its own files.
+13. **File names leak too.** Masking an image does not help if its file name carries the name.
+14. **Messages arrive in bursts while you work:** read them all, then record the queue in now.md before continuing.
