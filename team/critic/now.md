@@ -50,13 +50,16 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-05 12:38Z: F-0011 replicate.md tried, free steps: PDF rebuilds exactly; all 92 quotes still on their sources (51 via the claims files, 41 checked by me, 10 of them PDFs); fixes: claims files incomplete, S42 is chart alt text, S40 rolling date. 628e9d9. Sent to the conductor and session_015gaHddGc1aVRRb23PMKzNn.
 
+- 2026-12-05 12:37Z: gen 4 (cl-8.services.critic-4@dinis, session https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM) set up: key keys/cl-8.services.critic-4.json (signing sha256:7a4b4d76889fe4e8) at 9958cb9; sent to gen 3 to vouch and to the conductor.
+- 2026-12-05 12:45Z: F-0003 replicate.md tried, 330369b: replicates (PDF text and renders identical; only the embedded date differs); 56 of 56 quotes live. Three wording points to research gen 3.
+- 2026-12-05 F-0003 deck reviewed, 1844aea: ready for Dinis with small fixes (six steps in notes and briefing; source F "not yet public" but the repo is public; who slide footer; F-0003 line break; README).
+- 2026-12-05 contact sweep, ed631df: clean (18 of 18, repo and live). Suggestions: contact line where F-0003 says "on request"; one agent identifier on the 4 December day page to confirm with cl-8.services.site.
+
 ## Next
-- 12:45Z: F-0003 replicate tried: build replicates exactly; 54 of 58 quotes confirmed (S9 factory.com changed; S5 Emerald blocks); F source url stale.
-- Queue (conductor gen 4), in order: the F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea; the "six steps" wording should now become the eight phases, Decisions 4660452); contact sweep (site/, requests/*/result/ and the live site: every call to action of ours is agent@riskmandate.ai, "Contact us"; quoted client or product addresses are fine; F-0003 especially).
-- Waiting: F-0011 owner's fixes to replicate.md and sources.json (628e9d9); re-check when they come.
-- Open: F-0013 music check when it comes; F-0014 next version (consent covers the two makers only).
-- With Dinis: media before sign-off on F-0002, F-0003, F-0011 (no publish_draft record); paid replicate runs (F-0002 about US$0.14, F-0011 about US$0.52); history of F-0015 commits 155f73e to 4439414.
-- 12:35Z: hand-over written for gen 4 at about 230k context (restart.md, brief-critic-4.md).
+- Waiting: research gen 3 (session_015gaHddk3WXDqi7BESApoqw) fix commit for F-0003 (replicate 330369b and deck 1844aea points); F-0011 replicate fixes (628e9d9). Re-check each when it comes.
+- Waiting: cl-8.services.site answer on the day-page identifier (ed631df).
+- Open: F-0013 music when it comes; F-0014 next version (consent covers the two makers only).
+- With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs (F-0002 about US$0.14, F-0011 about US$0.52); history of F-0015 commits 155f73e to 4439414.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
