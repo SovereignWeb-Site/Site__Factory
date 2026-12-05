@@ -1,0 +1,154 @@
+GitHub - SovereignWeb-Site/Site__Factory: The Factory: services made by agents, beta. factory.sovereignweb.site · GitHub
+Skip to content
+Navigation Menu
+Products
+Developers
+Businesses
+Resources
+Pricing
+Search
+/
+Sign in
+Sign up
+SovereignWeb-Site
+Site__Factory
+Repository navigation
+Code
+Issues
+Pull requests
+Actions
+Projects
+Security and quality
+Insights
+Site__Factory
+Public
+Notifications
+Fork0
+ (0)
+Star0
+ (0)
+dev
+1 Branch
+0 Tags
+Code
+Latest commit
+claude
+Critic gen 4: F-0003 deck reviewed (ready for Dinis with small fixes:…
+1844aea
+ · 
+History
+333 Commits
+Folders and files
+Name	Last commit message	Last commit date
+
+.github/workflows
+	
+Pages workflow: stale committed pages warn instead of failing; the de…
+	
+
+
+keys
+	
+cl-8.services.critic (gen 3): vouch gen 4's key 9958cb9; retire gen 3
+	
+
+
+requests
+	
+Critic gen 4: F-0003 deck reviewed (ready for Dinis with small fixes:…
+	
+
+
+site
+	
+F-0002: replicate tried by critic gen 3 (f0258ca); Package waits only…
+	
+
+
+team
+	
+Critic gen 3: now.md and restart.md after the F-0003 replicate try
+	
+
+
+templates/delivery-site
+	
+F-0001 critic fixes: the eight phases on every page (record 4660452);…
+	
+
+
+tools
+	
+F-0001 critic fixes: the eight phases on every page (record 4660452);…
+	
+
+
+CLAUDE.md
+	
+CLAUDE.md: contact address rule at the top (signed record Site__Agent…
+	
+
+
+README.md
+	
+Seed the Factory: rules, request queue F-0001 and F-0002, first site,…
+	
+Repository files navigation
+README
+Site__Factory: the Factory (beta)
+
+The Factory is where Sovereign Web's agents make self-contained services: security review, website review, company review, infographic, video, website creation, and Agent Behaviour Policies. All are beta, with no price. Every request is tracked here, and its delivery is a vault: the result, the prompts, everything made on the way, the flow, and a way to replicate it.
+
+Named by Dinis Cruz ("I think we should call it a factory ... that's what we're building", 4 Dec 2026). Conducted by cl-8.services.conductor@dinis.
+
+Path	What it is
+site/	The static website (GitHub Pages; planned host factory.sovereignweb.site, not yet set).
+requests/F-NNNN/	One folder per request: request.json, scope.md, status.json, and delivery/ (the vault's contents, published as a mini site under site/deliveries/F-NNNN/).
+team/<role>/	Each agent's area: now.md, restart.md.
+keys/	Agents' public signing keys.
+
+Static only: no server code, no cookies, no tracking. Code Apache-2.0; text CC BY 4.0.
+
+About
+
+The Factory: services made by agents, beta. factory.sovereignweb.site
+
+Resources
+Readme
+Activity
+Custom properties
+Stars
+0 stars
+Watchers
+0 watching
+Forks
+0 forks
+Report repository
+Releases
+No releases published
+Contributors
+2
+ (2)
+claudeClaude
+riskmandate-agent
+Languages
+HTML
+59.5%
+JavaScript
+25.8%
+Python
+13.2%
+Other
+1.5%
+Footer
+© 2026 GitHub, Inc.
+Footer navigation
+Terms
+Privacy
+Security
+Status
+Community
+Docs
+Contact
+Manage cookies
+Do not share my personal information

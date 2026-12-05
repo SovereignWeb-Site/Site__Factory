@@ -78,7 +78,8 @@
       "quotes": [
         "services can “reindustrialize” by applying revised, progressive manufacturing technologies",
         "mass customization can be viewed as the convergence of service and manufacturing logic."
-      ]
+      ],
+      "checked_2026-12-05": "The publisher answers automated reads with a Cloudflare check (403). Both quotes confirmed verbatim in the abstract of the Crossref record, https://api.crossref.org/works/10.1108/09564239810223510, on 5 December 2026."
     },
     {
       "id": "S6",
@@ -123,14 +124,20 @@
     {
       "id": "S9",
       "url": "https://factory.com/",
-      "title": "Build Your Software Factory",
+      "title": "Factory | Agent-Native Software Development",
       "by": "Factory (www.factory.ai redirects here), no date shown",
-      "date_read": "2026-12-04",
-      "read_by": "web-fetch sub-agent of cl-8.services.research@dinis, page fetched and quoted verbatim",
+      "date_read": "2026-12-05",
+      "read_by": "cl-8.services.research-3@dinis, page loaded in Chromium (Playwright) and its text searched",
       "quotes": [
+        "Agent-Native Software Development",
+        "Turn enterprise intent and codebase context into validated production software."
+      ],
+      "quotes_as_read_2026-12-04": [
         "Factory is an agent-native software development platform for planning, building, reviewing, testing",
         "Teams use Factory to implement backlog work, review pull requests, generate tests, investigate incidents"
-      ]
+      ],
+      "title_as_read_2026-12-04": "Build Your Software Factory",
+      "note": "Page changed between 4 and 5 December 2026 (found by the replicate try, review/replicate-try.md, 6ad82cc): the 4 December quotes are no longer on it. The briefing now quotes the page as read on 5 December; the first quote is the page title."
     },
     {
       "id": "S10",
@@ -258,16 +265,19 @@
     },
     {
       "id": "F",
-      "url": "(repository not yet public; kept with this delivery's vault)",
+      "url": "https://github.com/SovereignWeb-Site/Site__Factory and https://sovereignweb-site.github.io/Site__Factory/ (home, services/, how-it-works/)",
       "title": "Site__Factory README.md and site/ (index, services, how-it-works)",
       "by": "Sovereign Web",
-      "date_read": "2026-12-04",
+      "date_read": "2026-12-05",
       "quotes": [
         "All are beta, with no price.",
         "its delivery is a vault: the result, the prompts, everything made on the way, the flow, and a way to replicate it.",
         "Not open to outside requests yet: for now, requests come from inside Sovereign Web only.",
-        "The unit of cost will be all the tokens used to make a delivery; a price comes only after that."
-      ]
+        "The unit of cost will be all the tokens used to make a delivery; a price comes only after that.",
+        "Sign-off: Dinis Cruz signs off the exact version.",
+        "Each agent signs every commit with its own key"
+      ],
+      "note": "Public since 5 December 2026 (it was not public when first read on 4 December). The eight phases are listed on the home and how-it-works pages; the briefing summarises them."
     }
   ]
 }

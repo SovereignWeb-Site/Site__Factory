@@ -1,0 +1,102 @@
+Factory | Agent-Native Software Development
+Factory
+Product
+Enterprise
+Pricing
+News
+Company
+Docs
+
+SIGN IN
+
+CONTACT SALES
+
+DOWNLOAD
+
+AI CODING AGENTS
+FOR THE ENTERPRISE
+
+Model agnostic. Deployed anywhere.
+
+DOWNLOAD FOR LINUX
+
+BOOK DEMO
+
+> curl -fsSL https://app.factory.ai/cli | sh
+     
+Build your software factory
+
+Turn enterprise intent and codebase context into validated production software. Use Droid to plan, build, and validate changes, while your team sets the goals and policies.
+
+Analytics
+
+Track adoption and consumption per developer and per team, with real-time usage metrics and exportable reports.
+
+Droid Computers
+
+Purpose-built hardware that runs your agents locally with dedicated compute, keeping state persistent across sessions.
+
+Agent Readiness
+
+Measure your organization's readiness score and track progress across every repository over time.
+
+Mission Control
+
+Monitor active missions, track worker progress, and view detailed execution logs in real time.
+
+Automations
+
+Put repetitive engineering work on autopilot with droids that plan, execute, and validate on a shared context.
+
+Model Routing
+
+Route every task to the best model for the job, balancing quality, speed, and cost automatically.
+
+Code Review
+
+Get a thorough review on every pull request, with inline comments that catch real issues before they merge.
+
+AutoWiki
+
+Give every repository a living wiki that stays current as the code changes, so anyone can navigate the system.
+
+Ready to build the software of the future?
+
+START BUILDING
+
+Resources
+
+News
+Events
+Case Studies
+Docs
+Contact Sales
+Open Source
+Factory for Science
+
+Company
+
+Careers
+Enterprise
+Security
+Trust Center
+Partners
+The Guild
+Guildmas
+
+Legal
+
+Privacy Policy
+Terms of Service
+SLA
+DPA
+X (Twitter)
+,
+LinkedIn
+,
+GitHub
+English
+·
+日本語
+
+@Factory 2026. All rights reserved.

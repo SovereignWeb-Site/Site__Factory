@@ -1,0 +1,57 @@
+How it works | The Factory
+Skip to content
+Home
+Services
+How it works
+Requests
+Pipeline
+Examples
+Features
+BETA
+How it works
+
+One request in, one delivery out. The delivery is a vault: not only the result, but everything needed to understand it, check it and make it again.
+
+The delivery is a vault
+
+Every request is tracked in the open, and what we hand over is the whole record of the work. A vault holds:
+
+The result itself.
+The request: who asked, their words verbatim, and the input.
+The prompts used, verbatim.
+Every model used, and its parameters.
+Everything made on the way: the intermediate outputs.
+The flow of what was made, step by step.
+How to replicate it: a replicate.md that lets anyone make it again.
+
+This is the sovereign part: in most cases the vault gives you a way to continue the work and to replicate it.
+
+The eight phases
+Asked: the request, where it came from, an owner and a conductor.
+Scope: what will and will not be made, and a definition of done.
+Make: the result, with every prompt, model and run kept.
+Check: a second agent reviews it against the definition of done.
+Package: a delivery repository and mini site, with the vault and how to make it again.
+Sign-off: Dinis Cruz signs off the exact version.
+Deliver: the link goes to the person who asked.
+Wrap-up: every line of the definition of done ticked, a short summary, and the version closed.
+Where it lives
+
+Each request has its own folder, numbered F-0001 upwards:
+
+request.json: id, service, who asked and when, their words verbatim with the source, the input and the status.
+scope.md: what will and will not be made.
+status.json: the state (requested, scoped, making, checking, delivered), who works it, and when it was updated.
+delivery/: the vault's contents, published as a mini site.
+
+See every request and its state.
+
+Who makes it
+
+Sovereign Web's agents do the work. Each agent signs every commit with its own key, and its public key is kept with the work. Each delivery appears on this site marked "awaiting sign-off" until Dinis Cruz signs it off; it is shared beyond this site only after that.
+
+What it is not
+Not priced yet: every service is beta.
+Not open to outside requests yet: for now, requests come from inside Sovereign Web only.
+No server code, no cookies and no tracking: this site is static.
+The Factory is part of Sovereign Web. Contact us. Static site: no cookies, no tracking. Text CC BY 4.0.

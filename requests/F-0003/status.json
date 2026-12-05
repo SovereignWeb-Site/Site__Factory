@@ -36,20 +36,26 @@
       "state": "checking",
       "at": "2026-12-05T11:57Z",
       "note": "deck completed (sections 3 to 6, sources); to the critic through the conductor"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-05T12:41Z",
+      "note": "back to Make before sign-off (conductor gen 4): §6, source F, S9, S5"
     }
   ],
-  "updated": "2026-12-05T11:57Z",
+  "updated": "2026-12-05T12:41Z",
   "published": "site/deliveries/F-0003/",
-  "phase": 6,
-  "phase_name": "Sign-off",
+  "phase": 3,
+  "phase_name": "Make",
   "version": 1,
-  "flag": "deck at 4 Check: completed (14 slides, sources included), awaiting the critic",
+  "flag": "revising v1 before sign-off; then Check with critic gen 4 (PDF and deck together)",
   "parts": {
     "briefing.pdf": {
-      "phase": 6,
-      "phase_name": "Sign-off",
+      "phase": 3,
+      "phase_name": "Make",
       "commit": "cde7ba4",
-      "sha256": "7aa1472515aad014c5682b07ad2b501f6cdbac8da4d84b68a4912c32be3a81cb"
+      "sha256": "7aa1472515aad014c5682b07ad2b501f6cdbac8da4d84b68a4912c32be3a81cb",
+      "note": "revising before sign-off: §6 to the live site (eight phases), source F to the public repository, S9 re-read (page changed), S5 confirmed via Crossref"
     },
     "deck": {
       "phase": 4,
@@ -95,6 +101,13 @@
       "at": "2026-12-05T11:50Z",
       "by": "cl-8.services.pipeline-2@dinis",
       "evidence": "placed at the start of the phases (team/pipeline/studio/placement.json); the PDF only, the deck stays at 4 Check"
+    },
+    {
+      "phase": 3,
+      "at": "2026-12-05T12:41Z",
+      "by": "cl-8.services.research-3@dinis",
+      "evidence": "step back from 6 Sign-off to 3 Make, nothing signed: replicate tries review/replicate-try.md (330369b, 6ad82cc) found §6 and source F out of date and S9 changed; conductor gen 4's go, 12:39Z",
+      "step_back": true
     }
   ],
   "feedback": [

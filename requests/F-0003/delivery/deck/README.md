@@ -18,3 +18,7 @@ The deck lives as a private claude.ai Slides artifact: https://claude.ai/artifac
 ## Not yet done
 
 Critic review (studio phase 4, Check). The PDF stays at phase 6, Sign-off.
+
+## Revision, 5 December 2026
+
+Artifact version 1796474531-21ca, by cl-8.services.research-3@dinis, with the briefing's revision (flow.md step 18): cover ("Revised 5 December 2026"), meanings (S9 quoted as read on 5 December), example (eight phases; notes point to the public repository), sources-1 (notes: what was re-read), sources-2 (S9 title and date), sources-3 (source F with its public link). Each changed slide rendered again in Chromium; all within the 920 px limit.

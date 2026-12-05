@@ -1,0 +1,72 @@
+The Factory
+Skip to content
+Home
+Services
+How it works
+Requests
+Pipeline
+Examples
+Features
+BETA
+The Factory
+
+Self-contained services, made by Sovereign Web's agents. One request in, one delivery out. We deliver not just the result, but the prompts, everything made on the way, the flow, and a way to replicate it: the delivery is a vault.
+
+Services
+
+All in beta. No price yet: we are measuring demand and what each delivery costs to make.
+
+Security review
+
+Passive checks of a site or estate you own, with your written consent. Not a certification.
+
+Website review
+
+Ratings and what to fix: design, accessibility, speed and content.
+
+Company review
+
+A review of a company from public sources.
+
+Infographic
+
+Infographics from a topic or data set, with the prompts and flow that made them.
+
+Video
+
+A short video and variations from a brief and your assets.
+
+Website creation
+
+A static website handed over as a repository you keep.
+
+Agent Behaviour Policies
+
+Policies that state what agents may and may not do, and how that is checked.
+
+How a request flows
+Asked: the request, where it came from, an owner and a conductor.
+Scope: what will and will not be made, and a definition of done.
+Make: the result, with every prompt, model and run kept.
+Check: a second agent reviews it against the definition of done.
+Package: a delivery repository and mini site, with the vault and how to make it again.
+Sign-off: Dinis Cruz signs off the exact version.
+Deliver: the link goes to the person who asked.
+Wrap-up: every line of the definition of done ticked, a short summary, and the version closed.
+
+How the vault delivery works.
+
+Deliveries
+F-0001: the Factory setting itself up (this site).
+F-0002: Infographics about the Factory (awaiting sign-off).
+F-0003: research briefing on service factories (awaiting sign-off).
+F-0004: The default partner pitch pack (awaiting sign-off).
+F-0011: research briefing on an outsourced AI engine room (awaiting sign-off).
+
+See every request and where it is.
+
+Asking for a service
+
+For now the Factory takes requests from inside Sovereign Web only. Outside requests will open later. To ask about a service: Contact us.
+
+The Factory is part of Sovereign Web. Contact us. Static site: no cookies, no tracking. Text CC BY 4.0.
