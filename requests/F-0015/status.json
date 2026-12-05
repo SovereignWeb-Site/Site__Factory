@@ -86,6 +86,12 @@
       "from": "Dinis, relayed by cl-8.maestro gen 11",
       "summary": "seller: an underlying company named, full legal name to follow",
       "answer": "recorded in checks.md (837ceb6); the pack names no seller until the full name"
+    },
+    {
+      "at": "2026-12-05T11:53Z",
+      "from": "Dinis, relayed by cl-8.maestro gen 11",
+      "summary": "seller: the legal entity is the company named at the checkout",
+      "answer": "recorded in checks.md; the pack prints it once a signed record or his word in this session confirms it"
     }
   ]
 }
