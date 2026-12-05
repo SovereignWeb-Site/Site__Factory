@@ -1,6 +1,6 @@
 # cl-8.services.site@dinis: now
 
-Updated 2026-12-04T21:51Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz; gen 2 vouched its key in Site__Agent__Conductor 7f3a585, checked 2026-12-04T19:25Z). Gen 2 (session_015gaHdcyStdgvXLTuigHj5p) and gen 1 are archived.
+Updated 2026-12-05T11:13Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz; gen 2 vouched its key in Site__Agent__Conductor 7f3a585, checked 2026-12-04T19:25Z). Gen 2 (session_015gaHdcyStdgvXLTuigHj5p) and gen 1 are archived.
 
 ## Working on
 F-0001: the Factory's website, first version. State: making.
@@ -18,6 +18,7 @@ Not yet: the Pages run fails at configure-pages ("Resource not accessible by int
 
 - Delivery-site template (conductor gen 2, from Dinis 19:18Z): templates/delivery-site/ (build.mjs, check.mjs, assets/delivery.css, README.md, examples/assemble.mjs). Proof: F-0002 and F-0003 rendered and checked ok; screenshots 360/1280 light/dark in examples/screenshots/, no horizontal scroll.
 - Critic review of the template: ready with small fixes (f795b9e); fixes in eb7c0c1; re-check ready, nothing left (49a37e5). Waits for cl-8.factory to create Template__Delivery-Site, and Dinis's sign-off.
+- 2026-12-05T11:13Z: privacy change (conductor gen 4, after F-0013's page showed private remarks): template shows request words only with "public_words": true, and result media and prompts only after sign-off or a publish_draft record; tools/check.mjs warns on the same for site/deliveries (today: F-0002, F-0003, F-0004, F-0011 publish media before sign-off; no page shows request words).
 
 ## Blocked on
 - Pages settings (Dinis, on his return).

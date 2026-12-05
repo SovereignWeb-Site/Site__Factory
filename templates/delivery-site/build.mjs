@@ -81,6 +81,13 @@ const req = json('request.json') || {};
 const st = json('status.json') || {};
 const models = json('models.json');
 const signoff = json('sign-off.json');
+// What may be published. The asker's words: only when request.json says "public_words": true.
+// The result's media and the prompts in full: only once signed off, or when delivery.json carries
+// "publish_draft": {by, at, source} recording who allowed the draft to be shown. Otherwise the page says
+// they are kept with the delivery. (A delivery page once showed private remarks from a brief: never again.)
+const publicWords = req.public_words === true;
+const draft = d.publish_draft && d.publish_draft.by && d.publish_draft.source ? d.publish_draft : null;
+const showMedia = Boolean(signoff || draft);
 const id = d.id || req.id || 'F-NNNN';
 const title = d.title || req.title || id;
 const summary = d.summary || req.title || '';
@@ -100,7 +107,7 @@ const words = s => { const w = String(s).split(/\s+/); const ls = ['']; for (con
 const cardLines = words(title);
 const cardSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#101311"/><text x="80" y="120" font-family="Helvetica,Arial,sans-serif" font-size="34" fill="#8fe0b4">${esc(id)} · a Factory delivery · beta</text>${cardLines.map((l, k) => `<text x="80" y="${240 + k * 84}" font-family="Georgia,serif" font-size="72" fill="#ecebe6">${esc(l)}</text>`).join('')}<text x="80" y="560" font-family="Helvetica,Arial,sans-serif" font-size="30" fill="${signoff ? '#8fe0b4' : '#ffc857'}">${signoff ? 'Signed off' : 'Awaiting sign-off'}</text></svg>\n`;
 fs.writeFileSync(path.join(OUT, 'card.svg'), cardSvg);
-let card = d.card ? copy(d.card) : null;
+let card = d.card && (showMedia || !/^(result|outputs)\//.test(d.card)) ? copy(d.card) : null;
 if (!card) {
   try {
     const req = createRequire(import.meta.url); let pw;
@@ -112,14 +119,14 @@ if (!card) {
 }
 const cardSize = card.endsWith('.svg') ? { width: 1200, height: 630 } : imageSize(path.join(OUT, card)) || {};
 
-const cardAlt = d.card_alt || `${title}. ${signoff ? 'Signed off.' : 'Awaiting sign-off.'}`;
+const cardAlt = (card !== 'card.png' && card !== 'card.svg' && d.card_alt) || `${title}. ${signoff ? 'Signed off.' : 'Awaiting sign-off.'}`;
 
 // ---- sections
 const S = [];
 const section = (sid, h, body) => body && S.push(`<section id="${sid}" aria-labelledby="${sid}-h">\n<h2 id="${sid}-h">${h}</h2>\n${body}\n</section>`);
 
 // 1. result
-const items = (d.result || []).map(r => {
+const items = !showMedia ? [] : (d.result || []).map(r => {
   const f = copy(r.file); const cap = r.caption ? `<figcaption>${inline(r.caption)}</figcaption>` : '';
   const prev = r.preview ? copy(r.preview) : null;
   if (r.kind === 'image') return `<figure class="result"><a href="${f}"><img src="${f}" alt="${esc(r.alt || r.title || '')}"${r.width ? ` width="${r.width}" height="${r.height}"` : ''} loading="lazy"></a>${cap}</figure>`;
@@ -132,11 +139,16 @@ let resultHtml = d.result_intro ? `<p>${inline(d.result_intro)}</p>\n` : '';
 if (groups) {
   resultHtml += groups.map(g => `<h3>${esc(g.title)}</h3>${g.note ? `<p>${inline(g.note)}</p>` : ''}<div class="results">${g.files.map(f => items[(d.result || []).findIndex(r => r.file === f)]).join('\n')}</div>`).join('\n');
 } else resultHtml += `<div class="results">${items.join('\n')}</div>`;
+if (!showMedia) resultHtml = `${d.result_intro ? `<p>${inline(d.result_intro)}</p>\n` : ''}<p class="held">The result is kept with the delivery and is shown here once it is signed off.</p>
+<ul>${(d.result || []).map(r => `<li>${esc(r.title || path.basename(r.file))}${r.caption ? `: <span class="meta">${inline(r.caption)}</span>` : ''}</li>`).join('')}</ul>`;
+else if (!signoff && draft) resultHtml = `<p class="meta">Shown before sign-off because ${esc(draft.by)} allowed it on ${esc(draft.at || '')} (${inline(draft.source)}).</p>\n` + resultHtml;
 section('result', 'The result', resultHtml);
 
 // 2. request
 const reqRows = [['Asked by', req.asker], ['When', req.asked], ['Service', req.service], ['Input', req.input], ['Source', req.source]].filter(r => r[1]);
-section('request', 'The request', `${req.words ? `<blockquote class="words"><p>${inline(String(req.words).replace(/^"|"$/g, ''))}</p></blockquote>` : ''}
+const ask = publicWords && req.words ? `<blockquote class="words"><p>${inline(String(req.words).replace(/^"|"$/g, ''))}</p></blockquote>`
+  : `<p>${inline(d.request_summary || req.public_summary || `A request for ${req.service ? 'a ' + req.service : 'this delivery'}: ${title}.`)}</p>\n<p class="meta">The asker's own words are kept with the request, and shown here only when they are marked public.</p>`;
+section('request', 'The request', `${ask}
 <dl class="facts">${reqRows.map(([k, v]) => `<dt>${k}</dt><dd>${inline(v)}</dd>`).join('')}</dl>
 ${read('scope.md') ? `<details><summary>The scope: what was and was not to be made</summary>${markdown(read('scope.md'), 2)}</details>` : ''}`);
 
@@ -145,7 +157,8 @@ let how = '';
 const pdir = path.join(SRC, 'prompts');
 if (fs.existsSync(pdir)) {
   const ps = fs.readdirSync(pdir).filter(f => !f.startsWith('.')).sort();
-  how += `<h3>Prompts, verbatim</h3>\n<p>${ps.length} prompt file${ps.length === 1 ? '' : 's'}, exactly as used.</p>\n` + ps.map(f => {
+  if (!showMedia) how += `<h3>Prompts, verbatim</h3>\n<p>${ps.length} prompt file${ps.length === 1 ? '' : 's'}, kept verbatim with the delivery and shown here once it is signed off:</p>\n<ul>${ps.map(f => `<li><code>${esc(f)}</code></li>`).join('')}</ul>`;
+  else how += `<h3>Prompts, verbatim</h3>\n<p>${ps.length} prompt file${ps.length === 1 ? '' : 's'}, exactly as used.</p>\n` + ps.map(f => {
     const to = copy(path.join('prompts', f)); const t = fs.readFileSync(path.join(pdir, f), 'utf8');
     return `<details><summary>${esc(f)}</summary><pre class="prompt">${esc(t.length > 60000 ? t.slice(0, 60000) + '\n[cut here: see the file]' : t)}</pre><p><a href="${to}">The file</a></p></details>`;
   }).join('\n');

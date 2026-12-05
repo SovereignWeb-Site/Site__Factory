@@ -82,7 +82,22 @@ else {
     else if (fs.existsSync(cand)) { const sz = imageSize(cand); if (!sz) bad(index, `og:image is not a PNG, JPEG, GIF or WebP: ${img}`);
       else if (String(sz.width) !== meta('og:image:width') || String(sz.height) !== meta('og:image:height')) bad(index, `og:image is ${sz.width} by ${sz.height}, but the page says ${meta('og:image:width')} by ${meta('og:image:height')}`); }
   }
-  if (!/class="results"[\s\S]*?(<img|<video|class="dl")/.test(html)) bad(index, 'the result section shows no result (image, video or download)');
+  // what may be published (same rules as build.mjs)
+  const jr = f => { try { return JSON.parse(fs.readFileSync(path.join(SRC, f), 'utf8')); } catch { return {}; } };
+  const req = jr('request.json'), dj = jr('delivery.json');
+  const showMedia = signed || Boolean(dj.publish_draft && dj.publish_draft.by && dj.publish_draft.source);
+  const text = html.replace(/<[^>]+>/g, ' ').replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
+  if (req.public_words !== true) {
+    const said = []; const walkW = (v, k = '') => { if (typeof v === 'string' && /words/i.test(k) && v.length >= 40) said.push(v); else if (v && typeof v === 'object') for (const [kk, vv] of Object.entries(v)) walkW(vv, Array.isArray(v) ? k : kk); };
+    walkW(req);
+    for (const w of said) { const probe = w.replace(/^["\[]|["\]]$/g, '').replace(/\s+/g, ' ').slice(0, 60).trim(); if (probe && text.includes(probe)) bad(index, `shows the asker's words ("${probe.slice(0, 40)}...") but request.json does not set "public_words": true`); }
+  }
+  if (showMedia && !/class="results"[\s\S]*?(<img|<video|class="dl")/.test(html)) bad(index, 'the result section shows no result (image, video or download)');
+  if (!showMedia) {
+    if (/<(img|video|audio)\b/i.test(html.split(/<section id="request"/)[0].split(/<section id="result"/)[1] || '')) bad(index, 'result media shown before sign-off without a publish_draft record');
+    for (const f of files) { const r = path.relative(SITE, f).split(path.sep).join('/'); if (/^files\/(result|outputs|prompts)\//.test(r)) bad(f, 'published before sign-off without a publish_draft record'); }
+    if (!/class="held"/.test(html)) bad(index, 'unsigned and no publish_draft: the result section must say the result is kept until sign-off');
+  }
 }
 const odir = path.join(SRC, 'outputs');
 if (fs.existsSync(odir)) for (const o of fs.readdirSync(odir)) {

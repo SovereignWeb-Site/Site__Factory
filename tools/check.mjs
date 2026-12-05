@@ -89,6 +89,28 @@ for (const f of pages.filter(f => /^deliveries\/F-\d{4}\/index\.html$/.test(path
   if (!ok) bad(f, `no "awaiting sign-off" banner (class="wait") before the first h2, and requests/${id}/status.json has no signed sign_off`);
 }
 
+// Warnings (they do not fail the run): a delivery page that shows the asker's words when request.json does not set
+// "public_words": true, or that publishes media before sign-off without a publish_draft record (status.json or
+// requests/F-NNNN/delivery.json). The owner decides; the conductor is told.
+const warnings = [];
+for (const f of pages.filter(f => /^deliveries\/F-\d{4}\/index\.html$/.test(path.relative(SITE, f).split(path.sep).join('/')))) {
+  const id = path.relative(SITE, f).split(path.sep)[1]; const rd = path.join(process.cwd(), 'requests', id);
+  const rj = n => { try { return JSON.parse(fs.readFileSync(path.join(rd, n), 'utf8')); } catch { return {}; } };
+  const req = rj('request.json'), st = rj('status.json'), dj = rj('delivery.json');
+  const text = fs.readFileSync(f, 'utf8').replace(/<[^>]+>/g, ' ').replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/[\u201c\u201d]/g, '"').replace(/\s+/g, ' ');
+  if (req.public_words !== true) {
+    const said = []; const walkW = (v, k = '') => { if (typeof v === 'string' && /words/i.test(k) && v.length >= 40) said.push([k, v]); else if (v && typeof v === 'object') for (const [kk, vv] of Object.entries(v)) walkW(vv, Array.isArray(v) ? k : kk); };
+    walkW(req);
+    for (const [k, w] of said) { const probe = w.replace(/^["\[]|["\]]$/g, '').replace(/\s+/g, ' ').slice(0, 60).trim(); if (probe && text.includes(probe)) warnings.push(`deliveries/${id}: shows request.json "${k}" verbatim, but "public_words" is not true`); }
+  }
+  const draft = st.publish_draft || dj.publish_draft;
+  if (!isSigned(st.sign_off) && !(draft && draft.by && draft.source)) {
+    const media = walk(path.dirname(f)).filter(x => /\.(png|jpe?g|gif|webp|svg|mp4|webm|mov|mp3|wav|pdf)$/i.test(x) && !/(^|\/)card\.(png|svg)$/.test(x));
+    if (media.length) warnings.push(`deliveries/${id}: ${media.length} media file(s) published before sign-off, with no publish_draft record`);
+  }
+}
+if (warnings.length) console.warn(warnings.map(w => `warning: ${w}`).join('\n'));
+
 // nothing private in the public site
 for (const f of files) if (/(^|\/)keys\//.test(path.relative(SITE, f))) bad(f, 'keys/ must not be in site/');
 

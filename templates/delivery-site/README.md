@@ -7,19 +7,19 @@ Built from the two deliveries already published (`site/deliveries/F-0002/` and `
 ## What the page shows, in order
 
 1. **The result** first: images, video, or a download with a preview.
-2. **The request**: the asker's words verbatim, who, when, the input, the source, and the scope.
+2. **The request**: a summary, who, when, the input, the source, and the scope. The asker's own words are shown verbatim only when `request.json` sets `"public_words": true`: a brief can hold private remarks, and one delivery page once published them.
 3. **How it was made**: every prompt verbatim, the external models with their parameters, runs, tokens and cost, the agents' own sessions (by link, not a model id), and everything made on the way, rejected outputs included.
 4. **The flow** (`flow.md`), 5. **How to make it again** (`replicate.md`), 6. **The checks** (`checks.md`). Long files fold part by part.
 7. **State and sign-off**: the state and its history, and who signed it off.
 
-Until `sign-off.json` exists, the page carries an "Awaiting sign-off" banner above the result, the share card says so, and the description says so.
+Until `sign-off.json` exists, the result's media and the prompts in full stay out of the site (the page lists them and says they are kept with the delivery), unless `delivery.json` has a `publish_draft` record saying who allowed the draft to be shown. Until then, too, the page carries an "Awaiting sign-off" banner above the result, the share card says so, and the description says so.
 
 ## A delivery's files
 
 | File | Needed | What |
 |---|---|---|
-| `delivery.json` | yes | `id`, `title`, `summary`, `base_url` (the site's public address, for the cards), `factory_url`, `repository`, `card` and `card_alt` (optional: a PNG or JPEG, best 1200 by 630; otherwise a card is drawn and rendered to PNG with Playwright), `result_intro`, `result` (list below), `result_groups` (optional: `[{title, note, files}]`). |
-| `request.json` | yes | As in Site__Factory `requests/README.md`: `asker`, `asked`, `words` (verbatim), `source`, `service`, `input`. |
+| `delivery.json` | yes | `id`, `title`, `summary`, `base_url` (the site's public address, for the cards), `factory_url`, `repository`, `card` and `card_alt` (optional: a PNG or JPEG, best 1200 by 630; otherwise a card is drawn and rendered to PNG with Playwright), `result_intro`, `request_summary` (shown when the asker's words are not public), `publish_draft` (`{by, at, source}`: who allowed the result to be shown before sign-off, with the event id), `result` (list below), `result_groups` (optional: `[{title, note, files}]`). |
+| `request.json` | yes | As in Site__Factory `requests/README.md`: `asker`, `asked`, `words` (verbatim), `source`, `service`, `input`; `public_words: true` only when the asker agreed their words may be shown; `public_summary` as an alternative to delivery.json's `request_summary`. |
 | `status.json` | yes | `state`, `updated`, `history` `[{state, at, note}]`. |
 | `models.json` | yes | `external` `[{model, via, parameters, runs, rejected, prompt_tokens, completion_tokens, cost_usd, note}]`, `agent_sessions` `[{agent, session, for, cost_usd}]`, `total_cost_usd`, `cost_note`. Leave a cost out when it was not measured: the page says "not recorded". |
 | `flow.md`, `replicate.md`, `checks.md`, `scope.md` | should | Markdown (headings, lists, tables, code, quotes, bold, links). |
@@ -38,7 +38,7 @@ node build.mjs <delivery-dir>               # writes <delivery-dir>/site/
 node check.mjs <delivery-dir>/site          # must print ok
 ```
 
-Node 18 or later, no packages. If Playwright is installed, build.mjs renders the drawn share card to PNG (share previews do not show SVG); without it, give a raster `card`. `check.mjs` checks the tags (absolute card URLs; the card a raster image inside the site, its stated size its real size), no scripts or external resources, links and anchors, alt text, one h1 and headings in order, no em dashes outside quoted or verbatim text, the result first and the sections in order, and the banner exactly when `sign-off.json` is missing. It warns when a run folder in `outputs/` holds no output, since the page says everything made on the way is kept.
+Node 18 or later, no packages. If Playwright is installed, build.mjs renders the drawn share card to PNG (share previews do not show SVG); without it, give a raster `card`. `check.mjs` checks the tags (absolute card URLs; the card a raster image inside the site, its stated size its real size), no scripts or external resources, links and anchors, alt text, one h1 and headings in order, no em dashes outside quoted or verbatim text, the result first and the sections in order, the banner exactly when `sign-off.json` is missing, that no `words` from request.json appear unless `public_words` is true, and that no result media, outputs or prompts are published before sign-off without a `publish_draft` record. It warns when a run folder in `outputs/` holds no output, since the page says everything made on the way is kept.
 
 ## The proof: F-0002 and F-0003
 
