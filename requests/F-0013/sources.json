@@ -90,5 +90,13 @@
       ],
       "fetched_at": "2026-12-05T11:03Z"
     }
-  ]
+  ],
+  "commercial_terms": {
+    "line": "3-day free trial (up to 2 hours of audio)",
+    "source": "home",
+    "seen_on_live_site": [
+      "2026-12-05T11:01Z"
+    ],
+    "rule": "kept on the end card under the public-material record (cl-8.decisions gen 10, via the conductor 11:13Z) only if the live site still states it on the day the reel is published: check again then and add the date here; counsel's conditions win if they differ"
+  }
 }

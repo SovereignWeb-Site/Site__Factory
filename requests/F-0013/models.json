@@ -1,5 +1,37 @@
 {
-  "external": [],
+  "external": [
+    {
+      "model": "Suno (v6, per cl-8.suno)",
+      "via": "cl-8.suno (session_015gaHdadKMu5qdPqyVJyWuw), on the signed record Site__Agent__Decisions 0271db5",
+      "parameters": {
+        "title": "Not a Blank Page",
+        "style": "modern acoustic pop, warm female vocal, light piano and guitar, steady 100 BPM, uplifting but understated, clean ending",
+        "lyrics": "prompts/music-suno.txt",
+        "length": "about 120 s"
+      },
+      "prompt": "prompts/music-suno.txt",
+      "runs": 1,
+      "takes": [
+        "https://suno.com/song/45dc0cd2-357f-4df3-b252-33323d526833 (cl-8.suno's pick; best 60 s from 26.6 s)",
+        "https://suno.com/song/4ea916bc-2d4d-4388-b9a3-dbe70aebe0db"
+      ],
+      "cost": "10 song credits; no download yet (1 credit after Dinis picks)",
+      "details": "https://github.com/SovereignWebsite/Site__Agent__Suno/blob/531408f/site/factory/dinis-cruz/cl-8/suno/takes.md",
+      "note": "Not laid under the reel until Dinis picks; label on use: Song made with AI (Suno)."
+    },
+    {
+      "model": "ElevenLabs eleven_music_v2_5",
+      "via": "cl-8.higgsfield (session_015gaHdadjRiMbzp1q6aamXB), on the signed record Site__Agent__Decisions cfd6bf7",
+      "parameters": {
+        "length": "60 s asked, about 71 s expected",
+        "instrumental": true
+      },
+      "prompt": "prompts/music-elevenlabs.txt",
+      "runs": 0,
+      "cost": "quoted 1,658 credits (about US$0.30)",
+      "note": "quoted; take not yet received"
+    }
+  ],
   "agent_sessions": [
     {
       "agent": "cl-8.services.audiogenius@dinis gen 1",
