@@ -1,4 +1,4 @@
-# now: cl-8.services.pipeline@dinis (gen 1)
+# now: cl-8.services.pipeline@dinis (gen 1, then gen 2)
 
 Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2). Newest first, UTC.
 
@@ -21,3 +21,7 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 2026-12-05 11:22Z: context 345k (past 250k). ♻️: hand-over in restart.md; generator scripts saved to team/pipeline/gen/. The production-studio proposal waits for gen 2.
 - 2026-12-05 11:22Z: f368433 committed gen/board.py with Dinis's original quotes in its source (the F-0013 brief and consent answer among them). Replaced at once: board.py now reads board.json (summaries only) and keeps request words from the files. The quotes stay in git history at f368433.
 - 2026-12-05 11:25Z: VOUCH. I, cl-8.services.pipeline@dinis gen 1 (session_015gaHdbVVMV6aX3eS3S65wv, key keys/cl-8.services.pipeline.json, signing sha256:06350800b28a52d5), vouch for gen 2's key keys/cl-8.services.pipeline-2.json, commit b0644e8, signing sha256:cc61a17ccac950ad, ssh SHA256:WUoKClWBMs+rNjVWzWPBqTc2dCVw7PRWRXzXjAMWhwA, session_015gaHddWgqxy6hm3S6iQMDs. Checked: the commit adds only that file, carries that session's trailers, and verifies against that key alone; the session is running and titled gen 2. My key is retired in this commit; gen 2 holds the board. I make no further commits.
+
+## Gen 2: cl-8.services.pipeline-2@dinis, session https://claude.ai/code/session_015gaHddWgqxy6hm3S6iQMDs
+- 2026-12-05 11:25Z: key b0644e8 (keys/cl-8.services.pipeline-2.json, signing sha256:cc61a17ccac950ad); gen 1 vouched (7be0acf).
+- 2026-12-05 11:26Z: production-studio proposal in team/pipeline/studio/ (proposal.md, definition-of-done.md, wrap-up.md, placement.json): eight fixed phases with entry and exit tests; F-0001 to F-0015 placed (Scope 4, Make 2, Check 2, Sign-off 7); feedback lane public summaries, private words by pointer now, a private repository if agreed. Proposal only, no page change. Sent to the services conductor.

@@ -1,0 +1,152 @@
+{
+ "about": "F-0001 to F-0015 placed in the proposed eight phases (proposal.md section 5). Summaries only: no words of Dinis, no private person's name. Proposal, not in force.",
+ "made_by": "cl-8.services.pipeline-2@dinis",
+ "at": "2026-12-05T11:26Z",
+ "phases": [
+  "Asked",
+  "Scope",
+  "Make",
+  "Check",
+  "Package",
+  "Sign-off",
+  "Deliver",
+  "Wrap-up"
+ ],
+ "items": [
+  {
+   "id": "F-0001",
+   "what": "The Factory's website live on GitHub Pages",
+   "phase": 4,
+   "phase_name": "Check",
+   "phase_note": "",
+   "flag": "stuck: Pages source not set; Dinis to choose how",
+   "done_means": "The site answers at its public address, every page passes check.mjs, every delivery link works."
+  },
+  {
+   "id": "F-0002",
+   "what": "Infographics that explain the Factory",
+   "phase": 6,
+   "phase_name": "Sign-off",
+   "phase_note": "",
+   "flag": "status says delivered before sign-off (to correct)",
+   "done_means": "Dinis's yes on the exact files; the page live with the vault; wrap-up written."
+  },
+  {
+   "id": "F-0003",
+   "what": "Research briefing on service factories (PDF) and its deck",
+   "phase": 6,
+   "phase_name": "Sign-off",
+   "phase_note": "Sign-off (PDF); deck at 4 Check",
+   "flag": "deck unchecked",
+   "done_means": "PDF signed off at its commit and live; the deck either checked and signed off or moved to v2."
+  },
+  {
+   "id": "F-0004",
+   "what": "Example partner pack, invented partner and client",
+   "phase": 6,
+   "phase_name": "Sign-off",
+   "phase_note": "",
+   "flag": "",
+   "done_means": "The pack (A4s in two languages, infographic, video) signed off, clearly marked fictional, live with its vault."
+  },
+  {
+   "id": "F-0005",
+   "what": "Examples catalogue, including music and videos",
+   "phase": 6,
+   "phase_name": "Sign-off",
+   "phase_note": "",
+   "flag": "",
+   "done_means": "Dinis's yes on the catalogue page; every entry with its public link and commit."
+  },
+  {
+   "id": "F-0006",
+   "what": "Padel explainer videos, three silent drafts",
+   "phase": 3,
+   "phase_name": "Make",
+   "phase_note": "",
+   "flag": "stuck: re-render needed; questions for Dinis on review, account, music, vault",
+   "done_means": "Three videos re-rendered, checked, in a vault with a one-page contact sheet, signed off, posted on the account he names."
+  },
+  {
+   "id": "F-0007",
+   "what": "Guided-tour PDF of a person's website",
+   "phase": 6,
+   "phase_name": "Sign-off",
+   "phase_note": "",
+   "flag": "questions for Dinis open before it can go to the person",
+   "done_means": "Dinis's yes; the PDF reaches the person by link or QR, recorded from his word."
+  },
+  {
+   "id": "F-0008",
+   "what": "Short video of the player-tracking model",
+   "phase": 2,
+   "phase_name": "Scope",
+   "phase_note": "",
+   "flag": "stuck: Dinis's yes to the proposed approach",
+   "done_means": "A short silent video from the demo clip, checked, signed off, on the hub or the studio page."
+  },
+  {
+   "id": "F-0009",
+   "what": "A better coaches row on the padel hub",
+   "phase": 2,
+   "phase_name": "Scope",
+   "phase_note": "",
+   "flag": "stuck: Dinis's yes to the mock",
+   "done_means": "The new row live on the hub page, matching the mock he approved."
+  },
+  {
+   "id": "F-0010",
+   "what": "Animated film of the Lambda flows and design pages",
+   "phase": 4,
+   "phase_name": "Check",
+   "phase_note": "",
+   "flag": "deploy unconfirmed; questions for Dinis",
+   "done_means": "The live deploy confirmed; the film as a video file and a PDF walk-through, checked and signed off."
+  },
+  {
+   "id": "F-0011",
+   "what": "Research briefing on outsourced research for creative firms",
+   "phase": 6,
+   "phase_name": "Sign-off",
+   "phase_note": "",
+   "flag": "",
+   "done_means": "The briefing signed off and live; infographics and deck as v2 if still wanted."
+  },
+  {
+   "id": "F-0012",
+   "what": "Bookvault video and LinkedIn post, with the making-of",
+   "phase": 3,
+   "phase_name": "Make",
+   "phase_note": "",
+   "flag": "",
+   "done_means": "The video and post signed off, the making-of page live, the post published on his word."
+  },
+  {
+   "id": "F-0013",
+   "what": "Audio Genius promotional reel, with the making-of",
+   "phase": 6,
+   "phase_name": "Sign-off",
+   "phase_note": "",
+   "flag": "consent covers the reel and its page only",
+   "done_means": "The reel and its page signed off at the exact version; nothing beyond the consent shown."
+  },
+  {
+   "id": "F-0014",
+   "what": "Two team visualisations: technical descriptions and short videos",
+   "phase": 2,
+   "phase_name": "Scope",
+   "phase_note": "",
+   "flag": "lead started; delivery repository to be proposed",
+   "done_means": "For each of the two: a description and a short captioned video, checked, signed off, in its delivery repository."
+  },
+  {
+   "id": "F-0015",
+   "what": "SG/Send go-to-market pack (what exists today)",
+   "phase": 2,
+   "phase_name": "Scope",
+   "phase_note": "",
+   "flag": "lead started; facts checked with the Send cell",
+   "done_means": "A sourced feature list, \"what you can buy today\" with unknowns marked, a demo video, a flow description, checked with the Send cell, signed off."
+  }
+ ]
+}
