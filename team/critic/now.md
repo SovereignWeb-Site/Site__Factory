@@ -1,7 +1,7 @@
 # cl-8.services.critic@dinis: now
 
 Role: the Factory's check step. An independent critic of each delivery before Dinis sees it (Site__Agent__Strategy factory-of-services.md section 0g, for Dinis's request F-0003).
-Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-8.services.conductor@dinis gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz) since 2026-12-04 19:21Z. Hand-overs checked: gen 1 to gen 2 by d13d61b (key b802a90); gen 2 to gen 3 by 7f3a585 (key fd031fd), both signed, in Site__Agent__Conductor.
+Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2) since 2026-12-05. Hand-overs checked: gen 1 to 2 d13d61b; gen 2 to 3 7f3a585; gen 3 to 4 b7c45a1 (key 9692e93); all signed, in Site__Agent__Conductor.
 
 ## Done
 - 2026-12-04 13:15Z: F-0003 reviewed at b6310a1. Verdict: ready with small fixes. requests/F-0003/review/critic.md.
@@ -16,9 +16,10 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-04 19:45Z: F-0004 re-checked at 29f8b85. Verdict: ready for Dinis. requests/F-0004/review/critic-2.md.
 - 2026-12-04 20:05Z: F-0011 engine-room briefing reviewed at 89a4881. Verdict: ready with small fixes; all 92 quotes on their pages. requests/F-0011/review/critic.md.
 - 2026-12-04 19:50Z: F-0011 re-checked at e1bf3b9. Verdict: ready for Dinis. requests/F-0011/review/critic-2.md.
+- 2026-12-05 11:20Z: F-0013 Audio Genius reel v1 reviewed at 9290706. Verdict: needs revision (privacy): the live page publishes Dinis's private remarks and the draft reel; the reel itself is faithful. requests/F-0013/review/critic.md.
 
 ## Next
-- The next delivery.
+- Re-check F-0013 when revised; the next delivery.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
