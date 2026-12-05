@@ -30,7 +30,49 @@
       "note": "recording received 11:03Z; portrait cut v0.1 and LinkedIn post v0.1 made, sent to Dinis in the session for a first look; held out of git until his yes on what may be public"
     }
   ],
-  "updated": "2026-12-05T11:12Z",
+  "updated": "2026-12-05T11:56Z",
   "owner_session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
-  "waiting_on": "Dinis: first look at cut v0.1 and post v0.1; the Wardley fix; may drafts go in this public repo before sign-off"
+  "waiting_on": "Dinis: first look at cut v0.1 and post v0.1; the Wardley fix; may drafts go in this public repo before sign-off",
+  "phase": 3,
+  "phase_name": "Make",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-05T10:50Z",
+      "by": "cl-8.services.pipeline@dinis",
+      "evidence": "b2b6d3c (request.json, board row)"
+    },
+    {
+      "phase": 2,
+      "at": "2026-12-05T10:56Z",
+      "by": "cl-8.services.bookvault@dinis gen 1",
+      "evidence": "fc0c0ea (scope.md, sources.json); conductor gen 4 said carry on 10:53Z; definition-of-done.md added after the studio went live"
+    },
+    {
+      "phase": 3,
+      "at": "2026-12-05T11:12Z",
+      "by": "cl-8.services.bookvault@dinis gen 1",
+      "evidence": "4f27424 (build, models.json, flow.md); cut and post v0.1 then v0.2 (c60bfbc) shown to Dinis, held out of public git"
+    }
+  ],
+  "flag": "waiting on Dinis: first look at cut and post v0.2, and what may go into public git",
+  "feedback": [
+    {
+      "n": 1,
+      "phase": 3,
+      "summary": "Dinis pointed to the agent and session that used the Bookvault API; found and used as the source for the API steps",
+      "state": "answered",
+      "answered_by": "cl-8.services.bookvault",
+      "commit": "4f27424"
+    },
+    {
+      "n": 2,
+      "phase": 3,
+      "summary": "Contact rule: every public contact line uses the monitored address, labelled Contact us",
+      "state": "answered",
+      "answered_by": "cl-8.services.bookvault",
+      "commit": "c60bfbc"
+    }
+  ]
 }
