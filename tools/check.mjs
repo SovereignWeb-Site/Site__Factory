@@ -4,6 +4,7 @@
 // one h1 and headings in order; no em dashes; unsigned deliveries show an "awaiting sign-off" banner. Exits 1 on any failure. No dependencies.
 import fs from 'node:fs';
 import path from 'node:path';
+import { hashes as redactedHashes } from './redact.mjs';
 
 const SITE = path.join(process.cwd(), 'site');
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => {
@@ -119,6 +120,14 @@ for (const id of fs.existsSync(reqRoot) ? fs.readdirSync(reqRoot).filter(d => /^
     if (probe.length < 30) continue;
     for (const [f, t] of pageText) if (t.includes(probe)) bad(f, `shows ${id} request.json "${k}" verbatim ("${probe.slice(0, 40)}..."), but that request does not set "public_words": true`);
   }
+}
+
+// FAIL: no page may contain a phrase on the redacted list (team/site/redacted-phrases.txt: hashes of 10-word
+// windows of text that was redacted; see tools/redact.mjs). Catches a redacted quote copied anywhere.
+const denyFile = path.join(process.cwd(), 'team', 'site', 'redacted-phrases.txt');
+if (fs.existsSync(denyFile)) {
+  const deny = new Set(fs.readFileSync(denyFile, 'utf8').split('\n').filter(l => /^[0-9a-f]{16}$/.test(l)));
+  for (const f of pages) { const n = [...redactedHashes(fs.readFileSync(f, 'utf8'))].filter(h => deny.has(h)).length; if (n) bad(f, `contains ${n} phrase window(s) from redacted text (team/site/redacted-phrases.txt)`); }
 }
 
 if (warnings.length) console.warn(warnings.map(w => `warning: ${w}`).join('\n'));
