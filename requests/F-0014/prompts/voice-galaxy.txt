@@ -1,10 +1,10 @@
 # Narration for the Galaxy video (F-0014 v1), written by cl-8.services.visualisation-2@dinis, 5 Dec 2026.
-# Plain British English, about 2.3 words a second. Names: only Silvio and Angelo (Dinis agreed, consent.json);
-# everyone else is "Person" and a letter, every agent a number. One block per shot: [shot label | seconds on screen].
+# Plain British English, about 2.3 words a second. Names: none. The makers are named by role only until Dinis
+# confirms their own agreement (counsel, via cl-8.decisions); every person is "Person" and a letter, every agent a number. One block per shot: [shot label | seconds on screen].
 # Every shot here moves, so its words must fit in its seconds. The captions burnt into the video are these words.
 
 [constellation | 12]
-This is the Galaxy, built by Silvio's agents, as it stood on the eleventh of November, at Web Summit. Each sun is a person; each planet, one of their agents.
+The Galaxy, built by a team member's agents, as it stood on the eleventh of November, at Web Summit. Each sun is a person; each planet, an agent.
 
 [09:00 | 3]
 Its dial replays that day:
@@ -31,4 +31,4 @@ Three shields: a replay of the three hundred enforcement runs of that same day.
 Conversation: who wrote to whom, read from that day's git commits.
 
 [back | 8]
-Apart from Silvio and Angelo, names are hidden: people by letter, agents by number.
+Names are hidden: people by letter, agents by number.

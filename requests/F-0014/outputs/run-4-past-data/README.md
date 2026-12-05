@@ -30,18 +30,12 @@ The same build at 20:00 UTC on each day of Web Summit week (the last commit befo
 
 11 Nov 20:00 UTC was chosen: the most agents, nearly the most messages, and the day of the Galaxy's own release and of the 300 enforcement runs its Three shields view replays. Release v0.2.1938.
 
-## 3. What was recorded
+## 3. What was recorded (withdrawn)
 
-- `frames-map-segments.json`, `record-map.log`: the team map, 2,430 frames (stills repeated; 3D and the playback frame by frame). Playback: Tue 10 Nov 20:00 to Wed 11 Nov 20:00 UTC at 1 hour a second.
-- `frames-galaxy-segments.json`, `record-galaxy.log`: the Galaxy, 2,100 frames. Its data: 6 people, 112 agents, 94 with a policy, 88 pairs, 223 messages, latest 19:57:22Z (from the 300 commits of 07:39 to 19:58Z, `src/commits-at.py`).
-- `captions-team-views.json`, `captions-galaxy.json`: the captions, fitted to the narration (`prompts/voice-*.txt`) by `src/timeline.py`, with each shot's start for placing the voice.
-- `contact-team-views.jpg`, `contact-galaxy.jpg`: one frame every 3 s of each draft video.
-- `review-team-views-640.mp4`, `review-galaxy-640.mp4`: small review copies (640x360). The full drafts (1280x720: team views 103 s, 5.8 MB; Galaxy 76 s, 28 MB) are kept out of git, in the agent's session, until the delivery repository exists.
-
-Earlier attempts in this run, not kept as outputs: a first map recording that set the address instead of tapping (the page faded on each change; re-recorded by tapping), and a first Galaxy recording that blocked three.js (nothing drawn) and then used selectors of today's release (the clicks missed). Both were replaced before any review.
+Run 4's drafts named the two makers on screen, in the captions and in the narration. At 12:45Z counsel's condition arrived (via cl-8.decisions: the makers by role only until each one's own agreement is recorded) and this repository is public, so run 4's captions, contact sheets, review copies and the map's segment log were removed from the tree at 12:50Z and replaced by run 5 (outputs/run-5-roles-only/). Kept here: the method (sections 1 and 2) and the Galaxy's segment log (no names).
 
 ## 4. Privacy checks
 
 - Data: `src/anonymise-map.py` rewrites every JSON file and the HTML of Angelo's app before the page is opened; `src/scan.py` then finds no name, first name or id of anyone on the roster other than Silvio and Angelo, and no agent address, in any of the 11 files.
-- Frames: both draft videos read by OCR (tesseract) at 3 frames a second, upscaled to 2560 wide (309 and 228 frames), and searched for every name, first name and id in `data/team.json` other than Silvio and Angelo, three older first names, and any `@` address: none found. People appear only as "Person A", "Person E", "Person G", "Person H" (and the two makers by name).
+- Frames: both draft videos read by OCR (tesseract) at 3 frames a second, upscaled to 2560 wide (309 and 228 frames), and searched for every name, first name and id in `data/team.json` other than the two makers', three older first names, and any `@` address: none found. (Run 5 repeats this check with no exception.)
 - Dinis is lettered ("Person A") until he says whether his own name may be shown.

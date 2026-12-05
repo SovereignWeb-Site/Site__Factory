@@ -1,22 +1,22 @@
 # Narration for the team-views video (F-0014 v1), written by cl-8.services.visualisation-2@dinis, 5 Dec 2026.
-# Plain British English, about 2.3 words a second. Names: only Silvio and Angelo (Dinis agreed, consent.json);
-# everyone else is "Person" and a letter, every agent a number. One block per shot: [shot label | seconds on screen].
+# Plain British English, about 2.3 words a second. Names: none. The makers are named by role only until Dinis
+# confirms their own agreement (counsel, via cl-8.decisions); every person is "Person" and a letter, every agent a number. One block per shot: [shot label | seconds on screen].
 # The captions burnt into the video are these words, split into lines and timed to the shot.
 
 [whole map, people ring | 18]
-This is Angelo's team map, rebuilt from the team's own code, as it stood on the eleventh of November, in Web Summit week. Six people, a hundred and nineteen agents, and over five thousand messages in seven days.
+This is the team map, rebuilt from the team's own code, as it stood on the eleventh of November, in Web Summit week. Six people, a hundred and nineteen agents, and over five thousand messages in seven days.
 
-[focus Angelo | 10]
-Each arc is two who wrote to each other, wider for more. Tap a person, here Angelo, and their links light up.
+[focus the map maker | 10]
+Each arc is two who wrote to each other, wider for more. Tap a person, here Person D, whose agents made this map, and their links light up.
 
-[focus Silvio | 5]
-Silvio and his agents: one of them built the Galaxy.
+[focus the Galaxy maker | 5]
+Person B, whose agents built the Galaxy.
 
 [focus Person A | 6]
 The team's operator. That week, every person's agents wrote to every other person's.
 
 [focus Person E | 7]
-Everyone else stays anonymous: this is Person E. Agents are shown only by number.
+Everyone stays anonymous here: this is Person E. Agents are shown only by number.
 
 [agents ring | 8]
 The agents' ring: each agent beside its person, the people outside, and the talk across the middle.

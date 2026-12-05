@@ -1,4 +1,4 @@
-// Records Angelo's live team view frame by frame on a virtual clock (30 fps, 1280x720), names masked.
+// Records the collaborator's live team view frame by frame on a virtual clock (30 fps, 1280x720), names masked.
 // Usage: VIEW_PATH=people/<id>/app/ node record-views.js     (path given privately)
 const { chromium } = require('playwright'); const fs = require('fs');
 const { open, SITE, VIEW } = require('./views.js');

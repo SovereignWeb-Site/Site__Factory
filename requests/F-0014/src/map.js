@@ -1,10 +1,10 @@
-// Angelo's team map ("The whole team as one map", people/angelo/app), run from a local build of the team site at a
+// The team map ("The whole team as one map", in the map maker's command centre at APP=people/<id>/app/), run from a local build of the team site at a
 // past release, with its data anonymised before it is drawn (anonymise-map.py) and a render-time mask as a backstop.
 // The page's clock (Date.now) is set to the moment the build was made, so "the last 7 days" reads as that week.
 //   BASE=http://localhost:8766/ AT=2026-11-11T20:00:00Z node map.js shot '#collab?map=1&fs=1' out.png
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path')
 const BASE = process.env.BASE || 'http://localhost:8766/', AT = Date.parse(process.env.AT || '2026-11-11T20:00:00Z')
-const PAGE = BASE + 'people/angelo/app/index.html'
+const PAGE = BASE + (process.env.APP || '').replace(/\/?$/, '/') + 'index.html'   // the path is given privately
 // backstop mask: first names of people without consent (the data is already anonymised; these never reach a file here)
 const MASK = (process.env.MASK_NAMES || '').split(',').filter(Boolean).map(n => [n, 'Person'])
 async function open(b, size) {

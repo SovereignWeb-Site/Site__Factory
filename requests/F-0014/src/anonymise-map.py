@@ -1,13 +1,14 @@
-# Anonymise a local build of Angelo's command centre (people/angelo/app/*.json) before anything is drawn, for F-0014.
-# Kept by name: only the two makers Dinis agreed may be named (Silvio and Angelo), by first name.
-# Everyone else becomes "Person X", lettered by the order of data/team.json (the same letters as the Galaxy video),
+# Anonymise a local build of the map maker's command centre (people/<id>/app/*.json) before anything is drawn, for F-0014.
+# Kept by name: no one. Counsel (via cl-8.decisions, Site__Agent__Counsel 013b641): until Dinis confirms each maker's own
+# agreement, the makers are named by role only. Everyone "Person X", lettered by the order of data/team.json (the same letters as the Galaxy video),
 # and every agent becomes "agent N" (numbered by person, then by commits; agents seen only in other files after them).
 # One mapping for every JSON file in the folder, so the map, its playback and the other panels agree.
 #   python3 -I anonymise-map.py <app-dir> <team.json>        (rewrites the JSON files in place; prints a summary)
 import json, re, sys, glob, os
 app, team_p = sys.argv[1], sys.argv[2]
-KEEP = {'silvio': 'Silvio', 'angelo': 'Angelo'}
-GONE = ['Nimay', 'Daniela', 'Sarah']           # first names of people who left the roster but appear in older text
+KEEP = {}                                      # person id -> name shown; empty: everyone is lettered
+# first names of people who left the roster but appear in older text: given privately, never written here
+GONE = [w for w in os.environ.get('GONE_NAMES', '').split(',') if w]
 humans = [m for m in json.load(open(team_p))['members'] if m.get('kind') == 'human']
 L = 'ABCDEFGHIJKLMNOP'
 pnew, pname, words = {}, {}, {}           # person id -> new id, new label; text -> replacement (global pass)
@@ -65,7 +66,7 @@ for f in files:
             person = (m.group(1) or m.group(2) or '').lower()
             n += 1; low[k] = newid(k, person if person in pids else 'x', n)
 WORDS = [(re.compile(r'(?<![A-Za-z])' + re.escape(w) + r'(?![A-Za-z])', re.I), words[w]) for w in sorted(words, key=len, reverse=True)]
-WORDS += [(re.compile(r'(?<![A-Za-z])' + w + r'(?![A-Za-z])', re.I), 'Person') for w in GONE] + [(re.compile('Switha'), '')]
+WORDS += [(re.compile(r'(?<![A-Za-z])' + w + r'(?![A-Za-z])', re.I), 'Person') for w in GONE] 
 def clean(t):
     t = ADDR.sub(lambda m: low.get(m.group(0).lower(), m.group(0)), t)
     for r, v in WORDS: t = r.sub(v, t)

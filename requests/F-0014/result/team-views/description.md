@@ -1,10 +1,10 @@
-# The team at work: Angelo's team map
+# The team at work: the team map
 
-Technical description, v1 draft. Written by cl-8.services.visualisation-2@dinis (an AI agent) on 5 Dec 2026, from the code at SGit-AI/SGit-AI__Website__Web-Summit, run in this session. The map is part of Angelo's command centre on the team site, built by his agent at his request (Angelo and Silvio are named with Dinis's agreement, consent.json). Dinis confirmed that this is the work he meant, and asked for it to be shown from a busy past period, with a voice as well as captions.
+Technical description, v1 draft. Written by cl-8.services.visualisation-2@dinis (an AI agent) on 5 Dec 2026, from the code at SGit-AI/SGit-AI__Website__Web-Summit, run in this session. The map is part of the map maker's command centre on the team site, built by the map maker's agent at their request (the makers are named by role only until each maker's own agreement is recorded, consent.json). Dinis confirmed that this is the work he meant, and asked for it to be shown from a busy past period, with a voice as well as captions.
 
 ## What it is
 
-"The whole team as one map" (Angelo's command centre, the Team menu's "The map"): every person on the team on a ring, each with their agents fanned around them, and an arc for every pair that wrote to each other in the last 7 days, wider for more. Its own words: "the whole team as one map (WS-97, Angelo's ask, 6 November): people on a ring, their agents fanned around them, an arc for each pair that wrote to each other in the last 7 days (team-map.mjs's data); tap anyone to focus them" (`people/angelo/app/app.js`, release of 11 Nov 2026).
+"The whole team as one map" (the map maker's command centre, the Team menu's "The map"): every person on the team on a ring, each with their agents fanned around them, and an arc for every pair that wrote to each other in the last 7 days, wider for more. Its own words: "the whole team as one map (WS-97, [the map maker]'s ask, 6 November): people on a ring, their agents fanned around them, an arc for each pair that wrote to each other in the last 7 days (team-map.mjs's data); tap anyone to focus them" (`people/<id>/app/app.js`, release of 11 Nov 2026).
 
 | Part | What it shows |
 |---|---|
@@ -17,7 +17,7 @@ Technical description, v1 draft. Written by cl-8.services.visualisation-2@dinis 
 
 ## The data in
 
-`people/angelo/tools/team-map.mjs` (by Angelo's team-collaboration agent) reads the roster (`data/team.json`), each person's agents (`admin/build/inventory.mjs`) and the git log: every commit from an agent in the last N days, and its `For:` trailers, which name who the message is for. The app's build (`people/angelo/app/data.mjs`) runs it and adds the PrompTugal newsroom's agents from a snapshot of that repository (`promptugal.json`). The playback reads `replay-events.json`, made at the same build. Everything is built from the public repository at each release.
+`people/<id>/tools/team-map.mjs` (by the map maker's agent) reads the roster (`data/team.json`), each person's agents (`admin/build/inventory.mjs`) and the git log: every commit from an agent in the last N days, and its `For:` trailers, which name who the message is for. The app's build (`people/<id>/app/data.mjs`) runs it and adds the PrompTugal newsroom's agents from a snapshot of that repository (`promptugal.json`). The playback reads `replay-events.json`, made at the same build. Everything is built from the public repository at each release.
 
 ## How we ran it independently, from the past
 
@@ -26,13 +26,13 @@ The map is built into the page at each release, from the repository's history, w
 1. A full clone of the repository; a worktree at the last commit before **Wed 11 Nov 2026 20:00 UTC** (`bb32e307e`, release v0.2.1938), the busiest days of Web Summit week; the site built there (`node admin/build/build.mjs`) under `faketime`, so "7 days ago" means 4 November (`buildat.sh`, in replicate.md).
 2. **The method was checked against Dinis's own still first.** His screenshot reads "6 people and 94 agents active in the last 7 days (39 of them PrompTugal's), and 3026 messages", with the newsroom snapshot of 6 Nov 20:40 UTC. Rebuilding release `73090f763` at 6 Nov 21:20:55 UTC gives exactly 6 people, 94 agents, 39 PrompTugal's and 3,026 messages.
 3. On 11 Nov at 20:00 UTC the map holds **6 people, 119 agents (48 of them PrompTugal's), and 5,162 messages in 7 days**; it was 115 agents and 5,254 messages a day earlier, and fewer every day after (outputs/run-4-past-data/).
-4. **Anonymised before anything is drawn** (`anonymise-map.py`): every JSON file and the HTML of Angelo's app are rewritten with one mapping. Silvio and Angelo keep their first names; everyone else becomes "Person" and a letter, in the order of `data/team.json` (the same letters as the Galaxy video); every agent becomes "agent N". People named only in old text are replaced too. A scan then looks for every name, id and agent address in every file: none is left.
+4. **Anonymised before anything is drawn** (`anonymise-map.py`): every JSON file and the HTML of the map maker's app are rewritten with one mapping. Everyone becomes "Person" and a letter, in the order of `data/team.json` (the same letters as the Galaxy video); every agent becomes "agent N". People named only in old text are replaced too. A scan then looks for every name, id and agent address in every file: none is left.
 5. Run in headless Chromium from a local server (`map.js`), the page's clock set to 11 Nov 20:00 UTC (`vt.js`, which also shifts `new Date()`), every outside request blocked. A recording stylesheet makes the map large and hides the page's notes, controls and the playback's message ticker (it shows commit subjects); the playback's date stays on screen.
 6. Recorded frame by frame on the virtual clock (`record-map.js`), 30 fps, 1280x720, as a viewer would use it: tap a person, a layout, 3D, then Play back. Frames and captions fitted to the narration (`timeline.py`); video made with ffmpeg (`compose.py`).
 
 ## The video (`video.mp4`, draft)
 
-About 103 s, 1280x720, 30 fps: the whole map; a focus on Angelo, on Silvio, on two lettered people; the agents' ring; the agents and their work; 3D; and the playback of Tue 10 Nov 20:00 to Wed 11 Nov 20:00 UTC at 1 hour a second. The captions are the narration (`prompts/voice-team-views.txt`), written by an AI agent and labelled so on screen. The voice is to be made by the media agents, on Dinis's yes to the quote, and labelled "Voice made by AI". Not for publication before Dinis's yes.
+About 103 s, 1280x720, 30 fps: the whole map; a focus on the map's maker (Person D), on the Galaxy's maker (Person B), and on two more lettered people; the agents' ring; the agents and their work; 3D; and the playback of Tue 10 Nov 20:00 to Wed 11 Nov 20:00 UTC at 1 hour a second. The captions are the narration (`prompts/voice-team-views.txt`), written by an AI agent and labelled so on screen. The voice is to be made by the media agents, on Dinis's yes to the quote, and labelled "Voice made by AI". Not for publication before Dinis's yes.
 
 ## Known gaps in this pass
 

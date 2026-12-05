@@ -3,14 +3,14 @@
 <div id="cc-stand"></div>
 <script src="/ws/lib/gravity/latest/gravity.js"></script>
 <script>
-// Anonymise before drawing: people become "Person A.." (only the two makers Dinis agreed may be named keep their first
-// names: Silvio and Angelo), agents "agent N", message text removed.
+// Anonymise before drawing: people become "Person A.." (everyone: the makers are named by role only until their own
+// agreement is recorded), agents "agent N", message text removed.
 (function(){ const real = Gravity.mount.bind(Gravity); window.__stats = {};
  Gravity.mount = function(host, o){ const d = o.data, P = {}, N = {}; const L='ABCDEFGHIJ';
   // the same letters as the team views: the order of people in data/team.json
   const x = new XMLHttpRequest(); x.open('GET', '/ws/data/team.json', false); x.send(); const H = JSON.parse(x.responseText).members.filter(m => m.kind === 'human').map(m => m.id);
   d.core.label = 'The team';
-  const KEEP = { silvio: 'Silvio', angelo: 'Angelo' };
+  const KEEP = {};
   d.centres.forEach((c,i)=>{ const k = H.indexOf(c.id); P[c.id]=KEEP[c.id] || 'Person '+(k >= 0 ? L[k] : '?'+i); });
   d.nodes.forEach((n,i)=>{ N[n.id]='agent '+(i+1); });
   const m = x => P[x] || N[x] || (P[String(x).toLowerCase()]) || (N[Object.keys(N).find(k=>k.toLowerCase()===String(x).toLowerCase())]) || 'outside';

@@ -1,6 +1,6 @@
-// Records Angelo's team map ("The whole team as one map") from a local, anonymised build of the team site at a past
+// Records the team map ("The whole team as one map") from a local, anonymised build of the team site at a past
 // release, frame by frame on a virtual clock (30 fps, 1280x720). The page believes it is AT (default 11 Nov 2026 20:00Z).
-// Shots: the whole map; a focus on Angelo, Silvio and two anonymised people (A, the team's operator, and E); the agents' ring; the agents and
+// Shots: the whole map; a focus on the map's maker (Person D), the Galaxy's maker (Person B), and two more people (A, the team's operator, and E); the agents' ring; the agents and
 // their work; 3D; then the map's own playback of the last 24 hours at 1 hour a second.
 //   BASE=http://localhost:8766/ AT=2026-11-11T20:00:00Z OUT=frames-map node record-map.js
 // Static shots (nothing moves on the page) are one screenshot repeated; moving ones are a screenshot per frame.
@@ -30,8 +30,8 @@ const CSS = `.tm-top,.tm>p.note,.tm-key,.tm>.tm-tabs~.tm-tabs,.tmf-clip,.tmf .tm
   // as a viewer would: tap a person (tap again to clear), a layout button, the 3D switch; then let the page settle
   const tap = async sel => { await p.evaluate(sel => document.querySelector(sel).dispatchEvent(new MouseEvent('click', { bubbles: true })), sel); await step(300); await p.waitForTimeout(1200); await p.evaluate(() => window.scrollTo(0, 0)) }
   await still('whole map, people ring', 11)
-  await tap('[data-tm-f="angelo"]'); await still('focus Angelo', 6)
-  await tap('[data-tm-f="silvio"]'); await still('focus Silvio', 5)
+  await tap('[data-tm-f="person-d"]'); await still('focus the map maker', 6)
+  await tap('[data-tm-f="person-b"]'); await still('focus the Galaxy maker', 5)
   await tap('[data-tm-f="person-a"]'); await still('focus Person A', 5)
   await tap('[data-tm-f="person-e"]'); await still('focus Person E', 5)
   await tap('[data-tm-f="person-e"]'); await tap('[data-tm-l="agents"]'); await still('agents ring', 7)

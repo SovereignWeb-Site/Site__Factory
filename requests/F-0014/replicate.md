@@ -21,7 +21,7 @@ VIEW_PATH=people/<id>/app/ node record-views.js   # frames-views4/ (1,260, the g
 python3 -I compose.py captions-views.json frames-views4 views.mp4
 ```
 
-The captions files are `outputs/run-1-*/captions.json`. The data is read live, so the counts change with the team: this pass read 6 people, 117 agents, 94 with a policy (11:21 to 11:27Z, 5 Dec 2026); Angelo's views read release v0.2.2560.
+The captions files are `outputs/run-1-*/captions.json`. The data is read live, so the counts change with the team: this pass read 6 people, 117 agents, 94 with a policy (11:21 to 11:27Z, 5 Dec 2026); the collaborator's views read release v0.2.2560.
 
 Check before sharing: look at every caption against the frames, and at a contact sheet of the frames for any name (the masking covers page text, attributes, Shadow DOM and canvas text, not text baked into images).
 
@@ -34,7 +34,7 @@ Needs, as well: a full clone (the build reads the whole history), `faketime`, an
 ```bash
 git clone https://github.com/SGit-AI/SGit-AI__Website__Web-Summit ws-full
 ./buildat.sh 73090f763 2026-11-06T21:20:55Z wt-check     # the check: prints 94 agents, 3026 messages (Dinis's still)
-./prep.sh bb32e307e 2026-11-11T20:00:00Z wt-1111         # build at 11 Nov 20:00Z, anonymise every file of Angelo's app, scan
+./prep.sh bb32e307e 2026-11-11T20:00:00Z wt-1111         # build at 11 Nov 20:00Z, anonymise every file of the map maker's app, scan
 (cd wt-1111 && python3 -m http.server 8766 &)
 AT=2026-11-11T20:00:00Z OUT=frames-map node record-map.js          # the team map, 2,430 frames
 python3 -I commits-at.py ws-full bb32e307e gh-1111                  # that day's 300 commits, in the API's shape
@@ -46,4 +46,4 @@ python3 -I timeline.py prompts/voice-galaxy.txt frames-galaxy frames-galaxy-segm
 python3 -I compose.py captions-galaxy.json gx-frames galaxy.mp4
 ```
 
-The `cap-*-base.json` files are the title, end and label lines of `outputs/run-4-past-data/captions-*.json` (without `captions` and `shots`). Check before sharing: `scan.py` on every app file, and OCR of the videos searched for every name in `data/team.json` but Silvio's and Angelo's (outputs/run-4-past-data/README.md, section 4).
+The `cap-*-base.json` files are the title, end and label lines of `outputs/run-4-past-data/captions-*.json` (without `captions` and `shots`). Check before sharing: `scan.py` on every app file, and OCR of the videos searched for every name and first name in `data/team.json` (outputs/run-4-past-data/README.md, section 4).

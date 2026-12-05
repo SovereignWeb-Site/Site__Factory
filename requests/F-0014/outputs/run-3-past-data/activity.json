@@ -1,5 +1,5 @@
 {
- "source": "https://web-summit.sgit.ai/people/angelo/app/replay-events.json (read 12:05Z 5 Dec 2026)",
+ "source": "https://web-summit.sgit.ai/people/<id>/app/replay-events.json (read 12:05Z 5 Dec 2026)",
  "version": "v0.2.2560",
  "from": "2026-11-02T00:00:00.000Z",
  "events": 6862,
