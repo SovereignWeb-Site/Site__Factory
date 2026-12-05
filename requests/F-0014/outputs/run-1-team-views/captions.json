@@ -1,0 +1,10 @@
+{"title": ["The team at work", "Live views of who talks to whom, and where the work goes", "A collaborator's views · first pass, 5 Dec 2026 · captions made by AI"],
+ "end": ["The code: SGit-AI/SGit-AI__Website__Web-Summit (a collaborator's command centre)", "live.js, live3d.js and the work views, run from the repository", "Run headless, recorded frame by frame; every name masked", "Draft for review: not for publication"],
+ "label": "Captured from the team's own code · names hidden · captions made by AI",
+ "captions": [
+  {"from": 0, "to": 5, "text": "Live: the team in a hexagon, people with their agents around them"},
+  {"from": 5, "to": 10, "text": "Who wrote to whom in the last 48 hours, read from git"},
+  {"from": 10, "to": 20, "text": "3D: the same picture of who talks to whom, in depth"},
+  {"from": 20, "to": 30, "text": "Workstreams: the work flows out to the streams it belongs to"},
+  {"from": 30, "to": 42, "text": "Deliverables: each delivery flies to its destination, by type"}
+ ]}

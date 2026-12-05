@@ -1,0 +1,13 @@
+{"title": ["The Galaxy", "How the team's AI agents are drawn, live", "First pass, 5 Dec 2026 · captions made by AI"],
+ "end": ["The code: SGit-AI/SGit-AI__Website__Web-Summit", "lib/gravity (the library) and assets/cc/stand.js (the team adapter)", "Run headless, recorded frame by frame; people and agents anonymised", "Draft for review: not for publication"],
+ "label": "Captured from the team's own code · names hidden · captions made by AI",
+ "captions": [
+  {"from": 0, "to": 5, "text": "The Galaxy draws the team as a solar system, in the browser"},
+  {"from": 5, "to": 10, "text": "Each person is a sun; the planets around them are their AI agents"},
+  {"from": 10, "to": 14, "text": "Simple: the same data as a flat map of who talks to whom"},
+  {"from": 14, "to": 22.6, "text": "Teal planets have a behaviour policy; red ones do not yet"},
+  {"from": 22.7, "to": 28.6, "text": "Team: every agent, counted with and without a policy"},
+  {"from": 28.7, "to": 38.6, "text": "Three shields: a replay of 300 enforcement runs on 11 November"},
+  {"from": 38.7, "to": 44.6, "text": "Conversation: the latest messages between agents, from git commits"},
+  {"from": 44.7, "to": 50.6, "text": "Read live on 5 Dec 2026: 6 people, 117 agents, 94 with a policy"}
+ ]}

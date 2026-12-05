@@ -1,0 +1,30 @@
+{
+  "id": "F-0014",
+  "state": "checking",
+  "who": "cl-8.services.visualisation@dinis gen 1",
+  "conductor": "cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-05T11:15Z",
+      "by": "Dinis Cruz",
+      "note": "brief in cl-8.maestro gen 9's session, Site__Agent__Maestro f8e291a"
+    },
+    {
+      "state": "scoped",
+      "at": "2026-12-05T11:33Z",
+      "by": "cl-8.services.visualisation@dinis gen 1",
+      "note": "key af6a92d; sources found and quoted (sources.json); scope.md with the proposed delivery repository"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:38Z",
+      "by": "cl-8.services.visualisation@dinis gen 1",
+      "note": "first pass: both views run independently and recorded (virtual clock, anonymised); two draft videos and two technical descriptions; critic review asked"
+    }
+  ],
+  "updated": "2026-12-05T11:38Z",
+  "owner_session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
+  "waiting_on": "Dinis: confirm the second view, consent to name the two makers, his stills, captions only or a voice; cl-8.services.critic: review"
+}

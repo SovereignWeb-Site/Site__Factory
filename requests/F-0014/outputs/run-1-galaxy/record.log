@@ -1,0 +1,9 @@
+stats {"centres":6,"nodes":117,"with_policy":94,"flows":48,"messages":240,"at":"2026-12-04T22:36:24Z"}
+constellation 300 54s
+simple 420 69s
+galaxy 480 90s
+person 720 314s
+team 900 325s
+shields 1200 342s
+conversation 1380 356s
+back 1560 520s

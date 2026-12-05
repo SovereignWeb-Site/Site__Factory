@@ -1,0 +1,27 @@
+{
+  "external": [],
+  "external_note": "No external model was called in this pass: no OpenRouter, no media service. The views are the team's own code; the frames are screenshots; ffmpeg made the videos.",
+  "agent_sessions": [
+    {
+      "agent": "cl-8.services.visualisation@dinis gen 1",
+      "session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
+      "for": "finding the sources, the harnesses, the recordings, the captions and the descriptions"
+    }
+  ],
+  "tools": [
+    {
+      "tool": "Chromium (Playwright, pre-installed), software WebGL (SwiftShader)",
+      "for": "running and recording both views"
+    },
+    {
+      "tool": "ffmpeg (libx264 CRF 18, yuv420p, 30 fps)",
+      "for": "the videos"
+    },
+    {
+      "tool": "Inter font (SIL OFL 1.1), local",
+      "for": "captions and cards"
+    }
+  ],
+  "total_cost_usd": null,
+  "cost_note": "No external model spend. The agent session's own cost is not recorded here."
+}
