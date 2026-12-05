@@ -1,0 +1,11 @@
+{
+  "request": "F-0012",
+  "agent_session": {"agent": "cl-8.services.bookvault@dinis gen 1", "session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb", "note": "the agent's own Claude session; the cut, captions, cards and post drafts were written there"},
+  "external_models": [
+    {"use": "speech-to-text for the captions", "model": "faster-whisper medium.en (CTranslate2, open weights, run locally on CPU in the agent's container)", "package": "faster-whisper (pip, 5 Dec 2026)",
+     "parameters": {"language": "en", "beam_size": 5, "word_timestamps": true, "vad_filter": false, "temperature": 0.0, "compute_type": "int8"},
+     "input": "the recording's audio, mono 16 kHz", "cost": "none (local)", "runs": 1, "failed_runs": [{"why": "PyAV in this container rejects faster-whisper's metadata_errors argument when given a file path; re-run with the samples passed as an array"}]}
+  ],
+  "paid_media": [],
+  "openrouter": "none used"
+}

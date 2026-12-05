@@ -10,11 +10,11 @@ Brief, Dinis's words verbatim: SovereignWebsite/Site__Agent__Maestro site/factor
 - 2026-12-05 10:51Z: set up. Signing key committed (6e2f24d). F-0012 moved to "scoping, waiting for the recording".
 
 ## Next
-1. Dinis shares his recording in this session (asked 10:52Z).
+1. Done 11:03Z: recording received; cut v0.1 and post v0.1 made 11:12Z, sent to Dinis. Next: his look, critic, delivery page.
 2. Done 10:53Z: bookvault.app public pages quoted in requests/F-0012/sources.json.
 3. Done 10:55Z: padel cell cut and mix style read (scope.md, Style).
 4. Done 10:56Z: scope.md drafted; cut plan after the recording.
 5. Make, send the commit to the conductor, cl-8.services.critic reviews, then Dinis signs off.
 
 ## Waiting on
-- Dinis: the recorded video (since 10:52Z).
+- Dinis: first look at cut v0.1 and post v0.1; may drafts go in the public repo (since 11:12Z).
