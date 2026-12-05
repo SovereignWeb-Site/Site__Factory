@@ -17,6 +17,9 @@ for it in board["items"]:
   if "phase" not in st or r in ("F-0006", "F-0007", "F-0008", "F-0009", "F-0010"): continue
   for k in ("phase", "phase_name", "phase_history", "feedback", "flag", "phase_note"):
     if k in st: it[k] = st[k]
+  # owner wins: a flag or note the owner no longer carries is cleared, not kept from the board
+  for k in ("flag", "phase_note"):
+    if k not in st or st[k] is None: it[k] = ""
   v = str(st.get("version", it.get("version", 1))); it["version"] = int(v.lstrip("v") or 1)
   it["phase_entered"] = st["phase_history"][-1]["at"][:16].rstrip("Z") + "Z" if st.get("phase_history") else it.get("phase_entered")
   if isinstance(it.get("flag"), list): it["flag"] = "; ".join(map(str, it["flag"]))

@@ -1,5 +1,5 @@
 {
- "about": "F-0001 to F-0015 placed in the proposed eight phases (proposal.md section 5). Summaries only: no words of Dinis, no private person's name. Proposal, not in force.",
+ "about": "F-0001 to F-0015 placed in the eight phases (proposal.md section 5), as at 11:26Z. The phases are in force: Dinis said yes at 11:50Z (signed record Site__Agent__Decisions 4660452). This file is the first placement only; each owner's status.json is now the source, copied into board.json. Summaries only: no words of Dinis, no private person's name.",
  "made_by": "cl-8.services.pipeline-2@dinis",
  "at": "2026-12-05T11:26Z",
  "phases": [
@@ -18,8 +18,8 @@
    "what": "The Factory's website live on GitHub Pages",
    "phase": 4,
    "phase_name": "Check",
-   "phase_note": "",
-   "flag": "stuck: Pages source not set; Dinis to choose how",
+   "phase_note": "live since 4 Dec; the earlier Pages flag was stale (cleared 12:15Z, conductor via critic gen 3)",
+   "flag": "",
    "done_means": "The site answers at its public address, every page passes check.mjs, every delivery link works."
   },
   {
