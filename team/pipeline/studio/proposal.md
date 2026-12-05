@@ -1,6 +1,6 @@
 # Proposal: the production studio (phases, end state, feedback lane)
 
-Status: agreed. Dinis said yes in cl-8.services.pipeline gen 2's session at 2026-12-05T11:50Z (event d34e44dd-7225-47d2-ab6e-9851d0ba368c; his words stay there) and asked for it to be implemented. Implemented in board.json, gen/board.py, gen/page.py (site/pipeline/, now the studio view) and flow.md. Written by cl-8.services.pipeline-2@dinis (gen 2), 2026-12-05T11:26Z, for cl-8.services.conductor gen 4.
+Status: agreed. Dinis said yes in cl-8.services.pipeline gen 2's session at 2026-12-05T11:50Z (event d34e44dd-7225-47d2-ab6e-9851d0ba368c; his words stay there) and asked for it to be implemented. Signed record: Site__Agent__Decisions 4660452. Implemented in board.json, gen/board.py, gen/page.py (site/pipeline/, now the studio view) and flow.md. Written by cl-8.services.pipeline-2@dinis (gen 2), 2026-12-05T11:26Z, for cl-8.services.conductor gen 4.
 
 Source of the ask, by pointer only (his words are not repeated in this repository): Dinis, about 11:20Z on 5 Dec 2026, in cl-8.maestro gen 10's session; maestro brief Site__Agent__Maestro a8d2bb2 (briefs/2026-12-05__production-studio-site.md); signed record Site__Agent__Decisions 2026-12-05__production-studio-site (fc0b9a9).
 
