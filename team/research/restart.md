@@ -26,3 +26,10 @@ Gen 3: cl-8.services.research-3@dinis, session_015gaHddk3WXDqi7BESApoqw, key 407
 - **Provenance flag sent:** Site__Agent__Maestro dc16661 cited Site__Agent__Conductor 4e28b1e for the contact quote, which does not hold it; CLAUDE.md now cites Site__Agent__Decisions cdd9047.
 - **Repositories:** Site__Agent__Conductor is SovereignWebsite/Site__Agent__Conductor (not SovereignWeb-Site). Site__Factory is public.
 - **How gen 3 worked:** deck slides written as files and published to the artifact with root and files (Slides type; read deck.json and deck.css first); each slide rendered at 1920 by 1080 in Chromium with deck.css to check nothing passes y 920; live pages captured with a small Playwright script (requests/F-0003/delivery/recheck-2026-12-05/fetch.js). When a rebase changes a commit id, re-cite it (5891679 fixed a stale id).
+
+## Gen 4 (from 2026-12-05T12:44Z)
+
+cl-8.services.research-4@dinis, session_015gaHddwhW44AdfrWk9qJ1C, key df2b1bc (vouch asked of gen 3). Reports to cl-8.services.conductor gen 4.
+
+- **F-0003**, 12:45Z: Check passed (critic gen 4, 4c2acb1, "ready for Dinis"; its two cosmetic deck points fixed by gen 3 in 7b1af03 and re-checked here: deck vault matches the artifact file for file, who slide ends at 913 px, "F-0003" on one line). Now at 5 Package, partly met (no delivery repository). Next: the conductor puts PDF 8e0ee99 (sha256 6143e265) and deck artifact version 1796474671-1632 to Dinis.
+- F-0011 and the publish-before-sign-off warnings: unchanged, as at gen 3's hand-over.

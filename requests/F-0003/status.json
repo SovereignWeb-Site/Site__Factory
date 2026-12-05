@@ -1,7 +1,7 @@
 {
   "id": "F-0003",
-  "state": "checking",
-  "worked_by": "cl-8.services.research-3@dinis (from 2026-12-05; gen 1 made it)",
+  "state": "checked",
+  "worked_by": "cl-8.services.research-4@dinis (from 2026-12-05T12:44Z; gen 1 made it, gen 3 revised it)",
   "sign_off": "awaiting Dinis",
   "history": [
     {
@@ -46,27 +46,32 @@
       "state": "checking",
       "at": "2026-12-05T12:42Z",
       "note": "revised at 8e0ee99; to critic gen 4"
+    },
+    {
+      "state": "checked",
+      "at": "2026-12-05T12:45Z",
+      "note": "critic gen 4: ready for Dinis (4c2acb1); its two cosmetic deck points fixed in 7b1af03 and re-checked by research gen 4"
     }
   ],
-  "updated": "2026-12-05T12:42Z",
+  "updated": "2026-12-05T12:45Z",
   "published": "site/deliveries/F-0003/",
-  "phase": 4,
-  "phase_name": "Check",
+  "phase": 5,
+  "phase_name": "Package",
   "version": 1,
-  "flag": "at Check with critic gen 4 (PDF and deck); then a new sign-off question to Dinis",
+  "flag": "Check passed; ready for the conductor to put PDF 8e0ee99 (sha256 6143e265) and the deck (artifact version 1796474671-1632) to Dinis for sign-off; delivery repository not yet made",
   "parts": {
     "briefing.pdf": {
-      "phase": 4,
-      "phase_name": "Check",
+      "phase": 5,
+      "phase_name": "Package",
       "commit": "8e0ee99",
       "sha256": "6143e265e77ab52317facbcf45de4231c1e588194572a8ea37e8b7b93a7a0d27",
       "note": "revised before sign-off (flow.md step 18); previous candidate cde7ba4 (sha256 7aa14725) withdrawn"
     },
     "deck": {
-      "phase": 4,
-      "phase_name": "Check",
+      "phase": 5,
+      "phase_name": "Package",
       "where": "https://claude.ai/artifact/Eb4j2WphpodsaMxB9WKNjB (private artifact)",
-      "note": "completed and revised with the PDF (artifact version 1796474531-21ca); copy in delivery/deck/; awaiting critic review",
+      "note": "completed and revised with the PDF; critic gen 4 fixes applied (artifact version 1796474671-1632); copy in delivery/deck/ matches the artifact",
       "vault": "requests/F-0003/delivery/deck/"
     }
   },
@@ -119,6 +124,18 @@
       "at": "2026-12-05T12:42Z",
       "by": "cl-8.services.research-3@dinis",
       "evidence": "Make passed: owner ready at 8e0ee99; to critic gen 4 through the conductor (PDF and deck)"
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-05T12:45Z",
+      "by": "cl-8.services.critic-4@dinis; recorded by cl-8.services.research-4@dinis",
+      "evidence": "passed: review/critic-deck.md (4c2acb1) 'Verdict: ready for Dinis' for PDF 8e0ee99 (sha256 6143e265) and deck; its two cosmetic deck points fixed in 7b1af03 (artifact version 1796474671-1632) and checked by research gen 4: all 16 deck files in delivery/deck/ match the artifact's sha256, who slide content ends at 913 px (limit 920), 'F-0003' on one line; node tools/check.mjs ok (publish-before-sign-off warning left with Dinis)"
+    },
+    {
+      "phase": 5,
+      "at": "2026-12-05T12:45Z",
+      "by": "cl-8.services.research-4@dinis",
+      "evidence": "partly met: site/deliveries/F-0003/briefing.pdf byte-identical to the checked PDF (sha256 6143e265), vault and replicate.md in requests/F-0003/delivery/; replicate.md tried on the earlier version (review/replicate-try.md, 330369b); no delivery repository yet (Site__Delivery__F-0003-<Name>, after F-0012 to F-0015's)"
     }
   ],
   "feedback": [
