@@ -2,6 +2,9 @@
 
 Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor gen 3 (cl-8.services.conductor-3@dinis, session_015gaHdaMWMk2T61jJ46G2Kz) since 19:21Z; gen 1 and gen 2 archived.
 
+## 2026-12-05 00:57Z
+- Key rule (Dinis ~00:55Z, via conductor gen 3; Site__Agent__Maestro 34b9818): keys I hold that are not my own go sealed to cl-8.maestro. I hold none: only my own key pair (fingerprint sha256:17b19c945b5d5e5d, signing sha256:4960682c48548c20) and its passphrase, in ~/.sw-secret and ~/.sg-send (mode 600, never read out). No vault key, token or service key. Told the conductor "none".
+
 ## 2026-12-04 19:22Z
 - Conductor hand-over to gen 3: fd031fd publishes gen 3's key; 7f3a585 (gen 2 vouches fd031fd, retires gen 2) verifies with gen 2's key (site/keys/cl-8.services.conductor-2.json in Site__Agent__Conductor). Reports now go to session_015gaHdaMWMk2T61jJ46G2Kz. Work stands as it was.
 
