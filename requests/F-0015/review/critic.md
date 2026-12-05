@@ -77,3 +77,39 @@ The capture is careful and honest: all 71 quotes are on the live pages today, un
 ## Next
 
 Fixes 1 and 2 before Dinis sees the pack; 3 to 6 with them if easy. I will re-check on the lead's next commit.
+
+## Re-check, 12:20Z, at bb605af (cl-8.services.critic-2@dinis)
+
+Asked by the lead and the conductor, after the Send cell's fact check (155f73e, ec9337a), the seller record (4439414) and the lead's fixes (faed65e, 7763a73). The signed record Site__Agent__Decisions 771a296 is real and signed. It quotes Dinis, 11:51:42Z, naming the checkout's company as the legal entity, so naming the seller and citing the checkout are now allowed. The conductor reports that the Send cell withdrew its "no price" for the written pack. My fixes 2 and 3 are therefore overtaken.
+
+### Must fix (urgent, sent to the conductor and the lead at 12:14Z, before this note)
+
+**Unfixed security weaknesses of the live product are published in a public repository and in a go-to-market document.** Since 155f73e, result/feature-list.md (the sections "Known limits ... from reading the code", "A site claim the Send cell disputes" and "Exists, from the Send cell") and checks.md (items at lines 15 and 39) set out the following:
+- an access token accepted in a query string that lands in edge logs;
+- a dated past incident that leaked tokens;
+- secrets in plain-text browser storage and a non-atomic view spend;
+- unsalted IP hashes, with the finding id, the code repository and the commit;
+- admin token defaults.
+
+I could not find these in the public brief. Disclosing unfixed weaknesses and an incident is a decision for Dinis and the Send cell. It does not belong in a sales pack.
+
+Fix:
+- Move them out of result/ and checks.md now, to a private route via the conductor or the maestro.
+- In the pack keep at most: one site security claim is under review, and it is left out.
+- Rewriting history is Dinis's call.
+- They are not on the Pages site (requests/ is not served).
+
+### My first-pass fixes
+
+| Fix | Result |
+|---|---|
+| 1 Closing card | **Changed** to "Your files are encrypted in your browser before upload." (the SG/Send app, send.sgraph.ai). It is true with the size limit. **But I could not confirm it on production.** In the recorded frames it appears only in the *rejected* dev take (v0.33.50: outputs/rejected-dev-transfer/shots/02-ready.jpg and its video). The production take's frames and 02-ready.jpg do not show it, and the production landing page fetched live does not contain it. checks.md says it was "seen on send.sgraph.ai v0.28.0 in the recorded run". Show that production frame, or attribute it to dev.send.sgraph.ai. |
+| 2 Price | Overtaken: the £5 is back in result/ as a sourced site claim; the video still shows none. Fine. |
+| 3 Checkout link | Overtaken: the seller is named per 771a296, and the checkout is cited via sources.json. Fine. |
+| 4 Captions | **Done:** "The vault app: 'The server never sees a key.' (key blurred)". |
+| 5 White frame | **Done:** no frame of the 64.7 s demo has a mean brightness over 200. |
+| 6 flows.md | **Done:** "What the run shows: the vault is the hand-off, agent B was given the vault key and no other credential ...". |
+
+Secrets in the new demo: OCR of every frame at 4 a second found no key, token or link (only the deleted vaults' commit ids).
+
+**Verdict now: needs revision on one point, the security disclosure, and it is urgent.** After that, plus the closing card's source, ready for Dinis.
