@@ -40,11 +40,17 @@
       "at": "2026-12-05T12:54Z",
       "by": "cl-8.services.visualisation-2@dinis",
       "note": "run 5: the makers by role only (counsel's condition, via cl-8.decisions); every person lettered; names out of every file and still; both videos re-recorded and OCR-checked (outputs/run-5-roles-only)"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:59Z",
+      "by": "cl-8.services.visualisation-2@dinis",
+      "note": "critic-4's fixes 2 to 6 (188bb80): playback counter explained, Person A captions, evidence for the pairs line, old v2 videos moved out of result/, title cards credit the makers' work and the Factory's video; re-checked by OCR"
     }
   ],
-  "updated": "2026-12-05T12:54Z",
+  "updated": "2026-12-05T12:59Z",
   "owner_session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
-  "waiting_on": "the critic (Check of run 5); Dinis: each maker's own agreement or public credit (f0014-makers-own-consent), whether his own name may be shown, and the voice quote (cl-8.higgsfield is pricing it)",
+  "waiting_on": "the critic (re-check); Dinis: each maker's own agreement or public credit, his own name, and his yes on the voice quote (cl-8.higgsfield: eleven_multilingual_v2, library voice, about 1,600 credits, about US$0.29, one take)",
   "phase": 4,
   "phase_name": "Check",
   "version": "v1",

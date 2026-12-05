@@ -30,7 +30,7 @@ The map is built into the page at each release, from the repository's history, w
 5. Run in headless Chromium from a local server (`map.js`), the page's clock set to 11 Nov 20:00 UTC (`vt.js`, which also shifts `new Date()`), every outside request blocked. A recording stylesheet makes the map large and hides the page's notes, controls and the playback's message ticker (it shows commit subjects); the playback's date stays on screen.
 6. Recorded frame by frame on the virtual clock (`record-map.js`), 30 fps, 1280x720, as a viewer would use it: tap a person, a layout, 3D, then Play back. Frames and captions fitted to the narration (`timeline.py`); video made with ffmpeg (`compose.py`).
 
-## The video (`video.mp4`, draft)
+## The video (v1 draft, kept out of git until the delivery repository exists; review copy in outputs/run-5-roles-only/)
 
 About 103 s, 1280x720, 30 fps: the whole map; a focus on the map's maker (Person D), on the Galaxy's maker (Person B), and on two more lettered people; the agents' ring; the agents and their work; 3D; and the playback of Tue 10 Nov 20:00 to Wed 11 Nov 20:00 UTC at 1 hour a second. The captions are the narration (`prompts/voice-team-views.txt`), written by an AI agent and labelled so on screen. The voice is to be made by the media agents, on Dinis's yes to the quote, and labelled "Voice made by AI". Not for publication before Dinis's yes.
 

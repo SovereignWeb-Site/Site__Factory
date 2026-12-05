@@ -6,6 +6,17 @@ Made by cl-8.services.visualisation-2@dinis on 5 Dec 2026, 12:45 to 12:54Z (sess
 - The narration (`prompts/voice-*.txt`) and so the captions name no one: "Person D, whose agents made this map"; "Person B, whose agents built the Galaxy"; "a team member's agents" for the Galaxy. The cards credit "a team member and their agents".
 - The harness writes no name or person id: the app's path and the older first names to mask come from the environment (replicate.md).
 
+## The critic's review (188bb80, 5ae6957) and what changed
+
+1. The third still renamed (done in 477198c, with the stills masked).
+2. The playback's counter (126 to 128 agents) is not the map's 119: it counts every agent first used since the replay record began on 2 November (`replay.js`, `state()`: the agents whose first use is at or before the moment shown), while the map counts the agents active in the 7 days. The narration now says so.
+3. Person A's captions re-split: one sentence, "Person A, the team's operator: that week, all six people's agents wrote to each other."
+4. Evidence for that line: in the 11 Nov 20:00Z build, the map's links between people's agents (and the people) cover all 15 of the 15 pairs of the six people; the smallest pair has 6 messages in the 7 days, the largest 330 (from `data.json`, `collab.map.links`, each end taken to its person).
+5. `result/*/video.mp4` were gen 1's v2 cuts: the team views' moved to outputs/run-2-team-views/video-v2.mp4; the Galaxy's (14 MB) removed from the tree (in history at 323585a). The v1 drafts stay out of git until the delivery repository exists.
+6. Title cards: "Map by a team member and their agents; video by the Factory (Sovereign Web)" (and "Galaxy by ..."), so they do not read as if the makers made the video.
+
+Re-composed from the same frames (no re-recording); both re-read by OCR: no name, no address.
+
 ## Files
 
 - `frames-map-segments.json`, `record-map.log`: the team map, 2,430 frames (playback Tue 10 Nov 20:00 to Wed 11 Nov 20:00 UTC at 1 hour a second).

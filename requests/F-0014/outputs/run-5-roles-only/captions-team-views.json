@@ -2,7 +2,8 @@
  "title": [
   "The team at work",
   "The team map, rebuilt as it stood in Web Summit week",
-  "Made by a team member and their agents · first pass v1, draft · captions made by AI"
+  "Map by a team member and their agents; video by the Factory (Sovereign Web)",
+  "First pass v1, draft · captions made by AI"
  ],
  "end": [
   "The code: SGit-AI/SGit-AI__Website__Web-Summit",
@@ -55,18 +56,13 @@
   },
   {
    "from": 33.0,
-   "to": 34.38,
-   "text": "The team's operator."
+   "to": 35.8,
+   "text": "Person A, the team's operator: that week,"
   },
   {
-   "from": 34.38,
-   "to": 38.54,
-   "text": "That week, every person's agents wrote to every other"
-  },
-  {
-   "from": 38.54,
+   "from": 35.8,
    "to": 39.0,
-   "text": "person's."
+   "text": "all six people's agents wrote to each other."
   },
   {
    "from": 39.0,
@@ -105,31 +101,46 @@
   },
   {
    "from": 73.0,
-   "to": 77.8,
+   "to": 76.37,
    "text": "And the map plays back its own past:"
   },
   {
-   "from": 77.8,
-   "to": 81.4,
+   "from": 76.37,
+   "to": 78.89,
    "text": "the twenty-four hours before that moment,"
   },
   {
-   "from": 81.4,
-   "to": 84.4,
+   "from": 78.89,
+   "to": 81.0,
    "text": "at one hour a second."
   },
   {
-   "from": 84.4,
-   "to": 89.8,
+   "from": 81.0,
+   "to": 82.68,
+   "text": "Its counter, top right,"
+  },
+  {
+   "from": 82.68,
+   "to": 86.05,
+   "text": "counts every agent used since the record began,"
+  },
+  {
+   "from": 86.05,
+   "to": 88.16,
+   "text": "on the second of November."
+  },
+  {
+   "from": 88.16,
+   "to": 91.95,
    "text": "Agents join the map when they are first used,"
   },
   {
-   "from": 89.8,
-   "to": 94.6,
+   "from": 91.95,
+   "to": 95.32,
    "text": "and each message travels, in its sender's colour,"
   },
   {
-   "from": 94.6,
+   "from": 95.32,
    "to": 97.0,
    "text": "from sender to recipient."
   }
