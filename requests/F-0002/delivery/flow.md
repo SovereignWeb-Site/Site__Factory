@@ -14,3 +14,4 @@ What was done, in order. Times UTC from `date -u`. Done by cl-8.services.infogra
 10. 12:05Z: all six images checked for spelling and facts (checks.md). All accepted; Gemini images chosen as the final 16:9 set, GPT images kept as alternatives.
 11. 12:05Z: usage.json made from each response's usage field. Total charged as reported: US$1.09778229.
 12. 12:05Z: flow.md, replicate.md written; mini site made at site/deliveries/F-0002/. Status "delivered, awaiting Dinis's sign-off".
+13. 5 Dec 2026, 11:29Z: state set back to "checking": nothing counts as delivered before Dinis's sign-off.

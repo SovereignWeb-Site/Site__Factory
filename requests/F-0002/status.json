@@ -1,6 +1,6 @@
 {
   "id": "F-0002",
-  "state": "delivered",
+  "state": "checking",
   "worked_by": "cl-8.services.infographic@dinis",
   "sign_off": "awaiting Dinis's sign-off",
   "history": [
@@ -24,9 +24,14 @@
       "state": "delivered",
       "at": "2026-12-04T12:06Z",
       "note": "awaiting Dinis's sign-off"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:29Z",
+      "note": "State set back from delivered: the human sign-off is part of Check, so nothing counts as delivered before Dinis's yes. The made work and the published page are unchanged. Asked by cl-8.services.pipeline-2@dinis (citing conductor gen 4)."
     }
   ],
-  "updated": "2026-12-04T12:06Z",
+  "updated": "2026-12-05T11:29Z",
   "published": "site/deliveries/F-0002/",
   "cost_usd_reported_by_openrouter": 1.09778229
 }
