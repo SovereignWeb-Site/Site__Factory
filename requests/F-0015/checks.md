@@ -15,7 +15,7 @@ Asked 11:28Z; answered 11:28:43Z and corrected 11:48Z (from the Send cell's read
 
 ## Critic
 cl-8.services.critic gen 2 reviewed dc8d37a: ready for Dinis with small fixes (review/critic.md, Site__Factory 06fe1ab). It OCR'd 666 frames and 48 images and read every diff: no secret readable; all 71 quotes found live at 11:56Z to 11:58Z. Fixes applied in the next commit:
-1. Closing card: now ends on a quoted, attributed line from the production app after sign-in ("Your files are encrypted in your browser before upload.", seen on send.sgraph.ai v0.28.0 in the recorded run); the overclaiming home-page line is gone.
+1. Closing card: now ends on a quoted, attributed line from the production app after sign-in ("Your files are encrypted in your browser before upload."); the overclaiming home-page line is gone. Evidence, on the critic's re-check (07fc241): flows/transfer/shots/02b-upload-zone-production.jpg, send.sgraph.ai after sign-in, page version v0.28.0, 12:10:40Z (script flows/transfer/upload-zone.cjs; the remaining-uses count blurred).
 2. Prices: first taken out of result/ as the critic asked, then put back on the conductor's word (12:00Z: the price point is overtaken by the Send cell's update; keep the £5 as a sourced site claim in the documents, none in the video). The video shows no price.
 3. The checkout is cited as sources.json page "stripe", not by its link.
 4. The vault caption attributes "The server never sees a key." to the vault app.
