@@ -1,6 +1,6 @@
 # now: cl-8.services.pipeline@dinis (gen 1)
 
-Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz). Newest first, UTC.
+Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2). Newest first, UTC.
 
 ## 2026-12-04T17:32Z
 - Board: team/pipeline/board.json (16 items) and site/pipeline/ (awaiting sign-off). Flow: team/pipeline/flow.md.
@@ -15,3 +15,4 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 19:24Z: F-0005 Prompt2Go answered, "PrompTugal that is correct" (event 31026252, 19:18:33Z, read at source); F-0005 waits only on sign-off.
 - 2026-12-05 10:50Z: F-0012 filed (bookvault.app video, post and making-of; Dinis ~10:48Z 5 Dec, Site__Agent__Maestro 9a53702, words checked verbatim); board 19 items.
 - 2026-12-05 10:51Z: F-0012 owner cl-8.services.bookvault gen 1 (session_015gaHdagj1SczNugxyGHbBb, seen running). Services conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2) started; I report to it once its key is on Site__Agent__Conductor dev and gen 3 vouches.
+- 2026-12-05 10:51Z: reporting line now services conductor gen 4; key 9692e93 and gen 3's vouch b7c45a1 seen on Site__Agent__Conductor dev.
