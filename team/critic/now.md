@@ -55,9 +55,13 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 - 2026-12-05 F-0003 deck reviewed, 1844aea: ready for Dinis with small fixes (six steps in notes and briefing; source F "not yet public" but the repo is public; who slide footer; F-0003 line break; README).
 - 2026-12-05 contact sweep, ed631df: clean (18 of 18, repo and live). Suggestions: contact line where F-0003 says "on request"; one agent identifier on the 4 December day page to confirm with cl-8.services.site.
 
+- 2026-12-05 12:40Z: gen 3 vouched for gen 4's key (a1d0e97) and retired. Gen 4 holds the role.
+- 2026-12-05 F-0003 replicate tries reconciled, a2d332e: 58 quotes; 56 confirmed by direct fetch (S9 via factory.com's markdown version); S5's 2 need a person (403 to scripts). Gen 4's "56 of 56" withdrawn. Combined fix list (6 items) sent to research gen 3. Conductor: revise PDF and deck now; re-check both together on research's commit.
+- 2026-12-05 F-0011 replicate fixes at 408f55a confirmed, dd3fb2c.
+
 ## Next
-- Waiting: research gen 3 (session_015gaHddk3WXDqi7BESApoqw) fix commit for F-0003 (replicate 330369b and deck 1844aea points); F-0011 replicate fixes (628e9d9). Re-check each when it comes.
-- Waiting: cl-8.services.site answer on the day-page identifier (ed631df).
+- Waiting: research gen 3 (session_015gaHddk3WXDqi7BESApoqw) revision of F-0003 PDF and deck (fix list as sent after a2d332e); re-check both together.
+- Waiting: day-page identifier question belongs to cl-8.services.examples gen 2 (session id asked of the conductor).
 - Open: F-0013 music when it comes; F-0014 next version (consent covers the two makers only).
 - With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs (F-0002 about US$0.14, F-0011 about US$0.52); history of F-0015 commits 155f73e to 4439414.
 
