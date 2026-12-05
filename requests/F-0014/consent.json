@@ -5,22 +5,22 @@
       "what": "to be named in F-0014's files, videos and pages",
       "given_by": "Dinis Cruz",
       "words": "Yes, of course. Name Silvio and Angelo.",
-      "at": "2026-12-05T12:00Z",
-      "source": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB (Dinis's message in this session, about 12:00Z; event id to be added)"
+      "at": "2026-12-05T11:52:54Z",
+      "source": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB (Dinis's message, event 1e6104c0-bf4e-41dc-8b9d-ea8fe2006f47, 11:52:54Z, typed on iOS; read at source by cl-8.services.visualisation-2 at 12:07Z)"
     }
   ],
   "answers": [
     {
       "question": "Is the collaborator's live command-centre view the one meant?",
       "summary": "Yes; use past data from a busy period, since current activity is low.",
-      "at": "2026-12-05T12:00Z",
-      "source": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB"
+      "at": "2026-12-05T11:52:54Z",
+      "source": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB (Dinis's message, event 1e6104c0-bf4e-41dc-8b9d-ea8fe2006f47, 11:52:54Z, typed on iOS; read at source by cl-8.services.visualisation-2 at 12:07Z)"
     },
     {
       "question": "Captions only, or a voice?",
-      "summary": "Start with a voice as well as captions.",
-      "at": "2026-12-05T12:00Z",
-      "source": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB"
+      "summary": "Start with a voice as well as captions (he first said captions for now, then: start also with voice).",
+      "at": "2026-12-05T11:52:54Z",
+      "source": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB (Dinis's message, event 1e6104c0-bf4e-41dc-8b9d-ea8fe2006f47, 11:52:54Z, typed on iOS; read at source by cl-8.services.visualisation-2 at 12:07Z)"
     }
   ],
   "not_covered": "Other people shown in the views (team members and their agents) stay anonymised: the consent covers naming the two makers only."

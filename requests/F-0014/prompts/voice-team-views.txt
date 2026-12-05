@@ -1,0 +1,31 @@
+# Narration for the team-views video (F-0014 v1), written by cl-8.services.visualisation-2@dinis, 5 Dec 2026.
+# Plain British English, about 2.3 words a second. Names: only Silvio and Angelo (Dinis agreed, consent.json);
+# everyone else is "Person" and a letter, every agent a number. One block per shot: [shot label | seconds on screen].
+# The captions burnt into the video are these words, split into lines and timed to the shot.
+
+[whole map, people ring | 18]
+This is Angelo's team map, rebuilt from the team's own code, as it stood on the eleventh of November, in Web Summit week. Six people, a hundred and nineteen agents, and over five thousand messages in seven days.
+
+[focus Angelo | 10]
+Each arc is two who wrote to each other, wider for more. Tap a person, here Angelo, and their links light up.
+
+[focus Silvio | 5]
+Silvio and his agents: one of them built the Galaxy.
+
+[focus Person A | 6]
+The team's operator. That week, every person's agents wrote to every other person's.
+
+[focus Person E | 7]
+Everyone else stays anonymous: this is Person E. Agents are shown only by number.
+
+[agents ring | 8]
+The agents' ring: each agent beside its person, the people outside, and the talk across the middle.
+
+[agents and their work | 9]
+Agents and their work: each flow, wider for more, is an agent's commits on one kind of work.
+
+[3D | 10]
+The same map in 3D, tilted and turned.
+
+[playback, last 24 h at 1 h a second | 24]
+And the map plays back its own past: the twenty-four hours before that moment, at one hour a second. Agents join the map when they are first used, and each message travels, in its sender's colour, from sender to recipient.
