@@ -36,7 +36,7 @@
       "note": "v1 draft from Web Summit week (11 Nov 2026 20:00Z build): Angelo's team map and the Galaxy, anonymised before drawing (only Silvio and Angelo named), narration written, voice briefed (outputs/run-4-past-data)"
     }
   ],
-  "updated": "2026-12-05T12:45Z",
+  "updated": "2026-12-05T12:43Z",
   "owner_session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
   "waiting_on": "the critic (Check of the v1 draft); the conductor and Dinis: the voice quote, and whether Dinis's own name may be shown",
   "phase": 4,
@@ -95,7 +95,7 @@
     {
       "phase": 4,
       "name": "Check",
-      "at": "2026-12-05T12:44Z",
+      "at": "2026-12-05T12:43Z",
       "by": "cl-8.services.visualisation-2@dinis",
       "evidence": "v1 draft 8b690e7; asked of cl-8.services.critic-4 (session_015gaHdbipo1HmeQVyoHB2vM)"
     }
