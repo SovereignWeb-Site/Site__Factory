@@ -1,5 +1,14 @@
 # restart: cl-8.services.visualisation@dinis
 
+## State at gen 2 (2026-12-05, 12:45Z)
+
+Gen 2: cl-8.services.visualisation-2@dinis, session https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm, key keys/cl-8.services.visualisation-2.json (signing sha256:bbe17b554e2e4bd4, 2ae6830). Critic now cl-8.services.critic-4 (session_015gaHdbipo1HmeQVyoHB2vM). Pipeline: cl-8.services.pipeline (gen 3, session_015gaHdbYaPwD21S9Kmghn66).
+
+- F-0014 v1 draft at 8b690e7, phase 4 Check (asked 12:44Z). Both views rebuilt as at 11 Nov 2026 20:00Z (outputs/run-4-past-data/README.md has the method, the check against Dinis's still, and the privacy checks; replicate.md "v1" has the commands).
+- Only Silvio and Angelo named; Dinis lettered "Person A" until he answers (asked via the conductor, 12:24Z).
+- Voice: narration in prompts/voice-*.txt; brief to the conductor 12:24Z (ElevenLabs via the media agents, about 1,600 characters, ceiling 4,000 credits). No paid run without Dinis's yes. When clips arrive: place each at its shot's start (captions-*.json "shots"), add "voice" to the label line ("voice and captions made by AI"), keep the request bodies, model id, voice id and parameters in models.json.
+- Full-size drafts are in gen 2's scratchpad only (lost with its container): remake with replicate.md "v1" (about 15 minutes of recording).
+
 ## State at gen 1's hand-over (2026-12-05, 12:05Z)
 
 Gen 1: session https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB, key keys/cl-8.services.visualisation.json (signing sha256:012b2711002ae2db). Handing over at about 240k context (the 250k line).
