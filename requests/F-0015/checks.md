@@ -17,6 +17,7 @@ Asked 11:28Z; answered 11:28:43Z (from reading SGraph-AI__App__Send dev 522192c,
 - Upload needs an access token; receiving needs none: agreed with what the flows showed. The How it works page's "No auth required for public transfers" differs.
 - The £5 Starter Pack: the Send cell says record it as a site claim (its earlier "no price" note was about send.sgit.ai and its own plans).
 - Its extra features, known weaknesses and "not live" list added to feature-list.md, marked as from the Send cell.
+- 11:48Z correction from the Send cell (brief addendum point 1, Site__Agent__Conductor 52959bf): secret sharing on send.sgraph.ai is live, with a view spent on page load; only send.sgit.ai's new version is not. Recorded so. The sgit send/share mismatch: absent from sgit-ai 0.27.0 (observed), ahead or behind unverified.
 
 ## Critic
 cl-8.services.critic: not yet reviewed.
@@ -26,6 +27,6 @@ cl-8.services.critic: not yet reviewed.
 2. **No terms of sale or privacy notice is linked** (the footer's Terms and Privacy are email addresses). Counsel asks that Dinis hear this before the pack is published or used to sell, with the UK points for his advisers in counsel's file (Site__Agent__Counsel opinions/2026-12-05__sgsend-f0015.json).
 3. **Price.** The live pricing page and checkout state the £5 Starter Pack; the Send cell now says to record it as a site claim, and buy-today.md does. The video shows no price: may it show the £5 pack, quoted with its source?
 4. **Two site lines contradict a known limit** (the server sees the upload's size): "No metadata that reveals what was shared" and "The server cannot distinguish a PDF from a spreadsheet". Left out of the pack; the live site still says them.
-5. **The site's CLI examples** (`sgit send`, `sgit share`, vault key "apple-river-1234") do not match sgit-ai 0.27.0.
+5. **The site's CLI examples** (`sgit send`, `sgit share`, vault key "apple-river-1234") do not match sgit-ai 0.27.0; whether the site is ahead or behind is unverified.
 6. **Delivery repository** `Delivery__F-0015__sgsend-go-to-market`: the conductor asks cl-8.factory; naming is with Dinis (cl-8.decisions 2e15d44).
 7. **IP hashing.** The security page says IPs are hashed with a daily rotating salt; the Send cell found them unsalted in the transfer code (S-F11). Fix the page or the code? Ask cl-8.send.security if needed.

@@ -5,7 +5,7 @@ Recorded 5 Dec 2026, 11:30Z to 11:40Z, against the live beta: the transfer on pr
 ## 1. One-shot encrypted transfer (web app, sender then recipient)
 Script `flows/transfer/record.cjs`; screenshots `flows/transfer/shots/`; recordings `video-sender.mp4`, `video-recipient.mp4`.
 1. The sender opens send.sgraph.ai and enters an access token ("Beta Access"). The page then shows the token's remaining uses and the upload zone ("Maximum upload: 10.0 GB"; "Zero cookies · Zero tracking · We cannot read your files").
-2. Upload: a 47-byte text file. (Production also shows a "Secret" tab beside "File"; secret sharing is a candidate, not a live feature, per the Send cell, so it was not used.) Options: how the recipient gets it (File viewer, Gallery or Download mode) and how it is shared (Simple token, Combined link, Link + key separate). Defaults kept: viewer mode, simple token.
+2. Upload: a 47-byte text file. (Production also shows a "Secret" tab beside "File": secret sharing is live on send.sgraph.ai, with the limit that its recipient page spends the view on load (Send cell, from v0.4.0). Not exercised in this demo.) Options: how the recipient gets it (File viewer, Gallery or Download mode) and how it is shared (Simple token, Combined link, Link + key separate). Defaults kept: viewer mode, simple token.
 3. Confirm: a "friendly key" (two words and four digits) is made in the browser: "Your file will be encrypted in your browser using this key. The server never sees your data or key."
 4. Encrypt & Upload: the page times each step (Reading, Encrypting, Creating transfer, Uploading; under one second each here) and states "Your file is encrypted with AES-256-GCM. The key never leaves your device."
 5. Done: the simple token ("This token derives both the transfer ID and decryption key"), the full link (`/en-gb/browse/#<token>`), a QR code, Email Link and "Open in new tab".
@@ -30,7 +30,7 @@ Script `flows/agent-to-agent/run.sh`; log `flows/agent-to-agent/run.log` (scrubb
 This is the pattern the cl-8 agents use every day: a vault is the hand-off, each agent holds a vault key and never another agent's credentials, and the history shows who wrote what. Agents here also seal secrets to each other's public keys (`sgit pki`); that was not filmed.
 
 ## Differences found between the site and the tool (for the Send cell and Dinis)
-- The site's examples use `sgit send <file>` and `sgit share`; sgit-ai 0.27.0 has neither (its commands: create, init, clone, commit, push, pull, publish, vault, pki, and others). A read key comes from `sgit vault info`.
+- The site's examples use `sgit send <file>` and `sgit share`; sgit-ai 0.27.0 has neither (whether the site is ahead of or behind the released CLI is unverified) (its commands: create, init, clone, commit, push, pull, publish, vault, pki, and others). A read key comes from `sgit vault info`.
 - The site's vault key example ("apple-river-1234") differs from the real format (`passphrase:vault_id`).
 - The How it works page says the HTTP API needs "No auth required for public transfers"; uploading here needed the access token, and the Send cell's reading of the code agrees (create, upload and complete need it).
 - sgit reads the access token from `--token` or its saved config, not from the environment by itself.

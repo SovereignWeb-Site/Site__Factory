@@ -11,7 +11,7 @@ Today's baseline is production: send.sgraph.ai v0.28.0 (cl-8.decisions, 2e15d44)
 - A view is spent when the v0.4.0 open page loads (link previewers can use up a one-view link), and spending a view is not atomic.
 - The server can see the size of what is uploaded (no padding). So the site's lines "No metadata that reveals what was shared" and "The server cannot distinguish a PDF from a spreadsheet" (security page) are not used in this pack.
 - On the Send cell's send.sgit.ai client (v0.1.4) the link and delete secret are kept in the browser's localStorage, and its v0.4.0 recipient page spends a view on page load (a link previewer can use up a one-view link). These are about send.sgit.ai, not checked here on send.sgraph.ai.
-- Secret and password sharing is a candidate in the Send cell's spec, not a live feature (a "Secret" tab was seen in the production app; it is not shown or offered here).
+- Secret sharing is live on send.sgraph.ai (the "Secret" tab beside "File", seen in production v0.28.0 on 5 Dec; not exercised here). The Send cell read its v0.4.0 recipient page (not v0.28.0 itself): it spends the view when the page loads, so a link previewer can use up a one-view secret. The Send cell's new secret sharing for send.sgit.ai (spec v0.2, client v0.1.2) is not live.
 - Secrets sharing, PKI everywhere, Google sign-in, replacing API keys, the API refactor: plans, not built. Region eu-west-2 is for planned Lambdas, not the live service.
 
 ## A site claim the Send cell disputes (left out of the pack)
@@ -125,5 +125,5 @@ From the real flows on 5 Dec 2026 (flows/, screenshots in flows/*/shots/): the t
 - The token panel shows how many uses the access token has left (the number is not published here).
 - The recipient page decrypted the test file in under a second ("Decrypted in 0.68s" on production) with Save, Copy link, email and print buttons.
 - The vault app shows Files, SGit (History, Refs, Tree, Branches, Status, Repair) and Settings, an AI Chat panel and "Open as App"; each commit is marked "verified".
-- sgit-ai 0.27.0 has no `send` or `share` command, though the site's examples show `sgit send` and `sgit share`; vault keys are `passphrase:vault_id`, and `sgit vault info` gives a read key for read-only access.
+- sgit-ai 0.27.0 (its help, 5 Dec) has no `send` or `share` command, though the site's examples show `sgit send` and `sgit share`; whether the site is ahead of or behind the released CLI is unverified. Vault keys are `passphrase:vault_id`, and `sgit vault info` gives a read key for read-only access.
 - The send app is v0.28.0 on send.sgraph.ai (today) and v0.33.50 on dev.send.sgraph.ai (not yet live). Both showed the same five steps here.
