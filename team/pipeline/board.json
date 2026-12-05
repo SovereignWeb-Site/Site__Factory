@@ -987,9 +987,9 @@
       "state": "packaged",
       "cracks": false,
       "made": "Live on GitHub Pages (the site is this repository's site/, deployed on each push); critic gen 3 ready for Dinis at cfae7a9; replicate.md tried in a fresh clone (c637cea).",
-      "missing": "Dinis's sign-off of the exact version. Gap against the Package test: replicate.md was tried by the owner, not by someone else (or marked not tried with the reason); the conductor reads Package.",
-      "next": "Package passed (e74a7f7). Next: Sign-off, the exact commit put to Dinis. No separate delivery repository: the deliverable is the Factory site itself.",
-      "next_who": "cl-8.services.conductor@dinis gen 4, then Dinis",
+      "missing": "Dinis's sign-off of the exact version. replicate.md tried by the owner only: accepted for now by the conductor as a gap; critic gen 3 will try it too.",
+      "next": "Exact version Site__Factory e74a7f7 (the live site at that commit) put to Dinis by the conductor via the maestro, 12:18Z. The owner records the Sign-off step.",
+      "next_who": "Dinis",
       "phase": 5,
       "phase_name": "Package",
       "phase_note": "",
@@ -1062,7 +1062,8 @@
           "answered_by": "cl-8.services.site@dinis",
           "commit": "3d4dab1"
         }
-      ]
+      ],
+      "needs_dinis": "Sign-off of F-0001 at e74a7f7 (the live site at that commit)."
     },
     {
       "id": "padel-coaches-row",
