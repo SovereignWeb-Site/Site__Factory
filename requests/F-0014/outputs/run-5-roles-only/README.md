@@ -28,6 +28,6 @@ Re-composed from the same frames (no re-recording); both re-read by OCR: no name
 ## Privacy checks
 
 - Every JSON file and the HTML of the map maker's app scanned after anonymising (`src/scan.py`, now with no exception): no name, first name or id of anyone on the roster, no agent address.
-- Both videos read by OCR at 3 frames a second, upscaled to 2560 wide (309 and 228 frames), searched for every name, first name and id in `data/team.json` and three older first names, and for any address: none found. On screen: Person B, D, E (team views) and B, D, G, H (Galaxy).
+- Both videos read by OCR at 3 frames a second, upscaled to 2560 wide (309 and 228 frames), searched for every name, first name and id in `data/team.json` and three older first names, and for any address: none found. On screen, across both videos: Person A, B, D, E, G and H (the six people of that week; OCR read B, D, E in the team views and B, D, G, H in the Galaxy, the other letters being too small or angled in 3D for it), and agents by number only.
 - The stills in inputs/stills/ masked again (the makers' labels, the agents' names, the agent addresses in the page text) and two files renamed.
 - Not undone: earlier commit messages in this repository's history (1d112bf, 8b690e7) and the earlier tree name the makers; history is not rewritten.
