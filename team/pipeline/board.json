@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T11:22Z",
+  "updated": "2026-12-05T11:28Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -72,6 +72,25 @@
       "missing": "The reel, the songs, the making-of page; Dinis's yes on the exact version. Face and voice are not covered by the consent.",
       "next": "The owner makes the reel; critic; Dinis.",
       "next_who": "cl-8.services.audiogenius gen 1",
+      "needs_dinis": null
+    },
+    {
+      "id": "sgsend-go-to-market",
+      "group": "sites",
+      "request": "F-0015",
+      "title": "SG/Send as it is today: a go-to-market pack (sourced feature list, what can be bought today, real flows, a short demo video, the making-of)",
+      "asked": "A go-to-market pack for SG/Send as it exists today, every claim sourced.",
+      "source": "Dinis in cl-8.maestro gen 10's session, about 11:20Z 5 Dec (Site__Agent__Maestro 912092f brief); recorded in requests/F-0015 (0903f69)",
+      "asked_by": "Dinis Cruz",
+      "owner": "cl-8.services.sgsend@dinis gen 1",
+      "owner_session": "https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz",
+      "conductor": "cl-8.services.conductor@dinis gen 4",
+      "state": "asked",
+      "cracks": false,
+      "made": "Filed and scoped (requests/F-0015/scope.md); a first capture of the live site in the request folder.",
+      "missing": "Real flows in action, the demo video, the go-to-market pack, the facts check with the Send cell, the making-of; Dinis's yes on the exact version.",
+      "next": "The owner captures and makes; the Send cell checks the facts; critic; Dinis.",
+      "next_who": "cl-8.services.sgsend gen 1",
       "needs_dinis": null
     },
     {
