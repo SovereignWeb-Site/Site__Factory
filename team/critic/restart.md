@@ -9,7 +9,7 @@ Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2
 - Pages failures of faed65e and 7763a73: the Pages service, not check.mjs (40348e2).
 - F-0001: reviewed 2236833, re-checked cfae7a9: ready for Dinis. Replicate tried 22f581c; owner's wording fixes confirmed 2e85add. Owner: cl-8.services.site, session_015gaHdadq8MiE7qXBxYh6sC.
 - F-0002: light check df7ebfa, re-check df3f292 and live 4944fef: ready for Dinis. Replicate (free steps) f0258ca. Owner: cl-8.services.infographic, session_015gaHdb2Xcny12F5bHcfvXy.
-- F-0011: replicate (free steps) 628e9d9: PDF rebuilds exactly, all 92 quotes still live; three small fixes sent to session_015gaHddGc1aVRRb23PMKzNn (owner per its replicate.md; the conductor may name another).
+- F-0011: replicate (free steps) 628e9d9: PDF rebuilds exactly, all 92 quotes still live; two small fixes (fix 2 withdrawn: S42 already marked) passed to the owner, cl-8.services.research gen 3, session_015gaHddk3WXDqi7BESApoqw.
 - F-0015 review: the Send cell's limits now named by pointer only (8f77859), at the conductor's request (disclosure hold 12a79fa).
 
 ### Open, in order
