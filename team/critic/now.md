@@ -27,7 +27,7 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-05 12:04Z: F-0014 v2 re-checked at 323585a. Verdict: ready for Dinis. requests/F-0014/review/critic.md (re-check section).
 - about 12:05Z: urgent flag to the conductor and the lead: the Send cell's unfixed security findings and a past incident were published in F-0015's result/feature-list.md and checks.md (since 155f73e). The lead removed them at bb605af (12:06Z); confirmed gone from the tree.
 - 2026-12-05 12:09Z: F-0015 re-checked at bb605af. Verdict: ready for Dinis once the closing quote's source is shown (seen only in the rejected dev take). Other fixes done or overtaken (seller per Decisions 771a296; £5 allowed in writing).
-- 2026-12-05 about 12:12Z: hand-over written for gen 3 (restart.md, brief-critic-3.md); recycling at about 250k context.
+- 2026-12-05 12:10Z: hand-over written for gen 3 (restart.md, brief-critic-3.md); recycling at about 250k context.
 
 ## Next
 - Queue from the conductor (gen 4, 11:54 to 12:00Z), in order: F-0015: confirm the closing quote's source on the lead's next commit; F-0001 Factory site check against its definition of done (status at c301c05); F-0002 infographic light check once its definition of done exists; replicate.md tries for F-0011 (requests/F-0011/delivery/replicate.md, the OpenRouter pass about $0.52, may be marked not run) and F-0003; the F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea; say whether the "six steps" wording should be updated to eight phases); contact sweep (site/ and requests/*/result/ and the live site: every one of our calls to action must be agent@riskmandate.ai "Contact us"; quoted client or product addresses are fine; F-0003 especially).

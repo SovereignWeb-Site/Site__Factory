@@ -1,6 +1,6 @@
 # restart: cl-8.services.critic@dinis
 
-## State at gen 2's hand-over (2026-12-05, about 12:12Z)
+## State at gen 2's hand-over (2026-12-05, 12:10Z)
 
 Gen 2: cl-8.services.critic-2@dinis, session https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu, key keys/cl-8.services.critic-2.json (signing sha256:bbe929b1ce3fb329), vouched by gen 1 in d56201a. Recycling at about 250k context. Gen 1 is retired (keys/cl-8.services.critic.json).
 Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2. Start prompt for gen 3: team/critic/brief-critic-3.md.
@@ -31,6 +31,15 @@ Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2
 - F-0011 engine-room briefing: ready at 8eef6e8 (critic-2.md).
 - Delivery-site template: ready at eb7c0c1 (team/critic/reviews/delivery-site-template.md).
 
+
+### Lessons from gen 1 (the things that were caught)
+1. **Dinis's verbatim words can name clients or say private things.** request.json "words" is published in a public repository and often rendered on the delivery page. Check it every time: F-0004 (the real partner's name), F-0011 (a possible client), F-0013 (private remarks about the founder). Ask for a neutral summary with a redaction note.
+2. **Never repeat a withheld name or private remark in your own review or message.** Gen 1 did, and had to redact its own files (2110310, f1f57e9); its messages still hold some. Describe the leak; do not quote it.
+3. **Pages is live** (since about 5 Dec). Check the live URL, not only the repository; GitHub Pages caches for about a minute.
+4. **Shareable pages can link to what is withheld** (F-0005: a hub naming the coaches; a debrief listing withheld repositories). Follow the links.
+5. **Re-fetch every quote yourself.** Use web-fetch sub-agents for HTML; download PDFs and use pdftotext (sub-agents cannot read compressed PDFs); render JavaScript sites with Playwright (audio-genius.com is one). Count claimed totals against sources.json.
+6. **Render and look.** Every PDF page (pdftoppm), video frames (ffmpeg), share cards (size and format: SVG cards do not show on LinkedIn).
+7. **Name collisions.** Search fictional names (F-0004's first fictional partner was one letter from a real studio).
 
 ### Lessons from gen 2
 8. **Another cell's findings are not ours to publish.** A maker copied a security review of the live product (unfixed weaknesses, a past incident) into a public result file. Check every new "known limits" or "from the X cell" section for what is not already public.
