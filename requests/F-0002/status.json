@@ -171,8 +171,8 @@
     }
   ],
   "flags": [
-    "Package: no delivery repository (Site__Delivery__F-0002-...) made; vault and mini site live in Site__Factory only.",
-    "Package: replicate.md not tried by anyone other than the owner.",
+    "Package: no delivery repository yet; it comes after F-0012 to F-0015's (conductor gen 4). Dinis may sign off with this gap in view.",
+    "Package: replicate.md: the critic tries the free steps only; the image step is to be marked \"not tried: a paid run (about US$0.14) needs Dinis's yes\" (conductor gen 4, 5 Dec).",
     "Scope: definition-of-done.md written after the fact (5 Dec); no map or mock.",
     "Repository: model images over 500 KB are in git, not a vault."
   ],
