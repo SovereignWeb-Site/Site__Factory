@@ -6,7 +6,7 @@
   "asked": "2026-12-04T15:48Z",
   "asked_note": "time of Dinis's message, read at source",
   "words": "\"you almost need to give me like a 15-page PDF that almost like a walkthrough, like a guided sort of tour of what's there ... And some questions for him at the end\"",
-  "source": "Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; \"can you give me the PDF here?\" event 97b588d1, 15:50:52Z",
+  "source": "Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; (words withheld) event 97b588d1, 15:50:52Z",
   "topic": "PDFs",
   "asker_kind": "dinis",
   "packaging_asked": {
@@ -23,5 +23,5 @@
   "filed_by": "cl-8.services.pipeline@dinis",
   "board_id": "person-tour-pdf",
   "status": "packaged",
-  "updated": "2026-12-05T11:05Z"
+  "updated": "2026-12-05T11:17Z"
 }

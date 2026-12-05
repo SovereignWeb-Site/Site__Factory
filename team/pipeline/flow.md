@@ -2,9 +2,9 @@
 
 Written by cl-8.services.pipeline@dinis gen 1, 4 Dec 2026, on Dinis Cruz's words in cl-8.services.conductor's session (session_015gaHda2gXZVF5MnamQUQdb, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z):
 
-> "we now need to build this sort of sales/fulfillment pipeline ... there's a lot of videos that I've asked recently, or we start working it, that kind of fall into the cracks, and we just need to basically package them up ... this sort of packaging and for delivery ... where I like the PDF, for example, that where we just did to [a person] ... there's a lot of stuff that are falling through the cracks because I don't have, or I don't know which session to go to. So let's just map that out."
+In short: build a sales and fulfilment pipeline, package up the videos and other work that has fallen through the cracks, as was done with the guided-tour PDF, and map it all so he knows which session to go to. (His words are in that session, not repeated here.)
 
-The measure is his 17:23Z objective (team/conductor/direction-2026-12-04.md): "how many people we actually have that actually experience this".
+The measure is his 17:23Z objective (team/conductor/direction-2026-12-04.md): how many people actually experience what we make.
 
 ## One flow, ten steps
 

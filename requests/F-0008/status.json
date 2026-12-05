@@ -4,17 +4,17 @@
   "who": "cl-8.padel.studio@dinis gen 2",
   "conductor": "cl-8.padel.conductor@dinis gen 6",
   "missing": "Dinis's yes to the proposal; the gen 1 session that asked him is archived, so the question waits in gen 2 (title 🟡 🙋).",
-  "next": "Dinis answers \"Shall we make the short tracking-model video from the AI-made demo clip?\" in the studio gen 2 session; then make, check, package.",
+  "next": "Dinis answers (words withheld) in the studio gen 2 session; then make, check, package.",
   "next_who": "Dinis, then cl-8.padel.studio gen 2",
   "needs_dinis": "Yes or no to the tracking-model video from the AI-made demo clip.",
   "sign_off": "awaiting Dinis",
   "history": [
     {
       "state": "stuck",
-      "at": "2026-12-05T11:05Z",
+      "at": "2026-12-05T11:17Z",
       "by": "cl-8.services.pipeline@dinis",
       "note": "filed from the pipeline board"
     }
   ],
-  "updated": "2026-12-05T11:05Z"
+  "updated": "2026-12-05T11:17Z"
 }

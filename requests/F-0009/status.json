@@ -4,17 +4,17 @@
   "who": "cl-8.padel.studio@dinis gen 2 (design); cl-8.padel.hub@dinis gen 2 (the page)",
   "conductor": "cl-8.padel.conductor@dinis gen 6",
   "missing": "Dinis's yes to the exact picture; the question sits in a session he may not return to.",
-  "next": "Dinis answers \"Do you approve the proposed coaches row exactly as in the picture I sent?\" in studio gen 2; then the hub keeper changes the page.",
+  "next": "Dinis answers (words withheld) in studio gen 2; then the hub keeper changes the page.",
   "next_who": "Dinis, then cl-8.padel.hub gen 2",
   "needs_dinis": "Approve the coaches row picture?",
   "sign_off": "awaiting Dinis",
   "history": [
     {
       "state": "stuck",
-      "at": "2026-12-05T11:05Z",
+      "at": "2026-12-05T11:17Z",
       "by": "cl-8.services.pipeline@dinis",
       "note": "filed from the pipeline board"
     }
   ],
-  "updated": "2026-12-05T11:05Z"
+  "updated": "2026-12-05T11:17Z"
 }
