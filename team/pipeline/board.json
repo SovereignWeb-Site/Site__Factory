@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T12:05Z",
+  "updated": "2026-12-05T12:12Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -339,13 +339,13 @@
       "next": "Critic and the Send cell check; then package; then Dinis.",
       "next_who": "cl-8.services.critic, then cl-8.services.sgsend gen 1",
       "needs_dinis": null,
-      "phase": 4,
-      "phase_name": "Check",
+      "phase": 5,
+      "phase_name": "Package",
       "phase_note": "",
       "flag": "pack v1 with the critic (6db2b81); facts checked with the Send cell",
       "done_means": "A sourced feature list, \"what you can buy today\" with unknowns marked, a demo video, a flow description, checked with the Send cell, signed off.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:47Z",
+      "phase_entered": "2026-12-05T12:12Z",
       "phase_history": [
         {
           "phase": 1,
@@ -370,6 +370,12 @@
           "at": "2026-12-05T11:47Z",
           "by": "cl-8.services.sgsend@dinis gen 1",
           "evidence": "sent to cl-8.services.critic gen 2 for review; definition-of-done.md written after the studio went live"
+        },
+        {
+          "phase": 5,
+          "at": "2026-12-05T12:12Z",
+          "by": "cl-8.services.critic@dinis gen 2",
+          "evidence": "Check passed: ready for Dinis at e99faf5 (review/critic.md final section, fb40bd2)"
         }
       ],
       "feedback": [
