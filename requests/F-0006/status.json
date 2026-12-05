@@ -16,5 +16,18 @@
       "note": "filed from the pipeline board"
     }
   ],
-  "updated": "2026-12-05T11:22Z"
+  "updated": "2026-12-05T11:51Z",
+  "phase": 3,
+  "phase_name": "Make",
+  "flag": "stuck: re-render needed; questions for Dinis on review, account, music, vault",
+  "version": 1,
+  "phase_history": [
+    {
+      "phase": 3,
+      "at": "2026-12-05T11:50Z",
+      "by": "cl-8.services.pipeline-2@dinis",
+      "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+    }
+  ],
+  "feedback": []
 }

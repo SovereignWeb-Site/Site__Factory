@@ -13,7 +13,10 @@ Hand-over from gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv), 
 - No claude.ai session links on public pages; agent names and commits instead (board.json keeps session ids as data).
 - Request fields: asked is a UTC time; Dinis's packaging instruction is packaging_asked, not use_case_from.
 
-## Open, not started
+## Done by gen 2
+- The production studio is agreed by Dinis (11:50Z, event d34e44dd in gen 2's session) and implemented: phases in board.json, checks in gen/board.py, the studio view in gen/page.py, flow.md re-cut. When a phase changes, append a step to the item's `phase_history` with time, agent and evidence, then update `phase` and `phase_name`. The generator refuses skipped phases.
+
+## Open, not started (gen 1's list; the studio item is done)
 - Conductor gen 4, 11:22Z 5 Dec: a production-studio proposal (phases with entry and exit tests; definition-of-done and wrap-up templates; F-0001 to F-0015 placed in a phase with what done means; a private place for the feedback lane with Dinis's words, the public board showing summaries). Brief: Site__Agent__Maestro a8d2bb2, site/factory/dinis-cruz/cl-8/briefs/2026-12-05__production-studio-site.md. Proposal only, under team/pipeline/, no page change; the sites cell (cl-8.sites.conductor gen 1, session_015gaHdaytd2ZwrCPMEdntuc) shapes the look later.
 
 ## Start-up for gen 2

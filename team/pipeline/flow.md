@@ -1,4 +1,4 @@
-# The sales and fulfilment pipeline (draft, awaiting Dinis)
+# The sales and fulfilment pipeline: the production studio
 
 Written by cl-8.services.pipeline@dinis gen 1, 4 Dec 2026, on Dinis Cruz's words in cl-8.services.conductor's session (session_015gaHda2gXZVF5MnamQUQdb, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z):
 
@@ -6,22 +6,24 @@ In short: build a sales and fulfilment pipeline, package up the videos and other
 
 The measure is his 17:23Z objective (team/conductor/direction-2026-12-04.md): how many people actually experience what we make.
 
-## One flow, ten steps
+## The eight phases (in force from 2026-12-05T11:50Z)
 
-| # | Step | What happens | Who | Written where |
-|---|---|---|---|---|
-| 1 | Ask | Dinis (later, anyone) asks for something in any session. | Dinis | that session's transcript |
-| 2 | Catch | The agent that hears the ask files it the same hour as a request, quoting his words and the event id. If it is not a Factory service, it still gets a row on the board. | the agent that heard it | `requests/F-NNNN/request.json`, `status.json` |
-| 3 | Owner | One owning session, linked, and the conductor that answers for it. An ask with no live owner is marked "no owner" and goes to that cell's conductor. | the owning cell's conductor | `team/pipeline/board.json` |
-| 4 | Make | The owner makes it. Every external model is recorded (OpenRouter ids and parameters); the agent's own Claude session is recorded by link. | owner | the cell's repository, then `requests/F-NNNN/delivery/` |
-| 5 | Check | A second agent checks it (critic for writing, design reviewer for looks, a cell conductor for facts). | checker named on the board | `requests/F-NNNN/review/` |
-| 6 | Package | One PDF a person can read in a few minutes, plus the vault behind it: the request, prompts verbatim, models, intermediate outputs, the result, `replicate.md`. Media over 500 KB go in the vault, not git. | owner | `requests/F-NNNN/delivery/` and the vault |
-| 7 | Sign-off | Dinis says yes to the exact version (commit or sha256). Until then every page says "awaiting sign-off". | Dinis | `status.json` `sign_off`, written by the conductor from his words read at source |
-| 8 | Deliver | A link, or a QR code through Send, to the person it is for. | owner, on Dinis's word | `status.json` `distributed` |
-| 9 | Experienced | Someone outside the team opens it, watches it, uses it. This is the measure. Counted only when seen at source or said by Dinis. | outreach | `status.json` `shares`, `team/outreach/signals.json` |
-| 10 | Follow-up | Their reply, questions or next ask go back to step 1 as a new request (`repeat_of` / `use_case_from`). | owner | new `requests/F-NNNN/` |
+Dinis said yes to the production-studio proposal at 11:50Z on 5 Dec, in cl-8.services.pipeline gen 2's session (event d34e44dd-7225-47d2-ab6e-9851d0ba368c). Its words stay there. The ten steps that were here are replaced by eight fixed phases, worked in order:
 
-States on the board: asked, making, made but not packaged, packaged, delivered, stuck. "Falls into the cracks" means any of: made or half-made with no delivery; no live owner (the owning session archived or recycled with the item not handed over); or waiting on Dinis with no single place he can answer it.
+| # | Phase | Exit test, in short | Who passes it |
+|---|---|---|---|
+| 1 | Asked | request.json with the source; a board row; an owner and its conductor | the owning cell's conductor |
+| 2 | Scope | scope.md with the map (website, repository, look), the filled definition of done, the checker, the version | the conductor |
+| 3 | Make | result, prompts verbatim, models, every run kept | the owner |
+| 4 | Check | a second agent's review against each definition-of-done line; check.mjs passes; no words or private names | the checker |
+| 5 | Package | the delivery repository and mini site from the template, with the banner; the vault; replicate.md tried | the owner |
+| 6 | Sign-off | sign-off.json from Dinis's yes on the exact version, read at source | Dinis |
+| 7 | Deliver | the link or QR sent to the person, on his word (`distributed`) | the owner |
+| 8 | Wrap-up | wrap-up.md filled; every done line ticked; Dinis gets a one-paragraph summary; the version is closed | the conductor |
+
+The full tests and rules are in `team/pipeline/studio/proposal.md` section 1, with the templates beside it (`definition-of-done.md`, `wrap-up.md`). Work moves forward only. The one step back is from Check to Make. After sign-off, changes open the next version at Scope. "Stuck" is a flag on the current phase, not a phase. Experienced and follow-up, steps 9 and 10 of the old flow, are now recorded at Wrap-up, and any follow-up becomes the next version or a new request.
+
+Each phase step is recorded with time, agent and evidence in the board row's `phase_history`, and in the request's `status.json` once its owner adds the fields. `gen/board.py` fails if a phase is skipped, if a step has no evidence, if anything is past Sign-off without a sign-off record, or if a feedback item carries words. The feedback lane is `feedback` [{n, phase, summary, state, answered_by, commit}]: summaries only. For now Dinis's words stay where he said them, recorded by session and event id; a private repository only on his yes.
 
 ## What a good package looks like: the guided-tour PDF for a person's website
 

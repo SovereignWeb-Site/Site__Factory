@@ -2,10 +2,30 @@
 # from board.json itself. board.json is the source: edit items there (summaries only, never Dinis's words);
 # request.json "words" are kept from the existing files and never copied into board.json.
 # Usage, from the repository root:  NOW=$(date -u +%Y-%m-%dT%H:%MZ) python3 team/pipeline/gen/board.py
-import json, os
+import json, os, sys
 NOW = os.environ["NOW"]
 P = "team/pipeline/board.json"
 board = json.load(open(P)); board["updated"] = NOW
+# Studio checks (team/pipeline/studio/proposal.md section 6.3): phases fixed and in order, never skipped, each pass with
+# evidence; nothing past Sign-off without a sign-off record; the feedback lane holds summaries only, never words.
+PH = board["phases"]; errs = []
+for it in board["items"]:
+  if "phase" not in it:
+    if not it.get("kind"): errs.append(f"{it['id']}: neither a phase nor a kind")
+    continue
+  n, hist = it["phase"], it.get("phase_history", [])
+  if not (1 <= n <= len(PH)) or it.get("phase_name") != PH[n-1]: errs.append(f"{it['id']}: phase {n} and name {it.get('phase_name')} disagree")
+  steps = [h["phase"] for h in hist]
+  if not hist or steps[-1] != n: errs.append(f"{it['id']}: phase_history does not end at phase {n}")
+  for a, c in zip(steps, steps[1:]):
+    if not (c == a + 1 or (a == 4 and c == 3)): errs.append(f"{it['id']}: phase {a} to {c} skips or goes back (only Check to Make may go back)")
+  for h in hist:
+    if not (h.get("at") and h.get("by") and h.get("evidence")): errs.append(f"{it['id']}: a phase step without at, by and evidence")
+  if n > 6 and not (it.get("request") and os.path.exists(f"requests/{it['request']}/sign-off.json")) and not it.get("sign_off_source"):
+    errs.append(f"{it['id']}: past Sign-off with no sign-off record")
+  for fb in it.get("feedback", []):
+    if any("words" in k for k in fb): errs.append(f"{it['id']}: feedback item {fb.get('n')} has a words field (summaries only)")
+if errs: print("\n".join(errs)); sys.exit(1)
 with open(P, "w") as f: json.dump(board, f, indent=2, ensure_ascii=False); f.write("\n")
 MINE = ("F-0006", "F-0007", "F-0008", "F-0009", "F-0010")
 for it in board["items"]:
@@ -17,6 +37,7 @@ for it in board["items"]:
             conductor=it["conductor"], status=it["state"], updated=NOW)
   st.update(state=it["state"], who=it["owner"], conductor=it["conductor"], missing=it["missing"], next=it["next"],
             next_who=it["next_who"], needs_dinis=it["needs_dinis"], updated=NOW)
+  st.update({k: it[k] for k in ("phase", "phase_name", "flag", "version", "phase_history", "feedback") if k in it})
   for n, o in (("request.json", rq), ("status.json", st)):
     with open(f"{d}/{n}", "w") as f: json.dump(o, f, indent=2, ensure_ascii=False); f.write("\n")
 print(len(board["items"]), "items")
