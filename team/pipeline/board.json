@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T12:12Z",
+  "updated": "2026-12-05T12:13Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -342,7 +342,7 @@
       "phase": 5,
       "phase_name": "Package",
       "phase_note": "",
-      "flag": "pack v1 with the critic (6db2b81); facts checked with the Send cell",
+      "flag": "waiting: the delivery repository needs Dinis to merge cl-8.factory's IaC branch; v1 and its open points are with Dinis",
       "done_means": "A sourced feature list, \"what you can buy today\" with unknowns marked, a demo video, a flow description, checked with the Send cell, signed off.",
       "version": 1,
       "phase_entered": "2026-12-05T12:12Z",
