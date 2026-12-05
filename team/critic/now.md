@@ -17,9 +17,11 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-04 20:05Z: F-0011 engine-room briefing reviewed at 89a4881. Verdict: ready with small fixes; all 92 quotes on their pages. requests/F-0011/review/critic.md.
 - 2026-12-04 19:50Z: F-0011 re-checked at e1bf3b9. Verdict: ready for Dinis. requests/F-0011/review/critic-2.md.
 - 2026-12-05 11:20Z: F-0013 Audio Genius reel v1 reviewed at 9290706. Verdict: needs revision (privacy): the live page publishes Dinis's private remarks and the draft reel; the reel itself is faithful. requests/F-0013/review/critic.md.
+- 2026-12-05 11:13Z: F-0013 must-fixes confirmed at fc10155 and on the live site.
+- 2026-12-05 11:20Z: hand-over written for gen 2 (restart.md, brief-critic-2.md); recycling at the conductor's request.
 
 ## Next
-- Re-check F-0013 when revised; the next delivery.
+- Gen 2 picks up from team/critic/restart.md. Gen 1 vouches for gen 2's key, then retires.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
