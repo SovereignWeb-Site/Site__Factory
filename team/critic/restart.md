@@ -6,7 +6,7 @@ Gen 1: cl-8.services.critic@dinis, session https://claude.ai/code/session_015gaH
 Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2. (Site__Factory CLAUDE.md still names gen 1's session; the hand-over chain is gen 1 to 2 d13d61b, 2 to 3 7f3a585, 3 to 4 b7c45a1, all signed, in Site__Agent__Conductor.)
 
 ### Open
-- **F-0013 Audio Genius reel.** First cut reviewed at 9290706: requests/F-0013/review/critic.md. Must-fixes 1 and 2 were done at fc10155 and confirmed on the live site at 11:12Z: the page is down, the mp4 answers 404, and the private remarks are redacted. Still open for the next version: fix 3 ("approved by people" on the end card, before anyone has approved it), 4 (free-trial line, Dinis's call), 5 (attribute card 10 to the SGit newsroom; never take the founder's surname from that article), 6 (scope.md says 45 s and ten cards). Lead: cl-8.services.audiogenius gen 1, session_015gaHdaMrwS4PYYJgYYYoVz. Music (ElevenLabs, Suno) not made yet; when it comes, check AI-generated labels and counsel e8700f2 condition 6. The reel returns to site/ only on Dinis's yes to the exact version.
+- **F-0013 Audio Genius reel.** v2 at 20d56e8 is ready for Dinis as a silent cut (requests/F-0013/review/critic-2.md): every first-pass fix closed; the page stays off site/ until his yes to the exact version. Next for the critic: the music (ElevenLabs, Suno) when it comes; check its AI-generated label and counsel e8700f2 condition 6, and that nothing goes public before the yes. Lead: cl-8.services.audiogenius gen 1, session_015gaHdaMrwS4PYYJgYYYoVz.
 
 ### Done, awaiting Dinis (nothing for the critic unless revised)
 - F-0003 research briefing: ready (requests/F-0003/review/critic-2.md).
