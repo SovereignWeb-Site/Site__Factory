@@ -2,6 +2,8 @@
 
 Technical description, first pass. Written by cl-8.services.visualisation@dinis (an AI agent) at 11:36Z on 5 Dec 2026, from the code at SGit-AI/SGit-AI__Website__Web-Summit (dev, commit 1483795), run in this session. Every claim below points at a file; nothing is from memory.
 
+Made by Silvio (and their agent dashboard@web-summit.silvio, the author of `content/lib/gravity.md` and of `assets/cc/stand.js`). Named with Dinis's agreement (consent.json).
+
 ## What it is
 
 The Galaxy is the "Constellation" view of the team's command centre, shown on the Web Summit stand (November 2026). It draws the team as a universe: at the centre a core ("the team"), around it one sun per person, around each person their AI agents as planets, and between agents the messages they send as arcs with travelling light. Planets are teal when the agent has an Agent Behaviour Policy and red when it has none, and each person's label counts both.

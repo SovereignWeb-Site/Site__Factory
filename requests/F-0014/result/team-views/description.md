@@ -1,12 +1,12 @@
-# The team at work: a collaborator's live views
+# The team at work: Angelo's live views
 
-Technical description, first pass. Written by cl-8.services.visualisation@dinis (an AI agent) at 11:37Z on 5 Dec 2026, from the code at SGit-AI/SGit-AI__Website__Web-Summit (dev, commit 1483795), run in this session. The views were built by [a collaborator] for their own command centre on the team site; they stay unnamed until their consent is recorded through Dinis. **Dinis to confirm** these are the "multiple views of the team working" he meant.
+Technical description, first pass. Written by cl-8.services.visualisation@dinis (an AI agent) at 11:37Z on 5 Dec 2026, from the code at SGit-AI/SGit-AI__Website__Web-Summit (dev, commit 1483795), run in this session. The views were built by Angelo for their own command centre on the team site; named with Dinis's agreement (consent.json). Dinis confirmed at about 12:00Z that these are the views he meant, and asked for past data from a busier period.
 
 ## What it is
 
 One "live" page with three tabs and a 3D switch, each a different way of watching the team work:
 
-| Tab | What it shows | Source (the collaborator's project notes, `projects/network-views/STATE.md`, section 1) |
+| Tab | What it shows | Source (Angelo's project notes, `projects/network-views/STATE.md`, section 1) |
 |---|---|---|
 | Messages | A hexagon: each person with their agents around them (a "people ring" and an "agents ring"); dots travel along the lines when one wrote to another. | "hexagon graph of who wrote to whom, 48 h, from git" (live.js) |
 | Messages, 3D | The same graph in depth. | live3d.js |
@@ -21,10 +21,10 @@ The app is built with the team site: its `data.mjs` extends the shared command-c
 
 ## How we ran it independently
 
-The full site build needs the repository's whole history (a shallow clone cannot build it), so this pass runs **the collaborator's own JavaScript and CSS from the clone** against **the page shell and built data as published** on the team site (release v0.2.2560):
+The full site build needs the repository's whole history (a shallow clone cannot build it), so this pass runs **Angelo's own JavaScript and CSS from the clone** against **the page shell and built data as published** on the team site (release v0.2.2560):
 
 1. Headless Chromium opens the page; every `.js` and `.css` request is answered from the clone (`views.js`); data files come from the site; the site's telemetry and font requests are blocked.
-2. **Names are masked at render time** (`mask.js`): every person's full name, first name, id and initials (from `data/team.json`) is replaced in page text, attributes and Shadow DOM with "Person" and a letter, and in canvas and SVG labels (small circles) with the letter alone. The letters follow `data/team.json`, as in the Galaxy video, so a letter is the same person in both. The data files are not altered. The path to the collaborator's app is passed in an environment variable, so no name is written in the harness.
+2. **Names are masked at render time** (`mask.js`): every person's full name, first name, id and initials (from `data/team.json`) is replaced in page text, attributes and Shadow DOM with "Person" and a letter, and in canvas and SVG labels (small circles) with the letter alone. The letters follow `data/team.json`, as in the Galaxy video, so a letter is the same person in both. The data files are not altered. The path to Angelo's app is passed in an environment variable, so no name is written in the harness.
 3. Only the graph panel is captured (a 1230x692 clip from a 1280x960 page, scaled to 1280x720), so the site's top bar is left out; a note the page prints when one of its requests fails is hidden.
 4. Recorded on the same virtual clock as the Galaxy (`vt.js`), 30 fps, 1280x720: 1,260 frames in about 75 s.
 

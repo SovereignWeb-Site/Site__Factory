@@ -1,4 +1,4 @@
-// Runs the collaborator's command-centre app: its JavaScript and CSS from the local clone (ws/), the page shell and the
+// Runs Angelo's command-centre app: its JavaScript and CSS from the local clone (ws/), the page shell and the
 // built data as published on the team site. Names are masked at render time (mask.js); telemetry is blocked.
 // Usage: VIEW_PATH=people/<id>/app/ node views.js     (the path is given privately, so no name is written here)
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');

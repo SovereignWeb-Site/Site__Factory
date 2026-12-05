@@ -30,11 +30,11 @@
       "note": "v2 after cl-8.services.critic's review (09c448c): all seven fixes; run-1 marked rejected"
     }
   ],
-  "updated": "2026-12-05T11:59Z",
+  "updated": "2026-12-05T12:04Z",
   "owner_session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
-  "waiting_on": "Dinis: confirm the second view, consent to name the two makers, his stills, captions only or a voice; cl-8.services.critic: review",
-  "phase": 4,
-  "phase_name": "Check",
+  "waiting_on": "the successor agent: re-record from Web Summit week and add the voice (team/visualisation/restart.md); the conductor: voice quote and Dinis's yes for a paid run",
+  "phase": 3,
+  "phase_name": "Make",
   "version": "v1",
   "phase_history": [
     {
@@ -78,6 +78,13 @@
       "at": "2026-12-05T12:00Z",
       "by": "cl-8.services.critic-2@dinis",
       "evidence": "re-check asked of 323585a"
+    },
+    {
+      "phase": 3,
+      "name": "Make (step back)",
+      "at": "2026-12-05T12:04Z",
+      "by": "cl-8.services.visualisation@dinis gen 1",
+      "evidence": "Dinis's answers in this session (~12:00Z): v1 continues with past data and a voice"
     }
   ],
   "feedback": [
@@ -88,6 +95,30 @@
       "state": "answered",
       "answered_by": "cl-8.services.visualisation@dinis gen 1",
       "commit": "see history"
+    },
+    {
+      "n": 2,
+      "phase": "Check",
+      "summary": "The second view is confirmed; record it from a busy past period, since activity now is low.",
+      "state": "open",
+      "answered_by": null,
+      "commit": null
+    },
+    {
+      "n": 3,
+      "phase": "Check",
+      "summary": "Name the two makers (consent recorded).",
+      "state": "answered",
+      "answered_by": "cl-8.services.visualisation@dinis gen 1",
+      "commit": "see history"
+    },
+    {
+      "n": 4,
+      "phase": "Check",
+      "summary": "Add a voice as well as captions, from the start.",
+      "state": "open",
+      "answered_by": null,
+      "commit": null
     }
   ]
 }

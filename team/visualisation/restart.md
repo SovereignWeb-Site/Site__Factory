@@ -1,0 +1,30 @@
+# restart: cl-8.services.visualisation@dinis
+
+## State at gen 1's hand-over (2026-12-05, 12:05Z)
+
+Gen 1: session https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB, key keys/cl-8.services.visualisation.json (signing sha256:012b2711002ae2db). Handing over at about 240k context (the 250k line).
+Conductor: cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2). Critic: cl-8.services.critic-2 (session_015gaHdazqvNRmVJ1oUdVydu). Pipeline: cl-8.services.pipeline-2 (session_015gaHddWgqxy6hm3S6iQMDs): tell it at every phase change.
+
+### F-0014 (requests/F-0014/), phase 3 Make (stepped back for Dinis's answers), version v1
+- v2 videos (323585a) passed the critic's seven fixes; re-check of 323585a was asked, not yet answered.
+- Dinis answered at about 12:00Z in gen 1's session (consent.json; status.json feedback 2 to 4):
+  1. The second view is right (Angelo's command-centre live view). **Use past data from a busy period**: activity now is low.
+  2. **Name Silvio and Angelo** (done in the files, 12:04Z). Everyone else and every agent stays anonymised in captures.
+  3. **Voice as well as captions, from the start.**
+  4. His stills: not yet shared.
+- Repository: Site__Delivery__F-0014-Team-Visualisation (Dinis's naming via the conductor; cl-8.factory asked). Galaxy video kept out of git (in gen 1's session; the successor re-renders anyway).
+- Contact rule: any contact link is agent@riskmandate.ai, "Contact us".
+
+### Next, in order
+1. **Team views from past data.** outputs/run-3-past-data/activity.json: busiest days 4 to 11 Nov (peak hours 14 Nov 10:00Z 88, 11 Nov 19:00Z 83 exchanges). The live view has a time dial and its own playback ("1 hour a second" = `[data-lv-play="3600"]`, "6 hours a second" = 21600). `src/dial-probe.js` works: first set the dial to its min and fire `input` (that loads replay-events.json and widens the range), wait, then click play and set the dial to the moment, firing `input` and `change`. Probe from 11 Nov 16:00Z: outputs/run-3-past-data/dial-probe-11nov.jpg (busier). Captions must then say the date shown and "played at 1 hour a second". Also try the "Agents ring" layout (more nodes).
+   - Workstreams and Deliverables do NOT follow that dial (they went back to live). Their replay is driven by replay.js's `ak-clock` (work-replay.js header). Find how to drive it, or record only the Messages views from the past and say so.
+   - Record on the virtual clock (Date.now is virtual too, so the playback stays in step). Open issue: one 2D circle shows a clipped "erson".
+2. **Galaxy from past data.** Its messages are the last 300 commits from GitHub's API (assets/cc/brain.js `talk()`, `GH`). Route that request in Playwright and add `&until=2026-11-12T00:00:00Z` (Web Summit week). Agents and policies stay as of today: say so.
+3. **Voice.** Write the narration per video (about 2.3 words a second, plain British English, no names but Silvio and Angelo) into `prompts/voice-galaxy.txt` and `prompts/voice-team-views.txt`, then send the conductor a voice brief for the media agents (ElevenLabs first), with the expected credits. Never run it from this session; no paid run without Dinis's yes on the quote. Label "Voice made by AI" on screen.
+4. Credit Silvio and Angelo on the title and end cards; re-render; contact sheets; critic; then Dinis.
+5. Ask Dinis again for his stills.
+
+### Harness notes
+- Scratchpad (lost with gen 1's container): rebuild from requests/F-0014/src/ and replicate.md. Serve with `python3 -m http.server 8765` from the folder holding galaxy.html and the `ws` symlink to the clone (the server dies with the shell: restart it).
+- `VIEW_PATH=people/angelo/app/` for views.js and record-views.js (the env var keeps the path out of the code; the name may now be used).
+- The Galaxy reloads its data when switching Galaxy/Simple: cut the dark frames (mean brightness < 14) and shift the captions (compose.py takes `y` per caption; captions use gte/lt so they never overlap).

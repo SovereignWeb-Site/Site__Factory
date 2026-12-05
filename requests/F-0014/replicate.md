@@ -21,7 +21,7 @@ VIEW_PATH=people/<id>/app/ node record-views.js   # frames-views4/ (1,260, the g
 python3 -I compose.py captions-views.json frames-views4 views.mp4
 ```
 
-The captions files are `outputs/run-1-*/captions.json`. The data is read live, so the counts change with the team: this pass read 6 people, 117 agents, 94 with a policy (11:21 to 11:27Z, 5 Dec 2026); the collaborator's views read release v0.2.2560.
+The captions files are `outputs/run-1-*/captions.json`. The data is read live, so the counts change with the team: this pass read 6 people, 117 agents, 94 with a policy (11:21 to 11:27Z, 5 Dec 2026); Angelo's views read release v0.2.2560.
 
 Check before sharing: look at every caption against the frames, and at a contact sheet of the frames for any name (the masking covers page text, attributes, Shadow DOM and canvas text, not text baked into images).
 

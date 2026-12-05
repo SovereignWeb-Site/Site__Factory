@@ -3,7 +3,7 @@
 All times UTC, 5 Dec 2026. One agent, cl-8.services.visualisation@dinis gen 1 (https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB).
 
 1. **11:19** Started by cl-8.maestro gen 10 for cl-8.services.conductor gen 4. Signing key made and committed alone (af6a92d).
-2. **11:21 to 11:25** Sources found by reading, not guessing: the Galaxy case-study repository (a film record, not the code); the live Galaxy page names its source repository, SGit-AI/SGit-AI__Website__Web-Summit; in it, the Gravity library, its team adapter and the live reader; a collaborator's network-views project naming their live views; the published Reel of 24 Nov.
+2. **11:21 to 11:25** Sources found by reading, not guessing: the Galaxy case-study repository (a film record, not the code); the live Galaxy page names its source repository, SGit-AI/SGit-AI__Website__Web-Summit; in it, the Gravity library, its team adapter and the live reader; Angelo's network-views project naming their live views; the published Reel of 24 Nov.
 3. **11:21** The Galaxy run from the clone in headless Chromium: 6 people, 117 agents; 8.4 fps measured at 1280x720. Too slow for a live recording, so a virtual clock (vt.js) was written.
 4. **11:23** Every tab captured once. Found: one person's id still showed in the Conversation tab, because only labels had been replaced. Fixed by remapping every id before drawing; the probe images with the leak were not kept.
 5. **11:24 to 11:33** The Galaxy recorded frame by frame (1,560 frames, 520 s). The first attempt's clicks missed (wrong selectors) and was stopped; rerun with selectors found by probing the page. Switching back to Galaxy reloads the data, so 40 frames of a loading screen were cut.

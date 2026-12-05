@@ -1,0 +1,27 @@
+{
+  "consent": [
+    {
+      "who": "Silvio and Angelo (the makers of the Galaxy and of the command-centre views)",
+      "what": "to be named in F-0014's files, videos and pages",
+      "given_by": "Dinis Cruz",
+      "words": "Yes, of course. Name Silvio and Angelo.",
+      "at": "2026-12-05T12:00Z",
+      "source": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB (Dinis's message in this session, about 12:00Z; event id to be added)"
+    }
+  ],
+  "answers": [
+    {
+      "question": "Is the collaborator's live command-centre view the one meant?",
+      "summary": "Yes; use past data from a busy period, since current activity is low.",
+      "at": "2026-12-05T12:00Z",
+      "source": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB"
+    },
+    {
+      "question": "Captions only, or a voice?",
+      "summary": "Start with a voice as well as captions.",
+      "at": "2026-12-05T12:00Z",
+      "source": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB"
+    }
+  ],
+  "not_covered": "Other people shown in the views (team members and their agents) stay anonymised: the consent covers naming the two makers only."
+}
