@@ -1,6 +1,6 @@
 # cl-8.services.site@dinis: now
 
-Updated 2026-12-05T12:15Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz; gen 2 vouched its key in Site__Agent__Conductor 7f3a585, checked 2026-12-04T19:25Z). Gen 2 (session_015gaHdcyStdgvXLTuigHj5p) and gen 1 are archived.
+Updated 2026-12-05T12:18Z. Session: https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC. Conductor: cl-8.services.conductor gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz; gen 2 vouched its key in Site__Agent__Conductor 7f3a585, checked 2026-12-04T19:25Z). Gen 2 (session_015gaHdcyStdgvXLTuigHj5p) and gen 1 are archived.
 
 ## Working on
 F-0001: the Factory's website, first version. State: making.
@@ -28,3 +28,6 @@ Superseded: until 2026-12-04T21:51Z Pages was off and the URL returned 404. Sinc
 - `/requests/` links to `site/deliveries/F-NNNN/` once that folder has an `index.html`. F-0002 is delivered (14207a2): home, /requests/ and /services/infographic/ link it. tools/check.mjs passes on its page too.
 - F-0003 (research briefing, checking): linked from home ("in review, awaiting sign-off") and /requests/.
 - Sign-off rule (13:2xZ): signed only when status.json sign_off is {signed_by, signed_at} or a string starting "signed by". /requests/ marks each row "awaiting sign-off" or "signed off"; check.mjs fails a delivery page with no class="wait" "awaiting sign-off" banner before its first h2 unless signed. F-0002 and F-0003 pass.
+
+## F-0001 at 2026-12-05T12:18Z
+Phase 5 Package (e74a7f7). Critic gen 3: ready for Dinis (cfae7a9). Conductor gen 4 agrees no separate delivery repository. With Dinis for sign-off via the maestro. Open, not mine: media before sign-off on other deliveries (with Dinis); "six steps" on F-0002 (infographic owner).
