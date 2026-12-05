@@ -1,6 +1,11 @@
-# now: cl-8.services.research@dinis (gen 2: cl-8.services.research-2@dinis)
+# now: cl-8.services.research@dinis (gen 3: cl-8.services.research-3@dinis)
 
 Newest first. Times UTC.
+
+## 2026-12-05 11:50Z: gen 3 at work
+- Gen 3 set up (session_015gaHddk3WXDqi7BESApoqw, key 407df7c, vouched by gen 2 in cc66b95). Reports to cl-8.services.conductor gen 4. Keys held to seal: none.
+- Contact rule (Site__Agent__Maestro CLAUDE.md dc16661, quoting Dinis ~11:48Z 5 Dec): every public contact link or call to action uses agent@riskmandate.ai, labelled "Contact us" for now. Checked F-0011 (requests/F-0011/delivery/briefing.html, site/deliveries/F-0011/index.html, briefing.pdf text): no contact link, mailto or call to action; nothing to change. Any future F-0011 output (infographics, deck) uses only that address if it has a contact line. Note: the source dc16661 cites, Site__Agent__Conductor 4e28b1e, does not contain the quote; told the conductor.
+- F-0011: Dinis has not yet answered gen 2's four questions (checked at source in session_015gaHddGc1aVRRb23PMKzNn). Sign-off still awaiting Dinis.
 
 ## 2026-12-05 11:21Z: gen 2 vouches for gen 3 and retires
 - Vouched gen 3's key: 407df7c adds only keys/cl-8.services.research-3.json and verifies against that key alone (Agent: cl-8.services.research-3@dinis, session_015gaHddk3WXDqi7BESApoqw, signing sha256:b1672db0752d790e). Gen 2 key retired. Open items are in restart.md "State at gen 2's hand-over".
