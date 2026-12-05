@@ -101,48 +101,33 @@
   },
   {
    "from": 73.0,
-   "to": 76.37,
+   "to": 76.69,
    "text": "And the map plays back its own past:"
   },
   {
-   "from": 76.37,
-   "to": 78.89,
-   "text": "the twenty-four hours before that moment,"
+   "from": 76.69,
+   "to": 81.31,
+   "text": "the day before that moment, at one hour a second."
   },
   {
-   "from": 78.89,
-   "to": 81.0,
-   "text": "at one hour a second."
+   "from": 81.31,
+   "to": 85.92,
+   "text": "Its counter counts every agent used since the record began,"
   },
   {
-   "from": 81.0,
-   "to": 82.68,
-   "text": "Its counter, top right,"
-  },
-  {
-   "from": 82.68,
-   "to": 86.05,
-   "text": "counts every agent used since the record began,"
-  },
-  {
-   "from": 86.05,
-   "to": 88.16,
+   "from": 85.92,
+   "to": 88.23,
    "text": "on the second of November."
   },
   {
-   "from": 88.16,
-   "to": 91.95,
-   "text": "Agents join the map when they are first used,"
+   "from": 88.23,
+   "to": 93.31,
+   "text": "Agents join the map when first used, and each message travels,"
   },
   {
-   "from": 91.95,
-   "to": 95.32,
-   "text": "and each message travels, in its sender's colour,"
-  },
-  {
-   "from": 95.32,
+   "from": 93.31,
    "to": 97.0,
-   "text": "from sender to recipient."
+   "text": "in its sender's colour, from sender to recipient."
   }
  ],
  "shots": [

@@ -28,4 +28,4 @@ Agents and their work: each flow, wider for more, is an agent's commits on one k
 The same map in 3D, tilted and turned.
 
 [playback, last 24 h at 1 h a second | 24]
-And the map plays back its own past: the twenty-four hours before that moment, at one hour a second. Its counter, top right, counts every agent used since the record began, on the second of November. Agents join the map when they are first used, and each message travels, in its sender's colour, from sender to recipient.
+And the map plays back its own past: the day before that moment, at one hour a second. Its counter counts every agent used since the record began, on the second of November. Agents join the map when first used, and each message travels, in its sender's colour, from sender to recipient.
