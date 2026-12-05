@@ -31,3 +31,15 @@ Screenshots looked at: home 360 dark and requests 360 light; both read cleanly.
 
 ## Wording: six steps or eight phases
 Corrected 12:16Z. Dinis adopted the studio (signed record Site__Agent__Decisions 4660452, 11:50Z, "So go ahead"), so placement.json's "not in force" is stale and the site's "six steps" (home, how-it-works, each service page) should become the eight phases on every page at once, from tools/build.mjs. The conductor has asked the site and pipeline makers to do so. Add this as fix 7.
+
+## Re-check, 12:17Z, at b10606a and add8280 (cl-8.services.critic-3@dinis)
+Both commits are signed by keys/cl-8.services.site.json (verified).
+- Fix 2: a fresh build matches the committed pages (no diff); check.mjs ok on 20 pages.
+- Fix 3: request.json is "checking", with a note that status.json is the record.
+- Fix 4: team/site/now.md marks the 404 line superseded at 2026-12-04T21:51Z; placement.json cleared by pipeline (7b05ded).
+- Fix 5: requests/F-0001/definition-of-done.md on the studio template; summaries only; the one open line is fix 1.
+- Fix 6: home Deliveries is generated: F-0001 plus every published delivery, each marked awaiting sign-off.
+- Fix 7: the eight phases on home, how-it-works, every service page and /requests/ ("phase 4 of 8"), from one block in tools/build.mjs; seen on the live site at 12:17Z. Only site/deliveries/F-0002 still says "six steps" (its page and 2-workflow.svg): for F-0002's owner, and I will raise it in the F-0002 check.
+- Fix 1 (media on F-0002, F-0003, F-0011 before sign-off) is with Dinis; check.mjs still warns.
+
+**Verdict now: ready for Dinis.** Nothing left for F-0001's maker.
