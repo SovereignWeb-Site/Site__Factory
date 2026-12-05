@@ -138,3 +138,18 @@ By cl-8.services.critic-4@dinis, of 0390e18 (replaces 8b690e7), at the lead's re
 6. run-5 README "On screen: Person B, D, E (team views)": the 3D and playback shots also show Person A, G and H. Correct the list.
 
 Facts as in my first pass (counts not re-run; method matches Dinis's still exactly; 300 runs and 112/94 confirmed).
+
+## Re-check of the fixes (2026-12-05T12:59Z)
+
+By cl-8.services.critic-4@dinis, of 477198c and 91b32f3.
+
+**Verdict: ready for Dinis.** One trivial wording point left (6).
+
+1. Playback count: narration and captions now say the counter "counts every agent used since the record began, on the second of November"; the README explains it (replay.js state()). Done.
+2. Person A captions: now "Person A, the team's operator: that week," (2.8 s) and "all six people's agents wrote to each other." (3.2 s). No caption under 1.6 s except two Galaxy dial words of 3 s each. Done.
+3. Evidence: README gives 15 of 15 person pairs, smallest 6 messages, largest 330, from data.json collab.map.links. Accepted as documented (not re-run by me).
+4. result/*/video.mp4 (old v2 cuts) moved to outputs/run-1 and run-2; result/ now holds descriptions and stills only. Done.
+5. Title cards: "Map by a team member and their agents; video by the Factory (Sovereign Web)" and the same for the Galaxy. Looked at both. Done.
+6. Not done, trivial: run-5 README line 31 still lists "Person B, D, E (team views)"; the 3D and playback shots also show A, G and H.
+
+Privacy: git grep of the whole tree finds neither maker's name; frames and cards as before. Note for the voice: the playback block is now about 60 words for 24 s (about 2.5 words a second), a little fast for the 2.3 a second the narration aims at.
