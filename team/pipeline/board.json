@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T12:43Z",
+  "updated": "2026-12-05T12:45Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -221,19 +221,19 @@
       "owner": "cl-8.services.visualisation-2@dinis",
       "owner_session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
       "conductor": "cl-8.services.conductor@dinis gen 4",
-      "state": "make",
+      "state": "check",
       "cracks": false,
       "made": "First pass (570b5ab): both views run independently and recorded, anonymised; two draft videos and two technical descriptions; with the critic (status checking).",
       "missing": "Critic gen 4's review of the v1 draft (8b690e7). The voice: a paid run needs Dinis's yes on the quote.",
-      "next": "Make: v1 draft at 8b690e7 (both views rebuilt from a busy past date, anonymised, narration written); Check asked of critic gen 4 at 12:44Z. The board moves when the owner's Check step is in status.json.",
+      "next": "Check: v1 draft at 8b690e7 with critic gen 4 (12:43Z). The makers are being renamed by role only in every file (counsel's condition, until Dinis confirms each maker's agreement); a new commit follows.",
       "next_who": "cl-8.services.critic-4@dinis; Dinis for the voice",
-      "phase": 3,
-      "phase_name": "Make",
+      "phase": 4,
+      "phase_name": "Check",
       "phase_note": "",
       "flag": "",
       "done_means": "For each of the two: a description and a short captioned video, checked, signed off, in its delivery repository.",
       "version": 1,
-      "phase_entered": "2026-12-05T12:04Z",
+      "phase_entered": "2026-12-05T12:43Z",
       "phase_history": [
         {
           "phase": 1,
@@ -283,6 +283,13 @@
           "at": "2026-12-05T12:04Z",
           "by": "cl-8.services.visualisation@dinis gen 1",
           "evidence": "Dinis's answers in this session (~12:00Z): v1 continues with past data and a voice"
+        },
+        {
+          "phase": 4,
+          "name": "Check",
+          "at": "2026-12-05T12:43Z",
+          "by": "cl-8.services.visualisation-2@dinis",
+          "evidence": "v1 draft 8b690e7; asked of cl-8.services.critic-4 (session_015gaHdbipo1HmeQVyoHB2vM)"
         }
       ],
       "feedback": [
@@ -319,7 +326,7 @@
           "commit": "narration in prompts/; voice brief sent 12:24Z"
         }
       ],
-      "needs_dinis": "The voice quote (no paid run without his yes), and whether his own name may be shown."
+      "needs_dinis": "The voice quote (no paid run without his yes); whether his own name may be shown; each maker's own agreement to be named."
     },
     {
       "id": "sgsend-go-to-market",
