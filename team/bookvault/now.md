@@ -6,8 +6,13 @@ Start prompt: SovereignWebsite/Site__Agent__Conductor dev 0d205f9, site/factory/
 Conductor: cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2), copying gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz) while it runs.
 Brief, Dinis's words verbatim: SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/2026-12-05__bookvault-deliverable.md (9a53702); copied into requests/F-0012/request.json.
 
+## Rules at the top
+- Contact address: every public contact link or call to action (post, end card, page) uses agent@riskmandate.ai, labelled "Contact us" (Dinis ~11:48Z 5 Dec; Site__Agent__Maestro CLAUDE.md dc16661, checked 11:51Z).
+
 ## Done
 - 2026-12-05 10:51Z: set up. Signing key committed (6e2f24d). F-0012 moved to "scoping, waiting for the recording".
+
+- 2026-12-05 11:52Z: contact rule applied: cut v0.2 (end card) and post v0.2, shown to Dinis.
 
 ## Next
 1. Done 11:03Z: recording received; cut v0.1 and post v0.1 made 11:12Z, sent to Dinis. Next: his look, critic, delivery page.

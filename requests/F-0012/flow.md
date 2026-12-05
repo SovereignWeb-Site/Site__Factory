@@ -8,3 +8,4 @@
 6. 11:08Z: portrait cut v0.1 (src/: captions.py, cards.html, render-cards.js, assemble.sh): cover line over the first 3.4 s, "Edited by AI" tag, his words as captions (cues of 64 characters or fewer, two lines), a code-drawn cutaway of the four API steps over 28.6 to 36.5 s, a 3.5 s end card with the AI labels. Loudness -14 LUFS.
 7. 11:11Z: LinkedIn post draft v0.1, every fact sourced.
 8. Next: Dinis's first look; the critic; the delivery page with the awaiting-sign-off banner.
+9. 11:52Z: Dinis's contact rule (Site__Agent__Maestro dc16661) applied: "Contact us: agent@riskmandate.ai" on the end card and in the post (v0.2).
