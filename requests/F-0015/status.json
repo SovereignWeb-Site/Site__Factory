@@ -105,5 +105,6 @@
       "summary": "seller: the legal entity is the company named at the checkout",
       "answer": "confirmed by signed record Site__Agent__Decisions 771a296; the pack names the seller as the checkout does"
     }
-  ]
+  ],
+  "flag": "waiting: the delivery repository needs Dinis to merge cl-8.factory's IaC branch; v1 and its open points are with Dinis"
 }
