@@ -23,6 +23,7 @@ for it in board["items"]:
   v = str(st.get("version", it.get("version", 1))); it["version"] = int(v.lstrip("v") or 1)
   it["phase_entered"] = st["phase_history"][-1]["at"][:16].rstrip("Z") + "Z" if st.get("phase_history") else it.get("phase_entered")
   if isinstance(it.get("flag"), list): it["flag"] = "; ".join(map(str, it["flag"]))
+  it["state"] = it["phase_name"].lower()  # the phase is the state: never a stale board or legacy word
 for it in board["items"]:
   if "phase" not in it:
     if not it.get("kind"): errs.append(f"{it['id']}: neither a phase nor a kind")
