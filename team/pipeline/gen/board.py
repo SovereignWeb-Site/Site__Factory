@@ -27,12 +27,13 @@ for it in board["items"]:
   n, hist = it["phase"], it.get("phase_history", [])
   if not (1 <= n <= len(PH)) or it.get("phase_name") != PH[n-1]: errs.append(f"{it['id']}: phase {n} and name {it.get('phase_name')} disagree")
   # Steps before the studio started (2026-12-05T11:50Z) were back-filled and are not held to the order; the first step
-  # at or after it is the placement. From then on: stay, one forward, or Check back to Make. A version restarts at Scope.
+  # at or after it is the placement. From then on: stay, one forward, or back to Make from Check, Package or Sign-off
+  # before sign-off passes (proposal rule 3: a change to the result goes back to Make). A version restarts at Scope.
   if not hist or hist[-1]["phase"] != n: warns.append(f"{it['id']}: phase_history does not end at phase {n} (owner to add the step)")
   live = [h for h in hist if h.get("at", "") >= "2026-12-05T11:50Z"]
   for a, c in zip(live, live[1:]):
     a, c = a["phase"], c["phase"]
-    if not (c in (a, a + 1) or (a == 4 and c == 3) or (c == 2 and a == 8)): errs.append(f"{it['id']}: phase {a} to {c} skips or goes back (only Check to Make may go back)")
+    if not (c in (a, a + 1) or (c == 3 and a in (4, 5, 6)) or (c == 2 and a == 8)): errs.append(f"{it['id']}: phase {a} to {c} skips or goes back (only Check to Make may go back)")
   for h in hist:
     if not (h.get("at") and h.get("by") and h.get("evidence")): errs.append(f"{it['id']}: a phase step without at, by and evidence")
   if n > 6 and not (it.get("request") and os.path.exists(f"requests/{it['request']}/sign-off.json")) and not it.get("sign_off_source"):

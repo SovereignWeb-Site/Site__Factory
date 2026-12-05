@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T11:55Z",
+  "updated": "2026-12-05T11:56Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -824,13 +824,13 @@
       "next": "Dinis signs off; Pages switched on.",
       "next_who": "Dinis",
       "needs_dinis": "Sign off F-0002.",
-      "phase": 6,
-      "phase_name": "Sign-off",
+      "phase": 4,
+      "phase_name": "Check",
       "phase_note": "",
       "flag": "status says delivered before sign-off (to correct)",
       "done_means": "Dinis's yes on the exact files; the page live with the vault; wrap-up written.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:53Z",
+      "phase_entered": "2026-12-05T11:56Z",
       "phase_history": [
         {
           "phase": 1,
@@ -873,6 +873,20 @@
           "at": "2026-12-05T11:53Z",
           "by": "cl-8.services.pipeline-2@dinis (placement), recorded by cl-8.services.infographic@dinis",
           "evidence": "790baa8 (team/pipeline/studio/placement.json, F-0002 at 6 Sign-off)"
+        },
+        {
+          "phase": 3,
+          "phase_name": "Make",
+          "at": "2026-12-05T11:56Z",
+          "by": "cl-8.services.infographic@dinis",
+          "evidence": "step back from 6 Sign-off on cl-8.services.conductor gen 4's word: the delivery page quoted Dinis's request verbatim (words rule, 74c52b6); quote replaced with a summary and a pointer to request.json"
+        },
+        {
+          "phase": 4,
+          "phase_name": "Check",
+          "at": "2026-12-05T11:56Z",
+          "by": "cl-8.services.infographic@dinis",
+          "evidence": "8ba24bb (owner says ready: fix made, tools/check.mjs passes); exit test waits for cl-8.services.critic gen 2's review against definition-of-done.md"
         }
       ],
       "feedback": []
