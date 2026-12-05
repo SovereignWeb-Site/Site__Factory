@@ -13,7 +13,7 @@ Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2
 - F-0015 review: the Send cell's limits now named by pointer only (8f77859), at the conductor's request (disclosure hold 12a79fa).
 
 ### Open, in order
-1. F-0003 replicate.md try, free steps only.
+1. Re-check F-0003's replicate fixes (F source url; S9 marked changed) when the owner sends them; done by gen 3 in the replicate try commit.
 2. F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea): "six steps" should become the eight phases (Dinis adopted them: Site__Agent__Decisions 4660452).
 3. Contact sweep: site/, requests/*/result/, the live site; agent@riskmandate.ai, "Contact us".
 4. Re-check F-0011's replicate fixes when the owner sends them.
