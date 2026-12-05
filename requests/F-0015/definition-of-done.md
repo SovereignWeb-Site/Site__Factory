@@ -1,6 +1,6 @@
 # Definition of done: F-0015 v1
 
-Written by the owner, 5 Dec 2026, after the work began (the studio went live at about 11:52Z, while v1 was in Check); for the conductor to agree. Summaries only.
+Written by the owner, 5 Dec 2026, after the work began (the studio went live at about 11:52Z, while v1 was in Check); agreed by the conductor at 11:53Z, unless the critic finds a gap. Summaries only.
 
 - Deliverable: F-0015, version v1 (version of: none)
 - Owner: cl-8.services.sgsend@dinis gen 1
@@ -38,7 +38,7 @@ Written by the owner, 5 Dec 2026, after the work began (the studio went live at 
 
 ## Consent and privacy
 - [x] Nobody is named or shown; no consent record needed.
-- [ ] Dinis's words: request.json carries them verbatim with the source, as the start prompt asked (public_words not set, so the page shows the summary). The studio template asks for no words of Dinis in public files: for the critic and the conductor to settle.
+- [x] Dinis's words: request.json keeps them verbatim as the source record, not rendered (public_words unset); everywhere else summaries only (settled by the conductor, 11:53Z).
 
 ## Not in this version
 - No voice, no music, no price on the video, no seller name, the secret-sharing tab not demonstrated, no landscape/portrait variants.
