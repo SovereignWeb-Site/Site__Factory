@@ -36,7 +36,7 @@
       "note": "Studio phase fields added: phase 6 Sign-off as placed in 790baa8, with flags for the gaps against the earlier phases' exit tests."
     }
   ],
-  "updated": "2026-12-05T11:53Z",
+  "updated": "2026-12-05T11:55Z",
   "published": "site/deliveries/F-0002/",
   "cost_usd_reported_by_openrouter": 1.09778229,
   "phase": 6,
@@ -90,7 +90,9 @@
     "Check: only the owner's own check (checks.md); no second agent's review yet.",
     "Package: no delivery repository (Site__Delivery__F-0002-...) made; vault and mini site live in Site__Factory only.",
     "Package: replicate.md not tried by anyone other than the owner.",
-    "Scope: no definition-of-done.md and no map (website, repository, look); made before the studio existed."
+    "Scope: definition-of-done.md written after the fact (5 Dec); no map or mock.",
+    "Privacy: the delivery page quotes Dinis's request verbatim; needs removing (back to Make, then Check) on the conductor's word.",
+    "Repository: model images over 500 KB are in git, not a vault."
   ],
   "feedback": []
 }
