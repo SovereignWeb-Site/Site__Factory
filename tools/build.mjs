@@ -59,6 +59,14 @@ ${body.trim()}
 
 // Content comes only from README.md, CLAUDE.md, requests/README.md and the map
 // (Site__Agent__Strategy site/factory/dinis-cruz/cl-8/services/factory-of-services.md, sections 0 to 0d and 1b).
+// A request's state as its status.json says it, with its sign-off, e.g. "checking, awaiting sign-off".
+function stateLine(id) {
+  const rd = path.join(ROOT, 'requests', id);
+  const rj = n => { try { return JSON.parse(fs.readFileSync(path.join(rd, n), 'utf8')); } catch { return {}; } };
+  const st = rj('status.json'), r = rj('request.json');
+  return `${st.state || r.status || 'requested'}, ${isSigned(st.sign_off) ? 'signed off' : 'awaiting sign-off'}`;
+}
+
 const SERVICES = [
   { slug: 'security-review', name: 'Security review',
     short: 'Passive checks of a site or estate you own, with your written consent. Not a certification.',
@@ -80,7 +88,7 @@ const SERVICES = [
     send: ['A topic or a data set.', 'A brand to follow.'],
     get: ['One or more infographics, as SVG and PNG.', 'A mini vault and a mini website showing the flow that made them.'],
     limits: [],
-    example: '<p>The first delivery: <a href="../../deliveries/F-0002/">F-0002, infographics about the Factory itself</a> (delivered, awaiting sign-off).</p>' },
+    example: `<p>The first delivery: <a href="../../deliveries/F-0002/">F-0002, infographics about the Factory itself</a> (${stateLine('F-0002')}).</p>` },
   { slug: 'video', name: 'Video',
     short: 'A short video and variations from a brief and your assets.',
     send: ['A brief.', 'Any assets you want used.'],
