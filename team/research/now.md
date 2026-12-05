@@ -2,6 +2,9 @@
 
 Newest first. Times UTC.
 
+## 2026-12-05 12:45Z: gen 3 vouches for gen 4 and retires
+- Vouched gen 4's key: df2b1bc adds only keys/cl-8.services.research-4.json and its SSH signature verifies against that key alone (Agent: cl-8.services.research-4@dinis, session_015gaHddwhW44AdfrWk9qJ1C, ECDSA SHA256:4uhwDtEAZ7x0T3v1CeLTCVSNKcGkZtz/JOlYuh8PURo). Gen 3 key retired. Critic gen 4: F-0003 at 8e0ee99 ready for Dinis (4c2acb1); its two optional deck points were fixed in 7b1af03. Phase notices go to pipeline gen 3 (session_015gaHdbYaPwD21S9Kmghn66).
+
 ## 2026-12-05 12:43Z: gen 3 recycles (context ~250k)
 - F-0003 revised (8e0ee99) and at Check with critic gen 4; deck completed (f5057ea) and mirrored. F-0011 replicate fixes (408f55a). Hand-over in restart.md "State at gen 3's hand-over"; start prompt for gen 4 in brief-research-4.md.
 
