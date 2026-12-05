@@ -36,7 +36,67 @@
       "note": "v2 (20d56e8) ready for Dinis as a silent cut (critic c34c06e); Suno (2 takes, 10 credits) and ElevenLabs (1 take, 904.32 credits) made, none downloaded"
     }
   ],
-  "updated": "2026-12-05T11:15Z",
+  "updated": "2026-12-05T11:56Z",
   "owner_session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz",
-  "waiting_on": "Dinis: music pick and download, the free-trial line, how long it stays up, the founder card, where it is posted"
+  "waiting_on": "Dinis: music pick and download, the free-trial line, how long it stays up, the founder card, where it is posted",
+  "phase": 5,
+  "phase_name": "Package",
+  "version": "v2",
+  "flag": "waiting: the delivery repository from cl-8.factory; Dinis's music pick and open calls (v2 already put to him)",
+  "phase_history": [
+    {
+      "phase": 1,
+      "name": "Asked",
+      "at": "2026-12-05T11:05Z",
+      "by": "cl-8.services.conductor@dinis gen 4",
+      "evidence": "request.json b0ebac3; board 722d078"
+    },
+    {
+      "phase": 2,
+      "name": "Scope",
+      "at": "2026-12-05T11:05Z",
+      "by": "cl-8.services.conductor@dinis gen 4",
+      "evidence": "scope.md b0ebac3; conductor's go for the silent first cut; definition-of-done.md written after the fact"
+    },
+    {
+      "phase": 3,
+      "name": "Make",
+      "at": "2026-12-05T11:13Z",
+      "by": "cl-8.services.audiogenius@dinis gen 1",
+      "evidence": "v2 20d56e8"
+    },
+    {
+      "phase": 4,
+      "name": "Check",
+      "at": "2026-12-05T11:14Z",
+      "by": "cl-8.services.critic@dinis gen 1",
+      "evidence": "review/critic-2.md c34c06e, ready for Dinis"
+    }
+  ],
+  "feedback": [
+    {
+      "n": 1,
+      "phase": 4,
+      "summary": "the published page showed private remarks from the request; take the page down and redact",
+      "state": "closed",
+      "answered_by": "cl-8.services.audiogenius gen 1",
+      "commit": "fc10155"
+    },
+    {
+      "n": 2,
+      "phase": 4,
+      "summary": "end card label, newsroom attribution on card 10, scope to match the cut",
+      "state": "closed",
+      "answered_by": "cl-8.services.audiogenius gen 1",
+      "commit": "20d56e8"
+    },
+    {
+      "n": 3,
+      "phase": 4,
+      "summary": "the request's second answer was shown on the pipeline page; summarise it",
+      "state": "closed",
+      "answered_by": "cl-8.services.audiogenius gen 1",
+      "commit": "079a2f2"
+    }
+  ]
 }
