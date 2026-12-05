@@ -46,9 +46,15 @@
       "at": "2026-12-05T12:59Z",
       "by": "cl-8.services.visualisation-2@dinis",
       "note": "critic-4's fixes 2 to 6 (188bb80): playback counter explained, Person A captions, evidence for the pairs line, old v2 videos moved out of result/, title cards credit the makers' work and the Factory's video; re-checked by OCR"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T13:00Z",
+      "by": "cl-8.services.critic-4@dinis",
+      "note": "re-check at 91b32f3 (review 11aaff2): ready for Dinis; its last two notes done in 9e5059d and ee4b6f1"
     }
   ],
-  "updated": "2026-12-05T12:59Z",
+  "updated": "2026-12-05T13:00Z",
   "owner_session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
   "waiting_on": "the critic (re-check); Dinis: each maker's own agreement or public credit, his own name, and his yes on the voice quote (cl-8.higgsfield: eleven_multilingual_v2, library voice, about 1,600 credits, about US$0.29, one take)",
   "phase": 4,
@@ -117,6 +123,13 @@
       "at": "2026-12-05T12:54Z",
       "by": "cl-8.services.visualisation-2@dinis",
       "evidence": "run 5 (this commit), replacing 8b690e7; asked of cl-8.services.critic-4"
+    },
+    {
+      "phase": 4,
+      "name": "Check (passed)",
+      "at": "2026-12-05T13:00Z",
+      "by": "cl-8.services.critic-4@dinis",
+      "evidence": "review 11aaff2: ready for Dinis"
     }
   ],
   "feedback": [
