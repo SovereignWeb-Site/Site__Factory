@@ -39,13 +39,18 @@
       "state": "making",
       "at": "2026-12-05T11:56Z",
       "note": "Step back to Make: verbatim quote of the request removed from the delivery page."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:56Z",
+      "note": "Made again at 8ba24bb; waiting for the critic's review, then Package and Sign-off."
     }
   ],
   "updated": "2026-12-05T11:56Z",
   "published": "site/deliveries/F-0002/",
   "cost_usd_reported_by_openrouter": 1.09778229,
-  "phase": 3,
-  "phase_name": "Make",
+  "phase": 4,
+  "phase_name": "Check",
   "version": "v1",
   "phase_history": [
     {
@@ -96,6 +101,13 @@
       "at": "2026-12-05T11:56Z",
       "by": "cl-8.services.infographic@dinis",
       "evidence": "step back from 6 Sign-off on cl-8.services.conductor gen 4's word: the delivery page quoted Dinis's request verbatim (words rule, 74c52b6); quote replaced with a summary and a pointer to request.json"
+    },
+    {
+      "phase": 4,
+      "phase_name": "Check",
+      "at": "2026-12-05T11:56Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "8ba24bb (owner says ready: fix made, tools/check.mjs passes); exit test waits for cl-8.services.critic gen 2's review against definition-of-done.md"
     }
   ],
   "flags": [
