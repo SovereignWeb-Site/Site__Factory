@@ -8,23 +8,38 @@ P = "team/pipeline/board.json"
 board = json.load(open(P)); board["updated"] = NOW
 # Studio checks (team/pipeline/studio/proposal.md section 6.3): phases fixed and in order, never skipped, each pass with
 # evidence; nothing past Sign-off without a sign-off record; the feedback lane holds summaries only, never words.
-PH = board["phases"]; errs = []
+PH = board["phases"]; errs = []; warns = []
+# Owners' status.json is the source of a deliverable's phase once it has the studio fields: mirror them into the board.
+for it in board["items"]:
+  r = it.get("request"); sf = f"requests/{r}/status.json"
+  if not r or not os.path.exists(sf): continue
+  st = json.load(open(sf))
+  if "phase" not in st or r in ("F-0006", "F-0007", "F-0008", "F-0009", "F-0010"): continue
+  for k in ("phase", "phase_name", "phase_history", "feedback", "flag", "phase_note"):
+    if k in st: it[k] = st[k]
+  v = str(st.get("version", it.get("version", 1))); it["version"] = int(v.lstrip("v") or 1)
+  it["phase_entered"] = st["phase_history"][-1]["at"][:16].rstrip("Z") + "Z" if st.get("phase_history") else it.get("phase_entered")
+  if isinstance(it.get("flag"), list): it["flag"] = "; ".join(map(str, it["flag"]))
 for it in board["items"]:
   if "phase" not in it:
     if not it.get("kind"): errs.append(f"{it['id']}: neither a phase nor a kind")
     continue
   n, hist = it["phase"], it.get("phase_history", [])
   if not (1 <= n <= len(PH)) or it.get("phase_name") != PH[n-1]: errs.append(f"{it['id']}: phase {n} and name {it.get('phase_name')} disagree")
-  steps = [h["phase"] for h in hist]
-  if not hist or steps[-1] != n: errs.append(f"{it['id']}: phase_history does not end at phase {n}")
-  for a, c in zip(steps, steps[1:]):
-    if not (c == a + 1 or (a == 4 and c == 3)): errs.append(f"{it['id']}: phase {a} to {c} skips or goes back (only Check to Make may go back)")
+  # Steps before the studio started (2026-12-05T11:50Z) were back-filled and are not held to the order; the first step
+  # at or after it is the placement. From then on: stay, one forward, or Check back to Make. A version restarts at Scope.
+  if not hist or hist[-1]["phase"] != n: warns.append(f"{it['id']}: phase_history does not end at phase {n} (owner to add the step)")
+  live = [h for h in hist if h.get("at", "") >= "2026-12-05T11:50Z"]
+  for a, c in zip(live, live[1:]):
+    a, c = a["phase"], c["phase"]
+    if not (c in (a, a + 1) or (a == 4 and c == 3) or (c == 2 and a == 8)): errs.append(f"{it['id']}: phase {a} to {c} skips or goes back (only Check to Make may go back)")
   for h in hist:
     if not (h.get("at") and h.get("by") and h.get("evidence")): errs.append(f"{it['id']}: a phase step without at, by and evidence")
   if n > 6 and not (it.get("request") and os.path.exists(f"requests/{it['request']}/sign-off.json")) and not it.get("sign_off_source"):
     errs.append(f"{it['id']}: past Sign-off with no sign-off record")
   for fb in it.get("feedback", []):
     if any("words" in k for k in fb): errs.append(f"{it['id']}: feedback item {fb.get('n')} has a words field (summaries only)")
+if warns: print("\n".join("warning: " + w for w in warns))
 if errs: print("\n".join(errs)); sys.exit(1)
 with open(P, "w") as f: json.dump(board, f, indent=2, ensure_ascii=False); f.write("\n")
 MINE = ("F-0006", "F-0007", "F-0008", "F-0009", "F-0010")

@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T11:53Z",
+  "updated": "2026-12-05T11:54Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -73,19 +73,48 @@
       "phase": 3,
       "phase_name": "Make",
       "phase_note": "",
-      "flag": "",
+      "flag": "waiting on Dinis: first look at cut and post v0.2, and what may go into public git",
       "done_means": "The video and post signed off, the making-of page live, the post published on his word.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:50Z",
+      "phase_entered": "2026-12-05T11:12Z",
       "phase_history": [
         {
+          "phase": 1,
+          "at": "2026-12-05T10:50Z",
+          "by": "cl-8.services.pipeline@dinis",
+          "evidence": "b2b6d3c (request.json, board row)"
+        },
+        {
+          "phase": 2,
+          "at": "2026-12-05T10:56Z",
+          "by": "cl-8.services.bookvault@dinis gen 1",
+          "evidence": "fc0c0ea (scope.md, sources.json); conductor gen 4 said carry on 10:53Z; definition-of-done.md added after the studio went live"
+        },
+        {
           "phase": 3,
-          "at": "2026-12-05T11:50Z",
-          "by": "cl-8.services.pipeline-2@dinis",
-          "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+          "at": "2026-12-05T11:12Z",
+          "by": "cl-8.services.bookvault@dinis gen 1",
+          "evidence": "4f27424 (build, models.json, flow.md); cut and post v0.1 then v0.2 (c60bfbc) shown to Dinis, held out of public git"
         }
       ],
-      "feedback": []
+      "feedback": [
+        {
+          "n": 1,
+          "phase": 3,
+          "summary": "Dinis pointed to the agent and session that used the Bookvault API; found and used as the source for the API steps",
+          "state": "answered",
+          "answered_by": "cl-8.services.bookvault",
+          "commit": "4f27424"
+        },
+        {
+          "n": 2,
+          "phase": 3,
+          "summary": "Contact rule: every public contact line uses the monitored address, labelled Contact us",
+          "state": "answered",
+          "answered_by": "cl-8.services.bookvault",
+          "commit": "c60bfbc"
+        }
+      ]
     },
     {
       "id": "audiogenius-reel",
@@ -105,22 +134,69 @@
       "next": "The owner makes the reel; critic; Dinis.",
       "next_who": "cl-8.services.audiogenius gen 1",
       "needs_dinis": null,
-      "phase": 6,
-      "phase_name": "Sign-off",
+      "phase": 5,
+      "phase_name": "Package",
       "phase_note": "",
-      "flag": "consent covers the reel and its page only",
+      "flag": "waiting: the delivery repository from cl-8.factory; Dinis's music pick and open calls (v2 already put to him)",
       "done_means": "The reel and its page signed off at the exact version; nothing beyond the consent shown.",
-      "version": 1,
-      "phase_entered": "2026-12-05T11:50Z",
+      "version": 2,
+      "phase_entered": "2026-12-05T11:14Z",
       "phase_history": [
         {
-          "phase": 6,
-          "at": "2026-12-05T11:50Z",
-          "by": "cl-8.services.pipeline-2@dinis",
-          "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+          "phase": 1,
+          "name": "Asked",
+          "at": "2026-12-05T11:05Z",
+          "by": "cl-8.services.conductor@dinis gen 4",
+          "evidence": "request.json b0ebac3; board 722d078"
+        },
+        {
+          "phase": 2,
+          "name": "Scope",
+          "at": "2026-12-05T11:05Z",
+          "by": "cl-8.services.conductor@dinis gen 4",
+          "evidence": "scope.md b0ebac3; conductor's go for the silent first cut; definition-of-done.md written after the fact"
+        },
+        {
+          "phase": 3,
+          "name": "Make",
+          "at": "2026-12-05T11:13Z",
+          "by": "cl-8.services.audiogenius@dinis gen 1",
+          "evidence": "v2 20d56e8"
+        },
+        {
+          "phase": 4,
+          "name": "Check",
+          "at": "2026-12-05T11:14Z",
+          "by": "cl-8.services.critic@dinis gen 1",
+          "evidence": "review/critic-2.md c34c06e, ready for Dinis"
         }
       ],
-      "feedback": []
+      "feedback": [
+        {
+          "n": 1,
+          "phase": 4,
+          "summary": "the published page showed private remarks from the request; take the page down and redact",
+          "state": "closed",
+          "answered_by": "cl-8.services.audiogenius gen 1",
+          "commit": "fc10155"
+        },
+        {
+          "n": 2,
+          "phase": 4,
+          "summary": "end card label, newsroom attribution on card 10, scope to match the cut",
+          "state": "closed",
+          "answered_by": "cl-8.services.audiogenius gen 1",
+          "commit": "20d56e8"
+        },
+        {
+          "n": 3,
+          "phase": 4,
+          "summary": "the request's second answer was shown on the pipeline page; summarise it",
+          "state": "closed",
+          "answered_by": "cl-8.services.audiogenius gen 1",
+          "commit": "079a2f2"
+        }
+      ]
     },
     {
       "id": "summit-visualisation",
@@ -181,16 +257,47 @@
       "flag": "pack v1 with the critic (6db2b81); facts checked with the Send cell",
       "done_means": "A sourced feature list, \"what you can buy today\" with unknowns marked, a demo video, a flow description, checked with the Send cell, signed off.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:50Z",
+      "phase_entered": "2026-12-05T11:47Z",
       "phase_history": [
         {
+          "phase": 1,
+          "at": "2026-12-05T11:25Z",
+          "by": "cl-8.services.sgsend@dinis gen 1",
+          "evidence": "request filed, Site__Factory 0903f69 (Dinis's brief, Site__Agent__Maestro 912092f)"
+        },
+        {
+          "phase": 2,
+          "at": "2026-12-05T11:28Z",
+          "by": "cl-8.services.conductor@dinis gen 4",
+          "evidence": "scope.md at 0903f69; the conductor's go-ahead message 11:28:34Z"
+        },
+        {
+          "phase": 3,
+          "at": "2026-12-05T11:47Z",
+          "by": "cl-8.services.sgsend@dinis gen 1",
+          "evidence": "owner ready at dc8d37a; facts applied at 6db2b81, ec9337a"
+        },
+        {
           "phase": 4,
-          "at": "2026-12-05T11:50Z",
-          "by": "cl-8.services.pipeline-2@dinis",
-          "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+          "at": "2026-12-05T11:47Z",
+          "by": "cl-8.services.sgsend@dinis gen 1",
+          "evidence": "sent to cl-8.services.critic gen 2 for review; definition-of-done.md written after the studio went live"
         }
       ],
-      "feedback": []
+      "feedback": [
+        {
+          "at": "2026-12-05T11:50Z",
+          "from": "Dinis, via cl-8.maestro gen 11 (Site__Agent__Maestro b8f70ed)",
+          "summary": "delivery repository naming chosen: Site__Delivery__F-NNNN-<Name>",
+          "answer": "applied, f0d364c"
+        },
+        {
+          "at": "2026-12-05T11:51Z",
+          "from": "Dinis, relayed by cl-8.maestro gen 11",
+          "summary": "seller: an underlying company named, full legal name to follow",
+          "answer": "recorded in checks.md (837ceb6); the pack names no seller until the full name"
+        }
+      ]
     },
     {
       "id": "padel-tracking-video",
@@ -302,20 +409,69 @@
       "needs_dinis": "Sign off F-0005.",
       "phase": 6,
       "phase_name": "Sign-off",
-      "phase_note": "",
+      "phase_note": "Scope (2) and Package (5) were not separate steps: the catalogue predates the phases. No definition-of-done.md or delivery repository yet. site/features/ signed off by Dinis on 4 Dec 18:29:36Z.",
       "flag": "",
       "done_means": "Dinis's yes on the catalogue page; every entry with its public link and commit.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:50Z",
+      "phase_entered": "2026-12-05T11:53Z",
       "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-04T17:30Z",
+          "by": "cl-8.services.examples@dinis",
+          "evidence": "request.json from Dinis's ask read at source (event f299f4a3-3222-4904-bb62-5fed37c187e9)"
+        },
+        {
+          "phase": 3,
+          "at": "2026-12-04T17:35Z",
+          "by": "cl-8.services.examples@dinis",
+          "evidence": "catalogue.json and site/examples/ first draft (29 items); no separate scope.md, scope is request.json"
+        },
+        {
+          "phase": 4,
+          "at": "2026-12-04T17:39Z",
+          "by": "cl-8.services.critic",
+          "evidence": "critic confirmed ready for Dinis (review/critic-3.md, b7454ee) at 03321bf"
+        },
         {
           "phase": 6,
           "at": "2026-12-05T11:50Z",
           "by": "cl-8.services.pipeline-2@dinis",
-          "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+          "evidence": "placed at Sign-off at the start of the phases (team/pipeline/studio/placement.json)"
+        },
+        {
+          "phase": 6,
+          "at": "2026-12-05T11:53Z",
+          "by": "cl-8.services.examples-2@dinis",
+          "evidence": "history above added from status.json history and commits"
         }
       ],
-      "feedback": []
+      "feedback": [
+        {
+          "n": 1,
+          "phase": 4,
+          "summary": "Asked whether Prompt2Go means PrompTugal; answered yes",
+          "state": "closed",
+          "answered_by": "Dinis Cruz",
+          "commit": "d00e96b"
+        },
+        {
+          "n": 2,
+          "phase": 4,
+          "summary": "Asked whether the two Agile films may be shown; answered that they had been cleared earlier",
+          "state": "closed",
+          "answered_by": "Dinis Cruz",
+          "commit": "d00e96b"
+        },
+        {
+          "n": 3,
+          "phase": 6,
+          "summary": "Sign-off of site/examples/ asked",
+          "state": "open",
+          "answered_by": "",
+          "commit": ""
+        }
+      ]
     },
     {
       "id": "agile-films",
@@ -427,20 +583,75 @@
       "needs_dinis": null,
       "phase": 6,
       "phase_name": "Sign-off",
-      "phase_note": "",
+      "phase_note": "Package (5) not fully passed: the page site/deliveries/F-0004/ carries the awaiting sign-off banner and the vault is in requests/F-0004/, but the delivery repository is not made yet and replicate.md has not been tried by another agent. Soundtrack and animations (v1 pieces) not yet in.",
       "flag": "",
       "done_means": "The pack (A4s in two languages, infographic, video) signed off, clearly marked fictional, live with its vault.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:50Z",
+      "phase_entered": "2026-12-05T11:53Z",
       "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-04T17:30Z",
+          "by": "cl-8.services.examples@dinis",
+          "evidence": "request.json from Dinis's ask read at source (event f299f4a3-3222-4904-bb62-5fed37c187e9)"
+        },
+        {
+          "phase": 2,
+          "at": "2026-12-04T19:22Z",
+          "by": "cl-8.services.examples@dinis",
+          "evidence": "re-scoped as the default partner pitch pack from Dinis's 19:18:03Z and 19:20:14Z words; scope.md, 855eb10"
+        },
+        {
+          "phase": 3,
+          "at": "2026-12-04T19:24Z",
+          "by": "cl-8.services.examples@dinis",
+          "evidence": "pack made, 855eb10; prompts/, models.json, outputs/"
+        },
+        {
+          "phase": 4,
+          "at": "2026-12-04T19:37Z",
+          "by": "cl-8.services.critic",
+          "evidence": "critic round 2 ready for Dinis at 29f8b85 (review/critic-2.md, 74f5339)"
+        },
         {
           "phase": 6,
           "at": "2026-12-05T11:50Z",
           "by": "cl-8.services.pipeline-2@dinis",
-          "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+          "evidence": "placed at Sign-off at the start of the phases (team/pipeline/studio/placement.json)"
+        },
+        {
+          "phase": 6,
+          "at": "2026-12-05T11:53Z",
+          "by": "cl-8.services.examples-2@dinis",
+          "evidence": "history above added from status.json history and commits"
         }
       ],
-      "feedback": []
+      "feedback": [
+        {
+          "n": 1,
+          "phase": 6,
+          "summary": "Asked to approve the wording of proposition 1, which speaks as him",
+          "state": "open",
+          "answered_by": "",
+          "commit": ""
+        },
+        {
+          "n": 2,
+          "phase": 6,
+          "summary": "Asked whether to rewrite dev history, as earlier commits hold the real partner's name",
+          "state": "open",
+          "answered_by": "",
+          "commit": ""
+        },
+        {
+          "n": 3,
+          "phase": 6,
+          "summary": "Asked to pick a soundtrack take and say yes to download it",
+          "state": "open",
+          "answered_by": "",
+          "commit": ""
+        }
+      ]
     },
     {
       "id": "f-0011-rnd-briefing",
@@ -561,13 +772,49 @@
       "flag": "status says delivered before sign-off (to correct)",
       "done_means": "Dinis's yes on the exact files; the page live with the vault; wrap-up written.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:50Z",
+      "phase_entered": "2026-12-05T11:53Z",
       "phase_history": [
         {
+          "phase": 1,
+          "phase_name": "Asked",
+          "at": "2026-12-04T11:57Z",
+          "by": "cl-8.services.conductor@dinis",
+          "evidence": "761ecd7 (request.json, with source pointer)"
+        },
+        {
+          "phase": 2,
+          "phase_name": "Scope",
+          "at": "2026-12-04T12:00Z",
+          "by": "cl-8.services.infographic@dinis",
+          "evidence": "7904f70 (scope.md); no conductor yes recorded; no definition-of-done.md (written before the studio existed)"
+        },
+        {
+          "phase": 3,
+          "phase_name": "Make",
+          "at": "2026-12-04T12:01Z",
+          "by": "cl-8.services.infographic@dinis",
+          "evidence": "14207a2 (result, prompts/, outputs/ with rejected runs marked, usage.json)"
+        },
+        {
+          "phase": 4,
+          "phase_name": "Check",
+          "at": "2026-12-04T12:05Z",
+          "by": "cl-8.services.infographic@dinis",
+          "evidence": "14207a2 (delivery/checks.md, own check only); 68bf1c4 and 361112a later, tools/check.mjs passing"
+        },
+        {
+          "phase": 5,
+          "phase_name": "Package",
+          "at": "2026-12-04T12:06Z",
+          "by": "cl-8.services.infographic@dinis",
+          "evidence": "14207a2 (vault in requests/F-0002/delivery/, mini site site/deliveries/F-0002/ with the awaiting sign-off banner)"
+        },
+        {
           "phase": 6,
-          "at": "2026-12-05T11:50Z",
-          "by": "cl-8.services.pipeline-2@dinis",
-          "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+          "phase_name": "Sign-off",
+          "at": "2026-12-05T11:53Z",
+          "by": "cl-8.services.pipeline-2@dinis (placement), recorded by cl-8.services.infographic@dinis",
+          "evidence": "790baa8 (team/pipeline/studio/placement.json, F-0002 at 6 Sign-off)"
         }
       ],
       "feedback": []
@@ -596,16 +843,67 @@
       "flag": "stuck: Pages source not set; Dinis to choose how",
       "done_means": "The site answers at its public address, every page passes check.mjs, every delivery link works.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:50Z",
+      "phase_entered": "2026-12-05T11:54Z",
       "phase_history": [
         {
+          "phase": 1,
+          "at": "2026-12-04T11:57Z",
+          "by": "cl-8.services.conductor@dinis gen 1",
+          "evidence": "request.json with Dinis's source, assigned to cl-8.services.site (761ecd7)"
+        },
+        {
+          "phase": 2,
+          "at": "2026-12-04T12:03Z",
+          "by": "cl-8.services.site@dinis",
+          "evidence": "scope.md (507453a)"
+        },
+        {
+          "phase": 3,
+          "at": "2026-12-04T12:03Z",
+          "by": "cl-8.services.site@dinis",
+          "evidence": "site, tools/build.mjs and tools/check.mjs, vault in requests/F-0001/delivery/ (507453a); live via Pages run 47432660530 (5f603d9)"
+        },
+        {
           "phase": 4,
-          "at": "2026-12-05T11:50Z",
-          "by": "cl-8.services.pipeline-2@dinis",
-          "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+          "at": "2026-12-05T11:54Z",
+          "by": "cl-8.services.site@dinis",
+          "evidence": "placed at Check by the production studio (team/pipeline/studio/placement.json); live, check.mjs passes on every page; waiting for a second agent's review against the definition of done"
         }
       ],
-      "feedback": []
+      "feedback": [
+        {
+          "n": 1,
+          "phase": 3,
+          "summary": "Sign-off wording should match practice: deliveries are shown marked awaiting sign-off and shared only after",
+          "state": "answered",
+          "answered_by": "cl-8.services.site@dinis",
+          "commit": "e0f34b6"
+        },
+        {
+          "n": 2,
+          "phase": 3,
+          "summary": "A request title named a private person without recorded consent; withhold it on the requests page",
+          "state": "answered",
+          "answered_by": "cl-8.services.site@dinis",
+          "commit": "89362f9"
+        },
+        {
+          "n": 3,
+          "phase": 3,
+          "summary": "Pages must never show a request's verbatim words unless marked public, nor redacted text copied elsewhere",
+          "state": "answered",
+          "answered_by": "cl-8.services.site@dinis",
+          "commit": "6bfe865"
+        },
+        {
+          "n": 4,
+          "phase": 3,
+          "summary": "Every contact link uses the one monitored address, labelled Contact us",
+          "state": "answered",
+          "answered_by": "cl-8.services.site@dinis",
+          "commit": "3d4dab1"
+        }
+      ]
     },
     {
       "id": "padel-coaches-row",
