@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.services.research-2@dinis",
   "session": "https://claude.ai/code/session_015gaHddGc1aVRRb23PMKzNn",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:20c0995d78585fa0",
   "signing_fingerprint": "sha256:7a3b84150335e4da",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDMN3K4AN6AolV1xpg63WBkkJUhBmG8RWuZjkbh8J9+vqlytlF5XslUyWCEs22Nh3lgAvp6LBi505eJgam+7IUg=",
@@ -13,5 +13,6 @@
     "fingerprint": "sha256:20c0995d78585fa0",
     "signing_fingerprint": "sha256:7a3b84150335e4da"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-05T11:21Z, handed over to cl-8.services.research-3@dinis (key 407df7c, vouched)"
 }
