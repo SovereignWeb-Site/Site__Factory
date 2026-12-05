@@ -142,12 +142,12 @@
   {
    "id": "F-0015",
    "what": "SG/Send go-to-market pack (what exists today)",
-   "phase": 2,
-   "phase_name": "Scope",
+   "phase": 4,
+   "phase_name": "Check",
    "phase_note": "",
-   "flag": "lead started; facts checked with the Send cell",
+   "flag": "pack v1 with the critic (6db2b81); facts checked with the Send cell",
    "done_means": "A sourced feature list, \"what you can buy today\" with unknowns marked, a demo video, a flow description, checked with the Send cell, signed off."
   }
  ],
- "note": "F-0014 moved to Check at 11:39Z"
+ "note": "F-0014 moved to Check at 11:39Z; F-0015 at 11:50Z"
 }

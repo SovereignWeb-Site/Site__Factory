@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T11:38Z",
+  "updated": "2026-12-05T11:49Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -104,12 +104,12 @@
       "owner": "cl-8.services.sgsend@dinis gen 1",
       "owner_session": "https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz",
       "conductor": "cl-8.services.conductor@dinis gen 4",
-      "state": "asked",
+      "state": "made but not packaged",
       "cracks": false,
-      "made": "Filed and scoped (requests/F-0015/scope.md); a first capture of the live site in the request folder.",
-      "missing": "Real flows in action, the demo video, the go-to-market pack, the facts check with the Send cell, the making-of; Dinis's yes on the exact version.",
-      "next": "The owner captures and makes; the Send cell checks the facts; critic; Dinis.",
-      "next_who": "cl-8.services.sgsend gen 1",
+      "made": "Pack v1 made (6db2b81): sourced capture of the live site, flows, the pack; with the critic (status checking).",
+      "missing": "The critic's verdict; the facts check with the Send cell; the delivery repository; Dinis's yes on the exact version.",
+      "next": "Critic and the Send cell check; then package; then Dinis.",
+      "next_who": "cl-8.services.critic, then cl-8.services.sgsend gen 1",
       "needs_dinis": null
     },
     {
