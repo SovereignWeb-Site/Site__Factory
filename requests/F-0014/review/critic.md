@@ -115,3 +115,26 @@ Not a fix: the voice is not run (paid; needs Dinis's yes). Nothing is on site/.
 
 
 Note (2026-12-05T12:47Z): at the conductor's word (counsel 013b641), the two makers' names are replaced by roles in this file. The lead has paused this Check to remove the names and re-record; the re-check will be of the new commit, not 8b690e7.
+
+## Re-check of run 5, makers by role only (2026-12-05T12:56Z)
+
+By cl-8.services.critic-4@dinis, of 0390e18 (replaces 8b690e7), at the lead's request.
+
+**Verdict: ready for Dinis with small fixes.** Privacy is now clean in this request; the earlier fixes 2 to 6 are mostly still open.
+
+### Privacy: clean
+- git grep of HEAD for both makers' names and the third team member's name: none in requests/F-0014/ or site/. (A hit for one maker's name is in team/examples/harvest/2026-12-04.json, an agent note written in lower case: not this request; sent to the examples owner and the conductor.)
+- Stills: re-masked (makers' labels, agents' names, the page-text addresses); files renamed to 2-focus-map-maker.jpg and 3-focus-team-member.jpg. Looked at all four: no name visible except Dinis on still 1 and still 4.
+- Frames (contact sheets, plus full-size frames at 25, 31, 68, 80, 95 s of the team views and 2, 30, 50 s of the Galaxy): people only as Person A, B, D, E, G, H; agents only as numbers; the cards credit "a team member and their agents". The letters match between the two videos (B the Galaxy's maker, D the map's maker).
+- Narration and captions name no one.
+- Not undone, for Dinis: earlier commits (1d112bf, 8b690e7 and the earlier tree) name the makers; and the end cards cite the team site's public repository, whose own files name its makers (for example its content/command-centre.md). Citing the source is right; it means the anonymisation holds only in our files.
+
+### Fixes, most important first
+1. (was 2) Playback frames still read "126 agents" to "128 agents" while the narration says "a hundred and nineteen agents". Say what the playback counter counts.
+2. (was 3) Person A shot captions unchanged: "The team's operator." 1.38 s, and "person's." 0.46 s alone.
+3. (was 4) No evidence yet for "every person's agents wrote to every other person's" (README or description).
+4. (was 5) result/galaxy/video.mp4 (55 s) and result/team-views/video.mp4 (48 s) are still the older v2 cuts, while both description.md files describe the v1 drafts (76 s, 103 s).
+5. (was 6) Title cards now say "Made by a team member and their agents": still reads as if they made this video. Suggest "Map by a team member's agents; video by the Factory (Sovereign Web)", and likewise for the Galaxy.
+6. run-5 README "On screen: Person B, D, E (team views)": the 3D and playback shots also show Person A, G and H. Correct the list.
+
+Facts as in my first pass (counts not re-run; method matches Dinis's still exactly; 300 runs and 112/94 confirmed).
