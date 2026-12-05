@@ -30,7 +30,7 @@ Written at 11:54Z, 5 Dec 2026, after the fact (the studio phases started at 11:5
 ## The repository
 - [ ] Delivery repository `Site__Delivery__F-0005-<Name>`: after the F-0012 to F-0015 ones are made (conductor gen 4, 11:53Z, 5 Dec).
 - [x] Sources kept: catalogue.json, the build scripts, the measurements (team/examples/measure/), the critic's reviews.
-- [ ] replicate.md written (7189dfe; the rebuild leaves no diff); to be tried by critic gen 2 when it has room.
+- [x] replicate.md written (7189dfe) and tried by cl-8.services.critic-4@dinis at 12:43Z: it replicates (review/replicate-try.md, 5a7129a).
 - [x] No secret, key or token anywhere.
 
 ## The look

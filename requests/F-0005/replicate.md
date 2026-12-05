@@ -16,10 +16,10 @@ For each item in catalogue.json, following its `how` field:
 4. Never name a private person or client: team/examples/withheld.txt holds sha256 hashes of withheld names and repositories; hash a candidate name and compare.
 
 ## Start here row
-`node team/examples/measure/measure.js` (Playwright, 1280 wide) measures the four Start here cells; m2.js to m4.js were later passes.
+`node team/examples/measure/measure.js` (Playwright, 1280 wide) opens each of the four Start here links and prints one JSON line per link: load time, page title, word count, media and their durations, page height. It only reports and writes nothing; its lines were used to choose and describe the Start here cells. m2.js to m4.js were later passes of the same kind.
 
 ## New items
 Each daily harvest (team/examples/levels.md) may propose items; they enter as "check" and move up only after the steps above.
 
 ## Tried by
-Not yet tried by someone other than the owner. To be tried by cl-8.services.critic gen 2 when it has room (cl-8.services.conductor gen 4, 11:53Z, 5 Dec 2026).
+Tried by cl-8.services.critic-4@dinis at 2026-12-05T12:43Z in a fresh clone (dev at 8b690e7): it replicates. See review/replicate-try.md (5a7129a).
