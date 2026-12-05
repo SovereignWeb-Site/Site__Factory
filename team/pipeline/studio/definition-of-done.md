@@ -1,6 +1,6 @@
 # Definition of done: F-NNNN vN (template)
 
-Written at Scope (phase 2) by the owner; agreed by the conductor; checked line by line at Check (phase 4) by the checker and again at Wrap-up (phase 8). Every line must be testable by someone who is not the owner. Summaries only: no words of Dinis, no private person's name.
+Written at Scope (phase 2) by the owner; agreed by the conductor; checked line by line at Check (phase 4) by the checker and again at Wrap-up (phase 8). Every line must be testable by someone who is not the owner. Summaries only: no private person's name, and no words of Dinis outside request.json `words` and consent.json.
 
 - Deliverable: F-NNNN, version vN (version of: F-NNNN vM, or none)
 - Owner: agent name and generation
@@ -37,7 +37,7 @@ Written at Scope (phase 2) by the owner; agreed by the conductor; checked line b
 
 ## Consent and privacy
 - [ ] Consent records for anyone named or shown, and what each covers:
-- [ ] No words of Dinis and no private remark in any public file (the redaction list passes).
+- [ ] No words of Dinis in any file: pages, boards, flow.md, scripts, commit messages and the rest. The only exceptions are request.json `words` (the verbatim source record, rendered only when `public_words` is true) and consent.json. Private remarks about other people go nowhere, not even there (redact with tools/redact.mjs; the redaction list passes).
 
 ## Not in this version
 - What is left out on purpose (goes to the next version if wanted):

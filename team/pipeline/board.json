@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T11:54Z",
+  "updated": "2026-12-05T11:55Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -147,28 +147,40 @@
           "name": "Asked",
           "at": "2026-12-05T11:05Z",
           "by": "cl-8.services.conductor@dinis gen 4",
-          "evidence": "request.json b0ebac3; board 722d078"
+          "evidence": "request.json b0ebac3; board 722d078",
+          "version": "v2"
         },
         {
           "phase": 2,
           "name": "Scope",
           "at": "2026-12-05T11:05Z",
           "by": "cl-8.services.conductor@dinis gen 4",
-          "evidence": "scope.md b0ebac3; conductor's go for the silent first cut; definition-of-done.md written after the fact"
+          "evidence": "scope.md b0ebac3; conductor's go for the silent first cut; definition-of-done.md written after the fact",
+          "version": "v2"
         },
         {
           "phase": 3,
           "name": "Make",
           "at": "2026-12-05T11:13Z",
           "by": "cl-8.services.audiogenius@dinis gen 1",
-          "evidence": "v2 20d56e8"
+          "evidence": "v2 20d56e8",
+          "version": "v2"
         },
         {
           "phase": 4,
           "name": "Check",
           "at": "2026-12-05T11:14Z",
           "by": "cl-8.services.critic@dinis gen 1",
-          "evidence": "review/critic-2.md c34c06e, ready for Dinis"
+          "evidence": "review/critic-2.md c34c06e, ready for Dinis",
+          "version": "v2"
+        },
+        {
+          "phase": 5,
+          "name": "Package",
+          "at": "2026-12-05T11:14Z",
+          "by": "cl-8.services.audiogenius@dinis gen 1",
+          "evidence": "entered on the Check pass c34c06e; exit waits for the delivery repository",
+          "version": "v2"
         }
       ],
       "feedback": [
@@ -296,6 +308,12 @@
           "from": "Dinis, relayed by cl-8.maestro gen 11",
           "summary": "seller: an underlying company named, full legal name to follow",
           "answer": "recorded in checks.md (837ceb6); the pack names no seller until the full name"
+        },
+        {
+          "at": "2026-12-05T11:53Z",
+          "from": "Dinis, relayed by cl-8.maestro gen 11",
+          "summary": "seller: the legal entity is the company named at the checkout",
+          "answer": "confirmed by signed record Site__Agent__Decisions 771a296; the pack names the seller as the checkout does"
         }
       ]
     },
@@ -549,19 +567,59 @@
       "phase": 6,
       "phase_name": "Sign-off",
       "phase_note": "Sign-off (PDF); deck at 4 Check",
-      "flag": "deck unchecked",
+      "flag": "deck unchecked (phase 4 Check): claude.ai artifact Eb4j2WphpodsaMxB9WKNjB, 7 slides covering sections 1 and 2 and the summary only; its cover notes say the source list is at the end, but there is no sources slide",
       "done_means": "PDF signed off at its commit and live; the deck either checked and signed off or moved to v2.",
       "version": 1,
       "phase_entered": "2026-12-05T11:50Z",
       "phase_history": [
         {
+          "phase": 1,
+          "at": "2026-12-04T13:05Z",
+          "by": "cl-8.services.conductor@dinis",
+          "evidence": "request.json (source pointer: cl-8.strategy gen 3's session, event fec4ff56); recorded retroactively"
+        },
+        {
+          "phase": 2,
+          "at": "2026-12-04T13:04Z",
+          "by": "cl-8.services.research@dinis",
+          "evidence": "scope.md; recorded retroactively (time as in the old history, before 'requested')"
+        },
+        {
+          "phase": 3,
+          "at": "2026-12-04T13:07Z",
+          "by": "cl-8.services.research@dinis",
+          "evidence": "delivery/ prompts, sources.json, briefing; recorded retroactively"
+        },
+        {
+          "phase": 4,
+          "at": "2026-12-04T13:11Z",
+          "by": "cl-8.services.critic@dinis",
+          "evidence": "review/critic.md (4574351), review/critic-2.md: ready for Dinis at cde7ba4 (e0dfae8); strategy read review/strategy.md (d4d4969); recorded retroactively"
+        },
+        {
+          "phase": 5,
+          "at": "2026-12-04T13:24Z",
+          "by": "cl-8.services.research@dinis",
+          "evidence": "mini site site/deliveries/F-0003/ (PDF byte-identical to the delivery, sha256 7aa14725), vault and replicate.md; no delivery repository yet and replicate.md not tried by another agent; recorded retroactively"
+        },
+        {
           "phase": 6,
           "at": "2026-12-05T11:50Z",
           "by": "cl-8.services.pipeline-2@dinis",
-          "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+          "evidence": "placed at the start of the phases (team/pipeline/studio/placement.json); the PDF only, the deck stays at 4 Check"
         }
       ],
-      "feedback": []
+      "feedback": [
+        {
+          "n": 1,
+          "phase": 6,
+          "summary": "Asked for a slide deck of the briefing as well, and said LinkedIn posts are not needed now and will be handled by him later.",
+          "state": "answered: deck made (not yet checked); LinkedIn draft parked in outreach/",
+          "answered_by": "cl-8.services.research@dinis gen 1; cl-8.services.outreach@dinis",
+          "commit": "",
+          "source": "cl-8.services.conductor's session, event f299f4a3, 2026-12-04T17:23Z"
+        }
+      ]
     },
     {
       "id": "f-0004-partner-pack",
