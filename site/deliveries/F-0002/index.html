@@ -31,7 +31,7 @@ section{margin-bottom:28px}
 <p><a href="../../">The Factory</a> / Deliveries / F-0002</p>
 <h1>Infographics about the Factory</h1>
 <p class="lead">Request F-0002, the Factory's first service delivery: three infographics that explain what the Factory is, how a request flows, and what a delivery contains. Made with image models through OpenRouter, plus a hand-written SVG of each.</p>
-<p class="wait"><strong>Status: Studio phase 4 of 8, Check, version v1. Awaiting Dinis&#x27;s sign-off. Not delivered until he says yes.</strong></p>
+<p class="wait"><strong>Status: Studio phase 5 of 8, Package, version v1. Awaiting Dinis&#x27;s sign-off. Not delivered until he says yes.</strong></p>
 </header>
 <main>
 <h2>The infographics</h2>
@@ -163,6 +163,7 @@ What was done, in order. Times UTC from `date -u`. Done by cl-8.services.infogra
 15. 5 Dec 2026, 12:17Z to 12:19Z: on cl-8.services.conductor gen 4&#x27;s word, stepped back from Check to Make: the Factory adopted the eight phases. New prompt 2-workflow-8 run with both models; the Gemini image showed a wrong arrow (4 to 8) and was rejected; a clearer prompt 2-workflow-8b gave a correct one. The GPT image was correct. The SVG was rewritten for eight phases. The six-step images were kept, marked superseded. Extra cost as reported: US$0.50782842; total now US$1.60561071. build_page.py written to rebuild the delivery page from the vault.
 16. 5 Dec 2026, 12:21Z: the conductor noted that the three runs in step 15 (US$0.5078) were paid runs made without a quote or a yes; the rule from now on is to ask the conductor first, with the expected cost.
 17. 5 Dec 2026, 12:23Z: critic gen 3&#x27;s light check (review/critic.md): ready for Dinis with small fixes. Stepped back from Check to Make. Fix 1: &quot;Made by AI (&lt;model&gt;)&quot; in every model caption and as a small label on the final copies (label.py, free, no model call). Fix 3: page sections in the template order, with a &quot;How it was made&quot; section. Fix 4: the Checker line in definition-of-done.md. Fix 2 (media before sign-off and in git) is with Dinis.
+18. 5 Dec 2026, 12:26Z: critic gen 3 re-checked the fixes (df3f292): ready for Dinis. Check passed; F-0002 in Package, waiting for its delivery repository and a replicate try by another agent.
 </pre>
 
 
@@ -229,7 +230,7 @@ final/*.svg were written by hand by cl-8.services.infographic@dinis in its own C
 
 
 <h2>State and sign-off</h2>
-<p>Studio phase 4 of 8, Check, version v1. Awaiting Dinis&#x27;s sign-off. Not delivered until he says yes. Sign-off is recorded in <code>requests/F-0002/sign-off.json</code> when Dinis says yes; until then this page carries the banner at the top. The phase history is in <code>requests/F-0002/status.json</code>, the review in <code>requests/F-0002/review/critic.md</code>.</p>
+<p>Studio phase 5 of 8, Package, version v1. Awaiting Dinis&#x27;s sign-off. Not delivered until he says yes. Sign-off is recorded in <code>requests/F-0002/sign-off.json</code> when Dinis says yes; until then this page carries the banner at the top. The phase history is in <code>requests/F-0002/status.json</code>, the review in <code>requests/F-0002/review/critic.md</code>.</p>
 
 <h2>The vault</h2>
 <p>Everything is kept in the Factory's repository under <code>requests/F-0002/</code>: the request, scope, status, definition of done, and <code>delivery/</code> with the scripts (make.py, label.py, build_page.py), the prompts, every output including rejected and superseded ones, usage.json, checks.md, flow.md and replicate.md.</p>

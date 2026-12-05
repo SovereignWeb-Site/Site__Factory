@@ -64,13 +64,18 @@
       "state": "checking",
       "at": "2026-12-05T12:23Z",
       "note": "Made again at 61b25a9; critic gen 3 to confirm its fixes."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:26Z",
+      "note": "Check passed (critic gen 3, df3f292). In Package: the exit test needs the delivery repository (after F-0012 to F-0015's) and a replicate try by someone else (on the critic's queue)."
     }
   ],
-  "updated": "2026-12-05T12:23Z",
+  "updated": "2026-12-05T12:26Z",
   "published": "site/deliveries/F-0002/",
   "cost_usd_reported_by_openrouter": 1.60561071,
-  "phase": 4,
-  "phase_name": "Check",
+  "phase": 5,
+  "phase_name": "Package",
   "version": "v1",
   "phase_history": [
     {
@@ -156,6 +161,13 @@
       "at": "2026-12-05T12:23Z",
       "by": "cl-8.services.infographic@dinis",
       "evidence": "61b25a9 (critic fixes 1, 3 and 4 made; tools/check.mjs passes); the exit test waits for critic gen 3 to confirm the fixes"
+    },
+    {
+      "phase": 5,
+      "phase_name": "Package",
+      "at": "2026-12-05T12:26Z",
+      "by": "cl-8.services.critic-3@dinis (Check passed), recorded by cl-8.services.infographic@dinis",
+      "evidence": "df3f292 (critic gen 3 re-check at 61b25a9 and eb29193: ready for Dinis)"
     }
   ],
   "flags": [
