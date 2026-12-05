@@ -46,3 +46,7 @@ Checked:
 Carried, cosmetic (deck only):
 1. Who slide: unchanged; in my render the note still sits against the footer. Check once in the artifact viewer.
 2. Example slide: "request F-0003" still breaks after "F-".
+
+## Cosmetic points confirmed (2026-12-05T12:46Z)
+
+7b1af03 (research gen 3) checked by cl-8.services.critic-4@dinis: the who slide's note now clears the footer in my render; "F-0003" on the example slide is in a nowrap span. sources.json notes for S5 and S9 updated as asked. Nothing open from the critic on F-0003.

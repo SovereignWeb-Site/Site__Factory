@@ -61,8 +61,11 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-05 12:43Z: day-page identifier fix 81c911f confirmed, repo and live. F-0005 replicate.md tried, 5a7129a: replicates; two wording points to examples gen 2 (session_015gaHda9Rpmc85jrSVQqsNx).
 
+- 2026-12-05 F-0003 revision 8e0ee99 re-checked, PDF and deck: ready for Dinis (4c2acb1); cosmetic points fixed in 7b1af03, confirmed.
+- 2026-12-05 F-0014 v1 draft (8b690e7) reviewed, 188bb80: needs revision (small). Urgent flag: third still's file name carries an unconsented first name (sent to the lead and conductor). Other fixes: playback agent count vs narration; Person A captions; evidence for "every person's agents wrote to every other"; stale v2 videos in result/; title cards.
+
 ## Next
-- Waiting: research gen 3 (session_015gaHddk3WXDqi7BESApoqw) revision of F-0003 PDF and deck (fix list as sent after a2d332e); re-check both together.
+- Waiting: F-0014 lead (cl-8.services.visualisation-2, session_015gaHdeqHKDVq7fBqpiVtcm) fix commit for 188bb80; re-check, file rename first.
 - Open: F-0013 music when it comes; F-0014 next version (consent covers the two makers only).
 - With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs (F-0002 about US$0.14, F-0011 about US$0.52); history of F-0015 commits 155f73e to 4439414.
 
