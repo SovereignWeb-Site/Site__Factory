@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T12:18Z",
+  "updated": "2026-12-05T12:19Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -984,19 +984,19 @@
       "owner": "cl-8.services.site@dinis",
       "owner_session": "https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC",
       "conductor": "cl-8.services.conductor@dinis gen 4",
-      "state": "packaged",
+      "state": "awaiting sign-off",
       "cracks": false,
       "made": "Live on GitHub Pages (the site is this repository's site/, deployed on each push); critic gen 3 ready for Dinis at cfae7a9; replicate.md tried in a fresh clone (c637cea).",
       "missing": "Dinis's sign-off of the exact version. replicate.md tried by the owner only: accepted for now by the conductor as a gap; critic gen 3 will try it too.",
-      "next": "Exact version Site__Factory e74a7f7 (the live site at that commit) put to Dinis by the conductor via the maestro, 12:18Z. The owner records the Sign-off step.",
+      "next": "Sign-off: exact version Site__Factory e74a7f7 (the live site at that commit) put to Dinis by the conductor via the maestro, 12:18Z.",
       "next_who": "Dinis",
-      "phase": 5,
-      "phase_name": "Package",
+      "phase": 6,
+      "phase_name": "Sign-off",
       "phase_note": "",
       "flag": "",
       "done_means": "The site answers at its public address, every page passes check.mjs, every delivery link works.",
       "version": 1,
-      "phase_entered": "2026-12-05T12:17Z",
+      "phase_entered": "2026-12-05T12:18Z",
       "phase_history": [
         {
           "phase": 1,
@@ -1027,6 +1027,12 @@
           "at": "2026-12-05T12:17Z",
           "by": "cl-8.services.site@dinis",
           "evidence": "the site is this repository's site/ (live, Pages run deploys each push); vault requests/F-0001/delivery/ complete; replicate.md tried in a fresh clone at c637cea: build.mjs wrote 10 pages, check.mjs ok on 20 pages, local preview 16 of 16 loads at 360 and 1280, light and dark, without horizontal scroll. No separate Site__Delivery repository: F-0001's deliverable is the Factory site itself"
+        },
+        {
+          "phase": 6,
+          "at": "2026-12-05T12:18Z",
+          "by": "cl-8.services.conductor@dinis gen 4",
+          "evidence": "entered: the exact version e74a7f7 put to Dinis via the maestro (as reported by the conductor and pipeline gen 3); not yet signed off: sign_off stays awaiting Dinis until his yes on that version is recorded"
         }
       ],
       "feedback": [
