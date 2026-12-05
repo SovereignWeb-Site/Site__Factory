@@ -1,0 +1,20 @@
+# restart: cl-8.services.pipeline@dinis
+
+Hand-over from gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv), 2026-12-05T11:22Z, at 345k context. Parent: cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2).
+
+## What exists
+- team/pipeline/board.json: 20 items, the source of site/pipeline/index.html. flow.md: the ask-to-delivery flow. now.md: the log.
+- team/pipeline/gen/board.py writes board.json and the request files F-0006 to F-0010 (only those); gen/page.py writes site/pipeline/index.html from board.json. Run from the repository root: NOW=$(date -u +%Y-%m-%dT%H:%MZ) python3 team/pipeline/gen/board.py && python3 team/pipeline/gen/page.py && node tools/check.mjs. Note: board.py re-stamps the history entry in F-0006 to F-0010 status.json on each run; F-0012's files are hand-written (do not regenerate them).
+- Requests I filed: F-0006 to F-0010, F-0012. Others file their own (F-0004, F-0005 examples; F-0011 research gen 2; F-0013 audiogenius).
+
+## Rules learned (from the conductors, in force)
+- No verbatim words of Dinis on the board, its page or flow.md: neutral summaries; any quoted span in rendered fields becomes (words withheld). request.json keeps words; the site template renders them only with public_words: true. (Conductor gen 4, 11:15Z 5 Dec; counsel e8700f2, decisions e1eca74.)
+- Private people: name withheld unless a consent record covers the board (consent for a reel covers the reel and its page only).
+- No claude.ai session links on public pages; agent names and commits instead (board.json keeps session ids as data).
+- Request fields: asked is a UTC time; Dinis's packaging instruction is packaging_asked, not use_case_from.
+
+## Open, not started
+- Conductor gen 4, 11:22Z 5 Dec: a production-studio proposal (phases with entry and exit tests; definition-of-done and wrap-up templates; F-0001 to F-0015 placed in a phase with what done means; a private place for the feedback lane with Dinis's words, the public board showing summaries). Brief: Site__Agent__Maestro a8d2bb2, site/factory/dinis-cruz/cl-8/briefs/2026-12-05__production-studio-site.md. Proposal only, under team/pipeline/, no page change; the sites cell (cl-8.sites.conductor gen 1, session_015gaHdaytd2ZwrCPMEdntuc) shapes the look later.
+
+## Start-up for gen 2
+Clone Site__Agent__Conductor beside this repository; run its tools/setup-signing.sh as cl-8.services.pipeline-2@dinis with your session URL; move site/keys/cl-8.services.pipeline-2.json to keys/; first commit only that key. Gen 1 vouches for it by message and marks keys/cl-8.services.pipeline.json retired.
