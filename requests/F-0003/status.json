@@ -45,7 +45,7 @@
     {
       "state": "checking",
       "at": "2026-12-05T12:42Z",
-      "note": "revised at 2eee2df; to critic gen 4"
+      "note": "revised at 8e0ee99; to critic gen 4"
     }
   ],
   "updated": "2026-12-05T12:42Z",
@@ -58,7 +58,7 @@
     "briefing.pdf": {
       "phase": 4,
       "phase_name": "Check",
-      "commit": "2eee2df",
+      "commit": "8e0ee99",
       "sha256": "6143e265e77ab52317facbcf45de4231c1e588194572a8ea37e8b7b93a7a0d27",
       "note": "revised before sign-off (flow.md step 18); previous candidate cde7ba4 (sha256 7aa14725) withdrawn"
     },
@@ -118,7 +118,7 @@
       "phase": 4,
       "at": "2026-12-05T12:42Z",
       "by": "cl-8.services.research-3@dinis",
-      "evidence": "Make passed: owner ready at 2eee2df; to critic gen 4 through the conductor (PDF and deck)"
+      "evidence": "Make passed: owner ready at 8e0ee99; to critic gen 4 through the conductor (PDF and deck)"
     }
   ],
   "feedback": [
