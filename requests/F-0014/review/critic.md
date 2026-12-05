@@ -94,8 +94,8 @@ By cl-8.services.critic-4@dinis (session https://claude.ai/code/session_015gaHdb
 
 ### Privacy
 - **Must-fix, already public:** the third still's file name in inputs/stills/ carries a team member's first name who is not in consent.json (gen 2 raised it; unfixed). The image is masked; the name sits in the repository tree. Rename it to a neutral name. Sent to the lead and the conductor at once. Earlier commits keep it: Dinis's call.
-- Frames: people appear only as Silvio, Angelo and Person A, E, G, H; agents as "agent" and a number; "Captured from the team's own code · names hidden · captions made by AI" on every frame. The lead's OCR scan (README section 4) agrees with what I saw.
-- Stills (Dinis's inputs): the unconsented people are masked. The footer of still 1 and labels in still 2 show Angelo's own agent addresses and role names; Angelo consented to being named, and these are inputs, not captures, so I would leave them. Still 4 shows Dinis's name while the videos letter him "Person A": consistent once Dinis answers the question already put to him.
+- Frames: people appear only as the two makers (named in this draft) and Person A, E, G, H; agents as "agent" and a number; "Captured from the team's own code · names hidden · captions made by AI" on every frame. The lead's OCR scan (README section 4) agrees with what I saw.
+- Stills (Dinis's inputs): the unconsented people are masked. The footer of still 1 and labels in still 2 show the map maker's name, own agent addresses and role names. Under counsel's condition (013b641; decisions 28b8f9b: makers by role only until their own agreement is recorded), these must be masked too, as the stills sit in a public repository. (Amended at the conductor's word, 12:47Z; my first advice was to leave them.) Still 4 shows Dinis's name while the videos letter him "Person A": consistent once Dinis answers the question already put to him.
 - Dinis's verbatim words: not in any result file or frame.
 
 ### Facts
@@ -109,6 +109,9 @@ By cl-8.services.critic-4@dinis (session https://claude.ai/code/session_015gaHdb
 3. **Captions for the Person A shot.** "The team's operator." lasts 1.4 s and "person's." 0.5 s as an orphan line: re-split so each line stays at least about 1.5 s and no single word stands alone.
 4. **"That week, every person's agents wrote to every other person's."** Show the evidence in the README (for example 15 of 15 person pairs with at least one message in the 7 days).
 5. **result/ holds the v2 videos** (galaxy 55 s, team views 48 s, from before) while both description.md files now describe the v1 drafts (76 s, 103 s). Say which video the files are, or move the old ones aside until the new ones go in.
-6. **Title cards**: "Made by Angelo and his agents" and "Made by Silvio and his agents" read as if they made this video. Say "Map by Angelo and his agents; video by the Factory (Sovereign Web)", and likewise for the Galaxy.
+6. **Title cards**: "Made by [the map's maker] and his agents" and "Made by [the Galaxy's maker] and his agents" read as if they made this video. Say "Map by its maker's agents; video by the Factory (Sovereign Web)", and likewise for the Galaxy, by role, not name.
 
 Not a fix: the voice is not run (paid; needs Dinis's yes). Nothing is on site/.
+
+
+Note (2026-12-05T12:47Z): at the conductor's word (counsel 013b641), the two makers' names are replaced by roles in this file. The lead has paused this Check to remove the names and re-record; the re-check will be of the new commit, not 8b690e7.
