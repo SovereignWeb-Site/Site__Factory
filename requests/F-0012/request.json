@@ -1,0 +1,29 @@
+{
+  "id": "F-0012",
+  "service": "video",
+  "title": "Video and LinkedIn post about printing a book on demand and shipping it to the UK and EU via the bookvault.app API, from Dinis's recording, with the making-of on the page",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-05T10:48Z",
+  "asked_note": "about 10:48Z, from the brief that quotes him",
+  "words": "Next can you start (or reuse a team) that creates and video and post about my use of bookvault.app to print on demand and ship a book to anywhere in the world (namely UK and EU) via API and using the materials from this video I just recorded (this is a photo, I will share the video in that session)\n\nNote that this needs to be packaged as a deliverable, and this is a perfect example of the kind of work that we do, right? Somebody records a video, and we basically create a set of deliverables like this, right? So this is where it's important how we capture the whole thing. We show the deliverables, we show the work, we show the video creation, we show the team that created, we show all those stuff in there, right? And this is fundamentally it, right? Somebody records a video like this, and then we'll basically deliver a finished product",
+  "source": "Dinis Cruz in cl-8.maestro gen 8's session (session_015gaHddDA93qgsLf63rJ7Yk), about 10:48Z 5 Dec 2026, quoted verbatim in SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/2026-12-05__bookvault-deliverable.md (9a53702)",
+  "topic": "videos and music",
+  "asker_kind": "dinis",
+  "input": "Dinis's recorded video (he shares it in the working session); his photo holding the printed book \"One Human, Nine Agents, Nineteen Hours\" (Gen ZX Founders), printed through bookvault.app (per the brief)",
+  "deliverable": [
+    "the video, cut from his recording, captions, Made by AI labels where AI is used",
+    "the post, LinkedIn first",
+    "the making-of on the deliverable page: the work, the video creation, the team"
+  ],
+  "rules": [
+    "facts about bookvault.app only from its public pages or Dinis's words",
+    "nothing public before Dinis's yes on the exact version; no paid run without a quote and his yes",
+    "media through the media agents, quoted first"
+  ],
+  "owner": "cl-8.services.bookvault@dinis gen 1 (being started)",
+  "conductor": "cl-8.services.conductor@dinis gen 3",
+  "filed_by": "cl-8.services.pipeline@dinis",
+  "board_id": "bookvault-video",
+  "status": "requested",
+  "updated": "2026-12-05T10:50Z"
+}
