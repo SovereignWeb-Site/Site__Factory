@@ -20,10 +20,11 @@
     "nothing public before Dinis's yes on the exact version; no paid run without a quote and his yes",
     "media through the media agents, quoted first"
   ],
-  "owner": "cl-8.services.bookvault@dinis gen 1 (being started)",
+  "owner": "cl-8.services.bookvault@dinis gen 1",
   "conductor": "cl-8.services.conductor@dinis gen 3",
   "filed_by": "cl-8.services.pipeline@dinis",
   "board_id": "bookvault-video",
   "status": "requested",
-  "updated": "2026-12-05T10:50Z"
+  "updated": "2026-12-05T10:50Z",
+  "owner_session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb"
 }

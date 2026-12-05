@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T10:50Z",
+  "updated": "2026-12-05T10:51Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -15,7 +15,7 @@
   ],
   "cracks_means": "made or half-made with no delivery, or no live owner, or waiting on Dinis in a session he may not return to",
   "coverage": "Read at source: list_sessions (all pages, 4 Dec), last user and result events of the media, padel, services, factory, send, maestro and decisions sessions, and every cl-8 area's now.md and agent.json in Site__Agent__Conductor dev. Asks earlier than the pages read, and sessions outside cl-8, may be missing.",
-  "numbering_note": "F-0004 and F-0005 are held by cl-8.services.examples (not yet on dev at 2026-12-05T10:50Z); new requests start at F-0006.",
+  "numbering_note": "F-0004 and F-0005 are held by cl-8.services.examples (not yet on dev at 2026-12-05T10:51Z); new requests start at F-0006.",
   "items": [
     {
       "id": "padel-movie-drafts",
@@ -44,15 +44,15 @@
       "asked": "\"start (or reuse a team) that creates and video and post about my use of bookvault.app to print on demand and ship a book to anywhere in the world (namely UK and EU) via API and using the materials from this video I just recorded\"; \"this needs to be packaged as a deliverable\"",
       "source": "Dinis in cl-8.maestro gen 8's session, about 10:48Z 5 Dec, quoted verbatim in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/2026-12-05__bookvault-deliverable.md (9a53702)",
       "asked_by": "Dinis Cruz",
-      "owner": "cl-8.services.bookvault@dinis gen 1 (being started)",
-      "owner_session": "",
+      "owner": "cl-8.services.bookvault@dinis gen 1",
+      "owner_session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
       "conductor": "cl-8.services.conductor@dinis gen 3",
       "state": "asked",
       "cracks": false,
       "made": "Nothing yet. Input: Dinis's recorded video (shared in the working session) and a photo of the printed book.",
       "missing": "The owner session; the video, the post, and the making-of page; Dinis's yes on the exact version before anything is public.",
-      "next": "Services conductor starts cl-8.services.bookvault gen 1; it makes, the critic checks, then Dinis.",
-      "next_who": "cl-8.services.conductor gen 3",
+      "next": "cl-8.services.bookvault gen 1 (started 10:50Z) makes; the critic checks; then Dinis.",
+      "next_who": "cl-8.services.bookvault gen 1",
       "needs_dinis": null
     },
     {
@@ -220,7 +220,7 @@
       "conductor": "cl-8.services.conductor@dinis gen 3",
       "state": "making",
       "cracks": false,
-      "made": "Research gen 2 started; request folder not yet on dev at 2026-12-05T10:50Z.",
+      "made": "Research gen 2 started; request folder not yet on dev at 2026-12-05T10:51Z.",
       "missing": "Request folder, the briefing PDF and vault, critic pass; then infographics and a slide deck (brief).",
       "next": "Research gen 2 files F-0011 and drafts.",
       "next_who": "cl-8.services.research gen 2",

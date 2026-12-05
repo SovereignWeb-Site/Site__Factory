@@ -1,7 +1,7 @@
 {
   "id": "F-0012",
   "state": "requested",
-  "who": "cl-8.services.bookvault@dinis gen 1 (being started)",
+  "who": "cl-8.services.bookvault@dinis gen 1",
   "conductor": "cl-8.services.conductor@dinis gen 3",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -12,5 +12,6 @@
       "note": "filed at cl-8.services.conductor gen 3's request from the brief at Site__Agent__Maestro 9a53702"
     }
   ],
-  "updated": "2026-12-05T10:50Z"
+  "updated": "2026-12-05T10:50Z",
+  "owner_session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb"
 }
