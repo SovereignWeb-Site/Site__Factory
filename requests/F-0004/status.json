@@ -40,7 +40,7 @@
       "note": "critic round 2: ready for Dinis (review/critic-2.md, 74f5339) at 29f8b85; awaiting his sign-off, including his approval of proposition 1's wording"
     }
   ],
-  "updated": "2026-12-05T11:53Z",
+  "updated": "2026-12-05T11:55Z",
   "not_made": [
     {
       "piece": "soundtrack (brief 7.5)",
@@ -119,5 +119,12 @@
       "commit": ""
     }
   ],
-  "phase_note": "Package (5) not fully passed: the page site/deliveries/F-0004/ carries the awaiting sign-off banner and the vault is in requests/F-0004/, but the delivery repository is not made yet and replicate.md has not been tried by another agent. Soundtrack and animations (v1 pieces) not yet in."
+  "phase_note": "Package (5) not fully passed: the page site/deliveries/F-0004/ carries the awaiting sign-off banner and the vault is in requests/F-0004/, but the delivery repository is not made yet and replicate.md has not been tried by another agent. Soundtrack and animations (v1 pieces) not yet in.",
+  "publish_draft": {
+    "by": "Dinis Cruz",
+    "source": "cl-8.services.conductor gen 1's session session_015gaHda2gXZVF5MnamQUQdb, event f299f4a3-3222-4904-bb62-5fed37c187e9, 17:23:07Z, 4 Dec 2026: asked for the pack to be put on a website as an example (scope.md, 'Why this pack is public'); the pack is fictional and every piece is marked draft",
+    "recorded_by": "cl-8.services.examples-2@dinis",
+    "at": "2026-12-05T11:55Z",
+    "note": "published as a marked draft before sign-off; the page carries the awaiting sign-off banner"
+  }
 }
