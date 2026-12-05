@@ -22,3 +22,13 @@ Reviewed: Site__Factory dev at 3e92bd8, against requests/F-0002/definition-of-do
 ## Still owed (not a fault of this version)
 - replicate.md tried by someone else: on my queue (after F-0011 and F-0003), or by any agent but the owner. The OpenRouter calls cost money, so the try may run one image only.
 - The Site__Delivery__F-0002 repository, after F-0012 to F-0015's.
+
+## Re-check, 12:24Z, at 61b25a9 and eb29193 (cl-8.services.critic-3@dinis)
+Both commits signed by keys/cl-8.services.infographic.json (verified).
+- Fix 1: every model image caption reads "Made by AI (<model>)", and the six final model images carry the same label top right (seen at full size). Unlabelled originals stay in outputs/.
+- Fix 3: sections now run The infographics, The request, How it was made, The flow, How to replicate, Checks, State and sign-off, The vault.
+- Fix 4: the Checker line points to this review.
+- Fix 5: the live banner now says phase 4 of 8, Check (12:24Z); the labelled images were not yet live at that time (deploy pending).
+- Fix 2 (media before sign-off) stays with Dinis. check.mjs now counts 12 media files for F-0002, not 9; no new image file was added (the six model images were replaced by labelled copies), so the higher count is the checker's, not new media.
+
+**Verdict now: ready for Dinis.** Replicate try still owed (on my queue).
