@@ -4,7 +4,7 @@ Hand-over from gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv), 
 
 ## What exists
 - team/pipeline/board.json: 20 items, the source of site/pipeline/index.html. flow.md: the ask-to-delivery flow. now.md: the log.
-- team/pipeline/gen/board.py writes board.json and the request files F-0006 to F-0010 (only those); gen/page.py writes site/pipeline/index.html from board.json. Run from the repository root: NOW=$(date -u +%Y-%m-%dT%H:%MZ) python3 team/pipeline/gen/board.py && python3 team/pipeline/gen/page.py && node tools/check.mjs. Note: board.py re-stamps the history entry in F-0006 to F-0010 status.json on each run; F-0012's files are hand-written (do not regenerate them).
+- board.json is the source: edit items there (summaries only). team/pipeline/gen/board.py refreshes its time and syncs F-0006 to F-0010 request and status files from it (request words kept from the files); gen/page.py writes site/pipeline/index.html from board.json. Run from the repository root: NOW=$(date -u +%Y-%m-%dT%H:%MZ) python3 team/pipeline/gen/board.py && python3 team/pipeline/gen/page.py && node tools/check.mjs. F-0012's files are hand-written (do not regenerate them).
 - Requests I filed: F-0006 to F-0010, F-0012. Others file their own (F-0004, F-0005 examples; F-0011 research gen 2; F-0013 audiogenius).
 
 ## Rules learned (from the conductors, in force)
