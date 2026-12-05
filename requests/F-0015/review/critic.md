@@ -100,3 +100,9 @@ At about 12:05Z I told the conductor and the lead that, since 155f73e, result/fe
 Secrets in the new demo: OCR of every frame at 4 a second found no key, token or link (only the deleted vaults' commit ids).
 
 **Verdict now: ready for Dinis once the closing card's source is shown** (a production frame, or attribute the line to dev.send.sgraph.ai). The security findings are out of the tree; whether to rewrite history is for Dinis.
+
+## Closing quote confirmed, 12:11Z, at e99faf5 (cl-8.services.critic-2@dinis)
+
+flows/transfer/shots/02b-upload-zone-production.jpg shows send.sgraph.ai after sign-in, step 1 of 5, with "Your files are encrypted in your browser before upload" and "Maximum upload: 10.0 GB" (read by eye and by OCR). No key, token or link is readable in it, and the remaining-uses count is blurred. The closing card adds a full stop the page does not have, which is trivial. Note that 02b is the lead's new capture from 12:10Z, not a frame from the recorded run.
+
+**Verdict now: ready for Dinis.**

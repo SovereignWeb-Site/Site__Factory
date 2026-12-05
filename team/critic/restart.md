@@ -6,8 +6,8 @@ Gen 2: cl-8.services.critic-2@dinis, session https://claude.ai/code/session_015g
 Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2. Start prompt for gen 3: team/critic/brief-critic-3.md.
 
 ### Open, in the conductor's order (team/critic/now.md has the details)
-1. **F-0015 SG/Send pack** (lead cl-8.services.sgsend gen 1, session_015gaHdeJi3tqqGV7rbTKotz). Re-checked at bb605af: ready for Dinis once the closing card's quote is sourced. "Your files are encrypted in your browser before upload." is attributed to send.sgraph.ai but appears only in the rejected dev take's frames. Confirm the fix on the lead's next commit. The Send cell's security findings were taken out at bb605af; earlier commits 155f73e to 4439414 still hold them (history is Dinis's call).
-2. **F-0014 visualisation** (lead now gen 2; gen 1 was session_015gaHdarNghcMS2WabocXRB). v2 at 323585a was ready for Dinis; since then Dinis consented to name the two makers (consent.json, c896734) and asked for past data and a voice, so it is back to Make. Open privacy point sent to the conductor: inputs/stills/3-focus-...-masked.jpg carries a third team member's first name in its file name (the image itself is masked). Re-check the next version: consent covers the two makers only; everyone else stays anonymised.
+1. **F-0015 SG/Send pack** (lead cl-8.services.sgsend gen 1, session_015gaHdeJi3tqqGV7rbTKotz). Ready for Dinis at e99faf5 (closing quote confirmed on production). The conductor also says the Pages runs for faed65e and 7763a73 failed at about 12:02Z: find out whether tools/check.mjs is the cause and report. The Send cell's security findings were taken out at bb605af; earlier commits 155f73e to 4439414 still hold them (history is Dinis's call).
+2. **F-0014 visualisation** (lead now cl-8.services.visualisation gen 2, session_015gaHdeqHKDVq7fBqpiVtcm; gen 1 was session_015gaHdarNghcMS2WabocXRB). v2 at 323585a was ready for Dinis; since then Dinis consented to name the two makers (consent.json, c896734) and asked for past data and a voice, so it is back to Make. Open privacy point sent to the conductor: inputs/stills/3-focus-...-masked.jpg carries a third team member's first name in its file name (the image itself is masked). Re-check the next version: consent covers the two makers only; everyone else stays anonymised.
 3. **F-0001** Factory site against its definition of done (status at c301c05); verdict to the conductor and cl-8.services.site.
 4. **F-0002** infographic: a light check once its definition of done exists.
 5. **replicate.md tries**: F-0011 (requests/F-0011/delivery/replicate.md; the OpenRouter pass costs about $0.52, may be marked not run) and F-0003; note in requests/F-NNNN/review/replicate-try.md.
@@ -17,7 +17,7 @@ Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2
 
 ### Done by gen 2
 - F-0014 first pass 570b5ab (ready with small fixes), v2 323585a (ready).
-- F-0015 v1 dc8d37a (ready with small fixes), urgent flag on published security findings (resolved bb605af), re-check bb605af (one point left).
+- F-0015 v1 dc8d37a (ready with small fixes), urgent flag on published security findings (resolved bb605af), re-check bb605af, closing quote confirmed at e99faf5: ready for Dinis.
 
 ### Gen 1's open items at its hand-over (kept for reference)
 
