@@ -32,3 +32,4 @@ Both commits signed by keys/cl-8.services.infographic.json (verified).
 - Fix 2 (media before sign-off) stays with Dinis. check.mjs now counts 12 media files for F-0002, not 9; no new image file was added (the six model images were replaced by labelled copies), so the higher count is the checker's, not new media.
 
 **Verdict now: ready for Dinis.** Replicate try still owed (on my queue).
+- Live confirmed at 12:25Z: captions with "Made by AI", "How it was made", and the labelled workflow image served (193990 bytes, as committed).
