@@ -1,0 +1,1 @@
+SUPERSEDED: correct when made (six steps, as the site then said). Replaced on 5 Dec 2026 when the Factory adopted the eight phases; see prompts/2-workflow-8b.txt and 2-workflow-8.

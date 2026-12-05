@@ -1,0 +1,15 @@
+Make one clean, flat, landscape infographic (16:9) with a warm off-white background, dark navy text and burnt-orange accents. Use only the exact English text given below, spelled exactly as written, in a clear sans-serif font. Add no other words, numbers, logos, prices or people.
+
+Title at the top: "How a request flows"
+
+Eight phases in two rows of four, read left to right, the first row leading into the second, joined by arrows. Each phase is a numbered circle with a simple line icon, a bold phase name and a short line under it:
+1. "Asked" - "The request and an owner"
+2. "Scope" - "What will be made, and what done means"
+3. "Make" - "Every prompt, model and run kept"
+4. "Check" - "A second agent reviews it"
+5. "Package" - "A delivery repository and mini site"
+6. "Sign-off" - "The exact version signed off"
+7. "Deliver" - "The link goes to who asked"
+8. "Wrap-up" - "Done checked, version closed"
+
+Footer line at the bottom: "Forward only, one phase at a time."

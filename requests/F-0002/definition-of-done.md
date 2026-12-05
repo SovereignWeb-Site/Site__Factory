@@ -12,7 +12,7 @@ Written at 11:55Z, 5 Dec 2026, after the fact (the studio phases started at 11:5
 - How they receive it: the public page site/deliveries/F-0002/, once Pages is on (F-0001); no private recipient.
 
 ## The result
-- [x] What is made: three infographics (services, six-step workflow, vault contents), each as a hand-written SVG (1600x900, title and description, light and dark) and as two model images (google/gemini-3-pro-image-preview 16:9, final; openai/gpt-5.4-image-2 square, alternative). Files in requests/F-0002/delivery/final/.
+- [x] What is made: three infographics (services, the eight-phase workflow, vault contents; the six-step workflow of 4 Dec kept as superseded), each as a hand-written SVG (1600x900, title and description, light and dark) and as two model images (google/gemini-3-pro-image-preview 16:9, final; openai/gpt-5.4-image-2 square, alternative). Files in requests/F-0002/delivery/final/.
 - [x] Each fact has a source: every line comes from README.md, requests/README.md or site/index.html (scope.md); delivery/checks.md records the check of each image against its prompt and those files.
 - [ ] "Made by AI" labels: the page captions name the model for each model image, but do not say "Made by AI" in those words; the images carry no label.
 - [x] No invented price, customer, domain, figure or claim. The only figures are the token counts and cost, as OpenRouter reported them, and stated as cost to make, not a price.

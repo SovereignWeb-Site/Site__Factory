@@ -7,7 +7,7 @@ Request: requests/F-0002/request.json (Dinis Cruz, 4 Dec 2026, about 11:57Z). Wo
 Three infographics, each in two forms:
 
 1. **What the Factory is, and its seven beta services**: security review, website review, company review, infographic, video, website creation, Agent Behaviour Policies. All beta, no price. Static site, no cookies, no tracking.
-2. **The six-step workflow**: request, scope, make, check, deliver as a vault, publish.
+2. **How a request flows**: the eight phases, Asked, Scope, Make, Check, Package, Sign-off, Deliver, Wrap-up (since 5 Dec 2026, when the Factory adopted them; on 4 Dec this was the six steps then on the site: request, scope, make, check, deliver as a vault, publish).
 3. **What a vault delivery contains**: the result, the prompts, everything made on the way, the flow, and a way to replicate it.
 
 Forms:
@@ -17,7 +17,7 @@ Forms:
 
 ## Sources
 
-Content comes only from README.md, requests/README.md and site/index.html in this repository. Nothing else.
+Content comes only from README.md, requests/README.md and site/index.html in this repository. Nothing else. Since 5 Dec, one line of the workflow infographic ("Forward only, one phase at a time") also comes from team/pipeline/studio/proposal.md, section 1, the studio's agreed rules.
 
 ## What will not be made
 

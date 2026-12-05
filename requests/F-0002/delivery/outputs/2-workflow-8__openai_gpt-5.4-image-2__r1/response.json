@@ -1,0 +1,55 @@
+{
+  "id": "gen-1796473058-UsLLqQNMF7BD0AKANMIo",
+  "object": "chat.completion",
+  "created": 1796473058,
+  "model": "openai/gpt-5.4-image-2",
+  "provider": "OpenAI",
+  "system_fingerprint": null,
+  "service_tier": "default",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "native_finish_reason": "completed",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "refusal": null,
+        "reasoning": null,
+        "images": [
+          {
+            "type": "image_url",
+            "image_url": {
+              "url": "image-1.png"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2173,
+    "completion_tokens": 7362,
+    "total_tokens": 9535,
+    "cost": 0.23084226,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.233174,
+      "upstream_inference_prompt_cost": 0.017384,
+      "upstream_inference_completions_cost": 0.21579
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 7024,
+      "audio_tokens": 0
+    }
+  },
+  "_seconds": 93.7
+}

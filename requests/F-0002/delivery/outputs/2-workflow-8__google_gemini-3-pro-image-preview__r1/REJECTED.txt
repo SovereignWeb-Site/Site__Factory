@@ -1,0 +1,1 @@
+REJECTED: spelling correct, but the arrow from 4 Check leads to 8 Wrap-up (the second row reads 5 to 8 left to right), so it shows a wrong order. Retried with a clearer prompt (2-workflow-8b).

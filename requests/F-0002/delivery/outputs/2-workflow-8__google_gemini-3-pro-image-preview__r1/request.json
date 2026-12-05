@@ -1,0 +1,20 @@
+{
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "started": "2026-12-05T12:17:38Z",
+  "body": {
+    "model": "google/gemini-3-pro-image-preview",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Make one clean, flat, landscape infographic (16:9) with a warm off-white background, dark navy text and burnt-orange accents. Use only the exact English text given below, spelled exactly as written, in a clear sans-serif font. Add no other words, numbers, logos, prices or people.\n\nTitle at the top: \"How a request flows\"\n\nEight phases in two rows of four, read left to right, the first row leading into the second, joined by arrows. Each phase is a numbered circle with a simple line icon, a bold phase name and a short line under it:\n1. \"Asked\" - \"The request and an owner\"\n2. \"Scope\" - \"What will be made, and what done means\"\n3. \"Make\" - \"Every prompt, model and run kept\"\n4. \"Check\" - \"A second agent reviews it\"\n5. \"Package\" - \"A delivery repository and mini site\"\n6. \"Sign-off\" - \"The exact version signed off\"\n7. \"Deliver\" - \"The link goes to who asked\"\n8. \"Wrap-up\" - \"Done checked, version closed\"\n\nFooter line at the bottom: \"Forward only, one phase at a time.\"\n"
+      }
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "usage": {
+      "include": true
+    }
+  }
+}

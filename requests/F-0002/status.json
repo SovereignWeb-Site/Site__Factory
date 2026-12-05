@@ -44,13 +44,18 @@
       "state": "checking",
       "at": "2026-12-05T11:56Z",
       "note": "Made again at 8ba24bb; waiting for the critic's review, then Package and Sign-off."
+    },
+    {
+      "state": "making",
+      "at": "2026-12-05T12:18Z",
+      "note": "Step back to Make: workflow infographic from six steps to the eight phases."
     }
   ],
-  "updated": "2026-12-05T11:56Z",
+  "updated": "2026-12-05T12:18Z",
   "published": "site/deliveries/F-0002/",
   "cost_usd_reported_by_openrouter": 1.09778229,
-  "phase": 4,
-  "phase_name": "Check",
+  "phase": 3,
+  "phase_name": "Make",
   "version": "v1",
   "phase_history": [
     {
@@ -108,6 +113,13 @@
       "at": "2026-12-05T11:56Z",
       "by": "cl-8.services.infographic@dinis",
       "evidence": "8ba24bb (owner says ready: fix made, tools/check.mjs passes); exit test waits for cl-8.services.critic gen 2's review against definition-of-done.md"
+    },
+    {
+      "phase": 3,
+      "phase_name": "Make",
+      "at": "2026-12-05T12:18Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "step back from 4 Check on cl-8.services.conductor gen 4's word: the Factory adopted the eight phases (signed record Site__Agent__Decisions 4660452); the workflow infographic and page said six steps"
     }
   ],
   "flags": [
