@@ -1,0 +1,17 @@
+{
+  "agent": "cl-8.services.audiogenius@dinis",
+  "session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz",
+  "status": "active",
+  "fingerprint": "sha256:f99ecb1f221bf37d",
+  "signing_fingerprint": "sha256:a57d569635afa204",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCUuxc5/g7tdeGFZc+pEA2R4fk2J8KRWRfUEwqfmgyoYBmz4ZKIFeR8yncZMqqCpfqVp8Oh9olGg1mFPGUavQ8M=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAs9p6zFG9pCQcKoConoAD\nW7nB5Kp5ulJTghg2+h9JueqhDLiwq22xarfOi5pd56B6SL4Nw1KCU+w/LtB1LTDC\nyPFXQDW4LH1Pscn48p/ABZ3Rf9fLFjmzQ9X2CHSnyZA0ZjmfA94uon3IDNRiSBq9\n+OLONa5gZ/9wdS8LuVz61WgcsfHiEjosPuz0vNl2vlXSUm9iStVkCyb5TIarYikj\nL4LF/0Nsh9dvL9wm4dlX5N2Q8QuAtGrpSzi4eVM7VavRv/0q8T+a+gNd/74gZsDD\nj64u6J0HjpAUqhyyO6CU5EmCjh/hnMJJzUS+uIWv8yiQc6wYMdZQ328tS9NedZA1\ncFqvmU79SZcoSraRz3DVkuJwgLFZrKWmiH2F+Uf9JfxsPv4IU0lCThhxRd2JEBwn\nAAFuPul+2yKLC1Zc8moNrdKPB12nfKy094Js9QWu7xZiRqBsKgcIccAOkzakmszg\nWaqpU06d34kXs4V6WRzVjAYojr3a5BD1IsjgLH3l9g042WbUkZcZLXbriWOzyFZJ\nkUFlsZBTmDeMvygkUYgRrnc/4AvlcphVHbH8UY+Kbm9fhdv/7yo/gaJ+lbXww1w2\nI6T+Do6fbtfRFxbaKQZ9EmNQ2UYdMCA//PL5P4q9opRwIH1wozEalydq2R4MfZ8l\nyIt98G6zS196B+Gn6om281ECAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEJS7Fzn+Du114YVlz6kQDZHh+TYnw\npFZF9QTCp+aDKhgGbPhkogV5HzKdxkyqoKl+pWnw6H2iUaDWYU8ZRq9Dww==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-services-audiogenius-sovereignwebsite",
+    "fingerprint": "sha256:f99ecb1f221bf37d",
+    "signing_fingerprint": "sha256:a57d569635afa204"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
