@@ -25,46 +25,46 @@
       "by_request": {}
     },
     "requests": {
-      "total": 10,
+      "total": 15,
       "by_day": {
-        "2026-12-04": 5,
-        "unknown": 5
+        "2026-12-04": 11,
+        "2026-12-05": 4
       },
       "by_service": {
         "website creation": 1,
         "infographic": 1,
-        "research briefing": 1,
-        "partner engagement pack": 1,
+        "research briefing": 2,
+        "partner pitch pack": 1,
         "examples catalogue": 1,
-        "package and deliver": 5
+        "package and deliver": 5,
+        "video": 3,
+        "go-to-market pack": 1
       },
       "by_day_and_service": {
         "2026-12-04": {
           "website creation": 1,
           "infographic": 1,
-          "research briefing": 1,
-          "partner engagement pack": 1,
-          "examples catalogue": 1
-        },
-        "unknown": {
+          "research briefing": 2,
+          "partner pitch pack": 1,
+          "examples catalogue": 1,
           "package and deliver": 5
+        },
+        "2026-12-05": {
+          "video": 3,
+          "go-to-market pack": 1
         }
       }
     },
     "states": {
-      "making": 1,
-      "delivered": 1,
-      "checking": 2,
-      "requested": 1,
+      "checking": 9,
       "made but not packaged": 2,
       "packaged": 1,
-      "stuck": 2
+      "stuck": 2,
+      "making": 1
     },
     "deliveries": {
-      "total": 1,
-      "by_day": {
-        "2026-12-04": 1
-      }
+      "total": 0,
+      "by_day": {}
     },
     "signed_off": {
       "total": 0
@@ -84,8 +84,8 @@
       "by_day": {}
     },
     "topics": {
-      "asked": 8,
-      "delivered": 1,
+      "asked": 11,
+      "delivered": 0,
       "list_asked": [
         "The Factory sets itself up: environment, workflow and the first live version of its website",
         "Infographics that explain the Factory and its common workflow",
@@ -94,11 +94,12 @@
         "examples",
         "videos and music",
         "PDFs",
-        "sites"
+        "sites",
+        "B2B engine room positioning",
+        "videos and visualisation",
+        "go to market"
       ],
-      "list_delivered": [
-        "Infographics that explain the Factory and its common workflow"
-      ]
+      "list_delivered": []
     },
     "repeat_asks": {
       "total": 0,
@@ -116,11 +117,11 @@
     },
     "askers": {
       "by_asker": {
-        "Dinis Cruz": 10
+        "Dinis Cruz": 15
       },
       "by_kind": {
         "not recorded": 3,
-        "dinis": 7
+        "dinis": 12
       }
     }
   },
@@ -132,9 +133,9 @@
       "asker": "Dinis Cruz",
       "asker_kind": "not recorded",
       "asked": "2026-12-04T11:57Z",
-      "state": "making",
+      "state": "checking",
       "delivered_at": null,
-      "sign_off": "waiting: anything public waits for Dinis Cruz's sign-off of this version",
+      "sign_off": "awaiting Dinis",
       "pdfs": [],
       "repeat_of": null,
       "use_case_from": null
@@ -146,8 +147,8 @@
       "asker": "Dinis Cruz",
       "asker_kind": "not recorded",
       "asked": "2026-12-04T11:57Z",
-      "state": "delivered",
-      "delivered_at": "2026-12-04T12:06Z",
+      "state": "checking",
+      "delivered_at": null,
       "sign_off": "awaiting Dinis's sign-off",
       "pdfs": [],
       "repeat_of": null,
@@ -171,12 +172,12 @@
     },
     {
       "id": "F-0004",
-      "service": "partner engagement pack",
+      "service": "partner pitch pack",
       "topic": "example delivery, anonymised",
       "asker": "Dinis Cruz",
       "asker_kind": "dinis",
       "asked": "2026-12-04T17:23:07Z",
-      "state": "requested",
+      "state": "checking",
       "delivered_at": null,
       "sign_off": "awaiting Dinis",
       "pdfs": [],
@@ -203,13 +204,13 @@
       "topic": "videos and music",
       "asker": "Dinis Cruz",
       "asker_kind": "dinis",
-      "asked": "Dinis in cl-8.maestro's session, about 04:34Z, quoted in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/cl-8.padel-movie.conductor.md (dev 43eb018)",
+      "asked": "2026-12-04T04:34Z",
       "state": "made but not packaged",
       "delivered_at": null,
       "sign_off": "awaiting Dinis",
       "pdfs": [],
       "repeat_of": null,
-      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
+      "use_case_from": null
     },
     {
       "id": "F-0007",
@@ -217,13 +218,13 @@
       "topic": "PDFs",
       "asker": "Dinis Cruz",
       "asker_kind": "dinis",
-      "asked": "Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; \"can you give me the PDF here?\" event 97b588d1, 15:50:52Z",
+      "asked": "2026-12-04T15:48Z",
       "state": "packaged",
       "delivered_at": null,
       "sign_off": "awaiting Dinis",
       "pdfs": [],
       "repeat_of": null,
-      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
+      "use_case_from": null
     },
     {
       "id": "F-0008",
@@ -231,13 +232,13 @@
       "topic": "videos and music",
       "asker": "Dinis Cruz",
       "asker_kind": "dinis",
-      "asked": "Dinis in cl-8.padel.studio gen 1's session (session_015gaHddPGrMTExWQgNhgP6Q), event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z",
+      "asked": "2026-12-04T11:06Z",
       "state": "stuck",
       "delivered_at": null,
       "sign_off": "awaiting Dinis",
       "pdfs": [],
       "repeat_of": null,
-      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
+      "use_case_from": null
     },
     {
       "id": "F-0009",
@@ -245,13 +246,13 @@
       "topic": "sites",
       "asker": "Dinis Cruz",
       "asker_kind": "dinis",
-      "asked": "Dinis in cl-8.padel.studio gen 1's session, event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z",
+      "asked": "2026-12-04T11:06Z",
       "state": "stuck",
       "delivered_at": null,
       "sign_off": "awaiting Dinis",
       "pdfs": [],
       "repeat_of": null,
-      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
+      "use_case_from": null
     },
     {
       "id": "F-0010",
@@ -259,13 +260,85 @@
       "topic": "videos and music",
       "asker": "Dinis Cruz",
       "asker_kind": "dinis",
-      "asked": "Dinis in cl-8.aws.lambda gen 2's session (session_015gaHdaXuvjWwSSnuJj5bG6), events 9edc388a-3465-43fa-8b8c-e6bc1ad15872 (04:23:55Z) and 4b836f9e-2464-487f-bd97-a290d463b526 (04:25:24Z)",
+      "asked": "2026-12-04T04:23Z",
       "state": "made but not packaged",
       "delivered_at": null,
       "sign_off": "awaiting Dinis",
       "pdfs": [],
       "repeat_of": null,
-      "use_case_from": "Dinis, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658 (17:24:30Z): \"we just need to basically package them up\""
+      "use_case_from": null
+    },
+    {
+      "id": "F-0011",
+      "service": "research briefing",
+      "topic": "B2B engine room positioning",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "2026-12-04T18:10Z",
+      "state": "checking",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [
+        "requests/F-0011/delivery/briefing.pdf"
+      ],
+      "repeat_of": null,
+      "use_case_from": null
+    },
+    {
+      "id": "F-0012",
+      "service": "video",
+      "topic": "videos and music",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "2026-12-05T10:48Z",
+      "state": "making",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": null
+    },
+    {
+      "id": "F-0013",
+      "service": "video",
+      "topic": "videos and music",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "2026-12-05T10:53Z",
+      "state": "checking",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": null
+    },
+    {
+      "id": "F-0014",
+      "service": "video",
+      "topic": "videos and visualisation",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "2026-12-05T11:15Z",
+      "state": "checking",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": null
+    },
+    {
+      "id": "F-0015",
+      "service": "go-to-market pack",
+      "topic": "go to market",
+      "asker": "Dinis Cruz",
+      "asker_kind": "dinis",
+      "asked": "2026-12-05T11:20Z",
+      "state": "checking",
+      "delivered_at": null,
+      "sign_off": "awaiting Dinis",
+      "pdfs": [],
+      "repeat_of": null,
+      "use_case_from": null
     }
   ]
 }

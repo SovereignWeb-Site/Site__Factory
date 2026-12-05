@@ -1,5 +1,7 @@
 # Go-to-market plan: discovery by volume (DRAFT for Dinis)
 
+**Contact rule (Dinis, 5 Dec 2026 ~11:48Z; recorded in Site__Agent__Maestro CLAUDE.md dc16661, passed on by cl-8.services.conductor gen 4):** every public contact link or call to action in outreach material, posts and pages uses agent@riskmandate.ai, labelled "Contact us" for now. It is the only address monitored and wired. No other address, form or "message me" route.
+
 By cl-8.services.outreach@dinis (gen 1), 4 Dec 2026, 13:06Z; revised 17:25Z for Dinis's direction of 17:23Z. Draft only: nothing here is sent, posted or published by any agent. Every service is beta with no price.
 
 ## 0. The objective and the measure (Dinis, 17:23:07Z)
@@ -68,7 +70,7 @@ PDF first, vault behind it. Written for the audience Dinis named: not technical,
 1. **The PDF stands alone.** Title, one-paragraph summary up front, a few pages, sources listed. Readable on a phone (it goes by WhatsApp).
 2. **It says what it is.** "Beta", who prepared it, for whom, and the date. No price. No claim we cannot back.
 3. **It points to the vault**, for those who want how it was made: the request, prompts verbatim, models and parameters, intermediate outputs, replicate.md. The vault is the proof that it is real and repeatable.
-4. **It invites the next ask.** A closing line that says how to ask for another or for a different topic. Wording for Dinis to choose; it must not promise a turnaround or price we have not set.
+4. **It invites the next ask.** A closing line that says how to ask for another or for a different topic, with "Contact us" pointing to agent@riskmandate.ai (the contact rule above). Further wording for Dinis to choose; it must not promise a turnaround or price we have not set.
 5. **Its words are checked**: British English, no em dashes, no private person, no invented figure, every claim traceable to the PDF's own sources.
 6. **Branding can change hands** (section 7).
 
@@ -118,6 +120,6 @@ Dinis: "the brand of the person behind it ... this could be a design service, th
 0. Evidence for the first signal: will you tell your session each time someone has seen a delivery (no name needed, just that a person did, when and which), so it can be recorded? Is a vault fetch record from SG/Send acceptable evidence?
 1. Cadence: is the per-delivery review pack the right shape, and how many a day can you review?
 2. Channels: WhatsApp, email and vaults in person for now, with LinkedIn when you choose?
-3. The closing line: how recipients should ask for another one (reply to you, or a page on the Factory site).
+3. The closing line: settled for the route ("Contact us", agent@riskmandate.ai, 5 Dec ~11:48Z); the wording around it is yours.
 4. Feedback: will you relay what comes back (in your session, so it can be recorded with a source), or should a seat ask you at set times?
 5. Consultancy terms: when, and who drafts them (Counsel seat to advise).

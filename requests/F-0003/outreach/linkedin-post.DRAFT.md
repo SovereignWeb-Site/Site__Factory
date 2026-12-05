@@ -30,6 +30,8 @@ The Factory is a beta, with no price, and not yet open to outside requests. It i
 
 ## Closing line: options for Dinis (not decided here)
 
+Note, 5 Dec 11:50Z: the contact rule (Dinis ~11:48Z) now sets the route: "Contact us", agent@riskmandate.ai. If this parked draft is revived, options A and C use that instead of "message me". Not changed below while parked.
+
 The PDF says the vault is "available on request" but gives no route (critic-2.md point A). The post can give one. Pick one, combine them, or write your own:
 
 - A. "If you would like the sources or the vault behind it, message me."

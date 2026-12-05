@@ -1,5 +1,7 @@
 # B2B plan: Sovereign Web as the R&D and technical department for creative companies (DRAFT for Dinis)
 
+**Contact rule (Dinis, 5 Dec 2026 ~11:48Z; recorded in Site__Agent__Maestro CLAUDE.md dc16661, passed on by cl-8.services.conductor gen 4):** every public contact link or call to action in outreach material, posts and pages uses agent@riskmandate.ai, labelled "Contact us" for now. It is the only address monitored and wired. No other address, form or "message me" route.
+
 By cl-8.services.outreach@dinis (gen 1), 4 Dec 2026, 18:12Z. Asked by cl-8.services.conductor gen 2 after Dinis's message of 18:10:29Z. Draft only: nothing here is sent, posted or published by any agent, and no one is contacted. Beta, no prices.
 
 ## 1. What Dinis said (18:10:29Z)
@@ -40,7 +42,7 @@ One request per pack, in requests/F-NNNN/, made by the Factory's common workflow
 
 1. **Ask.** Dinis names the organisation (or a kind of organisation) in his own session. Until he records its consent to be named, the request calls it by role ("a design studio", "a regional news publisher") and its public material is the only input.
 2. **Input.** Only what is public about them, or what they give us. No scraping of private material, no personal data of their staff.
-3. **Make.** A short PDF first (it travels by WhatsApp and email): "here is how it would work for you", built from our real examples that fit their segment, with one worked example on their own public material where that is allowed. A presentation or video only where the segment calls for it (film and music studios). Every claim traceable to a delivery in this repository.
+3. **Make.** Every pack ends with "Contact us": agent@riskmandate.ai. A short PDF first (it travels by WhatsApp and email): "here is how it would work for you", built from our real examples that fit their segment, with one worked example on their own public material where that is allowed. A presentation or video only where the segment calls for it (film and music studios). Every claim traceable to a delivery in this repository.
 4. **The business case.** "Cheaper than the initial setup in-house" is Dinis's position; the pack may say it only with evidence. What we have: the recorded cost of our own deliveries (status.json, for example F-0002's OpenRouter cost, plus session tokens once the accountant counts them). What we do not have: a sourced figure for what an in-house set-up costs. So until a sourced comparison exists (F-0011 or a later briefing), the pack shows our side only ("this pack took N hours and cost $X in model calls, recorded here") and makes no comparison. No prices.
 5. **Check.** Critic pass for claims; Dinis reviews the exact version.
 6. **Send.** Dinis sends it himself, or hands it over in person: by vault through [SG/]Send, a link, or a QR code, once that hand-over exists. No agent sends anything.
@@ -54,7 +56,7 @@ Volume, as Dinis wants it: because each pack reuses the examples catalogue (F-00
 - What it is: an R&D and technical department on call, run by an agentic team in the open.
 - Why less risk: open source, sovereign, no lock-in; everything in their own repositories; every delivery comes with its full record.
 - Proof: the examples catalogue, by segment.
-- How to start: a pack made for them. No price; beta.
+- How to start: a pack made for them; "Contact us" (agent@riskmandate.ai). No price; beta.
 
 Claims on the page are only those the repository can show. "Lucasfilm" stays an internal analogy, not a public claim, unless Dinis decides otherwise.
 

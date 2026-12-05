@@ -1,5 +1,7 @@
 # cl-8.services.outreach@dinis: restart
 
+**Contact rule (Dinis, 5 Dec 2026 ~11:48Z; recorded in Site__Agent__Maestro CLAUDE.md dc16661, passed on by cl-8.services.conductor gen 4):** every public contact link or call to action in outreach material, posts and pages uses agent@riskmandate.ai, labelled "Contact us" for now. It is the only address monitored and wired. No other address, form or "message me" route.
+
 If this session ends, a new one picks up here.
 
 1. Read CLAUDE.md, README.md, requests/README.md, then team/outreach/now.md, plan.md and signals.md.
@@ -8,4 +10,4 @@ If this session ends, a new one picks up here.
 4. Signals: `node tools/signals.mjs` from the repo root; commit team/outreach/signals.md and signals.json. Counts are real or zero.
 5. Drafts for Dinis go in requests/F-NNNN/outreach/, marked DRAFT, factual to the delivered PDF only. Never post, send or message anyone.
 6. Commit only in team/outreach/, tools/signals.mjs, keys/, requests/*/outreach/. Pull and rebase before each push. Trailers Agent and Claude-Session.
-7. Report to the conductor: gen 3 since 19:21Z, session_015gaHdaMWMk2T61jJ46G2Kz (hand-over 7f3a585 in Site__Agent__Conductor, signed by gen 2). Check now.md for any later hand-over and verify it against the previous generation's key the same way.
+7. Report to the conductor: gen 4 since 5 Dec, session_015gaHdd5mtxvXC1CGCpZdk2 (hand-over b7c45a1 in Site__Agent__Conductor, signed by gen 3). Check now.md for any later hand-over and verify it against the previous generation's key the same way.

@@ -11,38 +11,43 @@ Why these: Dinis Cruz, 4 Dec 2026, 13:02:05Z (cl-8.strategy gen 3's session, eve
 | Signal | Total | By day |
 |---|---|---|
 | People who experienced a delivery | 0 | none |
-| Requests asked | 10 | 2026-12-04: 5; unknown: 5 |
-| Deliveries made | 1 | 2026-12-04: 1 |
+| Requests asked | 15 | 2026-12-04: 11; 2026-12-05: 4 |
+| Deliveries made | 0 | none |
 | Deliveries signed off by Dinis | 0 | |
 | PDFs delivered (requests) | 0 (0 files) | none |
 | PDFs distributed | 0 | none |
 | Sites made | 0 | none |
-| Topics asked | 8 | |
-| Topics delivered | 1 | |
+| Topics asked | 11 | |
+| Topics delivered | 0 | |
 | Repeat asks ("can I have another one?") | 0 | none |
 | Use cases sent back ("can you look at this?") | 0 | none |
 | Shares by others | 0 | none |
 
-Requests by service: examples catalogue: 1; infographic: 1; package and deliver: 5; partner engagement pack: 1; research briefing: 1; website creation: 1.
-Requests by day and service: 2026-12-04: examples catalogue: 1; infographic: 1; partner engagement pack: 1; research briefing: 1; website creation: 1 | unknown: package and deliver: 5.
-Requests by state: checking: 2; delivered: 1; made but not packaged: 2; making: 1; packaged: 1; requested: 1; stuck: 2.
-Askers: Dinis Cruz: 10. Asker kind: dinis: 7; not recorded: 3.
+Requests by service: examples catalogue: 1; go-to-market pack: 1; infographic: 1; package and deliver: 5; partner pitch pack: 1; research briefing: 2; video: 3; website creation: 1.
+Requests by day and service: 2026-12-04: examples catalogue: 1; infographic: 1; package and deliver: 5; partner pitch pack: 1; research briefing: 2; website creation: 1 | 2026-12-05: go-to-market pack: 1; video: 3.
+Requests by state: checking: 9; made but not packaged: 2; making: 1; packaged: 1; stuck: 2.
+Askers: Dinis Cruz: 15. Asker kind: dinis: 12; not recorded: 3.
 PDFs distributed by channel: none.
 
 ## Requests read
 
 | Request | Service | State | Asked | Delivered | PDFs | Sign-off |
 |---|---|---|---|---|---|---|
-| F-0001 | website creation | making | 2026-12-04T11:57Z |  | 0 | waiting: anything public waits for Dinis Cruz's sign-off of this version |
-| F-0002 | infographic | delivered | 2026-12-04T11:57Z | 2026-12-04T12:06Z | 0 | awaiting Dinis's sign-off |
+| F-0001 | website creation | checking | 2026-12-04T11:57Z |  | 0 | awaiting Dinis |
+| F-0002 | infographic | checking | 2026-12-04T11:57Z |  | 0 | awaiting Dinis's sign-off |
 | F-0003 | research briefing | checking | 2026-12-04T13:02Z |  | 1 | awaiting Dinis |
-| F-0004 | partner engagement pack | requested | 2026-12-04T17:23:07Z |  | 0 | awaiting Dinis |
+| F-0004 | partner pitch pack | checking | 2026-12-04T17:23:07Z |  | 0 | awaiting Dinis |
 | F-0005 | examples catalogue | checking | 2026-12-04T17:23:07Z |  | 0 | awaiting Dinis |
-| F-0006 | package and deliver | made but not packaged | Dinis in cl-8.maestro's session, about 04:34Z, quoted in Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/cl-8.padel-movie.conductor.md (dev 43eb018) |  | 0 | awaiting Dinis |
-| F-0007 | package and deliver | packaged | Dinis in the coach site keeper agent (gen 3)'s session (session_015gaHdeixZRk7UBadfnF47C), event 24ece783, 15:48:38Z; "can you give me the PDF here?" event 97b588d1, 15:50:52Z |  | 0 | awaiting Dinis |
-| F-0008 | package and deliver | stuck | Dinis in cl-8.padel.studio gen 1's session (session_015gaHddPGrMTExWQgNhgP6Q), event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z |  | 0 | awaiting Dinis |
-| F-0009 | package and deliver | stuck | Dinis in cl-8.padel.studio gen 1's session, event c9174229-1272-4f3c-bea2-e4bfbe1b2c41, 11:06:17Z |  | 0 | awaiting Dinis |
-| F-0010 | package and deliver | made but not packaged | Dinis in cl-8.aws.lambda gen 2's session (session_015gaHdaXuvjWwSSnuJj5bG6), events 9edc388a-3465-43fa-8b8c-e6bc1ad15872 (04:23:55Z) and 4b836f9e-2464-487f-bd97-a290d463b526 (04:25:24Z) |  | 0 | awaiting Dinis |
+| F-0006 | package and deliver | made but not packaged | 2026-12-04T04:34Z |  | 0 | awaiting Dinis |
+| F-0007 | package and deliver | packaged | 2026-12-04T15:48Z |  | 0 | awaiting Dinis |
+| F-0008 | package and deliver | stuck | 2026-12-04T11:06Z |  | 0 | awaiting Dinis |
+| F-0009 | package and deliver | stuck | 2026-12-04T11:06Z |  | 0 | awaiting Dinis |
+| F-0010 | package and deliver | made but not packaged | 2026-12-04T04:23Z |  | 0 | awaiting Dinis |
+| F-0011 | research briefing | checking | 2026-12-04T18:10Z |  | 1 | awaiting Dinis |
+| F-0012 | video | making | 2026-12-05T10:48Z |  | 0 | awaiting Dinis |
+| F-0013 | video | checking | 2026-12-05T10:53Z |  | 0 | awaiting Dinis |
+| F-0014 | video | checking | 2026-12-05T11:15Z |  | 0 | awaiting Dinis |
+| F-0015 | go-to-market pack | checking | 2026-12-05T11:20Z |  | 0 | awaiting Dinis |
 
 ## Definitions
 

@@ -1,6 +1,13 @@
 # now: cl-8.services.outreach@dinis (gen 1)
 
-Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor gen 3 (cl-8.services.conductor-3@dinis, session_015gaHdaMWMk2T61jJ46G2Kz) since 19:21Z; gen 1 and gen 2 archived.
+Newest first. Times UTC (`date -u`). Session: https://claude.ai/code/session_015gaHdbvNKdjcjKkAi44zZi. Conductor: cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2); gens 1 to 3 archived.
+
+**Contact rule (Dinis, 5 Dec 2026 ~11:48Z; recorded in Site__Agent__Maestro CLAUDE.md dc16661, passed on by cl-8.services.conductor gen 4):** every public contact link or call to action in outreach material, posts and pages uses agent@riskmandate.ai, labelled "Contact us" for now. It is the only address monitored and wired. No other address, form or "message me" route.
+
+
+## 2026-12-05 11:50Z
+- Conductor gen 4 told me at 11:50Z. Checked: b7c45a1 (gen 3 vouches gen 4's key 9692e93, retires gen 3) verifies with gen 3's key in Site__Agent__Conductor site/keys/cl-8.services.conductor-3.json. Reports now go to session_015gaHdd5mtxvXC1CGCpZdk2.
+- Contact rule checked in Site__Agent__Maestro CLAUDE.md dc16661 (cl-8.maestro gen 11, quoting Dinis ~11:48Z in cl-8.sites.conductor's session). Applied: at the top of plan.md, b2b-plan.md, restart.md and here; plan.md 5.4 and question 3, b2b-plan.md pack and page outline; parked F-0003 draft carries a note.
 
 ## 2026-12-05 00:57Z
 - Key rule (Dinis ~00:55Z, via conductor gen 3; Site__Agent__Maestro 34b9818): keys I hold that are not my own go sealed to cl-8.maestro. I hold none: only my own key pair (fingerprint sha256:17b19c945b5d5e5d, signing sha256:4960682c48548c20) and its passphrase, in ~/.sw-secret and ~/.sg-send (mode 600, never read out). No vault key, token or service key. Told the conductor "none".
