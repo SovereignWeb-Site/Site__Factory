@@ -25,7 +25,7 @@ From Dinis's words (request.json: the brief at Site__Agent__Maestro f8e291a, abo
 
 ## The delivery repository (proposed)
 
-`SovereignWeb-Site/Delivery__F-0014__team-visualisation`, the layout of deliverable-repos.md section 1:
+`SovereignWeb-Site/Site__Delivery__F-0014-Team-Visualisation` (the name Dinis set at about 11:50Z, through the conductor; first proposed as Delivery__F-0014__team-visualisation), the layout of deliverable-repos.md section 1:
 
 ```
 README.md                  what it is, how to run it, the two videos
@@ -38,7 +38,9 @@ models.json flow.md replicate.md checks.md
 site/                      from Template__Delivery-Site, after Dinis's yes
 ```
 
-The conductor asks cl-8.factory for its creation. Until it exists, the work stays in `requests/F-0014/` Both videos are committed here (about 14 MB and 2 MB), against the first plan to keep large videos out of git: they are small enough, and the reviewer and Dinis need them. They move to the delivery repository with everything else; the conductor may say otherwise.
+The conductor asks cl-8.factory for its creation. Until it exists, the work stays in `requests/F-0014/` The conductor asked (11:46Z) that large videos stay out of git: the Galaxy video (about 14 MB) is removed from this folder from 12:05Z and kept in the agent's session (sent to Dinis there) until the delivery repository exists; the team-views video (about 2 MB) stays. Earlier commits (570b5ab, 323585a) still hold the Galaxy video in history.
+
+Contact: no page or video in this delivery carries a contact link or call to action yet; when one does, it is agent@riskmandate.ai, labelled "Contact us" (the conductor, 11:50Z, from Dinis).
 
 ## Questions for Dinis
 

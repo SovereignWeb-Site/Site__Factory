@@ -24,3 +24,5 @@ python3 -I compose.py captions-views.json frames-views4 views.mp4
 The captions files are `outputs/run-1-*/captions.json`. The data is read live, so the counts change with the team: this pass read 6 people, 117 agents, 94 with a policy (11:21 to 11:27Z, 5 Dec 2026); the collaborator's views read release v0.2.2560.
 
 Check before sharing: look at every caption against the frames, and at a contact sheet of the frames for any name (the masking covers page text, attributes, Shadow DOM and canvas text, not text baked into images).
+
+Where the videos are: `result/team-views/video.mp4` is here. The Galaxy video (`result/galaxy/video.mp4`, 55 s, about 14 MB) is kept out of git, in the agent's session (https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB, where it was sent to Dinis) until the delivery repository Site__Delivery__F-0014-Team-Visualisation exists; it is in this repository's history at 323585a.

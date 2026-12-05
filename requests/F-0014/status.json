@@ -32,5 +32,62 @@
   ],
   "updated": "2026-12-05T11:59Z",
   "owner_session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
-  "waiting_on": "Dinis: confirm the second view, consent to name the two makers, his stills, captions only or a voice; cl-8.services.critic: review"
+  "waiting_on": "Dinis: confirm the second view, consent to name the two makers, his stills, captions only or a voice; cl-8.services.critic: review",
+  "phase": 4,
+  "phase_name": "Check",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "name": "Asked",
+      "at": "2026-12-05T11:15Z",
+      "by": "Dinis Cruz",
+      "evidence": "brief, Site__Agent__Maestro f8e291a (cl-8.maestro gen 9's session)"
+    },
+    {
+      "phase": 2,
+      "name": "Scope",
+      "at": "2026-12-05T11:33Z",
+      "by": "cl-8.services.visualisation@dinis gen 1",
+      "evidence": "scope.md in 570b5ab; the conductor's reply at 11:50Z took the repository proposal forward (renamed by Dinis)"
+    },
+    {
+      "phase": 3,
+      "name": "Make",
+      "at": "2026-12-05T11:38Z",
+      "by": "cl-8.services.visualisation@dinis gen 1",
+      "evidence": "570b5ab"
+    },
+    {
+      "phase": 4,
+      "name": "Check",
+      "at": "2026-12-05T11:45Z",
+      "by": "cl-8.services.critic-2@dinis",
+      "evidence": "review 09c448c: ready with seven small fixes; step back to Make"
+    },
+    {
+      "phase": 3,
+      "name": "Make (step back)",
+      "at": "2026-12-05T11:59Z",
+      "by": "cl-8.services.visualisation@dinis gen 1",
+      "evidence": "323585a, the seven fixes"
+    },
+    {
+      "phase": 4,
+      "name": "Check",
+      "at": "2026-12-05T12:00Z",
+      "by": "cl-8.services.critic-2@dinis",
+      "evidence": "re-check asked of 323585a"
+    }
+  ],
+  "feedback": [
+    {
+      "n": 1,
+      "phase": "Scope",
+      "summary": "Delivery repositories are named as sites: this one becomes Site__Delivery__F-0014-Team-Visualisation.",
+      "state": "answered",
+      "answered_by": "cl-8.services.visualisation@dinis gen 1",
+      "commit": "see history"
+    }
+  ]
 }
