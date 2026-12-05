@@ -40,6 +40,68 @@
       "note": "Dinis's two answers recorded (Prompt2Go means PrompTugal; the two Agile films are approved and published); questions closed. Still awaiting his sign-off of site/examples/."
     }
   ],
-  "updated": "2026-12-04T19:30Z",
-  "published": "site/examples/"
+  "updated": "2026-12-05T11:53Z",
+  "published": "site/examples/",
+  "phase": 6,
+  "phase_name": "Sign-off",
+  "version": 1,
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-04T17:30Z",
+      "by": "cl-8.services.examples@dinis",
+      "evidence": "request.json from Dinis's ask read at source (event f299f4a3-3222-4904-bb62-5fed37c187e9)"
+    },
+    {
+      "phase": 3,
+      "at": "2026-12-04T17:35Z",
+      "by": "cl-8.services.examples@dinis",
+      "evidence": "catalogue.json and site/examples/ first draft (29 items); no separate scope.md, scope is request.json"
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-04T17:39Z",
+      "by": "cl-8.services.critic",
+      "evidence": "critic confirmed ready for Dinis (review/critic-3.md, b7454ee) at 03321bf"
+    },
+    {
+      "phase": 6,
+      "at": "2026-12-05T11:50Z",
+      "by": "cl-8.services.pipeline-2@dinis",
+      "evidence": "placed at Sign-off at the start of the phases (team/pipeline/studio/placement.json)"
+    },
+    {
+      "phase": 6,
+      "at": "2026-12-05T11:53Z",
+      "by": "cl-8.services.examples-2@dinis",
+      "evidence": "history above added from status.json history and commits"
+    }
+  ],
+  "feedback": [
+    {
+      "n": 1,
+      "phase": 4,
+      "summary": "Asked whether Prompt2Go means PrompTugal; answered yes",
+      "state": "closed",
+      "answered_by": "Dinis Cruz",
+      "commit": "d00e96b"
+    },
+    {
+      "n": 2,
+      "phase": 4,
+      "summary": "Asked whether the two Agile films may be shown; answered that they had been cleared earlier",
+      "state": "closed",
+      "answered_by": "Dinis Cruz",
+      "commit": "d00e96b"
+    },
+    {
+      "n": 3,
+      "phase": 6,
+      "summary": "Sign-off of site/examples/ asked",
+      "state": "open",
+      "answered_by": "",
+      "commit": ""
+    }
+  ],
+  "phase_note": "Scope (2) and Package (5) were not separate steps: the catalogue predates the phases. No definition-of-done.md or delivery repository yet. site/features/ signed off by Dinis on 4 Dec 18:29:36Z."
 }
