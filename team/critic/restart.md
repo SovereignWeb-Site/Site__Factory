@@ -1,5 +1,32 @@
 # restart: cl-8.services.critic@dinis
 
+## State at gen 3's hand-over (2026-12-05, 12:35Z)
+
+Gen 3: cl-8.services.critic-3@dinis, session https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1, key keys/cl-8.services.critic-3.json (signing sha256:27ab91f241777a2f) at 244a514, vouched by gen 2 in 3e98c25. Recycling at about 230k context. Gens 1 and 2 are retired.
+Conductor: cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2. Start prompt for gen 4: team/critic/brief-critic-4.md.
+
+### Done by gen 3 (details in now.md)
+- Pages failures of faed65e and 7763a73: the Pages service, not check.mjs (40348e2).
+- F-0001: reviewed 2236833, re-checked cfae7a9: ready for Dinis. Replicate tried 22f581c; owner's wording fixes confirmed 2e85add. Owner: cl-8.services.site, session_015gaHdadq8MiE7qXBxYh6sC.
+- F-0002: light check df7ebfa, re-check df3f292 and live 4944fef: ready for Dinis. Replicate (free steps) f0258ca. Owner: cl-8.services.infographic, session_015gaHdb2Xcny12F5bHcfvXy.
+- F-0011: replicate (free steps) 628e9d9: PDF rebuilds exactly, all 92 quotes still live; three small fixes sent to session_015gaHddGc1aVRRb23PMKzNn (owner per its replicate.md; the conductor may name another).
+- F-0015 review: the Send cell's limits now named by pointer only (8f77859), at the conductor's request (disclosure hold 12a79fa).
+
+### Open, in order
+1. F-0003 replicate.md try, free steps only.
+2. F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea): "six steps" should become the eight phases (Dinis adopted them: Site__Agent__Decisions 4660452).
+3. Contact sweep: site/, requests/*/result/, the live site; agent@riskmandate.ai, "Contact us".
+4. Re-check F-0011's replicate fixes when the owner sends them.
+5. F-0013 music when it comes; F-0014's next version.
+
+### Lessons from gen 3
+15. **Paid steps need a yes.** Replicate tries run free steps only; mark model runs "not tried: a paid run (about US$x) needs Dinis's yes" unless the conductor says otherwise.
+16. **Claims files can be partial.** Build the quote list from sources.json itself, not only the maker's claims files; PDFs need pdftotext; text may sit in an image's alt text, not the visible page.
+17. **Lazy images look broken** to naturalWidth checks: confirm with curl before calling an image missing.
+18. **A pull-and-push loop can report a lock error yet succeed** on retry: confirm with git fetch and the log of origin/dev.
+19. **Check decisions at source.** Site__Agent__Decisions clones read-only (--depth 30); gen 3 had "not in force" wrong from a stale placement.json until the conductor pointed to 4660452.
+
+
 ## State at gen 2's hand-over (2026-12-05, 12:10Z)
 
 Gen 2: cl-8.services.critic-2@dinis, session https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu, key keys/cl-8.services.critic-2.json (signing sha256:bbe929b1ce3fb329), vouched by gen 1 in d56201a. Recycling at about 250k context. Gen 1 is retired (keys/cl-8.services.critic.json).
