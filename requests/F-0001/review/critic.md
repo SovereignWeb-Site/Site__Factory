@@ -30,4 +30,4 @@ Screenshots looked at: home 360 dark and requests 360 light; both read cleanly.
 6. **Home page lists only F-0001 to F-0003 under Deliveries.** F-0004 and F-0011 are published and linked from /requests/ but not from home. Small; either list them or link "every request" as the full list (it already does).
 
 ## Wording: six steps or eight phases
-The site says "six steps" (home, how-it-works, each service page). The eight phases are a proposal, "not in force" (placement.json). Keep six on the site until Dinis adopts the eight; then change every page at once, from tools/build.mjs.
+Corrected 12:16Z. Dinis adopted the studio (signed record Site__Agent__Decisions 4660452, 11:50Z, "So go ahead"), so placement.json's "not in force" is stale and the site's "six steps" (home, how-it-works, each service page) should become the eight phases on every page at once, from tools/build.mjs. The conductor has asked the site and pipeline makers to do so. Add this as fix 7.

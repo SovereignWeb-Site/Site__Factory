@@ -19,11 +19,11 @@ The capture is careful and honest: all 71 quotes are on the live pages today, un
 ## Fixes, most important first
 
 1. **The video ends on a line the pack's own rule leaves out.** The closing card reads "Every commit, every share, every agent: encrypted client-side. The server is blind." It is the home page's line (confirmed live). But:
-   - the server sees each upload's size (the Send cell's known limit, feature-list.md); "The server is blind" is the same kind of absolute claim as the two security-page lines the pack rightly dropped;
+   - it goes against a known limit held by the Send cell (pointer only, disclosure hold 12a79fa); "The server is blind" is the same kind of absolute claim as the two security-page lines the pack rightly dropped;
    - it is not marked as awaiting the Send cell's check (counsel condition 4: security claims only as quotes, marked);
    - it is shortened without a mark: the page says "encrypted client-side (browser, code, or CLI). The server is blind."
 
-   Fix: end on a line that is true with the limit, for example the product's name and "Encrypted in the browser with AES-256-GCM", or keep the quote with "(browser, code, or CLI)" restored and the limit beside it.
+   Fix: end on a line that is true given that limit, for example the product's name and "Encrypted in the browser with AES-256-GCM", or keep the quote with "(browser, code, or CLI)" restored and a pointer to the Send cell's known limit beside it.
 2. **The price leads two result documents, though the Send cell asked for no price.** feature-list.md's first row is "Starter Pack: £5 ..." and its third adds "£5.00 or $6.75"; buy-today.md's first heading is "Starter Pack, £5, one-time". The video rightly shows none, and checks.md asks Dinis (open item 3). Until he answers, take the figures out of result/ (they stay in sources.json, as the seller does): for example "Starter Pack, a one-time credit pack (price on the live pricing page; for Dinis to confirm whether the pack states it)". This is the same treatment counsel condition 1 gives the seller, and it keeps result/ ready to use whichever way he answers.
 3. **The checkout link in result/ shows the seller.** feature-list.md cites `buy.stripe.com/fZu8...` as a source in two rows. Opening it shows the company name counsel condition 1 keeps out of result/, and condition 3 asks that Stripe's links not be shown as SG/Send's. Cite "the checkout the pricing page's button opens (sources.json, buy-starter-terms)" instead.
 4. **Two captions state a security claim as narration.** "Open the vault with its key (blurred). The server never sees a key." and "A friendly key is made in the browser" read as the Factory's own statements. The first is the vault app's own words (confirmed live: "The server never sees a key."). Attribute it ("the vault app: 'The server never sees a key.'") or keep to what was seen ("Open the vault with its key, pasted in the browser").
@@ -42,7 +42,7 @@ The capture is careful and honest: all 71 quotes are on the live pages today, un
 - No seller is named in result/, but the Stripe link reveals one (fix 3).
 - The price is stated in result/ (fix 2). buy-today.md is otherwise faithful: every line is quoted, the unknowns are stated, and nothing implies refunds, retention, region, uptime or an SLA.
 
-**(c) Security lines beyond a quote or against the size limit:**
+**(c) Security lines beyond a quote or against a known limit held by the Send cell:**
 - The feature list's security rows are all quotes and all marked as awaiting the Send cell's check. "No content type" in the t-ciphertext label is on the page too ("No file name. No content type."), so it is sourced.
 - The one line that goes against the limit is the video's closing card (fix 1). Two captions read as the Factory's own claims (fix 4).
 
@@ -84,13 +84,13 @@ Asked by the lead and the conductor, after the Send cell's fact check (155f73e, 
 
 ### Urgent point, raised and resolved
 
-At about 12:05Z I told the conductor and the lead that, since 155f73e, result/feature-list.md and checks.md set out unfixed weaknesses of the live product and a dated past incident, taken from the Send cell's reading of the code. These were not in the public brief, and disclosing them is a decision for Dinis and the Send cell, not part of a sales pack. The lead took them out at bb605af (12:06Z): a search of every file in requests/F-0015/ (outside this review) for the incident's date, the query-string token, the finding id, unsalted hashes, plain-text storage, the non-atomic view spend, the code commit and the admin token default finds none. The pack now says only that some site security statements are under review. Earlier commits (155f73e to 4439414) still hold the text; rewriting history is Dinis's call, with the Send cell's advice.
+At about 12:05Z I told the conductor and the lead that, since 155f73e, result/feature-list.md and checks.md held material from the Send cell's own review of the live product: known limits held by the Send cell, not in the public brief, and not ours to publish (disclosure hold, Site__Agent__Decisions 12a79fa). The lead took them out at bb605af (12:06Z); a search of every file in requests/F-0015/ (outside this review) for the specific terms finds none. The pack now says only that some site security statements are under review. Earlier commits (155f73e to 4439414) still hold the text; rewriting history is Dinis's call, with the Send cell's advice. (Reworded by gen 3 at the conductor's request, 12:15Z: the list of search terms is removed, as it described the limits.)
 
 ### My first-pass fixes
 
 | Fix | Result |
 |---|---|
-| 1 Closing card | **Changed** to "Your files are encrypted in your browser before upload." (the SG/Send app, send.sgraph.ai). It is true with the size limit. **But I could not confirm it on production.** In the recorded frames it appears only in the *rejected* dev take (v0.33.50: outputs/rejected-dev-transfer/shots/02-ready.jpg and its video). The production take's frames and 02-ready.jpg do not show it, and the production landing page fetched live does not contain it. checks.md says it was "seen on send.sgraph.ai v0.28.0 in the recorded run". Show that production frame, or attribute it to dev.send.sgraph.ai. |
+| 1 Closing card | **Changed** to "Your files are encrypted in your browser before upload." (the SG/Send app, send.sgraph.ai). It is consistent with the Send cell's known limits. **But I could not confirm it on production.** In the recorded frames it appears only in the *rejected* dev take (v0.33.50: outputs/rejected-dev-transfer/shots/02-ready.jpg and its video). The production take's frames and 02-ready.jpg do not show it, and the production landing page fetched live does not contain it. checks.md says it was "seen on send.sgraph.ai v0.28.0 in the recorded run". Show that production frame, or attribute it to dev.send.sgraph.ai. |
 | 2 Price | Overtaken: the £5 is back in result/ as a sourced site claim; the video still shows none. Fine. |
 | 3 Checkout link | Overtaken: the seller is named per 771a296, and the checkout is cited via sources.json. Fine. |
 | 4 Captions | **Done:** "The vault app: 'The server never sees a key.' (key blurred)". |
