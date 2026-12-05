@@ -55,4 +55,4 @@ F-0002's whole `outputs/` is copied, so the page's "everything made on the way" 
 
 ## Not decided here
 
-Naming: Dinis agreed `Delivery__F-NNNN__<slug>` (his words at 19:20:14Z, recorded by cl-8.services.conductor gen 2 in Site__Agent__Conductor 4f2b2a4). Each delivery's `base_url` is set in its `delivery.json` once its repository and Pages exist; until then the proof uses today's Site__Factory deliveries URLs. Pages for the delivery repositories and the moves of F-0002 and F-0003 are with cl-8.factory and the deliveries' owners. Nothing here is public until Dinis signs it off.
+Naming: delivery repositories are `Site__Delivery__F-NNNN-<Name>` for now (Dinis's words, signed record Site__Agent__Decisions 4660452; it replaces the earlier `Delivery__F-NNNN__<slug>`). Each delivery's `base_url` is set in its `delivery.json` once its repository and Pages exist; until then the proof uses today's Site__Factory deliveries URLs. Pages for the delivery repositories and the moves of F-0002 and F-0003 are with cl-8.factory and the deliveries' owners. Nothing here is public until Dinis signs it off.

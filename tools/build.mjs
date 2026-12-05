@@ -116,13 +116,17 @@ const VAULT = `<ul>
 <li><strong>How to replicate it</strong>: a <code>replicate.md</code> that lets anyone make it again.</li>
 </ul>`;
 
+// The eight phases of the production studio (Dinis's go-ahead: signed record Site__Agent__Decisions 4660452;
+// team/pipeline/flow.md). Summaries only.
 const STEPS = `<ol class="steps">
-<li><strong>Request:</strong> who asks, what for, and the input.</li>
-<li><strong>Scope:</strong> what will and will not be made.</li>
-<li><strong>Make:</strong> agents do the work in the open; every prompt and step is kept.</li>
-<li><strong>Check:</strong> quality checks and a human sign-off.</li>
-<li><strong>Deliver:</strong> a vault with the result, the prompts, everything created and how to replicate it.</li>
-<li><strong>Publish:</strong> the case is shown here.</li>
+<li><strong>Asked:</strong> the request, where it came from, an owner and a conductor.</li>
+<li><strong>Scope:</strong> what will and will not be made, and a definition of done.</li>
+<li><strong>Make:</strong> the result, with every prompt, model and run kept.</li>
+<li><strong>Check:</strong> a second agent reviews it against the definition of done.</li>
+<li><strong>Package:</strong> a delivery repository and mini site, with the vault and how to make it again.</li>
+<li><strong>Sign-off:</strong> Dinis Cruz signs off the exact version.</li>
+<li><strong>Deliver:</strong> the link goes to the person who asked.</li>
+<li><strong>Wrap-up:</strong> every line of the definition of done ticked, a short summary, and the version closed.</li>
 </ol>`;
 
 const li = a => a.map(x => `<li>${esc(x)}</li>`).join('\n');
@@ -181,7 +185,7 @@ out['how-it-works/index.html'] = page({
 <p>Every request is tracked in the open, and what we hand over is the whole record of the work. A vault holds:</p>
 ${VAULT}
 <p>This is the sovereign part: in most cases the vault gives you a way to continue the work and to replicate it.</p>
-<h2>The six steps</h2>
+<h2>The eight phases</h2>
 ${STEPS}
 <h2>Where it lives</h2>
 <p>Each request has its own folder, numbered F-0001 upwards:</p>
@@ -224,7 +228,7 @@ const rows = fs.readdirSync(reqDir).filter(d => /^F-\d{4}$/.test(d)).sort().map(
   const st = fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, 'utf8')) : {};
   const svc = SERVICES.find(s => s.name.toLowerCase() === String(r.service).toLowerCase());
   const delivered = fs.existsSync(path.join(SITE, 'deliveries', id, 'index.html'));
-  return { id, service: r.service, svc, title: WITHHELD[id] || r.public_title || r.title, state: st.state || r.status, updated: st.updated || r.updated, delivered, signed: isSigned(st.sign_off) };
+  return { id, service: r.service, svc, title: WITHHELD[id] || r.public_title || r.title, state: st.phase_name ? `${st.phase_name} (phase ${st.phase} of 8)` : (st.state || r.status), updated: st.updated || r.updated, delivered, signed: isSigned(st.sign_off) };
 });
 out['requests/index.html'] = page({
   rel: 'requests/', title: 'Requests', h1: 'Requests',
@@ -239,9 +243,19 @@ ${rows.map(r => `<tr><td data-label="Id">${r.delivered ? `<a href="../deliveries
 </tbody>
 </table>
 <p class="wait banner"><strong>Nothing listed here is signed off yet unless it says so: each delivery waits for a human sign-off before it is shared.</strong></p>
-<p>The states are requested, scoped, making, checking and delivered. A request links to its vault once the delivery is published.</p>
+<p>Each request moves through eight phases: asked, scope, make, check, package, sign-off, deliver and wrap-up. A request links to its vault once the delivery is published.</p>
 <p>For now the Factory takes requests from inside Sovereign Web only.</p>
 ` });
+
+// Home page: the phases and the published deliveries are written between markers in site/index.html.
+{
+  const hp = path.join(SITE, 'index.html'); let home = fs.readFileSync(hp, 'utf8');
+  const put = (name, html) => { const re = new RegExp(`(<!-- build:${name} -->)[\\s\\S]*?(<!-- /build:${name} -->)`); if (!re.test(home)) throw new Error(`index.html has no build:${name} markers`); home = home.replace(re, `$1\n${html}\n$2`); };
+  put('steps', STEPS.replace(' class="steps"', ''));
+  const live = rows.filter(r => r.delivered);
+  put('deliveries', `<ul>\n<li>F-0001: the Factory setting itself up (this site).</li>\n${live.map(r => { const h1 = (fs.readFileSync(path.join(SITE, 'deliveries', r.id, 'index.html'), 'utf8').match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [, r.title])[1].replace(/<[^>]+>/g, '').trim(); const name = h1.startsWith(r.id) ? h1 : `${r.id}: ${h1}`; return `<li><a href="deliveries/${r.id}/">${name}</a> (${r.signed ? 'signed off' : 'awaiting sign-off'}).</li>`; }).join('\n')}\n</ul>\n<p>See <a href="requests/">every request and where it is</a>.</p>`);
+  fs.writeFileSync(hp, home);
+}
 
 for (const [f, html] of Object.entries(out)) {
   const p = path.join(SITE, f);

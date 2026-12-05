@@ -8,6 +8,7 @@
   "source": "Dinis Cruz, cl-8.services.conductor's session (https://claude.ai/code/session_015gaHda2gXZVF5MnamQUQdb), 4 Dec 2026, about 11:57Z",
   "input": "this repository; the map Site__Agent__Strategy site/factory/dinis-cruz/cl-8/services/factory-of-services.md (8458d8e)",
   "assigned": "cl-8.services.site@dinis",
-  "status": "making",
-  "updated": "2026-12-04T11:57Z"
+  "status": "checking",
+  "updated": "2026-12-05T12:15Z",
+  "status_note": "status.json is the record (phase, history, sign-off); this field mirrors its state"
 }
