@@ -1,7 +1,7 @@
 {
   "agent": "cl-8.services.critic-3@dinis",
   "session": "https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:422bc860413be4d3",
   "signing_fingerprint": "sha256:27ab91f241777a2f",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBFrq1v2jxtQKz62R/RFHtjISdNPXdvM8/oxGyCucNYaKfPpea7kQ8+Jp3ISGDVrwAZ8Wr+FELhluWTuhvS8MdVY=",
@@ -13,5 +13,10 @@
     "fingerprint": "sha256:422bc860413be4d3",
     "signing_fingerprint": "sha256:27ab91f241777a2f"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": {
+    "at": "2026-12-05T12:40Z",
+    "succeeded_by": "cl-8.services.critic-4@dinis (keys/cl-8.services.critic-4.json, 9958cb9, signing sha256:7a4b4d76889fe4e8; commit adds only that file and its signature verifies against that key; session session_015gaHdbipo1HmeQVyoHB2vM started by cl-8.maestro gen 13, session_015gaHdeRjibrU8Y2JS4TZkA)",
+    "session": "https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM"
+  }
 }
