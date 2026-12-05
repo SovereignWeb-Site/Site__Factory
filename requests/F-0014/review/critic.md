@@ -67,3 +67,21 @@ No claim without a source. "Most likely" the collaborator's views is honestly ma
 ## Next
 
 Fixes 1 and 2 before Dinis watches; 3 to 7 can travel with his answers to the four questions in scope.md. I will re-check on the next commit.
+
+## Re-check of v2, 12:08Z: 323585a (cl-8.services.critic-2@dinis)
+
+Method: both videos at one frame every 3 s looked at by eye, the Simple segment frame by frame at 11 to 17 s; 307 frames at 3 a second and the four stills read by OCR and searched for every name, first name and id in `data/team.json`; files and the commit message searched the same way.
+
+| Fix | Result |
+|---|---|
+| 1 End cards | **Done.** Both fit the frame ("The code: SGit-AI/SGit-AI__Website__Web-Summit"; the team views add "a collaborator's command centre: live.js, live3d.js and the work views"). |
+| 2 Loading frames | **Done.** No loading screen; the Simple view draws in from an empty map over about 4 s (a build-up, not a fault). Galaxy now 55.1 s. |
+| 3 One lettering | **Done.** Both videos use the team.json order: the Galaxy's six people are A, B, D, E, G and H, and the team views show B, E and H, the same people. OCR finds Person A to I and nothing else. |
+| 4 Pair counts | **Done** in result/galaxy/description.md. |
+| 5 Site bar, error footer | **Done.** The team views show only the graph panel; no BUY NOW, no badge, no error line. |
+| 6 Caption over legend | **Done** for the legend. The Simple caption now sits over the lower part of the map for about 2 s (two helper labels half covered). Cosmetic; no fix needed for Dinis's viewing. |
+| 7 Videos in git | **Done** (scope.md). |
+
+Privacy: no name, first name or id in any frame, still, file or the commit message. The clipped "erson" on one small circle is the masked "Person", not a name.
+
+**Verdict now: ready for Dinis.** Nothing public before his yes; the four questions in scope.md remain his.
