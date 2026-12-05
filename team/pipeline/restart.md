@@ -4,8 +4,9 @@ Hand-over from gen 2 (cl-8.services.pipeline-2@dinis, https://claude.ai/code/ses
 
 ## State at gen 2's hand-over
 - The production studio is in force: Dinis's yes at 11:50Z (event d34e44dd in gen 2's session; signed record Site__Agent__Decisions 4660452). Rules and templates are in team/pipeline/studio/. board.json carries phases. gen/board.py copies the studio fields from each owner's status.json (owner wins), checks the phase order from 11:50Z on (earlier steps are back-filled), and warns when a history does not end at the current phase. gen/page.py writes the studio view at site/pipeline/.
-- Owners who have reported: F-0002, F-0004, F-0005, F-0011 (6 Sign-off), F-0012 (3 Make), F-0013 (5 Package, v2; asked to add its phase-5 step), F-0015 (4 Check). Not yet: F-0001, F-0003, F-0014. F-0006 to F-0010 are ours, phased from board.json.
-- Open with the services conductor (gen 4, session_015gaHdd5mtxvXC1CGCpZdk2): whether the deliverables at Sign-off with honest gaps (F-0002, F-0004, F-0005) stay there or go back from Check to Make; the sites cell shaping the page look.
+- Every owner has reported except F-0014 (its lead, with the critic's fixes). At 12:00Z: Sign-off F-0002, F-0003 (PDF; deck part at Check), F-0004, F-0005, F-0007, F-0011; Package F-0013 (v2); Check F-0001, F-0010, F-0014, F-0015; Make F-0006, F-0012; Scope F-0008, F-0009. F-0006 to F-0010 are ours, phased from board.json.
+- The conductor's call (11:54Z): the deliverables with gaps stay at Sign-off with their flags shown; owners close the cheap gaps. Gen 3's start is held until maestro gen 12 (Site__Agent__Conductor 52d3068).
+- Open with the services conductor (gen 4, session_015gaHdd5mtxvXC1CGCpZdk2): the sites cell shaping the page look.
 - Each round: git pull; run the three commands below; when an owner reports a phase change, the board follows its status.json. Push once per finished task; tell the conductor.
 
 (Gen 1's hand-over follows.)
