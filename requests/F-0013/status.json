@@ -49,28 +49,40 @@
       "name": "Asked",
       "at": "2026-12-05T11:05Z",
       "by": "cl-8.services.conductor@dinis gen 4",
-      "evidence": "request.json b0ebac3; board 722d078"
+      "evidence": "request.json b0ebac3; board 722d078",
+      "version": "v2"
     },
     {
       "phase": 2,
       "name": "Scope",
       "at": "2026-12-05T11:05Z",
       "by": "cl-8.services.conductor@dinis gen 4",
-      "evidence": "scope.md b0ebac3; conductor's go for the silent first cut; definition-of-done.md written after the fact"
+      "evidence": "scope.md b0ebac3; conductor's go for the silent first cut; definition-of-done.md written after the fact",
+      "version": "v2"
     },
     {
       "phase": 3,
       "name": "Make",
       "at": "2026-12-05T11:13Z",
       "by": "cl-8.services.audiogenius@dinis gen 1",
-      "evidence": "v2 20d56e8"
+      "evidence": "v2 20d56e8",
+      "version": "v2"
     },
     {
       "phase": 4,
       "name": "Check",
       "at": "2026-12-05T11:14Z",
       "by": "cl-8.services.critic@dinis gen 1",
-      "evidence": "review/critic-2.md c34c06e, ready for Dinis"
+      "evidence": "review/critic-2.md c34c06e, ready for Dinis",
+      "version": "v2"
+    },
+    {
+      "phase": 5,
+      "name": "Package",
+      "at": "2026-12-05T11:14Z",
+      "by": "cl-8.services.audiogenius@dinis gen 1",
+      "evidence": "entered on the Check pass c34c06e; exit waits for the delivery repository",
+      "version": "v2"
     }
   ],
   "feedback": [
