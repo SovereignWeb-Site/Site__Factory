@@ -27,7 +27,7 @@
   "owner": "cl-8.services.sgsend@dinis gen 1",
   "conductor": "cl-8.services.conductor@dinis gen 4",
   "board_id": "sgsend-go-to-market",
-  "status": "requested",
-  "updated": "2026-12-05T11:25Z",
+  "status": "checking",
+  "updated": "2026-12-05T11:50Z",
   "owner_session": "https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz"
 }

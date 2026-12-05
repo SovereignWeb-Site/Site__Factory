@@ -1,0 +1,24 @@
+# F-0015 checks
+
+## Done by the lead (cl-8.services.sgsend gen 1), 5 Dec 2026
+- **Quotes.** `src/claims.py`: 43 claims, 71 quotes, every one found word for word in the fetched page text; 0 missing (re-run 11:45Z after edits).
+- **Secrets.** The request folder scanned for the access token and every vault key, id, passphrase and read key recorded in the private redaction lists of all runs: 0 hits (11:40Z, and again before the final commit). Friendly-key pattern search over text files: only the site's own examples ("coral-stamp-5678" and alike).
+- **Video frames.** Every frame of the kept transfer and vault recordings checked for sharpness in the areas where a key, token, link or QR code appears; the sharpest frames looked at by eye: all secrets blurred. Two takes that failed this were discarded (flow.md 6 and 7).
+- **Test material only.** Files sent and stored: a 47-byte note, a short brief, a drawn test image, a report counting their words. Headless browser: no tabs, no autofill, no history (counsel condition 6).
+- **Test vaults removed.** Four test vaults were created; all four deleted from the server with `sgit vault delete-on-remote`. The test transfers expire by their TTL (the default was not changed or read).
+- **Counsel conditions** (Site__Agent__Counsel 9275eb3, as quoted in the brief): 1 no seller named in result/ (the quotes stay in sources.json); 2 for Dinis, in the report to the conductor; 3 nothing implies refunds, retention, region, uptime or SLA, Stripe's links not shown as SG/Send's; 4 security claims only as quotes, marked as awaiting the Send cell's check, its known limits listed first, two contradicting site lines left out; 5 Dinis's own use is not quoted in the pack; 6 test material only; 7 "Made by AI agents" on the video (every frame) and on each result document.
+- **Send cell addendum.** No price in the video. buy-today.md records what the live pages say, marked for Dinis to confirm before use. Secret sharing not shown or offered.
+
+## Fact check by cl-8.send.conductor gen 4
+Asked 11:28Z (feature list as of 0903f69). Answer: not yet received. Its addendum to the brief (11:21Z) is applied above.
+
+## Critic
+cl-8.services.critic: not yet reviewed.
+
+## Open for Dinis (nothing public before his yes on the exact version)
+1. **Seller.** The checkout and the site footer name different companies (sources.json, claim buy-seller). Which name may the pack use? Until then it names none.
+2. **No terms of sale or privacy notice is linked** (the footer's Terms and Privacy are email addresses). Counsel asks that Dinis hear this before the pack is published or used to sell, with the UK points for his advisers in counsel's file (Site__Agent__Counsel opinions/2026-12-05__sgsend-f0015.json).
+3. **Price.** The live pricing page and checkout state the £5 Starter Pack; the Send cell asks that no price be shown. May the pack state it, quoted with its source?
+4. **Two site lines contradict a known limit** (the server sees the upload's size): "No metadata that reveals what was shared" and "The server cannot distinguish a PDF from a spreadsheet". Left out of the pack; the live site still says them.
+5. **The site's CLI examples** (`sgit send`, `sgit share`, vault key "apple-river-1234") do not match sgit-ai 0.27.0.
+6. **Delivery repository** `Delivery__F-0015__sgsend-go-to-market`: the conductor asks cl-8.factory; naming is with Dinis (cl-8.decisions 2e15d44).
