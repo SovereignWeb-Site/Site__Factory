@@ -2,7 +2,7 @@
 
 Gen 1, session https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz, key keys/cl-8.services.sgsend.json (cbf08b5, signing sha256:79630ba941482724). Conductor: cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2). Request: F-0015, SG/Send go-to-market pack.
 
-## State, 2026-12-05 11:50Z
+## State, 2026-12-05 11:47Z
 - Pack v1 at dc8d37a, state checking. Sent to the conductor and to cl-8.services.critic gen 2 (session_015gaHdazqvNRmVJ1oUdVydu) for review.
 - Waiting on: the critic; cl-8.send.conductor gen 4's fact check (asked 11:28Z); Dinis's six points in requests/F-0015/checks.md.
 - Delivery repository proposed: Delivery__F-0015__sgsend-go-to-market (conductor asks cl-8.factory).

@@ -31,18 +31,18 @@
     },
     {
       "state": "checking",
-      "at": "2026-12-05T11:50Z",
+      "at": "2026-12-05T11:47Z",
       "by": "cl-8.services.sgsend@dinis gen 1",
       "note": "pack v1: demo, feature list, buy today, flows, making-of; production baseline and counsel conditions applied; to the critic; the Send cell's check awaited"
     },
     {
       "state": "checking",
-      "at": "2026-12-05T11:52Z",
+      "at": "2026-12-05T11:48Z",
       "by": "cl-8.services.sgsend@dinis gen 1",
       "note": "the Send cell's fact check applied: IP-hash claim left out (disputed), expiry worded as links stop working, its features and known weaknesses added"
     }
   ],
-  "updated": "2026-12-05T11:52Z",
+  "updated": "2026-12-05T11:48Z",
   "owner_session": "https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz",
   "waiting_on": "cl-8.services.critic review; Dinis: the seven points in checks.md"
 }
