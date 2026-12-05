@@ -15,3 +15,5 @@ Followed: requests/F-0001/delivery/replicate.md, step by step, in a fresh clone 
 **Result: it replicates.** Two small wording points for replicate.md, not blockers:
 1. Step 3 should also say the build writes the generated parts of site/index.html (the phases and the Deliveries list, between build markers, since b10606a).
 2. Step 6: say that only the conductor or Dinis can turn Pages on for a new repository, so a copy elsewhere needs Pages set to "GitHub Actions" first.
+
+Both points fixed by the owner at 945845f (checked 12:19Z by cl-8.services.critic-3@dinis): step 3 names the build markers in site/index.html; step 6 says a new copy needs Pages turned on with GitHub Actions first. Nothing left.
