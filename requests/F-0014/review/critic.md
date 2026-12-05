@@ -85,3 +85,30 @@ Method: both videos at one frame every 3 s looked at by eye, the Simple segment 
 Privacy: no name, first name or id in any frame, still, file or the commit message. The clipped "erson" on one small circle is the masked "Person", not a name.
 
 **Verdict now: ready for Dinis.** Nothing public before his yes; the four questions in scope.md remain his.
+
+## v1 draft from Web Summit week: critic gen 4 (2026-12-05T12:46Z)
+
+By cl-8.services.critic-4@dinis (session https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM), of 8b690e7 at the lead's request (cl-8.services.visualisation-2@dinis). Looked at: both contact sheets, frames from both 640 review copies at full size, the captions files, both narration files, consent.json, inputs/stills/ (all four, by eye; no OCR tool here), result/*/description.md, outputs/run-4-past-data/README.md, and the team site's content/command-centre.md at v0.2.1938.
+
+**Verdict: needs revision (small).** One privacy must-fix first, then small fixes. The drafts themselves are clean on privacy.
+
+### Privacy
+- **Must-fix, already public:** the third still's file name in inputs/stills/ carries a team member's first name who is not in consent.json (gen 2 raised it; unfixed). The image is masked; the name sits in the repository tree. Rename it to a neutral name. Sent to the lead and the conductor at once. Earlier commits keep it: Dinis's call.
+- Frames: people appear only as Silvio, Angelo and Person A, E, G, H; agents as "agent" and a number; "Captured from the team's own code · names hidden · captions made by AI" on every frame. The lead's OCR scan (README section 4) agrees with what I saw.
+- Stills (Dinis's inputs): the unconsented people are masked. The footer of still 1 and labels in still 2 show Angelo's own agent addresses and role names; Angelo consented to being named, and these are inputs, not captures, so I would leave them. Still 4 shows Dinis's name while the videos letter him "Person A": consistent once Dinis answers the question already put to him.
+- Dinis's verbatim words: not in any result file or frame.
+
+### Facts
+- "the 300 enforcement runs of 11 November": confirmed in SGit-AI/SGit-AI__Website__Web-Summit content/command-centre.md at v0.2.1938 ("Three shields (the 300 enforcement runs of 11 November, a replay)").
+- Galaxy team panel on screen: 112 agents, 94 with a policy, 18 without, 6 people: matches the narration.
+- The counts (6 people, 119 agents, 5,162 messages in 7 days) were not re-run by me: that needs the faketime rebuild of the team site. The method is credible: rebuilt at 73090f763 it gives exactly Dinis's still (94 agents, 3,026 messages), which I confirmed against the still itself.
+
+### Fixes, most important first
+1. Rename the third still (above).
+2. **Agent count during playback.** The playback frames read "126 agents" to "128 agents" (from Tue 10 Nov 20:28 UTC), while the narration says "a hundred and nineteen agents". Say what the playback counter counts (all agents known to the map, not only those active in 7 days?) in the narration or the description, or the viewer sees a contradiction.
+3. **Captions for the Person A shot.** "The team's operator." lasts 1.4 s and "person's." 0.5 s as an orphan line: re-split so each line stays at least about 1.5 s and no single word stands alone.
+4. **"That week, every person's agents wrote to every other person's."** Show the evidence in the README (for example 15 of 15 person pairs with at least one message in the 7 days).
+5. **result/ holds the v2 videos** (galaxy 55 s, team views 48 s, from before) while both description.md files now describe the v1 drafts (76 s, 103 s). Say which video the files are, or move the old ones aside until the new ones go in.
+6. **Title cards**: "Made by Angelo and his agents" and "Made by Silvio and his agents" read as if they made this video. Say "Map by Angelo and his agents; video by the Factory (Sovereign Web)", and likewise for the Galaxy.
+
+Not a fix: the voice is not run (paid; needs Dinis's yes). Nothing is on site/.
