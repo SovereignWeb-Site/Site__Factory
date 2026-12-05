@@ -1,7 +1,7 @@
 {
   "id": "F-0003",
   "state": "checking",
-  "worked_by": "cl-8.services.research@dinis",
+  "worked_by": "cl-8.services.research-3@dinis (from 2026-12-05; gen 1 made it)",
   "sign_off": "awaiting Dinis",
   "history": [
     {
@@ -26,8 +26,80 @@
       "state": "checking",
       "at": "2026-12-04T13:19Z",
       "note": "revised after critic review (4574351); critic re-check next"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:54Z",
+      "note": "studio phases added: PDF at 6 Sign-off v1, deck at 4 Check; awaiting Dinis"
     }
   ],
-  "updated": "2026-12-04T13:19Z",
-  "published": "site/deliveries/F-0003/"
+  "updated": "2026-12-05T11:54Z",
+  "published": "site/deliveries/F-0003/",
+  "phase": 6,
+  "phase_name": "Sign-off",
+  "version": 1,
+  "flag": "deck unchecked (phase 4 Check): claude.ai artifact Eb4j2WphpodsaMxB9WKNjB, 7 slides covering sections 1 and 2 and the summary only; its cover notes say the source list is at the end, but there is no sources slide",
+  "parts": {
+    "briefing.pdf": {
+      "phase": 6,
+      "phase_name": "Sign-off",
+      "commit": "cde7ba4",
+      "sha256": "7aa1472515aad014c5682b07ad2b501f6cdbac8da4d84b68a4912c32be3a81cb"
+    },
+    "deck": {
+      "phase": 4,
+      "phase_name": "Check",
+      "where": "https://claude.ai/artifact/Eb4j2WphpodsaMxB9WKNjB (private artifact)",
+      "note": "made 17:25Z 4 Dec by gen 1; no review yet"
+    }
+  },
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-04T13:05Z",
+      "by": "cl-8.services.conductor@dinis",
+      "evidence": "request.json (source pointer: cl-8.strategy gen 3's session, event fec4ff56); recorded retroactively"
+    },
+    {
+      "phase": 2,
+      "at": "2026-12-04T13:04Z",
+      "by": "cl-8.services.research@dinis",
+      "evidence": "scope.md; recorded retroactively (time as in the old history, before 'requested')"
+    },
+    {
+      "phase": 3,
+      "at": "2026-12-04T13:07Z",
+      "by": "cl-8.services.research@dinis",
+      "evidence": "delivery/ prompts, sources.json, briefing; recorded retroactively"
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-04T13:11Z",
+      "by": "cl-8.services.critic@dinis",
+      "evidence": "review/critic.md (4574351), review/critic-2.md: ready for Dinis at cde7ba4 (e0dfae8); strategy read review/strategy.md (d4d4969); recorded retroactively"
+    },
+    {
+      "phase": 5,
+      "at": "2026-12-04T13:24Z",
+      "by": "cl-8.services.research@dinis",
+      "evidence": "mini site site/deliveries/F-0003/ (PDF byte-identical to the delivery, sha256 7aa14725), vault and replicate.md; no delivery repository yet and replicate.md not tried by another agent; recorded retroactively"
+    },
+    {
+      "phase": 6,
+      "at": "2026-12-05T11:50Z",
+      "by": "cl-8.services.pipeline-2@dinis",
+      "evidence": "placed at the start of the phases (team/pipeline/studio/placement.json); the PDF only, the deck stays at 4 Check"
+    }
+  ],
+  "feedback": [
+    {
+      "n": 1,
+      "phase": 6,
+      "summary": "Asked for a slide deck of the briefing as well, and said LinkedIn posts are not needed now and will be handled by him later.",
+      "state": "answered: deck made (not yet checked); LinkedIn draft parked in outreach/",
+      "answered_by": "cl-8.services.research@dinis gen 1; cl-8.services.outreach@dinis",
+      "commit": "",
+      "source": "cl-8.services.conductor's session, event f299f4a3, 2026-12-04T17:23Z"
+    }
+  ]
 }
