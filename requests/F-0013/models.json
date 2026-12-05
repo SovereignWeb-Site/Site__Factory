@@ -23,13 +23,15 @@
       "model": "ElevenLabs eleven_music_v2_5",
       "via": "cl-8.higgsfield (session_015gaHdadjRiMbzp1q6aamXB), on the signed record Site__Agent__Decisions cfd6bf7",
       "parameters": {
-        "length": "60 s asked, about 71 s expected",
-        "instrumental": true
+        "length": "60 s",
+        "instrumental_setting_read": "Off (lyrics auto) despite the no-vocals prompt, per cl-8.higgsfield"
       },
       "prompt": "prompts/music-elevenlabs.txt",
-      "runs": 0,
-      "cost": "quoted 1,658 credits (about US$0.30)",
-      "note": "quoted; take not yet received"
+      "runs": 1,
+      "cost": "904.32 credits (US$0.16), actual",
+      "note": "not downloaded; unpublished until counsel's ElevenLabs terms note",
+      "generation": "MiSRezlUNIVejNPH8zu0",
+      "take": "https://elevenlabs.io/app/music/project/yJFAv6KE9oDcmPtdIlYt?selectedSongId=INwrBQhPPvKyDgCre5z6"
     }
   ],
   "agent_sessions": [
