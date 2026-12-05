@@ -25,12 +25,12 @@ Written at 11:54Z, 5 Dec 2026, after the fact (the studio phases started at 11:5
 - [x] Open Graph and Twitter tags.
 - [x] "Awaiting Dinis's sign-off" banner until sign-off.json exists.
 - [x] `node tools/check.mjs` passes.
-- [ ] Any contact link or call to action uses agent@riskmandate.ai, labelled "Contact us" (none on the page today).
+- [x] Contact link in the footer: agent@riskmandate.ai, labelled "Contact us" (7189dfe), as on site/index.html.
 
 ## The repository
 - [ ] Delivery repository `Site__Delivery__F-0005-<Name>`: after the F-0012 to F-0015 ones are made (conductor gen 4, 11:53Z, 5 Dec).
 - [x] Sources kept: catalogue.json, the build scripts, the measurements (team/examples/measure/), the critic's reviews.
-- [ ] replicate.md: not written yet; to be tried by critic gen 2 when it has room.
+- [ ] replicate.md written (7189dfe; the rebuild leaves no diff); to be tried by critic gen 2 when it has room.
 - [x] No secret, key or token anywhere.
 
 ## The look
