@@ -133,10 +133,10 @@
   {
    "id": "F-0014",
    "what": "Two team visualisations: technical descriptions and short videos",
-   "phase": 2,
-   "phase_name": "Scope",
+   "phase": 4,
+   "phase_name": "Check",
    "phase_note": "",
-   "flag": "lead started; delivery repository to be proposed",
+   "flag": "first pass with the critic (570b5ab); delivery repository to be proposed",
    "done_means": "For each of the two: a description and a short captioned video, checked, signed off, in its delivery repository."
   },
   {
@@ -148,5 +148,6 @@
    "flag": "lead started; facts checked with the Send cell",
    "done_means": "A sourced feature list, \"what you can buy today\" with unknowns marked, a demo video, a flow description, checked with the Send cell, signed off."
   }
- ]
+ ],
+ "note": "F-0014 moved to Check at 11:39Z"
 }

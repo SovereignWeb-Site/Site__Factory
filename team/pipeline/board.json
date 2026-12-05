@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T11:28Z",
+  "updated": "2026-12-05T11:38Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -72,6 +72,25 @@
       "missing": "The reel, the songs, the making-of page; Dinis's yes on the exact version. Face and voice are not covered by the consent.",
       "next": "The owner makes the reel; critic; Dinis.",
       "next_who": "cl-8.services.audiogenius gen 1",
+      "needs_dinis": null
+    },
+    {
+      "id": "summit-visualisation",
+      "group": "videos and music",
+      "request": "F-0014",
+      "title": "How our agentic teams are visualised: first pass, two technical descriptions and two short videos (the Galaxy constellation, and the multiple views of the team working)",
+      "asked": "A first pass at explaining how the team's agents are visualised, for two views built for the Web Summit stand.",
+      "source": "Dinis in cl-8.maestro gen 9's session, about 11:15Z 5 Dec (Site__Agent__Maestro f8e291a brief); recorded in requests/F-0014",
+      "asked_by": "Dinis Cruz",
+      "owner": "cl-8.services.visualisation@dinis gen 1",
+      "owner_session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
+      "conductor": "cl-8.services.conductor@dinis gen 4",
+      "state": "made but not packaged",
+      "cracks": false,
+      "made": "First pass (570b5ab): both views run independently and recorded, anonymised; two draft videos and two technical descriptions; with the critic (status checking).",
+      "missing": "The critic's verdict; the delivery repository; Dinis's yes on the exact version.",
+      "next": "Critic; then package; then Dinis.",
+      "next_who": "cl-8.services.critic, then cl-8.services.visualisation gen 1",
       "needs_dinis": null
     },
     {

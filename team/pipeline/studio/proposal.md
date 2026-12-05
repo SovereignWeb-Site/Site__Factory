@@ -90,7 +90,7 @@ Recommendation: 3 now (it needs nothing new and breaks no rule), moving to 1 whe
 
 ## 5. F-0001 to F-0015, placed
 
-Phase as of 2026-12-05T11:26Z, from each request's status.json, the board and the briefs, read at source (summaries only; details in `placement.json`). Several board rows are behind their status.json; the newer record is used.
+Phase as of 2026-12-05T11:26Z (F-0014 updated 11:39Z), from each request's status.json, the board and the briefs, read at source (summaries only; details in `placement.json`). Several board rows are behind their status.json; the newer record is used.
 
 | F | What | Phase now | Flag | Done means |
 |---|---|---|---|---|
@@ -107,10 +107,10 @@ Phase as of 2026-12-05T11:26Z, from each request's status.json, the board and th
 | F-0011 | Research briefing on outsourced research for creative firms | 6 Sign-off | | The briefing signed off and live; infographics and deck as v2 if still wanted. |
 | F-0012 | Bookvault video and LinkedIn post, with the making-of | 3 Make | | The video and post signed off, the making-of page live, the post published on his word. |
 | F-0013 | Audio Genius promotional reel, with the making-of | 6 Sign-off | consent covers the reel and its page only | The reel and its page signed off at the exact version; nothing beyond the consent shown. |
-| F-0014 | Two team visualisations: technical descriptions and short videos | 2 Scope | lead started; delivery repository to be proposed | For each of the two: a description and a short captioned video, checked, signed off, in its delivery repository. |
+| F-0014 | Two team visualisations: technical descriptions and short videos | 4 Check | first pass with the critic (570b5ab); delivery repository to be proposed | For each of the two: a description and a short captioned video, checked, signed off, in its delivery repository. |
 | F-0015 | SG/Send go-to-market pack (what exists today) | 2 Scope | lead started; facts checked with the Send cell | A sourced feature list, "what you can buy today" with unknowns marked, a demo video, a flow description, checked with the Send cell, signed off. |
 
-Counts: Asked 0, Scope 4, Make 2, Check 2 (F-0003's deck aside), Package 0, Sign-off 7, Deliver 0, Wrap-up 0. Seven deliverables wait on Dinis's yes; none is closed. This is the clearest finding: the studio's first job is a single sign-off sitting for Dinis, not more making.
+Counts: Asked 0, Scope 3, Make 2, Check 3 (F-0003's deck aside), Package 0, Sign-off 7, Deliver 0, Wrap-up 0. Seven deliverables wait on Dinis's yes; none is closed. This is the clearest finding: the studio's first job is a single sign-off sitting for Dinis, not more making.
 
 The board rows that are not F- items (agile-films, maestro-debrief-deck, person-site, coach-share-cards, hub-trailer, video-recorder, send-delivery) are left out of the phases; proposal: those already delivered get a wrap-up only, and the enablers (Video-Recorder, Send delivery) stay as board rows marked "enabler", not deliverables.
 
