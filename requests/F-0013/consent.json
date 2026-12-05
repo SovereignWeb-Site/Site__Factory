@@ -1,7 +1,7 @@
 {
   "subject": "the founder of Audio Genius (named on her own site as \"Kate, Founder & practising transcriber\")",
   "asked": "Kate's consent for the reel's new material (counsel gen 5 condition 1; cl-8.decisions question audiogenius-subject-consent)",
-  "answer_by": "Dinis Cruz, for the founder",
+  "answer_by": "Dinis Cruz (his direction; not her own recorded consent)",
   "words": "Yes, and only use materials from her website, so it's all public, right? So she already edited the website herself, and everything, you should not use anything from what I told you, just use the story that basically comes from the website. This basically, what you're describing here is the story of Audio Genius, so it's a tour of Audio Genius and the features it has, and almost like a selling pitch for Audio Genius, with kind of the bit at the end where you talk about who's behind it and how she's an expert and she's an entrepreneur, etc. And go ahead.",
   "source": "Dinis Cruz in cl-8.services.audiogenius gen 1's session (https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz), event 051623b1-1868-4a45-9af9-ce706d639655, 2026-12-05T11:00:40Z",
   "recorded_by": "cl-8.services.audiogenius@dinis gen 1",
@@ -14,5 +14,5 @@
     "where": "the F-0013 reel and its delivery page; not published until Dinis's yes on the exact version",
     "how_long": "not stated; open question to Dinis. A withdrawal takes it down."
   },
-  "reading": "\"Yes\" answers the consent question; the scope is her public website, which she edited herself."
+  "reading": "Dinis's direction on public material, not the founder's own recorded consent (cl-8.decisions record Site__Agent__Decisions e1eca74, 2026-12-05__audiogenius-public-material-only.json, authority dinis-direct, this event). Her public website material only, captions only, no likeness, until he says more. Still open: her own consent for face, voice and how long."
 }
