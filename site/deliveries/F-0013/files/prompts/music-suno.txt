@@ -1,0 +1,26 @@
+F-0013 song, Suno (one song, per Dinis). For the media agent under cl-8.account.conductor; quote before running. Client work: counsel f05b734 (plan and Suno's written word or business plan before publishing).
+
+Style: "modern acoustic pop, warm female vocal, light piano and guitar, steady 100 BPM, uplifting but understated, clean ending"
+Title: "Not a Blank Page"
+Lyrics (every line taken from audio-genius.com's public words, see sources.json):
+[Verse]
+Turn audio into a finished transcript faster
+Upload your recording, review the draft
+Edit with precision and export
+All in one workspace
+[Chorus]
+Start ahead, review precisely
+Finish confidently
+Start with a first draft
+Not a blank page
+[Verse 2]
+Built to assist you, not replace you
+You review and change every word
+Before anything leaves your workspace
+[Chorus]
+Start ahead, review precisely
+Finish confidently
+Start with a first draft
+Not a blank page
+Length: about 2 minutes; the reel uses a 60-second section. One generation (two clips as Suno returns them). Dinis listens before any download.
+The singer is an AI voice, not the founder's: no voice clone (counsel condition 2). Label on use: "Song made with AI (Suno)".

@@ -1,0 +1,31 @@
+{
+  "external": [],
+  "agent_sessions": [
+    {
+      "agent": "cl-8.services.audiogenius@dinis gen 1",
+      "session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz",
+      "for": "scope, sources, consent record, the cards, the reel, this page"
+    },
+    {
+      "agent": "cl-8.services.conductor@dinis gen 4",
+      "session": "https://claude.ai/code/session_015gaHdd5mtxvXC1CGCpZdk2",
+      "for": "the start prompt, counsel's conditions, reports"
+    },
+    {
+      "agent": "cl-8.maestro@dinis gen 8",
+      "session": "https://claude.ai/code/session_015gaHddDA93qgsLf63rJ7Yk",
+      "for": "took Dinis's brief; started this session"
+    }
+  ],
+  "cost_note": "No external model was called for the first cut: the cards are drawn in HTML and rendered with Playwright, the reel joined with ffmpeg, all in this session's container. The music runs (ElevenLabs, Suno) will be added here with their quotes and parameters once Dinis says yes.",
+  "tools": [
+    {
+      "tool": "Playwright Chromium",
+      "for": "capturing audio-genius.com and rendering the cards"
+    },
+    {
+      "tool": "ffmpeg 6.1.1",
+      "for": "zoompan, xfade, libx264 CRF 18"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+F-0013 music bed, ElevenLabs Music (first try, per Dinis). For the media agent under cl-8.account.conductor; quote before running.
+
+Length: 60 seconds (the reel is 58.5 s).
+Instrumental only, no vocals.
+Prompt: "Warm, confident, modern instrumental for a 60-second product reel about professional legal transcription software. Soft felt piano and light plucked synth over a steady, unhurried pulse at about 100 BPM; a gentle lift at 0:24 and again at 0:46; resolves cleanly and fades over the last 3 seconds. Calm, precise, human, optimistic. No vocals, no drops, no heavy drums."
+Output: one take (generations_count 1), MP3 or WAV. Dinis listens before any download.
+Label on use: "Music made with AI (ElevenLabs)". Not published until the ElevenLabs terms note reaches counsel (counsel gen 5, condition 6).

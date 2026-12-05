@@ -1,0 +1,21 @@
+{
+  "id": "F-0013",
+  "title": "Audio Genius: a promotional reel",
+  "summary": "A 58-second portrait reel for Audio Genius, legal transcription you stay in control of: a tour of the product and its features, ending with the founder, a practising transcriber, and the expert founders behind the next startups. Built only from the public website. First cut, silent; music to follow.",
+  "base_url": "https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0013/",
+  "factory_url": "https://sovereignweb-site.github.io/Site__Factory/",
+  "repository": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0013",
+  "result_intro": "The first cut: eleven cards, every word on them quoted from audio-genius.com or the SGit newsroom, the screens the site's own. Silent until Dinis chooses a track.",
+  "result": [
+    {
+      "file": "result/audio-genius-reel-v1.mp4",
+      "kind": "video",
+      "title": "Audio Genius reel, first cut (v1)",
+      "preview": "result/reel-v1-poster.jpg",
+      "alt": "The reel's first frame: Audio Genius, Turn audio into a finished transcript faster.",
+      "caption": "1080x1920, 30 fps, 58.5 s, silent. Screens and words from audio-genius.com.",
+      "width": 1080,
+      "height": 1920
+    }
+  ]
+}

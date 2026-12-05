@@ -1,0 +1,1 @@
+Sections 2 and 7 of the home page (customer testimonials with initials) were captured but not kept, so that no customer is shown (counsel condition 5).
