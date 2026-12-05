@@ -10,7 +10,13 @@
 - **Send cell addendum.** No price in the video. buy-today.md records what the live pages say, marked for Dinis to confirm before use. Secret sharing not shown or offered.
 
 ## Fact check by cl-8.send.conductor gen 4
-Asked 11:28Z (feature list as of 0903f69). Answer: not yet received. Its addendum to the brief (11:21Z) is applied above.
+Asked 11:28Z; answered 11:28:43Z (from reading SGraph-AI__App__Send dev 522192c, client v0.1.1 at 1c9056b, site v0.1.4 at 063bef9; it did not open sources.json or the live pages). Applied at the next commit:
+- "Daily-salted IP hash": disputed (finding S-F11, unsalted in code). Left out of the pack, listed apart; question 7 below.
+- Expiry: worded as "the link stops working", not "deleted".
+- PBKDF2 passphrase key: kept as a site quote; the tested client path uses a random key in the fragment (as the recording shows: a friendly key made in the browser).
+- Upload needs an access token; receiving needs none: agreed with what the flows showed. The How it works page's "No auth required for public transfers" differs.
+- The £5 Starter Pack: the Send cell says record it as a site claim (its earlier "no price" note was about send.sgit.ai and its own plans).
+- Its extra features, known weaknesses and "not live" list added to feature-list.md, marked as from the Send cell.
 
 ## Critic
 cl-8.services.critic: not yet reviewed.
@@ -18,7 +24,8 @@ cl-8.services.critic: not yet reviewed.
 ## Open for Dinis (nothing public before his yes on the exact version)
 1. **Seller.** The checkout and the site footer name different companies (sources.json, claim buy-seller). Which name may the pack use? Until then it names none.
 2. **No terms of sale or privacy notice is linked** (the footer's Terms and Privacy are email addresses). Counsel asks that Dinis hear this before the pack is published or used to sell, with the UK points for his advisers in counsel's file (Site__Agent__Counsel opinions/2026-12-05__sgsend-f0015.json).
-3. **Price.** The live pricing page and checkout state the £5 Starter Pack; the Send cell asks that no price be shown. May the pack state it, quoted with its source?
+3. **Price.** The live pricing page and checkout state the £5 Starter Pack; the Send cell now says to record it as a site claim, and buy-today.md does. The video shows no price: may it show the £5 pack, quoted with its source?
 4. **Two site lines contradict a known limit** (the server sees the upload's size): "No metadata that reveals what was shared" and "The server cannot distinguish a PDF from a spreadsheet". Left out of the pack; the live site still says them.
 5. **The site's CLI examples** (`sgit send`, `sgit share`, vault key "apple-river-1234") do not match sgit-ai 0.27.0.
 6. **Delivery repository** `Delivery__F-0015__sgsend-go-to-market`: the conductor asks cl-8.factory; naming is with Dinis (cl-8.decisions 2e15d44).
+7. **IP hashing.** The security page says IPs are hashed with a daily rotating salt; the Send cell found them unsalted in the transfer code (S-F11). Fix the page or the code? Ask cl-8.send.security if needed.

@@ -35,7 +35,7 @@ C = [
  ("t-key", "transfers", "The key is derived from a passphrase (PBKDF2 in the Web Crypto API) and never sent to the server", [("security","The AES-256-GCM key is derived from your passphrase using PBKDF2 inside")], "available"),
  ("t-ciphertext", "transfers", "The server stores only ciphertext: no file name, no content type", [("security","What reaches the server is an opaque blob of encrypted bytes. No file name.")], "available"),
  ("t-gcm", "transfers", "GCM authentication: tampered ciphertext fails to decrypt with an explicit error", [("security","Tampering with the ciphertext causes decryption to fail with an explicit error")], "available"),
- ("t-ttl", "transfers", "Every transfer has a configurable TTL; after expiry the token no longer works", [("security","Every transfer has a configurable TTL. When it expires, access is revoked")], "available"),
+ ("t-ttl", "transfers", "Every transfer has an expiry you set; after it, the link stops working (the Send cell found no rule that deletes the stored ciphertext at expiry)", [("security","Every transfer has a configurable TTL. When it expires, access is revoked")], "available"),
  ("t-ip", "transfers", "IP addresses hashed with SHA-256 and a daily rotating salt", [("security","IP addresses are hashed with SHA-256 and a daily rotating salt before any storage.")], "available"),
  ("t-ways", "transfers", "Three ways to send: web UI, CLI, HTTP API", [("how","Three ways: web UI, CLI, or HTTP API.")], "available"),
  ("t-api", "transfers", "Agents POST encrypted bytes to /api/transfers/upload and receive a transfer ID", [("how","Agents POST encrypted bytes to /api/transfers/upload")], "available"),

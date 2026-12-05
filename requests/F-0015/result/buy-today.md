@@ -1,6 +1,6 @@
 # What people can buy today (5 Dec 2026)
 
-Only what a live page says, in its own words; sources in `sources.json` (fetched 11:24Z to 11:27Z, 5 Dec 2026). Draft made by AI agents, for review; not signed off. The Send cell asks that no price be shown: this page records what the live pages state, for Dinis to confirm before any of it is used; the demo video shows no price. Nothing here implies refunds, cancellation, retention, region, uptime or an SLA.
+Only what a live page says, in its own words; sources in `sources.json` (fetched 11:24Z to 11:27Z, 5 Dec 2026). Draft made by AI agents, for review; not signed off. Prices here are site claims, quoted from the live pages (the Send cell agrees they are recorded as such); none comes from Dinis, and they are for him to confirm before any is used. The demo video shows no price. Nothing here implies refunds, cancellation, retention, region, uptime or an SLA.
 
 ## On sale now
 **Starter Pack, £5, one-time.** The pricing page marks it "Available today": "£5 one-time credit pack".

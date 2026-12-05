@@ -2,14 +2,30 @@
 
 Every line is in the live page's own words, fetched 5 Dec 2026 between 11:24Z and 11:27Z (UTC) with headless Chromium. State is as the page says it: available, beta, coming soon, or stated (a description, not a feature you can try). Nothing here is invented; what no live page states is under **Unknown**. Made by AI agents for review; not yet signed off.
 
-Today's baseline is production: send.sgraph.ai v0.28.0 (cl-8.decisions, 2e15d44). dev.send.sgraph.ai v0.33.50 is listed apart as not yet live. Security claims are the site's own words, shown only as quotes, and await the Send cell's fact check; the known limits below come first.
+Today's baseline is production: send.sgraph.ai v0.28.0 (cl-8.decisions, 2e15d44). dev.send.sgraph.ai v0.33.50 is listed apart as not yet live. Security claims are the site's own words, shown only as quotes, checked by the Send cell (11:28Z): its known limits come first, and one disputed claim is listed apart.
 
-## Known limits (from the Send cell, cl-8.send.conductor gen 4, 5 Dec 2026)
+## Known limits (from the Send cell, cl-8.send.conductor gen 4, 5 Dec 2026, from reading the code)
 
+- An access token is accepted in a `?access_token=` query, which lands in edge logs (an incident on 19 Feb leaked tokens in share links).
+- Tokens and link secrets are kept in the browser's localStorage in plain text.
+- A view is spent when the v0.4.0 open page loads (link previewers can use up a one-view link), and spending a view is not atomic.
 - The server can see the size of what is uploaded (no padding). So the site's lines "No metadata that reveals what was shared" and "The server cannot distinguish a PDF from a spreadsheet" (security page) are not used in this pack.
 - On the Send cell's send.sgit.ai client (v0.1.4) the link and delete secret are kept in the browser's localStorage, and its v0.4.0 recipient page spends a view on page load (a link previewer can use up a one-view link). These are about send.sgit.ai, not checked here on send.sgraph.ai.
 - Secret and password sharing is a candidate in the Send cell's spec, not a live feature (a "Secret" tab was seen in the production app; it is not shown or offered here).
-- Secrets sharing, PKI everywhere, Google sign-in, replacing API keys: plans, not built.
+- Secrets sharing, PKI everywhere, Google sign-in, replacing API keys, the API refactor: plans, not built. Region eu-west-2 is for planned Lambdas, not the live service.
+
+## A site claim the Send cell disputes (left out of the pack)
+
+- "IP addresses are hashed with SHA-256 and a daily rotating salt" (security page): the Send cell's security review (finding S-F11) found the downloader IP hashes unsalted in the transfer code at SGraph-AI__App__Send 522192c. Either the live server differs or the page overstates it; not repeated until checked.
+
+## Exists, from the Send cell (not on a public page; their reading of the code)
+
+- Per transfer: a download cap (0 = unlimited), the payload deleted after the last allowed view, delete by the sender with a delete secret, and a public info call (status, downloads remaining, expiry) that does not count a view.
+- Uploading needs an access token (create, upload and complete); receiving needs no account. That is how credits meet the API today. (The How it works page says "No auth required for public transfers"; the Send cell's reading differs.)
+- The client API path the Send cell tested makes a random key and puts it in the link fragment; the passphrase (PBKDF2) wording is the site's.
+- send.sgit.ai (static site v0.1.4) on client api.send.sgit.ai v0.1.1: friendly tokens, expiry and download caps, vault create, open, commit and read-only share, keyring, revoke, server choice. Proposed, not shipped: folders, text and secret transfers, transfers over 4 MB.
+- Admin side: a public key registry with a transparency log, and per-user access tokens made by an admin (usage limit 50 by default).
+- sgit pki (sgit-ai 0.27.0): RSA-OAEP-4096 encryption, ECDSA P-256 signing, AES-256-GCM hybrid envelope.
 
 ## What you can buy today
 
@@ -27,18 +43,17 @@ Today's baseline is production: send.sgraph.ai v0.28.0 (cl-8.decisions, 2e15d44)
 
 | Feature | State | The page's words | Source |
 |---|---|---|---|
-| Files are encrypted in the browser with AES-256-GCM before upload | available (security claim: awaiting the Send cell's check) | "Files are encrypted in your browser using AES-256-GCM before they are uploaded." | sgraph.ai/en-gb/ |
-| The key is derived from a passphrase (PBKDF2 in the Web Crypto API) and never sent to the server | available (security claim: awaiting the Send cell's check) | "The AES-256-GCM key is derived from your passphrase using PBKDF2 inside" | sgraph.ai/en-gb/security/ |
-| The server stores only ciphertext: no file name, no content type | available (security claim: awaiting the Send cell's check) | "What reaches the server is an opaque blob of encrypted bytes. No file name." | sgraph.ai/en-gb/security/ |
-| GCM authentication: tampered ciphertext fails to decrypt with an explicit error | available (security claim: awaiting the Send cell's check) | "Tampering with the ciphertext causes decryption to fail with an explicit error" | sgraph.ai/en-gb/security/ |
-| Every transfer has a configurable TTL; after expiry the token no longer works | available (security claim: awaiting the Send cell's check) | "Every transfer has a configurable TTL. When it expires, access is revoked" | sgraph.ai/en-gb/security/ |
-| IP addresses hashed with SHA-256 and a daily rotating salt | available (security claim: awaiting the Send cell's check) | "IP addresses are hashed with SHA-256 and a daily rotating salt before any storage." | sgraph.ai/en-gb/security/ |
+| Files are encrypted in the browser with AES-256-GCM before upload | available (security claim: the site's words; see the Send cell's notes below) | "Files are encrypted in your browser using AES-256-GCM before they are uploaded." | sgraph.ai/en-gb/ |
+| The key is derived from a passphrase (PBKDF2 in the Web Crypto API) and never sent to the server | available (security claim: the site's words; see the Send cell's notes below) | "The AES-256-GCM key is derived from your passphrase using PBKDF2 inside" | sgraph.ai/en-gb/security/ |
+| The server stores only ciphertext: no file name, no content type | available (security claim: the site's words; see the Send cell's notes below) | "What reaches the server is an opaque blob of encrypted bytes. No file name." | sgraph.ai/en-gb/security/ |
+| GCM authentication: tampered ciphertext fails to decrypt with an explicit error | available (security claim: the site's words; see the Send cell's notes below) | "Tampering with the ciphertext causes decryption to fail with an explicit error" | sgraph.ai/en-gb/security/ |
+| Every transfer has an expiry you set; after it, the link stops working (the Send cell found no rule that deletes the stored ciphertext at expiry) | available (security claim: the site's words; see the Send cell's notes below) | "Every transfer has a configurable TTL. When it expires, access is revoked" | sgraph.ai/en-gb/security/ |
 | Three ways to send: web UI, CLI, HTTP API | available | "Three ways: web UI, CLI, or HTTP API." | sgraph.ai/en-gb/how-it-works/ |
 | Agents POST encrypted bytes to /api/transfers/upload and receive a transfer ID | available | "Agents POST encrypted bytes to /api/transfers/upload" | sgraph.ai/en-gb/how-it-works/ |
 | One file per transfer; single snapshot, no versioning | available | "One file per transfer" / "None — single snapshot" | sgraph.ai/en-gb/how-it-works/ |
 | Receiving needs only the token and passphrase; no account, no login | available | "Yes. Receiving requires only the share token — no account, no login." | sgraph.ai/en-gb/pricing/ |
 | The app offers test files and a test folder to try uploads | available | "Test Files" / "To test folder upload, drag any folder from your desktop into the upload zone." | dev.send.sgraph.ai/en-gb/ |
-| No analytics, no tracking pixels, no third-party scripts on the page | stated (security claim: awaiting the Send cell's check) | "We collect no analytics, no tracking pixels, and no third-party scripts run on this page." | sgraph.ai/en-gb/ |
+| No analytics, no tracking pixels, no third-party scripts on the page | stated (security claim: the site's words; see the Send cell's notes below) | "We collect no analytics, no tracking pixels, and no third-party scripts run on this page." | sgraph.ai/en-gb/ |
 
 ## Vaults
 
@@ -49,7 +64,7 @@ Today's baseline is production: send.sgraph.ai v0.28.0 (cl-8.decisions, 2e15d44)
 | Three access modes: browser, CLI (sgit), API | available | "Three access modes: Online, CLI (sgit), API" | sgraph.ai/en-gb/ |
 | Browser views: folder view, gallery view, markdown rendering, all client-side | available | "Folder view, gallery view, markdown rendering — in-browser" | sgraph.ai/en-gb/ |
 | Two key types: vault key (read-write) and share token (read-only snapshot) | available | "Persistent read-write access." / "Read-only snapshot of the vault at a point in time." | sgraph.ai/en-gb/vaults/ |
-| Scoped access: each vault has its own key; revoke by rotating the key | available (security claim: awaiting the Send cell's check) | "Revoke access by rotating the key." | sgraph.ai/en-gb/vaults/ |
+| Scoped access: each vault has its own key; revoke by rotating the key | available (security claim: the site's words; see the Send cell's notes below) | "Revoke access by rotating the key." | sgraph.ai/en-gb/vaults/ |
 | Unlimited files, folders, branches | available | "Unlimited files, folders, branches" | sgraph.ai/en-gb/how-it-works/ |
 | _page.json gives richer structured layouts than markdown | available | "_page.json renders richer structured layouts than markdown alone" | sgraph.ai/en-gb/ |
 | Vault app: paste a share token or full key, no account, opens in the browser | available | "Have a share token or full key?" / "No account needed · opens instantly" | dev.vault.sgraph.ai/en-gb/ |
@@ -59,8 +74,8 @@ Today's baseline is production: send.sgraph.ai v0.28.0 (cl-8.decisions, 2e15d44)
 | Feature | State | The page's words | Source |
 |---|---|---|---|
 | Three patterns: human to human, agent to human, agent to agent | available | "Human → Human" / "Agent → Human" / "Agent → Agent" | sgraph.ai/en-gb/ |
-| Agent to agent: each agent its own vault key; no shared credentials; every action a signed commit | available (security claim: awaiting the Send cell's check) | "Every action is a signed commit." | sgraph.ai/en-gb/ |
-| Cryptographic identity: every vault its own key pair; every commit signed | available (security claim: awaiting the Send cell's check) | "Every vault has its own key pair. Every commit is signed." | sgraph.ai/en-gb/ |
+| Agent to agent: each agent its own vault key; no shared credentials; every action a signed commit | available (security claim: the site's words; see the Send cell's notes below) | "Every action is a signed commit." | sgraph.ai/en-gb/ |
+| Cryptographic identity: every vault its own key pair; every commit signed | available (security claim: the site's words; see the Send cell's notes below) | "Every vault has its own key pair. Every commit is signed." | sgraph.ai/en-gb/ |
 | Browser automation: declarative JSON; MITM proxy; secret injection (marked 'Available now') | available | "Declarative JSON — navigate, click, fill, screenshot" / "Secret injection — agent gets capability, not credentials" | sgraph.ai/en-gb/ |
 | Code Execution Sandbox: coming soon | coming soon | "Coming soon: Code Execution Sandbox" | sgraph.ai/en-gb/ |
 | A library guide: how to set up Claude with sgit | available | "How to Set Up Claude with sgit" | sgraph.ai/en-gb/library/ |

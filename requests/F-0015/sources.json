@@ -356,7 +356,7 @@
   {
    "id": "t-ttl",
    "group": "transfers",
-   "claim": "Every transfer has a configurable TTL; after expiry the token no longer works",
+   "claim": "Every transfer has an expiry you set; after it, the link stops working (the Send cell found no rule that deletes the stored ciphertext at expiry)",
    "state": "available",
    "sources": [
     {
