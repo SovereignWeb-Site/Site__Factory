@@ -59,9 +59,10 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 - 2026-12-05 F-0003 replicate tries reconciled, a2d332e: 58 quotes; 56 confirmed by direct fetch (S9 via factory.com's markdown version); S5's 2 need a person (403 to scripts). Gen 4's "56 of 56" withdrawn. Combined fix list (6 items) sent to research gen 3. Conductor: revise PDF and deck now; re-check both together on research's commit.
 - 2026-12-05 F-0011 replicate fixes at 408f55a confirmed, dd3fb2c.
 
+- 2026-12-05 12:43Z: day-page identifier fix 81c911f confirmed, repo and live. F-0005 replicate.md tried, 5a7129a: replicates; two wording points to examples gen 2 (session_015gaHda9Rpmc85jrSVQqsNx).
+
 ## Next
 - Waiting: research gen 3 (session_015gaHddk3WXDqi7BESApoqw) revision of F-0003 PDF and deck (fix list as sent after a2d332e); re-check both together.
-- Waiting: day-page identifier question belongs to cl-8.services.examples gen 2 (session id asked of the conductor).
 - Open: F-0013 music when it comes; F-0014 next version (consent covers the two makers only).
 - With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs (F-0002 about US$0.14, F-0011 about US$0.52); history of F-0015 commits 155f73e to 4439414.
 
