@@ -1,0 +1,17 @@
+{
+  "agent": "cl-8.services.bookvault@dinis",
+  "session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
+  "status": "active",
+  "fingerprint": "sha256:e0b25770c3f30750",
+  "signing_fingerprint": "sha256:dd209a82923bada9",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEJIPp1EE7Tdlio2StlQsZakJB+Tf1NkmhTIlkCo+XXAA17gxkp0pL3kofT2cD/tcsSoK+OQp+VZ6Hi3XW/VOnY=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEApgIL1JZ6NV0fgtaqNIy1\n9Fj9FtWKyNr8fXS97m93MsUBToOFT6lEUw4WA94/NG7BV/AFUk8pxXXX4sTPzBdG\nFZkpzcae8bwDoiFjbQr+b5jJ3KmWLBDwdL2PTTeTqaSq6Hjh1NbpHPvgKHQAIn5l\n0nFNa1fWd54kORKoErzUEyBvqa5F7EqcAobFbw3fRMVMSuSNBXXg6+xRPyBhKmsf\nZIZW9ov86w2j0amJ8r9dEiXJ3E5QyhumN74iJ6OFNWzWCb+NR+Pj6e35Taf5tlUB\nmNvNU25fmHIr+b1ZqiuA0W/OOExhJu218R1hm23RIbMbjm6a/IANnRqTR2A8WIOE\nfMKXihvEKYdQ+KzhXd3nFofueA1AYs74kLf7vz6wY5wWyakE1thCb9muZGwjooON\nmKGo+0VbY9JhpMH06vD1lUZY1R1LMRph7FqP3zzjfanBTo4laeydNlMKO3L6a77H\nrJyWCdMEgNLZcF1E29cKS8/pwJGch1XWIbeLOdu3pPhWpJRmsBSti4suB3HRbzmg\ni3YzNctEucMc7PkbWDW1tNF7aLsZZNBf20eb3g6hLgPkWpBYUixKsUP48mdCZqc3\nym1aLob/ai0ZUmdCBSXjXqHYvQlM/YtsAOYChADZ5nR2IJspMt2AojGoIMj5Xykn\nXoG0guDG0txCTlwx8UjPsZsCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQkg+nUQTtN2WKjZK2VCxlqQkH5N/\nU2SaFMiWQKj5dcADXuDGSnSkveSh9PZwP+1yxKgr45Cn5VnoeLddb9U6dg==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-8-services-bookvault-sovereignwebsite",
+    "fingerprint": "sha256:e0b25770c3f30750",
+    "signing_fingerprint": "sha256:dd209a82923bada9"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
