@@ -38,6 +38,7 @@ Today's baseline is production: send.sgraph.ai v0.28.0 (cl-8.decisions, 2e15d44)
 | AWS Marketplace AMIs (Playwright Service, SG/Send Server, Tools Suite): coming soon, register interest; pricing to be on the Marketplace listing | coming soon | "Coming soon" / "AWS Marketplace AMIs" / "Pricing on the Marketplace listing page" / "Register Interest" | sgraph.ai/en-gb/pricing/ |
 | Enterprise / self-hosted: deploy in your own AWS account; 'your AWS compute costs only (open source)'; by contact | stated | "Enterprise / Self-hosted" / "Pricing: your AWS compute costs only (open source)" / "Talk to us about deployment" | sgraph.ai/en-gb/pricing/ |
 | The app is in beta, entered with an access token; an Early Access Programme sign-up is offered | beta | "Beta Access" / "Enter your access token to start sending files." / "Join the Early Access Programme" | dev.send.sgraph.ai/en-gb/ |
+| Seller: The Cyber Boardroom Ltd, as the checkout states it; confirmed by Dinis as the legal entity (signed record Site__Agent__Decisions 771a296) | stated | "Powered by SG/Send from The Cyber Boardroom Ltd." | buy.stripe.com (the Starter Pack checkout) |
 
 ## File transfers
 

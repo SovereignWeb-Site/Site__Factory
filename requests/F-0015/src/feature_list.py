@@ -35,6 +35,8 @@ for g, title in G.items():
         src = ", ".join(sorted({s["url"].replace("https://", "") for s in c["sources"]}))
         st = c["state"] + (" (security claim: the site's words; see the Send cell's notes below)" if c["id"] in SECURITY else "")
         o.append(f'| {c["claim"]} | {st} | {q} | {src} |')
+    if g == "buy":
+        o.append('| Seller: The Cyber Boardroom Ltd, as the checkout states it; confirmed by Dinis as the legal entity (signed record Site__Agent__Decisions 771a296) | stated | "Powered by SG/Send from The Cyber Boardroom Ltd." | buy.stripe.com (the Starter Pack checkout) |')
     o.append("")
 o += ["## Unknown (not stated on any live page)", ""] + [f"- {u}" for u in d["unknown"]] + [""]
 o += ["## Seen in the product, not on a public page", "", "From the real flows on 5 Dec 2026 (flows/, screenshots in flows/*/shots/): the transfer on production send.sgraph.ai v0.28.0; the vault on dev.vault.sgraph.ai, the vault app sgraph.ai's own \"Open a Vault\" button links to; sgit-ai 0.27.0, whose default server is dev.send.sgraph.ai.", "",

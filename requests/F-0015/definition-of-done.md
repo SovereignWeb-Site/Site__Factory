@@ -15,7 +15,7 @@ Written by the owner, 5 Dec 2026, after the work began (the studio went live at 
 - [x] Made: a captioned demo video (about 65 s, 1280x800, no audio); a feature list with sources; "what can be bought today"; a technical description of three flows; screenshots and recordings of those flows.
 - [x] Each fact has a source in sources.json (live page, quote, fetch time) or is marked as from the Send cell; unknowns listed.
 - [x] Captions and "Made by AI agents" labels on the video (every frame) and on each result document.
-- [x] No invented price, customer, domain, figure or claim; no seller named until Dinis gives the full name; nothing contradicts the Send cell's known weaknesses; the disputed IP-hash claim repeated nowhere in the pack.
+- [x] No invented price, customer, domain, figure or claim; the seller named only as the checkout states it, after Dinis confirmed it (771a296); nothing contradicts the Send cell's known weaknesses; the disputed IP-hash claim repeated nowhere in the pack.
 - [x] Test material only in every recording; no key, token, transfer link or vault id readable in any file or frame.
 
 ## The website

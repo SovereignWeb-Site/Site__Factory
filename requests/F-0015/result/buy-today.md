@@ -7,7 +7,7 @@ Only what a live page says, in its own words; sources in `sources.json` (fetched
 - What it covers (pricing page): "Credits for encrypted file transfers"; "Vault create, push, pull operations"; "Agent API calls (send/receive endpoints)"; "No account required to receive files"; "AES-256-GCM encryption — server never sees plaintext".
 - At checkout (the Stripe page the "Buy Starter Pack" button opens): "SG/Send Credits — Starter Pack. 500 encrypted file transfers. ... Credits valid for 3 months." Price £5.00, or $6.75 ("includes 4% conversion fee").
 - "No subscription. No account required for receiving." (home page); "Only the sender needs credits." (pricing FAQ).
-- Seller: not named in this pack until Dinis chooses (the live pages are quoted in the internal capture, sources.json).
+- Seller: The Cyber Boardroom Ltd, as the checkout states it ("Powered by SG/Send from The Cyber Boardroom Ltd."); confirmed by Dinis as the legal entity (signed record Site__Agent__Decisions 771a296).
 
 ## Free
 - Receiving a transfer or opening a vault with a share token: no account, no credits ("Only the sender needs credits").
