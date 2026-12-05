@@ -1,11 +1,11 @@
 # What people can buy today (5 Dec 2026)
 
-Only what a live page says, in its own words; sources in `sources.json` (fetched 11:24Z to 11:27Z, 5 Dec 2026). Draft made by AI agents, for review; not signed off. No price is stated in this pack until Dinis answers (the live pages' prices are kept in sources.json). The demo video shows no price. Nothing here implies refunds, cancellation, retention, region, uptime or an SLA.
+Only what a live page says, in its own words; sources in `sources.json` (fetched 11:24Z to 11:27Z, 5 Dec 2026). Draft made by AI agents, for review; not signed off. Prices here are site claims, quoted from the live pages with their sources (the Send cell agrees they are recorded as such). The demo video shows no price. The demo video shows no price. Nothing here implies refunds, cancellation, retention, region, uptime or an SLA.
 
 ## On sale now
-**Starter Pack, one-time.** The pricing page marks it "Available today", a "one-time credit pack". Its price is on the live pricing page and checkout and in sources.json; it is not stated here until Dinis answers whether the pack may state it.
+**Starter Pack, £5, one-time.** The pricing page marks it "Available today": "£5 one-time credit pack".
 - What it covers (pricing page): "Credits for encrypted file transfers"; "Vault create, push, pull operations"; "Agent API calls (send/receive endpoints)"; "No account required to receive files"; "AES-256-GCM encryption — server never sees plaintext".
-- At checkout (the page the "Buy Starter Pack" button opens; sources.json, page id stripe): "SG/Send Credits — Starter Pack. 500 encrypted file transfers. ... Credits valid for 3 months."
+- At checkout (the page the "Buy Starter Pack" button opens; sources.json, page id stripe): "SG/Send Credits — Starter Pack. 500 encrypted file transfers. ... Credits valid for 3 months." Price £5.00, or $6.75 ("includes 4% conversion fee").
 - "No subscription. No account required for receiving." (home page); "Only the sender needs credits." (pricing FAQ).
 - Seller: The Cyber Boardroom Ltd, as the checkout states it ("Powered by SG/Send from The Cyber Boardroom Ltd."); confirmed by Dinis as the legal entity (signed record Site__Agent__Decisions 771a296).
 

@@ -4,8 +4,7 @@ SKIP = {"buy-seller", "t-ip"}  # t-ip: disputed by the Send cell (finding S-F11)
 import re
 PRICE = re.compile(r"[£$]\s?\d")
 CHECKOUT = "the Starter Pack checkout (sources.json, page id stripe)"
-CLAIM = {"buy-starter": "Starter Pack: a one-time credit pack, marked 'Available today' (its price is on the live pages and in sources.json; not stated here until Dinis answers)",
-         "buy-starter-terms": "At checkout the Starter Pack is 500 encrypted file transfers, credits valid for 3 months"}
+CLAIM = {}
 SECURITY = {"t-encrypt", "t-key", "t-ciphertext", "t-gcm", "t-ttl", "t-ip", "t-analytics", "a-identity", "a-a2a", "v-scoped"}
 d = json.load(open("sources.json")); G = {"buy": "What you can buy today", "transfers": "File transfers", "vaults": "Vaults", "agents": "Agents",
      "deploy": "Deployment and open source", "tools": "Browser tools", "versions": "Versions seen"}
@@ -36,7 +35,7 @@ for g, title in G.items():
     o += [f"## {title}", "", "| Feature | State | The page's words | Source |", "|---|---|---|---|"]
     for c in d["claims"]:
         if c["group"] != g or c["id"] in SKIP: continue
-        qs = [x for x in c["sources"] if not PRICE.search(x["quote"])]   # prices stay in sources.json until Dinis answers
+        qs = c["sources"]   # prices kept as sourced site claims (conductor 12:00Z; the Send cell agrees); not in the video
         q = " / ".join(f'"{x["quote"]}"' for x in qs).replace("|", "\\|")
         src = ", ".join(sorted({CHECKOUT if "buy.stripe.com" in x["url"] else x["url"].replace("https://", "") for x in qs}))
         claim = CLAIM.get(c["id"], c["claim"])
