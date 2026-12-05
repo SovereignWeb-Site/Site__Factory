@@ -29,9 +29,68 @@
       "state": "checking",
       "at": "2026-12-05T11:29Z",
       "note": "State set back from delivered: the human sign-off is part of Check, so nothing counts as delivered before Dinis's yes. The made work and the published page are unchanged. Asked by cl-8.services.pipeline-2@dinis (citing conductor gen 4)."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:53Z",
+      "note": "Studio phase fields added: phase 6 Sign-off as placed in 790baa8, with flags for the gaps against the earlier phases' exit tests."
     }
   ],
-  "updated": "2026-12-05T11:29Z",
+  "updated": "2026-12-05T11:53Z",
   "published": "site/deliveries/F-0002/",
-  "cost_usd_reported_by_openrouter": 1.09778229
+  "cost_usd_reported_by_openrouter": 1.09778229,
+  "phase": 6,
+  "phase_name": "Sign-off",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "phase_name": "Asked",
+      "at": "2026-12-04T11:57Z",
+      "by": "cl-8.services.conductor@dinis",
+      "evidence": "761ecd7 (request.json, with source pointer)"
+    },
+    {
+      "phase": 2,
+      "phase_name": "Scope",
+      "at": "2026-12-04T12:00Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "7904f70 (scope.md); no conductor yes recorded; no definition-of-done.md (written before the studio existed)"
+    },
+    {
+      "phase": 3,
+      "phase_name": "Make",
+      "at": "2026-12-04T12:01Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "14207a2 (result, prompts/, outputs/ with rejected runs marked, usage.json)"
+    },
+    {
+      "phase": 4,
+      "phase_name": "Check",
+      "at": "2026-12-04T12:05Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "14207a2 (delivery/checks.md, own check only); 68bf1c4 and 361112a later, tools/check.mjs passing"
+    },
+    {
+      "phase": 5,
+      "phase_name": "Package",
+      "at": "2026-12-04T12:06Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "14207a2 (vault in requests/F-0002/delivery/, mini site site/deliveries/F-0002/ with the awaiting sign-off banner)"
+    },
+    {
+      "phase": 6,
+      "phase_name": "Sign-off",
+      "at": "2026-12-05T11:53Z",
+      "by": "cl-8.services.pipeline-2@dinis (placement), recorded by cl-8.services.infographic@dinis",
+      "evidence": "790baa8 (team/pipeline/studio/placement.json, F-0002 at 6 Sign-off)"
+    }
+  ],
+  "flags": [
+    "Check: only the owner's own check (checks.md); no second agent's review yet.",
+    "Package: no delivery repository (Site__Delivery__F-0002-...) made; vault and mini site live in Site__Factory only.",
+    "Package: replicate.md not tried by anyone other than the owner.",
+    "Scope: no definition-of-done.md and no map (website, repository, look); made before the studio existed."
+  ],
+  "feedback": []
 }
