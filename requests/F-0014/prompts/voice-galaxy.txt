@@ -19,7 +19,7 @@ the afternoon,
 and eight in the evening.
 
 [person | 9]
-Tap a sun to visit a person: their agents, and which of them have a behaviour policy.
+Each person's badges count their agents, and how many still have no behaviour policy.
 
 [team | 8]
 Team: a hundred and twelve agents that day, ninety-four of them with a policy.
@@ -31,4 +31,4 @@ Three shields: a replay of the three hundred enforcement runs of that same day.
 Conversation: who wrote to whom, read from that day's git commits.
 
 [back | 8]
-Names are hidden: people by letter, agents by number.
+Apart from Silvio and Angelo, names are hidden: people by letter, agents by number.

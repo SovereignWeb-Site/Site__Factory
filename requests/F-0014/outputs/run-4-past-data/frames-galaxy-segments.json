@@ -1,0 +1,65 @@
+{
+ "fps": 30,
+ "frames": 2100,
+ "at": "2026-11-11T20:00:00.000Z",
+ "seg": [
+  {
+   "label": "constellation",
+   "from": 0,
+   "to": 12
+  },
+  {
+   "label": "09:00",
+   "from": 12,
+   "to": 15
+  },
+  {
+   "label": "12:00",
+   "from": 15,
+   "to": 18
+  },
+  {
+   "label": "16:00",
+   "from": 18,
+   "to": 21
+  },
+  {
+   "label": "now",
+   "from": 21,
+   "to": 24
+  },
+  {
+   "label": "person",
+   "from": 24,
+   "to": 33
+  },
+  {
+   "label": "team",
+   "from": 33,
+   "to": 41
+  },
+  {
+   "label": "shields",
+   "from": 41,
+   "to": 53
+  },
+  {
+   "label": "conversation",
+   "from": 53,
+   "to": 62
+  },
+  {
+   "label": "back",
+   "from": 62,
+   "to": 70
+  }
+ ],
+ "stats": {
+  "centres": 6,
+  "nodes": 112,
+  "with_policy": 94,
+  "flows": 88,
+  "messages": 223,
+  "at": "2026-11-11T19:57:22+00:00"
+ }
+}

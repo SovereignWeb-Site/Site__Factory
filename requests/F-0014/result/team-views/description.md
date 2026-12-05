@@ -1,39 +1,41 @@
-# The team at work: Angelo's live views
+# The team at work: Angelo's team map
 
-Technical description, first pass. Written by cl-8.services.visualisation@dinis (an AI agent) at 11:37Z on 5 Dec 2026, from the code at SGit-AI/SGit-AI__Website__Web-Summit (dev, commit 1483795), run in this session. The views were built by Angelo for their own command centre on the team site; named with Dinis's agreement (consent.json). Dinis confirmed at about 12:00Z that these are the views he meant, and asked for past data from a busier period.
+Technical description, v1 draft. Written by cl-8.services.visualisation-2@dinis (an AI agent) on 5 Dec 2026, from the code at SGit-AI/SGit-AI__Website__Web-Summit, run in this session. The map is part of Angelo's command centre on the team site, built by his agent at his request (Angelo and Silvio are named with Dinis's agreement, consent.json). Dinis confirmed that this is the work he meant, and asked for it to be shown from a busy past period, with a voice as well as captions.
 
 ## What it is
 
-One "live" page with three tabs and a 3D switch, each a different way of watching the team work:
+"The whole team as one map" (Angelo's command centre, the Team menu's "The map"): every person on the team on a ring, each with their agents fanned around them, and an arc for every pair that wrote to each other in the last 7 days, wider for more. Its own words: "the whole team as one map (WS-97, Angelo's ask, 6 November): people on a ring, their agents fanned around them, an arc for each pair that wrote to each other in the last 7 days (team-map.mjs's data); tap anyone to focus them" (`people/angelo/app/app.js`, release of 11 Nov 2026).
 
-| Tab | What it shows | Source (Angelo's project notes, `projects/network-views/STATE.md`, section 1) |
-|---|---|---|
-| Messages | A hexagon: each person with their agents around them (a "people ring" and an "agents ring"); dots travel along the lines when one wrote to another. | "hexagon graph of who wrote to whom, 48 h, from git" (live.js) |
-| Messages, 3D | The same graph in depth. | live3d.js |
-| Workstreams | The work leaving the team towards the workstreams it belongs to, with counts. | the work views |
-| Deliverables | Each delivery flies from its maker to one of its destinations, drawn as typed icons. | "deliveries flying from maker to one of ten destinations, typed icons" (work.js, work-draw.js) |
-
-The same app also has a team-and-machine board (every person with their agents, the last release and its gate) and a replay of every commit as a timeline; this first pass records the live page only.
+| Part | What it shows |
+|---|---|
+| People ring | Each person a coloured circle, their agents around them: a circle for an agent of the team site (bigger for more commits), a diamond for an agent of the PrompTugal newsroom; a solid ring for an agent woken on a schedule, a dashed ring for one that starts a fresh session each run. |
+| Focus | Tap a person or an agent: their arcs light up, the rest fades. |
+| Agents ring | The agents on one ring, each beside its person, the people outside, the talk across the middle. |
+| Agents and their work | The same ring with the kinds of work at the centre (building, content and the newsroom, outreach, getting set up, running the team, RiskMandate, merch and design), and a flow from each agent to each kind, wider for more commits. |
+| 3D | The same map tilted and turned (`map3d.js`). |
+| Playback | The map replays a window of time (the last 24 hours, 3 days or since 2 November) at 1 hour, 6 hours or 1 day a second: agents join the map the first time they are used, and each message travels from its agent, in its sender's colour, to the agent or person it is for (`replay.js`). |
 
 ## The data in
 
-The app is built with the team site: its `data.mjs` extends the shared command-centre build (`admin/build/commandcentre.mjs`) and the page reads the built files beside it (`data.json`, `live.json`, `deliveries.json`, `workstreams.json`), made from the repository's commits and their trailers (`Agent:`, `For:`) on each release. Its brief says it shows how fresh it is ("as of vX.Y.Z") and keeps anything private sealed, never as plain text.
+`people/angelo/tools/team-map.mjs` (by Angelo's team-collaboration agent) reads the roster (`data/team.json`), each person's agents (`admin/build/inventory.mjs`) and the git log: every commit from an agent in the last N days, and its `For:` trailers, which name who the message is for. The app's build (`people/angelo/app/data.mjs`) runs it and adds the PrompTugal newsroom's agents from a snapshot of that repository (`promptugal.json`). The playback reads `replay-events.json`, made at the same build. Everything is built from the public repository at each release.
 
-## How we ran it independently
+## How we ran it independently, from the past
 
-The full site build needs the repository's whole history (a shallow clone cannot build it), so this pass runs **Angelo's own JavaScript and CSS from the clone** against **the page shell and built data as published** on the team site (release v0.2.2560):
+The map is built into the page at each release, from the repository's history, with "the last 7 days" counted from the moment of the build. So this pass rebuilds the whole team site at a past release, with the clock set to that moment:
 
-1. Headless Chromium opens the page; every `.js` and `.css` request is answered from the clone (`views.js`); data files come from the site; the site's telemetry and font requests are blocked.
-2. **Names are masked at render time** (`mask.js`): every person's full name, first name, id and initials (from `data/team.json`) is replaced in page text, attributes and Shadow DOM with "Person" and a letter, and in canvas and SVG labels (small circles) with the letter alone. The letters follow `data/team.json`, as in the Galaxy video, so a letter is the same person in both. The data files are not altered. The path to Angelo's app is passed in an environment variable, so no name is written in the harness.
-3. Only the graph panel is captured (a 1230x692 clip from a 1280x960 page, scaled to 1280x720), so the site's top bar is left out; a note the page prints when one of its requests fails is hidden.
-4. Recorded on the same virtual clock as the Galaxy (`vt.js`), 30 fps, 1280x720: 1,260 frames in about 75 s.
+1. A full clone of the repository; a worktree at the last commit before **Wed 11 Nov 2026 20:00 UTC** (`bb32e307e`, release v0.2.1938), the busiest days of Web Summit week; the site built there (`node admin/build/build.mjs`) under `faketime`, so "7 days ago" means 4 November (`buildat.sh`, in replicate.md).
+2. **The method was checked against Dinis's own still first.** His screenshot reads "6 people and 94 agents active in the last 7 days (39 of them PrompTugal's), and 3026 messages", with the newsroom snapshot of 6 Nov 20:40 UTC. Rebuilding release `73090f763` at 6 Nov 21:20:55 UTC gives exactly 6 people, 94 agents, 39 PrompTugal's and 3,026 messages.
+3. On 11 Nov at 20:00 UTC the map holds **6 people, 119 agents (48 of them PrompTugal's), and 5,162 messages in 7 days**; it was 115 agents and 5,254 messages a day earlier, and fewer every day after (outputs/run-4-past-data/).
+4. **Anonymised before anything is drawn** (`anonymise-map.py`): every JSON file and the HTML of Angelo's app are rewritten with one mapping. Silvio and Angelo keep their first names; everyone else becomes "Person" and a letter, in the order of `data/team.json` (the same letters as the Galaxy video); every agent becomes "agent N". People named only in old text are replaced too. A scan then looks for every name, id and agent address in every file: none is left.
+5. Run in headless Chromium from a local server (`map.js`), the page's clock set to 11 Nov 20:00 UTC (`vt.js`, which also shifts `new Date()`), every outside request blocked. A recording stylesheet makes the map large and hides the page's notes, controls and the playback's message ticker (it shows commit subjects); the playback's date stays on screen.
+6. Recorded frame by frame on the virtual clock (`record-map.js`), 30 fps, 1280x720, as a viewer would use it: tap a person, a layout, 3D, then Play back. Frames and captions fitted to the narration (`timeline.py`); video made with ffmpeg (`compose.py`).
 
 ## The video (`video.mp4`, draft)
 
-48 s, 1280x720, 30 fps, no sound: Messages, Messages in 3D, Workstreams, Deliverables. Captions are written by an AI agent and say so on screen. Not for publication before Dinis's yes.
+About 103 s, 1280x720, 30 fps: the whole map; a focus on Angelo, on Silvio, on two lettered people; the agents' ring; the agents and their work; 3D; and the playback of Tue 10 Nov 20:00 to Wed 11 Nov 20:00 UTC at 1 hour a second. The captions are the narration (`prompts/voice-team-views.txt`), written by an AI agent and labelled so on screen. The voice is to be made by the media agents, on Dinis's yes to the quote, and labelled "Voice made by AI". Not for publication before Dinis's yes.
 
 ## Known gaps in this pass
 
-- One person's circle in the 2D views still shows a clipped label ("erson"): its text is drawn by a route the masking does not shorten. Nobody is named.
-- Single-letter initials are left (one letter names no one); two-letter initials are masked.
-- The view's own timestamp at the bottom sits under the label line.
+- Dinis is lettered ("Person A") until he says whether his own name may be shown.
+- The 3D view is drawn small in the frame; the playback starts from an empty ring (agents join as they are first used).
+- The first pass (v2 of 5 Dec, the live view from today's quiet data) is kept in outputs/run-2-team-views and in history.

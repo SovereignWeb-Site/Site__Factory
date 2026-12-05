@@ -1,11 +1,16 @@
 {
   "external": [],
-  "external_note": "No external model was called in this pass: no OpenRouter, no media service. The views are the team's own code; the frames are screenshots; ffmpeg made the videos.",
+  "external_note": "No external model has been called so far: no OpenRouter, no media service. The views are the team's own code; the frames are screenshots; ffmpeg made the videos. The voice (ElevenLabs, through the media agents) is briefed, not run: no paid run without Dinis's yes on the quote.",
   "agent_sessions": [
     {
       "agent": "cl-8.services.visualisation@dinis gen 1",
       "session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
       "for": "finding the sources, the harnesses, the recordings, the captions and the descriptions"
+    },
+    {
+      "agent": "cl-8.services.visualisation-2@dinis (gen 2)",
+      "session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
+      "for": "v1: the past-data builds, the anonymiser, the recordings, the narration and captions, the descriptions"
     }
   ],
   "tools": [
@@ -20,6 +25,14 @@
     {
       "tool": "Inter font (SIL OFL 1.1), local",
       "for": "captions and cards"
+    },
+    {
+      "tool": "faketime (libfaketime), node admin/build/build.mjs",
+      "for": "rebuilding the team site at a past release with the clock set to that moment"
+    },
+    {
+      "tool": "tesseract OCR",
+      "for": "the privacy check of every third of a second of both videos"
     }
   ],
   "total_cost_usd": null,

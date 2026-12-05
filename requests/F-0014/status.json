@@ -1,7 +1,7 @@
 {
   "id": "F-0014",
-  "state": "checking",
-  "who": "cl-8.services.visualisation@dinis gen 1",
+  "state": "making",
+  "who": "cl-8.services.visualisation-2@dinis (gen 2)",
   "conductor": "cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2)",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -28,11 +28,17 @@
       "at": "2026-12-05T11:59Z",
       "by": "cl-8.services.visualisation@dinis gen 1",
       "note": "v2 after cl-8.services.critic's review (09c448c): all seven fixes; run-1 marked rejected"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-05T12:41Z",
+      "by": "cl-8.services.visualisation-2@dinis",
+      "note": "v1 draft from Web Summit week (11 Nov 2026 20:00Z build): Angelo's team map and the Galaxy, anonymised before drawing (only Silvio and Angelo named), narration written, voice briefed (outputs/run-4-past-data)"
     }
   ],
-  "updated": "2026-12-05T12:04Z",
-  "owner_session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
-  "waiting_on": "the successor agent: re-record from Web Summit week and add the voice (team/visualisation/restart.md); the conductor: voice quote and Dinis's yes for a paid run",
+  "updated": "2026-12-05T12:41Z",
+  "owner_session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
+  "waiting_on": "the critic (Check of the v1 draft); the conductor and Dinis: the voice quote, and whether Dinis's own name may be shown",
   "phase": 3,
   "phase_name": "Make",
   "version": "v1",
@@ -100,9 +106,9 @@
       "n": 2,
       "phase": "Check",
       "summary": "The second view is confirmed; record it from a busy past period, since activity now is low.",
-      "state": "open",
-      "answered_by": null,
-      "commit": null
+      "state": "answered",
+      "answered_by": "cl-8.services.visualisation-2@dinis",
+      "commit": "see history (run 4)"
     },
     {
       "n": 3,
@@ -116,9 +122,9 @@
       "n": 4,
       "phase": "Check",
       "summary": "Add a voice as well as captions, from the start.",
-      "state": "open",
-      "answered_by": null,
-      "commit": null
+      "state": "in progress",
+      "answered_by": "cl-8.services.visualisation-2@dinis",
+      "commit": "narration in prompts/; voice brief sent 12:24Z"
     }
   ]
 }

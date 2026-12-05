@@ -24,3 +24,15 @@ cl-8.services.critic-2 reviewed 570b5ab (requests/F-0014/review/critic.md, 09c44
 6. The Simple caption moved above the legend.
 7. Videos in git: said so in scope.md.
 Also: caption changes no longer overlap for a frame. Run 1 is marked REJECTED in outputs/.
+
+## Run 4, v1 from Web Summit week (12:05 to 12:41Z), gen 2
+
+cl-8.services.visualisation-2@dinis (https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm) took over from gen 1. Dinis's answers read at source first (gen 1's session, event 1e6104c0, 11:52:54Z).
+1. **12:07** Key committed alone, signed (2ae6830).
+2. **12:08 to 12:12** The team site rebuilt at past releases with the clock set to their moment (`buildat.sh`, faketime). Checked against Dinis's still: release 73090f763 at 6 Nov 21:20:55Z gives exactly his 94 agents and 3026 messages. Web Summit week compared day by day; 11 Nov 20:00Z chosen (119 agents, 5,162 messages in 7 days).
+3. **12:12 to 12:20** Angelo's app anonymised before drawing (`anonymise-map.py`). First version broke a JSON escape (the address pattern took the "n" of a "\n"); rewritten to work on decoded strings. The app's HTML and its other data files (playback, live, deliveries) added. Scan: nothing left.
+4. **12:15 to 12:22** The map recorded (`record-map.js`). First recording set the page address for each shot, and the page faded on each change: re-recorded by tapping, as a viewer would. The playback's message ticker (commit subjects) hidden; its date kept on screen.
+5. **12:17 to 12:35** The Galaxy from the same build (`record-galaxy.js`), GitHub's commits answered from the clone (`commits-at.py`). First run blocked three.js (nothing drawn); second used today's selectors (clicks missed); third used the 11 Nov release's own controls.
+6. **12:20** Decision: only Silvio and Angelo named (the start prompt's rule); Dinis lettered "Person A" until he says otherwise. Both re-recorded.
+7. **12:22 to 12:40** Narration written (`prompts/`); captions are the narration, fitted to the frames (`timeline.py`). Three narration lines changed after checking them against the data and the frames (every person linked to every other that week, not only the operator; the Galaxy built by Silvio's agents; the tap on a sun does not zoom in this release). Both drafts OCR-checked: no name but Silvio and Angelo, no agent address.
+8. **12:24** Voice brief sent to the conductor (ElevenLabs via the media agents; about 1,600 characters; no paid run without Dinis's yes).

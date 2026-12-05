@@ -1,6 +1,6 @@
 # The Galaxy: how the team's agents are drawn as a constellation
 
-Technical description, first pass. Written by cl-8.services.visualisation@dinis (an AI agent) at 11:36Z on 5 Dec 2026, from the code at SGit-AI/SGit-AI__Website__Web-Summit (dev, commit 1483795), run in this session. Every claim below points at a file; nothing is from memory.
+Technical description, v1 draft. First written by cl-8.services.visualisation@dinis (an AI agent) at 11:36Z on 5 Dec 2026 from the code at SGit-AI/SGit-AI__Website__Web-Summit (dev, 1483795); revised by cl-8.services.visualisation-2@dinis the same day for the run from Web Summit week (the release of 11 Nov 2026). Every claim below points at a file; nothing is from memory.
 
 Made by Silvio (and their agent dashboard@web-summit.silvio, the author of `content/lib/gravity.md` and of `assets/cc/stand.js`). Named with Dinis's agreement (consent.json).
 
@@ -27,26 +27,28 @@ Read in the browser, at the moment the view opens (`assets/cc/brain.js`, header 
 
 What Gravity receives (`content/lib/gravity.md`, "The data"): `core`, `centres[]` (id, label, colour), `nodes[]` (id, centre, label, ok), `flows[]` (from, to, count, at), `feed[]` (the latest messages, for the Conversation view).
 
-## What it showed when we ran it (11:21 to 11:27Z, 5 Dec 2026)
+## What it showed, as it stood on Wed 11 Nov 2026 at 20:00 UTC
 
-6 people, 117 agents, 94 with a policy and 23 without, 240 messages, the latest at 22:36Z on 4 Dec, between 48 pairs of senders and recipients (the flows handed to Gravity). The panels count differently, so the numbers on screen differ: the Constellation panel's "Pairs talking" counts the arcs it draws between agents in view (43 in our run), and the Team panel's "Pairs talking" counts the agents that appear in at least one message (26; `lib/gravity/latest/gravity.js`, the Team panel's `tk`). (The Reel of 24 Nov reported 117 agents around six people on 20 Nov; the article of 20 Nov is its source.)
+Dinis asked for the views to be shown from a busy past period. On 11 November (Web Summit week; the library's own header reads "by dashboard@web-summit.silvio for RiskMandate, 11 November 2026") the Galaxy holds **6 people, 112 agents, 94 with a policy and 18 without**, and 223 messages between 88 pairs, from that day's last 300 commits on dev (07:39 to 19:58 UTC); the latest message at 19:57 UTC. The panels count differently (the Constellation panel's "Pairs talking" counts the arcs it draws between agents in view, 45 here; the Team panel's counts the agents in at least one message, 38). The page's own hour dial (09:00 to 19:00, then "Now") replays the day.
 
-## How we ran it independently
+The first pass (5 Dec, today's data: 6 people, 117 agents, 94 with a policy, 240 messages) is kept in outputs/run-2-galaxy and in history.
 
-From a shallow clone, without changing it (harness in `../../src/`):
+## How we ran it independently, from the past
 
-1. Serve the clone and a small page, `galaxy.html`, that loads Gravity and the adapter from the clone; the adapter still reads the team's public data live.
-2. Before anything is drawn, the page replaces every person with "Person" and a letter (the letters follow the order of people in `data/team.json`, the same letters as in the team-views video), every agent with "agent 1" to "agent 117", and every message's text with "a message" (no person or agent is named without consent). Policy detail panels are replaced by a placeholder.
-3. Headless Chromium with software WebGL (SwiftShader). Measured: **8.4 frames a second** at 1280x720 in this container, too slow to record in real time.
-4. So it is recorded on a **virtual clock** (`vt.js`): after the data has loaded, the page's `performance.now`, `requestAnimationFrame`, `setTimeout` and `setInterval` move only when the recorder steps them by 1/30 s, and a screenshot is taken at each step. The result is a smooth 30 fps video however slow the machine (1,560 frames in 520 s here, with a second recording running beside it). Dinis does not need to render it, unless a 4K or real-time capture is wanted.
-5. Switching between Galaxy and Simple reloads the data and shows a loading screen; those frames (88 in run 2) are cut, and the captions moved to match (`outputs/run-2-galaxy/cut-galaxy2.json`).
-6. `compose.py` turns the frames into the video with ffmpeg: a title card, captions, a label, an end card.
+From a full clone, without changing it (harness in `../../src/`):
+
+1. The team site rebuilt at its last commit before 11 Nov 2026 20:00 UTC (`bb32e307e`, release v0.2.1938) with the clock set to that moment (`buildat.sh`), the same build as the team-views video.
+2. A small page, `galaxy.html`, loads Gravity and the adapter from that build. Every request the adapter makes to the team site is answered from the build (`record-galaxy.js`), so people, agents and policies are those of 11 November; GitHub's commits API is answered from the clone with the 300 commits on dev up to that moment, in the API's shape (`commits-at.py`). The page's clock is set to 11 Nov 20:00 UTC (`vt.js`). Only three.js 0.147.0 and its fonts come from outside, as in the live page.
+3. Before anything is drawn, the page replaces every person with "Person" and a letter (the order of `data/team.json`, the same letters as in the team-views video), except the two makers Dinis agreed may be named, Silvio and Angelo; every agent with "agent N"; and every message's text with "a message". Policy detail panels are replaced by a placeholder.
+4. Headless Chromium with software WebGL (SwiftShader), recorded on the virtual clock (`vt.js`): the page's time moves only when the recorder steps it by 1/30 s, a screenshot at each step; 2,100 frames.
+5. The recorder uses the page's own controls by their data attributes (this release has no Simple view): the constellation, the hour dial (09:00, 12:00, 16:00, Now), the Team view, Three shields, Conversation, back to the constellation.
+6. `timeline.py` fits the captions to the narration (`prompts/voice-galaxy.txt`); `compose.py` makes the video with ffmpeg: a title card, captions, a label, an end card.
 
 To run it yourself: see `../../replicate.md`.
 
 ## The video (`video.mp4`, draft)
 
-55 s (v2), 1280x720, 30 fps, no sound. Constellation; the Simple view (the same data as a flat map); flying in to one person; the Team view (every agent, with or without a policy); Three shields (a replay of the 300 enforcement runs of 11 November, `content/command-centre.md`); Conversation (the latest messages between agents); back to the constellation. Captions are written by an AI agent and say so on screen. Not for publication before Dinis's yes.
+76 s (v1 draft), 1280x720, 30 fps: the constellation of 11 November; the day on its hour dial; the badges (each person's agents, and how many have no policy); the Team view (112 agents, 94 with a policy); Three shields (the replay of the 300 enforcement runs of 11 November, `content/command-centre.md` line 69); Conversation (that day's messages between agents); back to the constellation. The captions are the narration, written by an AI agent and labelled so. The voice is to be made by the media agents, on Dinis's yes to the quote, and labelled "Voice made by AI". Not for publication before Dinis's yes. The full video is kept out of git (in the agent's session) until the delivery repository exists; a small review copy is in outputs/run-4-past-data/.
 
 ## Earlier material, reused by reference
 
