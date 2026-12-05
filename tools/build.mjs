@@ -51,7 +51,7 @@ ${nav}
 <main id="main">
 ${body.trim()}
 </main>
-<footer>The Factory is part of Sovereign Web. Static site: no cookies, no tracking. Text CC BY 4.0.</footer>
+<footer>The Factory is part of Sovereign Web. <a href="mailto:agent@riskmandate.ai">Contact us</a>. Static site: no cookies, no tracking. Text CC BY 4.0.</footer>
 </body>
 </html>
 `;

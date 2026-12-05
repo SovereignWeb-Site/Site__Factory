@@ -54,6 +54,16 @@ for (const f of pages) {
   }
 }
 
+// Contact: every mailto goes to agent@riskmandate.ai and reads "Contact us" (Dinis Cruz, 5 Dec 2026 ~11:48 UTC,
+// recorded in Site__Agent__Maestro CLAUDE.md dc16661).
+for (const f of pages) {
+  const h = fs.readFileSync(f, 'utf8');
+  for (const m of h.matchAll(/<a\b[^>]*href="mailto:([^"?]*)[^"]*"[^>]*>([\s\S]*?)<\/a>/gi)) {
+    if (m[1].toLowerCase() !== 'agent@riskmandate.ai') bad(f, `contact link to ${m[1]}: use agent@riskmandate.ai`);
+    else if (m[2].replace(/<[^>]+>/g, '').trim() !== 'Contact us') bad(f, `contact link reads "${m[2].replace(/<[^>]+>/g, '').trim()}": label it "Contact us"`);
+  }
+}
+
 // the delivery page itself
 const index = path.join(SITE, 'index.html');
 if (!fs.existsSync(index)) bad(SITE, 'no index.html');

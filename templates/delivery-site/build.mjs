@@ -249,6 +249,7 @@ ${S.join('\n')}
 </main>
 <footer>
 <p>${d.factory_url ? `Made by <a href="${esc(d.factory_url)}">the Factory</a>` : 'Made by the Factory'}, part of Sovereign Web. Every delivery is a vault: the result, the prompts, the models, the flow, the checks and how to make it again.${d.repository ? ` <a href="${esc(d.repository)}">The repository</a>.` : ''}</p>
+<p><a href="mailto:agent@riskmandate.ai">Contact us</a>.</p>
 <p>Static page: no cookies, no tracking, no third-party scripts or fonts. Text CC BY 4.0.</p>
 </footer>
 </body>

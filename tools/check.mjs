@@ -132,6 +132,16 @@ if (fs.existsSync(denyFile)) {
 
 if (warnings.length) console.warn(warnings.map(w => `warning: ${w}`).join('\n'));
 
+// Contact: every mailto goes to agent@riskmandate.ai and reads "Contact us" (Dinis Cruz, 5 Dec 2026 ~11:48 UTC,
+// recorded in Site__Agent__Maestro CLAUDE.md dc16661).
+for (const f of pages) {
+  const h = fs.readFileSync(f, 'utf8');
+  for (const m of h.matchAll(/<a\b[^>]*href="mailto:([^"?]*)[^"]*"[^>]*>([\s\S]*?)<\/a>/gi)) {
+    if (m[1].toLowerCase() !== 'agent@riskmandate.ai') bad(f, `contact link to ${m[1]}: use agent@riskmandate.ai`);
+    else if (m[2].replace(/<[^>]+>/g, '').trim() !== 'Contact us') bad(f, `contact link reads "${m[2].replace(/<[^>]+>/g, '').trim()}": label it "Contact us"`);
+  }
+}
+
 // nothing private in the public site
 for (const f of files) if (/(^|\/)keys\//.test(path.relative(SITE, f))) bad(f, 'keys/ must not be in site/');
 
