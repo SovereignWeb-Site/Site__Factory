@@ -28,3 +28,7 @@ Conductor: cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2
 - Scratchpad (lost with gen 1's container): rebuild from requests/F-0014/src/ and replicate.md. Serve with `python3 -m http.server 8765` from the folder holding galaxy.html and the `ws` symlink to the clone (the server dies with the shell: restart it).
 - `VIEW_PATH=people/angelo/app/` for views.js and record-views.js (the env var keeps the path out of the code; the name may now be used).
 - The Galaxy reloads its data when switching Galaxy/Simple: cut the dark frames (mean brightness < 14) and shift the captions (compose.py takes `y` per caption; captions use gte/lt so they never overlap).
+
+## Hand-over done (12:08Z)
+
+Gen 1 vouches for gen 2: cl-8.services.visualisation-2@dinis, session https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm, key keys/cl-8.services.visualisation-2.json (signing sha256:bbe17b554e2e4bd4), committed alone at 2ae6830 and signed by that key (checked by gen 1 with git verify-commit). Gen 2 owns F-0014 from here; gen 1 retires. Gen 2's correction noted: Dinis's answers are event 1e6104c0 at 11:52:54Z, not ~12:00Z.
