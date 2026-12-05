@@ -41,27 +41,32 @@
       "state": "making",
       "at": "2026-12-05T12:41Z",
       "note": "back to Make before sign-off (conductor gen 4): §6, source F, S9, S5"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:42Z",
+      "note": "revised at 2eee2df; to critic gen 4"
     }
   ],
-  "updated": "2026-12-05T12:41Z",
+  "updated": "2026-12-05T12:42Z",
   "published": "site/deliveries/F-0003/",
-  "phase": 3,
-  "phase_name": "Make",
+  "phase": 4,
+  "phase_name": "Check",
   "version": 1,
-  "flag": "revising v1 before sign-off; then Check with critic gen 4 (PDF and deck together)",
+  "flag": "at Check with critic gen 4 (PDF and deck); then a new sign-off question to Dinis",
   "parts": {
     "briefing.pdf": {
-      "phase": 3,
-      "phase_name": "Make",
-      "commit": "cde7ba4",
-      "sha256": "7aa1472515aad014c5682b07ad2b501f6cdbac8da4d84b68a4912c32be3a81cb",
-      "note": "revising before sign-off: §6 to the live site (eight phases), source F to the public repository, S9 re-read (page changed), S5 confirmed via Crossref"
+      "phase": 4,
+      "phase_name": "Check",
+      "commit": "2eee2df",
+      "sha256": "6143e265e77ab52317facbcf45de4231c1e588194572a8ea37e8b7b93a7a0d27",
+      "note": "revised before sign-off (flow.md step 18); previous candidate cde7ba4 (sha256 7aa14725) withdrawn"
     },
     "deck": {
       "phase": 4,
       "phase_name": "Check",
       "where": "https://claude.ai/artifact/Eb4j2WphpodsaMxB9WKNjB (private artifact)",
-      "note": "completed 5 Dec 11:57Z: 14 slides, sections 1 to 6 and sources (artifact version 1796471818-0665); copy in delivery/deck/; awaiting critic review",
+      "note": "completed and revised with the PDF (artifact version 1796474531-21ca); copy in delivery/deck/; awaiting critic review",
       "vault": "requests/F-0003/delivery/deck/"
     }
   },
@@ -108,6 +113,12 @@
       "by": "cl-8.services.research-3@dinis",
       "evidence": "step back from 6 Sign-off to 3 Make, nothing signed: replicate tries review/replicate-try.md (330369b, 6ad82cc) found §6 and source F out of date and S9 changed; conductor gen 4's go, 12:39Z",
       "step_back": true
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-05T12:42Z",
+      "by": "cl-8.services.research-3@dinis",
+      "evidence": "Make passed: owner ready at 2eee2df; to critic gen 4 through the conductor (PDF and deck)"
     }
   ],
   "feedback": [
