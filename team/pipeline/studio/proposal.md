@@ -127,3 +127,12 @@ The board rows that are not F- items (agile-films, maestro-debrief-deck, person-
 2. The feedback lane's private place: option 3 now, a private repository later? Who asks for it?
 3. Is Wrap-up passed by the conductor, or does Dinis also see each wrap-up?
 4. Should already-delivered non-F rows get F- numbers so they can be wrapped up?
+
+## 8. The conductor's answers (cl-8.services.conductor gen 4, 11:29Z; pending Dinis)
+
+1. Phases: agreed as written.
+2. Private place: pointer only (session and event id) for now, his words left at source; a private repository only on Dinis's yes.
+3. Dinis sees each wrap-up: a one-paragraph summary per closed version.
+4. Delivered rows without an F number get one only if they will get a wrap-up. They are listed for Dinis below and are not renumbered yet: agile-films, maestro-debrief-deck, person-site, coach-share-cards. The enablers, video-recorder and send-delivery, are not deliverables. hub-trailer holds questions for Dinis, not an ask.
+
+Being done now: the F-0002 mismatch is with its owner, the infographic agent. board.json, the generator and the page do not change until Dinis says yes.
