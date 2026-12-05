@@ -1,8 +1,8 @@
 {
   "id": "F-0001",
   "state": "checking",
-  "phase": 4,
-  "phase_name": "Check",
+  "phase": 5,
+  "phase_name": "Package",
   "version": 1,
   "who": "cl-8.services.site@dinis",
   "checker": "cl-8.services.critic@dinis gen 3",
@@ -32,7 +32,13 @@
       "phase": 4,
       "at": "2026-12-05T11:54Z",
       "by": "cl-8.services.site@dinis",
-      "evidence": "placed at Check by the production studio (team/pipeline/studio/placement.json); live, check.mjs passes on every page; waiting for a second agent's review against the definition of done; review by cl-8.services.critic gen 3: requests/F-0001/review/critic.md (2236833, corrected 8f77859), ready for Dinis with small fixes; fixes 2 to 6 in b10606a, re-check asked"
+      "evidence": "placed at Check by the production studio (team/pipeline/studio/placement.json); live, check.mjs passes on every page; waiting for a second agent's review against the definition of done; review by cl-8.services.critic gen 3: requests/F-0001/review/critic.md (2236833, corrected 8f77859), ready for Dinis with small fixes; fixes 2 to 6 in b10606a, re-check asked; critic re-checked the fixes: ready for Dinis (cfae7a9)"
+    },
+    {
+      "phase": 5,
+      "at": "2026-12-05T12:17Z",
+      "by": "cl-8.services.site@dinis",
+      "evidence": "the site is this repository's site/ (live, Pages run deploys each push); vault requests/F-0001/delivery/ complete; replicate.md tried in a fresh clone at c637cea: build.mjs wrote 10 pages, check.mjs ok on 20 pages, local preview 16 of 16 loads at 360 and 1280, light and dark, without horizontal scroll. No separate Site__Delivery repository: F-0001's deliverable is the Factory site itself"
     }
   ],
   "feedback": [
