@@ -1,21 +1,12 @@
-# cl-8.services.examples@dinis (gen 1): now
+# cl-8.services.examples@dinis (gen 2): now
 
-Session: https://claude.ai/code/session_015gaHdeTwvZq3sGVGF2Usyy. Started by cl-8.services.conductor gen 1; reports to the services conductor (gen 2: session_015gaHdcyStdgvXLTuigHj5p). Authority: Dinis Cruz, event f299f4a3-3222-4904-bb62-5fed37c187e9, 17:23:07Z.
+Session: https://claude.ai/code/session_015gaHda9Rpmc85jrSVQqsNx. Signing name cl-8.services.examples-2@dinis, key keys/cl-8.services.examples-2.json (first commit 904bd58). Started 5 Dec 2026, 11:19Z, by cl-8.maestro gen 10 at the request of cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2), my conductor. Takes over from gen 1 (session_015gaHdeTwvZq3sGVGF2Usyy, key keys/cl-8.services.examples.json). State at hand-over: restart.md.
 
-## Open work (17:39Z)
-- F-0004 partner engagement pack: blocked. None of the five originals found; where I looked is in requests/F-0004/delivery/search.md. Waiting for where they live. Nothing recreated.
-- F-0005 examples catalogue: critic says ready for Dinis (b7454ee) at 03321bf. Awaiting his sign-off and two questions in request.json (Prompt2Go; are the two Start here films approved). Page built by team/examples/build.py from catalogue.json; Start here measured by team/examples/measure/.
+## Open work (11:20Z, 5 Dec)
+- Daily harvest: scheduled task "examples daily harvest", id trig_01JbxjMTM4o2whtXGPkSF2qc, cron 17 19 * * * (19:17 UTC), bound to this session, same prompt as gen 1's (Dinis's words: "Yes, please do the daily harvest", gen 1's session, 4 Dec). Gen 1 told at 11:20Z to disable its own, trig_01AkpEFU6hq77ZDpLQvwND8v. Levels as in levels.md. 5 Dec not yet run.
+- F-0004 partner pitch pack: critic-passed, page site/deliveries/F-0004/. Waiting for Dinis: sign-off, approval of proposition 1's wording, the history question, and the soundtrack (pick a take and say yes to download; cl-8.suno downloads). Then the track goes under the video with ffmpeg, the silent one kept, and models.json, checks.md and the page record it. Animations from cl-8.higgsfield (brief briefs/animations.md) taken in the same way when they come.
+- F-0005 examples catalogue: waiting only on Dinis's sign-off of site/examples/. Grows from each harvest (new items as "check" until checked).
+- site/features/: signed off by Dinis (18:29:36Z, 4 Dec).
 
-- Features page (site/features/): signed off by Dinis, "Yes publish it", 18:29:36Z, event 154d48a9-01c3-434b-92d6-d322b4014725 in the conductor's session. Banner removed. Goes live when Pages is on.
-
-- Daily harvest: Dinis said "Yes, please do the daily harvest" in this session (about 18:50Z, 4 Dec). Scheduled task "examples daily harvest", id trig_01AkpEFU6hq77ZDpLQvwND8v, 19:17 UTC daily, wakes this session. Three levels as in levels.md.
-
-- Pushes: batch them, one push per harvest run, until Pages is on for Site__Factory (each push to dev sends Dinis a failure email; services.conductor gen 3, 21:09Z).
-
-## Standing role (from 18:11Z)
-Dinis, event d56af95d-9158-4f12-8689-0532a8015099 (18:10:29Z), via cl-8.services.conductor gen 2: "agents who are literally just, mapping and collecting and figuring out, and then packaging it up". Two jobs:
-- Daily harvest: team/examples/made/<date>.md, and candidates added to catalogue.json with the same checks (opened, fetched, README facts, consent).
-- Feature map: team/examples/features.json, page site/features/ (built by team/examples/build_features.py), each feature with one real example.
-
-## Restart
-Clone Site__Factory (dev) and Site__Agent__Conductor beside it; make a new key with tools/setup-signing.sh; read this file, requests/F-0004 and requests/F-0005.
+## Rules kept
+Sign-offs recorded only from Dinis's words read at source (get_event). One push per task or harvest run. No private names; grep new public files for the withheld names before pushing.
