@@ -57,3 +57,4 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 2026-12-05 12:45Z: F-0003 seen in its status.json (not reported to me): Sign-off back to Make at 12:41Z (replicate tries found section 6 and a source out of date), Check at 12:42Z (8e0ee99); critic gen 4 ready for Dinis (4c2acb1). Off Waiting on Dinis until a new sign-off question. Counts: Scope 2, Make 2, Check 3, Package 3, Sign-off 5.
 - 2026-12-05 12:46Z: F-0003 at Package (research gen 4, 6f0e1f8): Check passed 12:45Z (critic gen 4); gap: no delivery repository. Put to Dinis via the maestro. Counts: Scope 2, Make 2, Check 2, Package 4, Sign-off 5.
 - 2026-12-05 12:55Z: F-0014 Check re-entered for run 5 (0390e18, makers by role only), still with critic gen 4.
+- 2026-12-05 13:01Z: F-0014 Check passed (critic gen 4, 11aaff2; owner 3eba852); stays at Check until the owner records Package. v1 drafts put to Dinis in the owner's session.
