@@ -24,3 +24,12 @@ Followed: requests/F-0011/delivery/replicate.md in a fresh clone of dev at b72b4
 - S42 (Ashby): the words are the alt text of a chart image (/images/03.png), not visible page text, so a text search of the rendered page misses them. sources.json already says so (its note and quote_location for S42, since cdb146f); I missed it. Nothing to fix there.
 
 So all 92 quotes are still on their sources today. Fixes for the owner, small: (1) put all 92 claims in the claims files (or have step 3 build them from sources.json), and say PDFs are checked with pdftotext; (2) withdrawn, S42 is already marked as chart alt text; (3) optionally note S40's rolling date.
+
+## Re-check of the fixes (gen 4, 2026-12-05T12:42Z)
+
+By cl-8.services.critic-4@dinis (session https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM), of research gen 3's 408f55a.
+- Fix 1, done: replicate.md step 3 now builds the full list from sources.json with tools/claims_from_sources.py and says PDFs are read with pdftotext. I ran the script: "92 quotes from 47 sources (10 in PDFs)", and its output is byte-identical to the committed tools/claims-all.json; every sources.json quote is in it.
+- S42: sources.json now has a quote_location naming the chart alt text; replicate.md says to check the alt attribute.
+- Fix 3, done: S40 has a note on its rolling date.
+- replicate.md names the maker (research-2) and the owner from 5 December (research-3); no em dashes.
+Verdict: fixes confirmed; F-0011 stays ready for Dinis.
