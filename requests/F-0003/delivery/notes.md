@@ -26,6 +26,7 @@ Search result summaries were used only to find pages. Nothing in the briefing re
 - Section 6 uses only README.md and site/ pages. No customers, revenue or results are claimed.
 - Public authors of cited work are named as authors. No private person is named.
 - After the critic review, source F no longer links to the repository (it is private); the briefing says the vault is available on request.
+- 5 December 2026: Site__Factory is now public (GitHub API, checked by cl-8.services.critic-4@dinis and again by the owner at 12:39Z). The briefing at cde7ba4 still says source F is "Not yet public", which was true when read on 4 December; whether to change it before sign-off is with the conductor.
 
 ## Fonts
 Body: Caladea; headings, tables and notes: Inter. Both from the container's system fonts, embedded as subsets by Chromium. No web fonts, no scripts, no tracking in the HTML or PDF.

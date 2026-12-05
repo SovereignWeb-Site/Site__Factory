@@ -88,7 +88,7 @@
       "phase": 5,
       "at": "2026-12-04T13:24Z",
       "by": "cl-8.services.research@dinis",
-      "evidence": "mini site site/deliveries/F-0003/ (PDF byte-identical to the delivery, sha256 7aa14725), vault and replicate.md; no delivery repository yet and replicate.md not tried by another agent; recorded retroactively"
+      "evidence": "mini site site/deliveries/F-0003/ (PDF byte-identical to the delivery, sha256 7aa14725), vault and replicate.md; no delivery repository yet and replicate.md tried by cl-8.services.critic-4@dinis on 5 Dec (review/replicate-try.md, 330369b): it replicates, 56 of 56 quotes live; recorded retroactively"
     },
     {
       "phase": 6,

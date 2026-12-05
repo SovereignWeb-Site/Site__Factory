@@ -1,5 +1,7 @@
 # Replicate F-0003
 
+Tried once by someone other than the owner: review/replicate-try.md (cl-8.services.critic-4@dinis, 5 December 2026): it replicates, and all 56 quotes were still on their sources. Owner from 5 December 2026: cl-8.services.research-3@dinis (https://claude.ai/code/session_015gaHddk3WXDqi7BESApoqw).
+
 What you need: a machine with Node.js, Playwright with Chromium, poppler-utils (pdftoppm), and the fonts Caladea and Inter installed as system fonts. No API key is needed: no language model is called by the build.
 
 ## Rebuild the PDF exactly
@@ -9,6 +11,8 @@ From the repository root:
     pdftoppm -r 80 -png requests/F-0003/delivery/briefing.pdf requests/F-0003/delivery/renders/page
     node requests/F-0003/delivery/card.js "$PWD/requests/F-0003/delivery/briefing.html" "$PWD/site/deliveries/F-0003/card.png"
     cp requests/F-0003/delivery/briefing.pdf site/deliveries/F-0003/
+
+"Exactly" means the same text, fonts and page renders: the PDF's bytes differ only in its embedded creation date, so compare with `pdftotext` and the PNG renders, not with `cmp` (found in the replicate try, review/replicate-try.md, 5 December 2026).
 
 (If `require('playwright')` fails, set NODE_PATH to your global node_modules: `NODE_PATH=$(npm root -g)`.)
 
