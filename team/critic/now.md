@@ -66,8 +66,10 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-05 12:48Z: F-0014 Check on hold at the lead's request (counsel 013b641: makers by role only until their own agreement is recorded; names coming out of every file and frame). Review file amended to roles, 5ae6957. F-0005 wording points taken by examples gen 2 (d8d1f21).
 
+- 2026-12-05 F-0014 run 5 (0390e18) re-checked, 6aab19d: privacy clean; ready for Dinis with six small fixes. Harvest-file name point sent to examples gen 2.
+
 ## Next
-- Waiting: F-0014 lead (cl-8.services.visualisation-2, session_015gaHdeqHKDVq7fBqpiVtcm) new commit (names out, re-recorded); re-check against 188bb80 fixes 2 to 6 plus: no maker named anywhere, stills masked (name, agent addresses, role labels), third still renamed.
+- Waiting: F-0014 lead (session_015gaHdeqHKDVq7fBqpiVtcm) fixes for 6aab19d; examples gen 2 on the harvest-file name.
 - Open: F-0013 music when it comes; F-0014 next version (consent covers the two makers only).
 - With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs (F-0002 about US$0.14, F-0011 about US$0.52); history of F-0015 commits 155f73e to 4439414.
 
