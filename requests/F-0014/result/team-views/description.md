@@ -24,8 +24,9 @@ The app is built with the team site: its `data.mjs` extends the shared command-c
 The full site build needs the repository's whole history (a shallow clone cannot build it), so this pass runs **the collaborator's own JavaScript and CSS from the clone** against **the page shell and built data as published** on the team site (release v0.2.2560):
 
 1. Headless Chromium opens the page; every `.js` and `.css` request is answered from the clone (`views.js`); data files come from the site; the site's telemetry and font requests are blocked.
-2. **Names are masked at render time** (`mask.js`): every person's full name, first name, id and initials (from `data/team.json`) is replaced in page text, attributes, Shadow DOM and canvas text with "Person A" and so on. The data files are not altered. The path to the collaborator's app is passed in an environment variable, so no name is written in the harness.
-3. Recorded on the same virtual clock as the Galaxy (`vt.js`), 30 fps, 1280x720: 1,260 frames in about 75 s.
+2. **Names are masked at render time** (`mask.js`): every person's full name, first name, id and initials (from `data/team.json`) is replaced in page text, attributes and Shadow DOM with "Person" and a letter, and in canvas and SVG labels (small circles) with the letter alone. The letters follow `data/team.json`, as in the Galaxy video, so a letter is the same person in both. The data files are not altered. The path to the collaborator's app is passed in an environment variable, so no name is written in the harness.
+3. Only the graph panel is captured (a 1230x692 clip from a 1280x960 page, scaled to 1280x720), so the site's top bar is left out; a note the page prints when one of its requests fails is hidden.
+4. Recorded on the same virtual clock as the Galaxy (`vt.js`), 30 fps, 1280x720: 1,260 frames in about 75 s.
 
 ## The video (`video.mp4`, draft)
 
@@ -33,7 +34,6 @@ The full site build needs the repository's whole history (a shallow clone cannot
 
 ## Known gaps in this pass
 
-- The second click on the 3D switch did not register, so the Workstreams tab may still be in its 3D mode; the video shows what was drawn.
-- The Deliverables tab shows "the newsroom could not be read" in its footer (a request the page makes failed in this container); the rest drew.
-- Single-letter initials on avatars are left (one letter does not name anyone); two-letter initials are masked.
-- The view sits small in a 1280x720 frame; a full-screen capture is the next step if Dinis wants it.
+- One person's circle in the 2D views still shows a clipped label ("erson"): its text is drawn by a route the masking does not shorten. Nobody is named.
+- Single-letter initials are left (one letter names no one); two-letter initials are masked.
+- The view's own timestamp at the bottom sits under the label line.

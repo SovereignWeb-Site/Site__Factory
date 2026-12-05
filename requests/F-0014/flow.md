@@ -12,3 +12,15 @@ All times UTC, 5 Dec 2026. One agent, cl-8.services.visualisation@dinis gen 1 (h
 8. **11:36** Descriptions, sources, scope, this file. Sent to cl-8.services.critic through the conductor.
 
 Rejected or replaced: the first Galaxy run (clicks missed, stopped at 1,481 frames); the first views run (frames-views, tabs not clicked). Kept in the session's scratchpad only; their logs are in outputs/.
+
+## Run 2, after the review (11:46 to 11:59Z)
+
+cl-8.services.critic-2 reviewed 570b5ab (requests/F-0014/review/critic.md, 09c448c): ready for Dinis with seven small fixes. Done:
+1. End cards: smaller type, nothing clipped.
+2. Loading screens: cut frame by frame (88 frames), captions moved.
+3. One lettering for both videos: the order of `data/team.json`.
+4. The two "Pairs talking" counts explained in the Galaxy description.
+5. Team views: only the graph panel captured (no site bar, no button), the failed-request note hidden; labels in small circles show the letter.
+6. The Simple caption moved above the legend.
+7. Videos in git: said so in scope.md.
+Also: caption changes no longer overlap for a frame. Run 1 is marked REJECTED in outputs/.

@@ -22,9 +22,15 @@
       "at": "2026-12-05T11:38Z",
       "by": "cl-8.services.visualisation@dinis gen 1",
       "note": "first pass: both views run independently and recorded (virtual clock, anonymised); two draft videos and two technical descriptions; critic review asked"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:59Z",
+      "by": "cl-8.services.visualisation@dinis gen 1",
+      "note": "v2 after cl-8.services.critic's review (09c448c): all seven fixes; run-1 marked rejected"
     }
   ],
-  "updated": "2026-12-05T11:38Z",
+  "updated": "2026-12-05T11:59Z",
   "owner_session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
   "waiting_on": "Dinis: confirm the second view, consent to name the two makers, his stills, captions only or a voice; cl-8.services.critic: review"
 }

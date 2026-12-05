@@ -6,8 +6,10 @@
 // Anonymise before drawing: people become "Person A..", agents "agent N", message text removed.
 (function(){ const real = Gravity.mount.bind(Gravity); window.__stats = {};
  Gravity.mount = function(host, o){ const d = o.data, P = {}, N = {}; const L='ABCDEFGHIJ';
+  // the same letters as the team views: the order of people in data/team.json
+  const x = new XMLHttpRequest(); x.open('GET', '/ws/data/team.json', false); x.send(); const H = JSON.parse(x.responseText).members.filter(m => m.kind === 'human').map(m => m.id);
   d.core.label = 'The team';
-  d.centres.forEach((c,i)=>{ P[c.id]='Person '+L[i]; });
+  d.centres.forEach((c,i)=>{ const k = H.indexOf(c.id); P[c.id]='Person '+(k >= 0 ? L[k] : '?'+i); });
   d.nodes.forEach((n,i)=>{ N[n.id]='agent '+(i+1); });
   const m = x => P[x] || N[x] || (P[String(x).toLowerCase()]) || (N[Object.keys(N).find(k=>k.toLowerCase()===String(x).toLowerCase())]) || 'outside';
   d.centres.forEach(c=>{ c.id=P[c.id]; c.label=c.id; });

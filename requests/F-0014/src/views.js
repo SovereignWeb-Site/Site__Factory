@@ -4,10 +4,11 @@
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
 const WS = path.resolve('ws'), SITE = 'https://web-summit.sgit.ai/', VIEW = process.env.VIEW_PATH;
 const team = JSON.parse(fs.readFileSync(WS + '/data/team.json')).members.filter(m => m.kind === 'human');
-const L = 'ABCDEFGHIJ', MASK = []; team.forEach((m, i) => { const P = 'Person ' + L[i]; if (m.name) { MASK.push([m.name, P]); MASK.push([m.name.split(' ')[0], P]) } MASK.push([m.id, P]); const ini = (m.name || '').split(/\s+/).filter(Boolean).map(w => w[0]).join('').toUpperCase(); if (ini.length >= 2) { MASK.push([ini, L[i] + '\u00b7']); MASK.push([ini.slice(0, 2), L[i] + '\u00b7']) } });
+const L = 'ABCDEFGHIJ', MASK = [], MASK_CANVAS = []; // canvas labels sit in small circles, so there a person is just their letter
+team.forEach((m, i) => { if (m.name) { MASK_CANVAS.push([m.name, 'Person ' + L[i]]); MASK_CANVAS.push([m.name.split(' ')[0], L[i]]) } MASK_CANVAS.push([m.id, L[i]]) }); team.forEach((m, i) => { const P = 'Person ' + L[i]; if (m.name) { MASK.push([m.name, P]); MASK.push([m.name.split(' ')[0], P]) } MASK.push([m.id, P]); const ini = (m.name || '').split(/\s+/).filter(Boolean).map(w => w[0]).join('').toUpperCase(); if (ini.length >= 2) { MASK.push([ini, L[i] + '\u00b7']); MASK.push([ini.slice(0, 2), L[i] + '\u00b7']) } });
 async function open(b, size) {
   const ctx = await b.newContext({ viewport: size || { width: 1280, height: 720 } });
-  await ctx.addInitScript(m => { window.__MASK = m }, MASK); await ctx.addInitScript({ path: 'vt.js' }); await ctx.addInitScript({ path: 'mask.js' });
+  await ctx.addInitScript(([m, c]) => { window.__MASK = m; window.__MASK_CANVAS = c }, [MASK, MASK_CANVAS]); await ctx.addInitScript({ path: 'vt.js' }); await ctx.addInitScript({ path: 'mask.js' });
   await ctx.route('**/*', async r => { const u = r.request().url();
     if (/telemetry|obs-dinis|feedback\.js|fonts\.g|gravatar/.test(u)) return r.abort();
     if (!u.startsWith(SITE)) return r.continue();

@@ -14,11 +14,13 @@ const FPS = 30, seg = [];
   let n = 0; const t0 = Date.now();
   const rec = async (label, secs) => {
     seg.push({ label, from: n / FPS, to: n / FPS + secs });
-    for (let i = 0; i < secs * FPS; i++) { await p.evaluate(() => __vt.step(1000 / 30)); await p.screenshot({ path: `frames/f${String(n++).padStart(5, '0')}.jpg`, quality: 92, type: 'jpeg' }) }
+    for (let i = 0; i < secs * FPS; i++) { await p.evaluate(() => __vt.step(1000 / 30)); await p.screenshot({ path: `frames2/f${String(n++).padStart(5, '0')}.jpg`, quality: 92, type: 'jpeg' }) }
     console.log(label, n, ((Date.now() - t0) / 1000).toFixed(0) + 's')
   };
-  const click = async (txt) => { try { const sel = { 'Simple': 'button:has-text("Simple")', 'Galaxy': 'button:has-text("Galaxy")', 'Person A': '[data-go="Person A"]' }[txt]; await (sel ? p.locator(sel) : p.getByText(txt, { exact: true })).first().click({ timeout: 4000, force: true }) } catch (e) { console.log('click fail', txt) } };
-  await rec('constellation', 10);
+  const loading = () => p.evaluate(() => { const roots = [document]; const walk = r => { for (const e of r.querySelectorAll('*')) if (e.shadowRoot) { roots.push(e.shadowRoot); walk(e.shadowRoot) } }; walk(document); return roots.some(r => /Reading the Universe live|A ler o Universo/.test(r.textContent || '')) });
+  const settle = async () => { await p.waitForTimeout(300); for (let i = 0; i < 600 && await loading(); i++) { await p.evaluate(() => __vt.step(33)); await p.waitForTimeout(100) } for (let i = 0; i < 30; i++) await p.evaluate(() => __vt.step(33)) };
+  const click = async (txt) => { try { const sel = { 'Simple': 'button:has-text("Simple")', 'Galaxy': 'button:has-text("Galaxy")', 'Person A': '[data-go="Person A"]' }[txt]; await (sel ? p.locator(sel) : p.getByText(txt, { exact: true })).first().click({ timeout: 4000, force: true }) } catch (e) { console.log('click fail', txt) } await settle() };
+  require('fs').mkdirSync('frames2', { recursive: true }); await rec('constellation', 10);
   await click('Simple'); await rec('simple', 4);
   await click('Galaxy'); await rec('galaxy', 2);
   await click('Person A'); await rec('person', 8);

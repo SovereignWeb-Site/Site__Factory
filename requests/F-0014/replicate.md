@@ -12,13 +12,13 @@ python3 -m http.server 8765 &          # serves galaxy.html and the clone under 
 # The Galaxy: anonymised in galaxy.html before drawing
 node shot.js                           # one screenshot and a frame-rate reading
 node record.js                         # frames/ (1,560 at 30 fps) and segments.json
-#   cut the loading frames (this run: 420 to 459) into gkeep/, then:
+#   cut the dark loading frames (run 2: the 88 listed in outputs/run-2-galaxy/cut-galaxy2.json) into gkeep/, then:
 python3 -I compose.py captions-galaxy.json gkeep galaxy.mp4
 
 # The collaborator's live views: names masked at render time by mask.js
 VIEW_PATH=people/<id>/app/ node views.js          # one screenshot per page (path given privately)
-VIEW_PATH=people/<id>/app/ node record-views.js   # frames-views2/ (1,260) and segments-views.json
-python3 -I compose.py captions-views.json frames-views2 views.mp4
+VIEW_PATH=people/<id>/app/ node record-views.js   # frames-views4/ (1,260, the graph panel only) and segments-views.json
+python3 -I compose.py captions-views.json frames-views4 views.mp4
 ```
 
 The captions files are `outputs/run-1-*/captions.json`. The data is read live, so the counts change with the team: this pass read 6 people, 117 agents, 94 with a policy (11:21 to 11:27Z, 5 Dec 2026); the collaborator's views read release v0.2.2560.

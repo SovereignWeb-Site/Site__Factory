@@ -27,23 +27,24 @@ What Gravity receives (`content/lib/gravity.md`, "The data"): `core`, `centres[]
 
 ## What it showed when we ran it (11:21 to 11:27Z, 5 Dec 2026)
 
-6 people, 117 agents, 94 with a policy and 23 without, 48 message pairs drawn from 240 messages, the latest at 22:36Z on 4 Dec. (The Reel of 24 Nov reported 117 agents around six people on 20 Nov; the article of 20 Nov is its source.)
+6 people, 117 agents, 94 with a policy and 23 without, 240 messages, the latest at 22:36Z on 4 Dec, between 48 pairs of senders and recipients (the flows handed to Gravity). The panels count differently, so the numbers on screen differ: the Constellation panel's "Pairs talking" counts the arcs it draws between agents in view (43 in our run), and the Team panel's "Pairs talking" counts the agents that appear in at least one message (26; `lib/gravity/latest/gravity.js`, the Team panel's `tk`). (The Reel of 24 Nov reported 117 agents around six people on 20 Nov; the article of 20 Nov is its source.)
 
 ## How we ran it independently
 
 From a shallow clone, without changing it (harness in `../../src/`):
 
 1. Serve the clone and a small page, `galaxy.html`, that loads Gravity and the adapter from the clone; the adapter still reads the team's public data live.
-2. Before anything is drawn, the page replaces every person with "Person A" to "Person F", every agent with "agent 1" to "agent 117", and every message's text with "a message" (no person or agent is named without consent). Policy detail panels are replaced by a placeholder.
+2. Before anything is drawn, the page replaces every person with "Person" and a letter (the letters follow the order of people in `data/team.json`, the same letters as in the team-views video), every agent with "agent 1" to "agent 117", and every message's text with "a message" (no person or agent is named without consent). Policy detail panels are replaced by a placeholder.
 3. Headless Chromium with software WebGL (SwiftShader). Measured: **8.4 frames a second** at 1280x720 in this container, too slow to record in real time.
 4. So it is recorded on a **virtual clock** (`vt.js`): after the data has loaded, the page's `performance.now`, `requestAnimationFrame`, `setTimeout` and `setInterval` move only when the recorder steps them by 1/30 s, and a screenshot is taken at each step. The result is a smooth 30 fps video however slow the machine (1,560 frames in 520 s here, with a second recording running beside it). Dinis does not need to render it, unless a 4K or real-time capture is wanted.
-5. `compose.py` turns the frames into the video with ffmpeg: a title card, captions, a label, an end card.
+5. Switching between Galaxy and Simple reloads the data and shows a loading screen; those frames (88 in run 2) are cut, and the captions moved to match (`outputs/run-2-galaxy/cut-galaxy2.json`).
+6. `compose.py` turns the frames into the video with ffmpeg: a title card, captions, a label, an end card.
 
 To run it yourself: see `../../replicate.md`.
 
 ## The video (`video.mp4`, draft)
 
-About 57 s, 1280x720, 30 fps, no sound. Constellation; the Simple view (the same data as a flat map); flying in to one person; the Team view (every agent, with or without a policy); Three shields (a replay of the 300 enforcement runs of 11 November, `content/command-centre.md`); Conversation (the latest messages between agents); back to the constellation. Captions are written by an AI agent and say so on screen. Not for publication before Dinis's yes.
+55 s (v2), 1280x720, 30 fps, no sound. Constellation; the Simple view (the same data as a flat map); flying in to one person; the Team view (every agent, with or without a policy); Three shields (a replay of the 300 enforcement runs of 11 November, `content/command-centre.md`); Conversation (the latest messages between agents); back to the constellation. Captions are written by an AI agent and say so on screen. Not for publication before Dinis's yes.
 
 ## Earlier material, reused by reference
 

@@ -11,7 +11,7 @@ From Dinis's words (request.json: the brief at Site__Agent__Maestro f8e291a, abo
 ## Will make
 
 1. **Both run independently** in this session, from a shallow clone, with headless Chromium (software WebGL): the Galaxy from its own library and adapter, reading the team's public data live; the collaborator's views from their own JavaScript in the clone, with the published page shell and data. Harness code, kept in `src/`.
-2. **Privacy in every capture.** No person or agent is named or shown: the Galaxy's data is anonymised before it is drawn ("Person A" to "Person F", "agent 1" to "agent 117", message text replaced); the collaborator's views have every person's name, first name and initials masked at render time (page text and canvas text). Detail panels that could show a policy or a name are not opened.
+2. **Privacy in every capture.** No person or agent is named or shown: the Galaxy's data is anonymised before it is drawn ("Person" and a letter, in the order of `data/team.json` in both videos, so a letter is the same person in each; "agent 1" to "agent 117"; message text replaced); the collaborator's views have every person's name, first name and initials masked at render time (page text and canvas text). Detail panels that could show a policy or a name are not opened.
 3. **Recording.** The Galaxy runs at about 8 frames a second in this container (software WebGL, 1280x720, measured), too slow to record live, so both are recorded frame by frame on a virtual clock (the page's time moves only when the recorder says), at 30 fps: smooth video without a GPU. So Dinis does not need to render it, unless he wants a 4K or real-time capture.
 4. **Per view: a technical description** (`result/<view>/description.md`: how it works, the data in, what it shows, how to run it) and **a short video** (`result/<view>/video.mp4`, 1280x720, about 60 s, captions burnt in; the captions are written by an AI agent and say so; "Captured from the team's own code, names hidden" on screen).
 5. **The making-of**: flow.md, replicate.md, models.json (no external model called in this pass; the agent's own session by link), checks.md after cl-8.services.critic's review.
@@ -38,7 +38,7 @@ models.json flow.md replicate.md checks.md
 site/                      from Template__Delivery-Site, after Dinis's yes
 ```
 
-The conductor asks cl-8.factory for its creation. Until it exists, the work stays in `requests/F-0014/` (videos kept out of git until the repository exists if they are large; listed in outputs/).
+The conductor asks cl-8.factory for its creation. Until it exists, the work stays in `requests/F-0014/` Both videos are committed here (about 14 MB and 2 MB), against the first plan to keep large videos out of git: they are small enough, and the reviewer and Dinis need them. They move to the delivery repository with everything else; the conductor may say otherwise.
 
 ## Questions for Dinis
 
