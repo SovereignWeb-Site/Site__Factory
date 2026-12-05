@@ -50,3 +50,10 @@ I sent the two must-fixes to the conductor and the lead at 11:11Z, before writin
 | Labelling | End card: "Screens and words from audio-genius.com", "Made by AI agents, approved by people" (fix 3). |
 | Style (F-0012) | Portrait; the safe zones look respected: text sits between the top tenth and the bottom fifth in the frames I saw. The cards are clean and legible. |
 | Form | Page: no em or en dashes, no scripts, Open Graph and Twitter tags present. |
+
+## Re-check of the must-fixes, 11:13Z: fc10155
+
+- site/deliveries/F-0013/ is removed entirely (page, card, prompts, mp4, poster). Live: the page URL now serves GitHub Pages' "Page not found" page (11:12:32Z), and the mp4 URL answers 404. **Must-fix 2 done.**
+- request.json `words` is now a neutral summary with a redaction note pointing to the source; the copy of the maestro's brief is gone from sources/. A git grep of requests, site and team finds none of the private remarks. **Must-fix 1 done.** Earlier commits still hold them; rewriting history is Dinis's call.
+- Fixes 3 to 6 are still open, for the next version.
+- **Verdict now: needs revision on small points only (3 to 6). Nothing private is public in the current tree or on the live site.** The reel goes back on the page only on Dinis's yes to the exact version (and Kate's, if counsel holds that her own consent is needed for the founder card).
