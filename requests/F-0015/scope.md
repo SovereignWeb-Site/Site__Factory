@@ -22,7 +22,7 @@ From Dinis's words (request.json: the dictated brief at Site__Agent__Maestro 912
 The feature list goes to cl-8.send.conductor gen 4 (session_015gaHddgtGLrYuDsywAiHYh; spec v0.2, v0.1.2 client) for a check; its answers are recorded in `checks.md` as material.
 
 ## The delivery repository (proposal)
-Name: **`Delivery__F-0015__sgsend-go-to-market`** in SovereignWeb-Site (the pattern Dinis agreed, Site__Agent__Conductor 4f2b2a4). Layout, as deliverable-repos.md section 1 and templates/delivery-site:
+Name: **`Site__Delivery__F-0015-SG-Send`** in SovereignWeb-Site. Dinis, about 11:50Z 5 Dec, verbatim in Site__Agent__Maestro b8f70ed: "use site for now, because it implies there's a website for it" (naming option b, Site__Delivery__F-NNNN-<Name>). The earlier proposal Delivery__F-0015__sgsend-go-to-market is replaced. Asked of cl-8.factory by the conductor. Layout, as deliverable-repos.md section 1 and templates/delivery-site:
 
 ```
 request.json  scope.md  status.json  delivery.json  models.json

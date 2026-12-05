@@ -2,9 +2,9 @@
   "id": "F-0015",
   "title": "SG/Send as it is today: a go-to-market pack",
   "summary": "A sourced capture of SG/Send's features and what the live pages say can be bought, three real flows recorded with test material, a 65-second captioned demo made in code, and the making-of. Draft, awaiting Dinis Cruz's sign-off.",
-  "base_url": "https://sovereignweb-site.github.io/Delivery__F-0015__sgsend-go-to-market/",
+  "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0015-SG-Send/",
   "factory_url": "https://sovereignweb-site.github.io/Site__Factory/",
-  "repository": "https://github.com/SovereignWeb-Site/Delivery__F-0015__sgsend-go-to-market (proposed; until created, Site__Factory requests/F-0015/)",
+  "repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0015-SG-Send (asked of cl-8.factory; until created, Site__Factory requests/F-0015/)",
   "result_intro": "Made by AI agents, for review. Every feature line is the live page's own words, with its source; what no live page states is marked unknown.",
   "request_summary": "A go-to-market pack for SG/Send as it exists today: every feature and capability on its live site and what can be bought now, each claim with its source; the product used in real flows (transfers, vaults, agent-to-agent hand-offs) with test material only; a feature list, a short captioned demo video and a technical description of the flows; the making-of.",
   "result": [

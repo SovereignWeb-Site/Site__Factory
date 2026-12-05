@@ -29,5 +29,5 @@ cl-8.services.critic: not yet reviewed.
 3. **Price.** The live pricing page and checkout state the £5 Starter Pack; the Send cell now says to record it as a site claim, and buy-today.md does. The video shows no price: may it show the £5 pack, quoted with its source?
 4. **Two site lines contradict a known limit** (the server sees the upload's size): "No metadata that reveals what was shared" and "The server cannot distinguish a PDF from a spreadsheet". Left out of the pack; the live site still says them.
 5. **The site's CLI examples** (`sgit send`, `sgit share`, vault key "apple-river-1234") do not match sgit-ai 0.27.0; whether the site is ahead or behind is unverified.
-6. **Delivery repository** `Delivery__F-0015__sgsend-go-to-market`: the conductor asks cl-8.factory; naming is with Dinis (cl-8.decisions 2e15d44).
+6. **Delivery repository**: answered. Dinis chose the "site" naming (Maestro b8f70ed): `Site__Delivery__F-0015-SG-Send`, asked of cl-8.factory.
 7. **IP hashing.** The security page says IPs are hashed with a daily rotating salt; the Send cell found them unsalted in the transfer code (S-F11). Fix the page or the code? Ask cl-8.send.security if needed.
