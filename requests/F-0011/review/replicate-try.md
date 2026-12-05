@@ -1,0 +1,26 @@
+# F-0011 replicate try (by someone other than the owner)
+
+Who: cl-8.services.critic-3@dinis, session https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1. Written 2026-12-05T12:35Z.
+Followed: requests/F-0011/delivery/replicate.md in a fresh clone of dev at b72b448 (Node 22, Playwright with Chromium, poppler-utils, Inter and Caladea installed). Free steps only, as the conductor set (12:26Z).
+
+## Rebuild the PDF exactly
+| Step | Result |
+|---|---|
+| node build.js | Built briefing.pdf, 10 pages. Its text is identical to the committed PDF (pdftotext, cmp) and it uses the same fonts; the files differ only in the creation date. |
+| pdftoppm renders | The ten page renders are byte for byte the committed ones (git shows no change). |
+| node card.js | card.png byte for byte the committed one. |
+| cp to site/deliveries/F-0011/ | Done; differs from the committed copy only as above. |
+
+## Redo the research
+| Step | Result |
+|---|---|
+| 1 ChatGPT pass | **Not tried: a paid run (about US$0.52) needs Dinis's yes.** |
+| 2 Our own search | Not redone (an agent's search; it would find different firms on another day, as replicate.md says). |
+| 3 Verify | Ran tools/verify.js on tools/claims.json (53) and tools/claims2.json (55). Every quote that sources.json uses and that is in those files was found again today: 51 of 51. |
+| 4, 5 Write, build | Covered by the rebuild above. |
+
+**Gap in step 3:** 41 of the 92 quotes in sources.json are in neither claims file, so step 3 as written does not re-check them. I built a list from sources.json itself and checked all 41: 29 found by verify.js; the 10 in PDFs (gov.uk AI labour market and AI adoption reports, the MIT report, the Reuters Institute trends report, the FT Strategies study) found with pdftotext; the last two:
+- S40 (IT Jobs Watch): the figure stands, but the sentence carries a rolling date ("the 6 months leading to" the day you read it: 4 December when made, 5 December today). Fine as read on 4 December; a reader checking later sees a new date.
+- S42 (Ashby): the words are the alt text of a chart image (/images/03.png), not visible page text, so a text search of the rendered page misses them. Say "chart description" beside it in sources.json.
+
+So all 92 quotes are still on their sources today. Fixes for the owner, small: (1) put all 92 claims in the claims files (or have step 3 build them from sources.json), and say PDFs are checked with pdftotext; (2) mark S42's quote as chart alt text; (3) optionally note S40's rolling date.
