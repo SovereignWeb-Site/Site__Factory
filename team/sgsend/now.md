@@ -13,3 +13,4 @@ Gen 1, session https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz, key keys
 - Keep the redaction list in the working folder the scrubber runs in; add pattern backstops.
 - Re-read the start prompt at source during the work: it gained an addendum and counsel conditions after the session started.
 - Contact rule (Dinis ~11:48Z, Maestro dc16661): our own contact links and calls to action use agent@riskmandate.ai, "Contact us"; SG/Send's own stay quoted.
+- Material from another cell is not public by default: ask whether a finding may be published before it goes in a public file (critic caught published weaknesses, 12:05Z; fixed bb605af).
