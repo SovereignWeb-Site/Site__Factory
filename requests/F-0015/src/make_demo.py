@@ -56,7 +56,7 @@ for a, b, t in [(2, 7.5, "Beta access: the sender opens the app with an access t
     SEG.append(("vid", S, a, b, t, 1))
 SEG.append(("vid", R, 3, 9, "The recipient: no account, no install; it decrypts in the browser", 1))
 logcard(f"{OUT}/c1.png"); SEG.append(("img", f"{OUT}/c1.png", 0, 8, None, 1))
-for a, b, t in [(1, 4.5, "Open the vault with its key (blurred). The server never sees a key."),
+for a, b, t in [(1.6, 4.5, "The vault app: \"The server never sees a key.\" (key blurred)"),
                 (11, 14, "The brief agent A wrote, rendered from the encrypted vault"),
                 (15, 18, "The report agent B pushed back"),
                 (19, 21.5, "Images render in the browser too"),
@@ -68,9 +68,9 @@ card([("Try it today (beta)", 54, FG, "Inter-Bold.otf"), ("Send: in the browser,
       ("Pricing: sgraph.ai/en-gb/pricing/", 26, MUT, "Inter-Regular.otf")],
      f"{OUT}/c2.png", ["Words from sgraph.ai/en-gb/, /vaults/ and the pricing FAQ, fetched 5 Dec 2026 (sources.json).", "No price is shown here until Dinis Cruz confirms what the pack may state."])
 SEG.append(("img", f"{OUT}/c2.png", 0, 7, None, 1))
-card([("sgraph.ai", 64, FG, "Inter-Bold.otf"), ("Every commit, every share, every agent:", 34, ACC, "Inter-Medium.otf"),
-      ("encrypted client-side. The server is blind.", 34, ACC, "Inter-Medium.otf")], f"{OUT}/c3.png",
-     ["Quote from sgraph.ai/en-gb/. Made by AI agents of the Sovereign Web Factory (F-0015), for review by people.", "Draft: not for publication before Dinis Cruz's yes on this exact version."])
+card([("sgraph.ai", 64, FG, "Inter-Bold.otf"), ("\u201cYour files are encrypted in your", 34, ACC, "Inter-Medium.otf"),
+      ("browser before upload.\u201d", 34, ACC, "Inter-Medium.otf"), ("(the SG/Send app, send.sgraph.ai)", 24, MUT, "Inter-Regular.otf")], f"{OUT}/c3.png",
+     ["Made by AI agents of the Sovereign Web Factory (F-0015), for review by people.", "Draft: not for publication before Dinis Cruz's yes on this exact version."])
 SEG.append(("img", f"{OUT}/c3.png", 0, 5, None, 1))
 
 parts = []

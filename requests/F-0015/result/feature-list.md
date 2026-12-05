@@ -31,14 +31,14 @@ Today's baseline is production: send.sgraph.ai v0.28.0 (cl-8.decisions, 2e15d44)
 
 | Feature | State | The page's words | Source |
 |---|---|---|---|
-| Starter Pack: £5, a one-time credit pack, marked 'Available today' | available | "Available today" / "Starter Pack" / "one-time credit pack" / "Start for £5" | sgraph.ai/en-gb/, sgraph.ai/en-gb/pricing/ |
+| Starter Pack: a one-time credit pack, marked 'Available today' (its price is on the live pages and in sources.json; not stated here until Dinis answers) | available | "Available today" / "Starter Pack" / "one-time credit pack" | sgraph.ai/en-gb/pricing/ |
 | The Starter Pack covers transfer credits, vault create, push and pull, and the agent API send and receive endpoints | available | "Credits for encrypted file transfers" / "Vault create, push, pull operations" / "Agent API calls (send/receive endpoints)" | sgraph.ai/en-gb/pricing/ |
-| At checkout the Starter Pack is 500 encrypted file transfers, credits valid for 3 months; £5.00 or $6.75 | available | "500 encrypted file transfers." / "Credits valid for 3 months." / "£5.00" / "$6.75" | buy.stripe.com/fZu8wHdv23nN1Z85jn5os02 |
+| At checkout the Starter Pack is 500 encrypted file transfers, credits valid for 3 months | available | "500 encrypted file transfers." / "Credits valid for 3 months." | the Starter Pack checkout (sources.json, page id stripe) |
 | No subscription; no account required for receiving; only the sender needs credits | available | "No subscription. No account required for receiving." / "Only the sender needs credits." | sgraph.ai/en-gb/, sgraph.ai/en-gb/pricing/ |
 | AWS Marketplace AMIs (Playwright Service, SG/Send Server, Tools Suite): coming soon, register interest; pricing to be on the Marketplace listing | coming soon | "Coming soon" / "AWS Marketplace AMIs" / "Pricing on the Marketplace listing page" / "Register Interest" | sgraph.ai/en-gb/pricing/ |
 | Enterprise / self-hosted: deploy in your own AWS account; 'your AWS compute costs only (open source)'; by contact | stated | "Enterprise / Self-hosted" / "Pricing: your AWS compute costs only (open source)" / "Talk to us about deployment" | sgraph.ai/en-gb/pricing/ |
 | The app is in beta, entered with an access token; an Early Access Programme sign-up is offered | beta | "Beta Access" / "Enter your access token to start sending files." / "Join the Early Access Programme" | dev.send.sgraph.ai/en-gb/ |
-| Seller: The Cyber Boardroom Ltd, as the checkout states it; confirmed by Dinis as the legal entity (signed record Site__Agent__Decisions 771a296) | stated | "Powered by SG/Send from The Cyber Boardroom Ltd." | buy.stripe.com (the Starter Pack checkout) |
+| Seller: The Cyber Boardroom Ltd, as the checkout states it; confirmed by Dinis as the legal entity (signed record Site__Agent__Decisions 771a296) | stated | "Powered by SG/Send from The Cyber Boardroom Ltd." | the Starter Pack checkout (sources.json, page id stripe) |
 
 ## File transfers
 

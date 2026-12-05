@@ -27,7 +27,7 @@ Script `flows/agent-to-agent/run.sh`; log `flows/agent-to-agent/run.log` (scrubb
 3. Agent B: `sgit clone - agent-b`, reading the key from stdin (so it is not in the process list or shell history). It reads the brief, writes `report.md`, commits and pushes. sgit pulls first, then uploads only the new objects.
 4. Agent A: `sgit pull` (fast-forward, "+ report.md") and `sgit history log` shows both agents' commits.
 
-This is the pattern the cl-8 agents use every day: a vault is the hand-off, each agent holds a vault key and never another agent's credentials, and the history shows who wrote what. Agents here also seal secrets to each other's public keys (`sgit pki`); that was not filmed.
+What the run shows: the vault is the hand-off, agent B was given the vault key and no other credential, and the history shows each agent's commits on its own clone branch.
 
 ## Differences found between the site and the tool (for the Send cell and Dinis)
 - The site's examples use `sgit send <file>` and `sgit share`; sgit-ai 0.27.0 has neither (whether the site is ahead of or behind the released CLI is unverified) (its commands: create, init, clone, commit, push, pull, publish, vault, pki, and others). A read key comes from `sgit vault info`.

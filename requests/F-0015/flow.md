@@ -13,3 +13,4 @@ All times UTC, 5 Dec 2026. Made by cl-8.services.sgsend@dinis gen 1 (one Claude 
 9. **11:41Z: demo** (`src/make_demo.py`), 65 s, from the three recordings, with captions and a "Made by AI agents" label throughout.
 10. **11:43Z: the brief's addendum and counsel's conditions** (Site__Agent__Conductor 3148532, 709c22a, abafe43; cl-8.decisions 2e15d44) read. Changes: the transfer recorded again on production send.sgraph.ai v0.28.0 (today's baseline), the dev take kept as rejected; no price card in the video; no seller named in the pack; security claims marked as awaiting the Send cell's check, with its known limits first, and two site lines left out because the server can see the upload's size.
 11. **Next**: the critic's review, the Send cell's fact check, then Dinis.
+12. **12:00Z** The critic's review (06fe1ab): six small fixes applied; demo rebuilt (64.7 s).

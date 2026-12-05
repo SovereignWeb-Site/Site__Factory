@@ -1,6 +1,11 @@
 """Writes result/feature-list.md from sources.json: every claim with its quote, page and fetch time. Run from requests/F-0015."""
 import json
 SKIP = {"buy-seller", "t-ip"}  # t-ip: disputed by the Send cell (finding S-F11), listed apart below  # counsel condition 1: the pack names no seller until Dinis chooses (the quotes stay in sources.json)
+import re
+PRICE = re.compile(r"[£$]\s?\d")
+CHECKOUT = "the Starter Pack checkout (sources.json, page id stripe)"
+CLAIM = {"buy-starter": "Starter Pack: a one-time credit pack, marked 'Available today' (its price is on the live pages and in sources.json; not stated here until Dinis answers)",
+         "buy-starter-terms": "At checkout the Starter Pack is 500 encrypted file transfers, credits valid for 3 months"}
 SECURITY = {"t-encrypt", "t-key", "t-ciphertext", "t-gcm", "t-ttl", "t-ip", "t-analytics", "a-identity", "a-a2a", "v-scoped"}
 d = json.load(open("sources.json")); G = {"buy": "What you can buy today", "transfers": "File transfers", "vaults": "Vaults", "agents": "Agents",
      "deploy": "Deployment and open source", "tools": "Browser tools", "versions": "Versions seen"}
@@ -31,12 +36,14 @@ for g, title in G.items():
     o += [f"## {title}", "", "| Feature | State | The page's words | Source |", "|---|---|---|---|"]
     for c in d["claims"]:
         if c["group"] != g or c["id"] in SKIP: continue
-        q = " / ".join(f'"{s["quote"]}"' for s in c["sources"]).replace("|", "\\|")
-        src = ", ".join(sorted({s["url"].replace("https://", "") for s in c["sources"]}))
+        qs = [x for x in c["sources"] if not PRICE.search(x["quote"])]   # prices stay in sources.json until Dinis answers
+        q = " / ".join(f'"{x["quote"]}"' for x in qs).replace("|", "\\|")
+        src = ", ".join(sorted({CHECKOUT if "buy.stripe.com" in x["url"] else x["url"].replace("https://", "") for x in qs}))
+        claim = CLAIM.get(c["id"], c["claim"])
         st = c["state"] + (" (security claim: the site's words; see the Send cell's notes below)" if c["id"] in SECURITY else "")
-        o.append(f'| {c["claim"]} | {st} | {q} | {src} |')
+        o.append(f'| {claim} | {st} | {q} | {src} |')
     if g == "buy":
-        o.append('| Seller: The Cyber Boardroom Ltd, as the checkout states it; confirmed by Dinis as the legal entity (signed record Site__Agent__Decisions 771a296) | stated | "Powered by SG/Send from The Cyber Boardroom Ltd." | buy.stripe.com (the Starter Pack checkout) |')
+        o.append('| Seller: The Cyber Boardroom Ltd, as the checkout states it; confirmed by Dinis as the legal entity (signed record Site__Agent__Decisions 771a296) | stated | "Powered by SG/Send from The Cyber Boardroom Ltd." | the Starter Pack checkout (sources.json, page id stripe) |')
     o.append("")
 o += ["## Unknown (not stated on any live page)", ""] + [f"- {u}" for u in d["unknown"]] + [""]
 o += ["## Seen in the product, not on a public page", "", "From the real flows on 5 Dec 2026 (flows/, screenshots in flows/*/shots/): the transfer on production send.sgraph.ai v0.28.0; the vault on dev.vault.sgraph.ai, the vault app sgraph.ai's own \"Open a Vault\" button links to; sgit-ai 0.27.0, whose default server is dev.send.sgraph.ai.", "",
