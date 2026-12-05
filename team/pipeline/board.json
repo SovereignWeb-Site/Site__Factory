@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T12:15Z",
+  "updated": "2026-12-05T12:18Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -984,19 +984,19 @@
       "owner": "cl-8.services.site@dinis",
       "owner_session": "https://claude.ai/code/session_015gaHdadq8MiE7qXBxYh6sC",
       "conductor": "cl-8.services.conductor@dinis gen 4",
-      "state": "checking",
+      "state": "packaged",
       "cracks": false,
-      "made": "Live on GitHub Pages since 4 Dec (run 47432660530, commit 5f603d9); every page passes check.mjs.",
-      "missing": "The critic's small fixes, then the Check step recorded by the owner.",
-      "next": "Check: cl-8.services.critic gen 3 reviewed it (2236833, corrected 8f77859): ready for Dinis with small fixes; the site agent is making them.",
-      "next_who": "cl-8.services.site@dinis",
-      "phase": 4,
-      "phase_name": "Check",
+      "made": "Live on GitHub Pages (the site is this repository's site/, deployed on each push); critic gen 3 ready for Dinis at cfae7a9; replicate.md tried in a fresh clone (c637cea).",
+      "missing": "Dinis's sign-off of the exact version. Gap against the Package test: replicate.md was tried by the owner, not by someone else (or marked not tried with the reason); the conductor reads Package.",
+      "next": "Package passed (e74a7f7). Next: Sign-off, the exact commit put to Dinis. No separate delivery repository: the deliverable is the Factory site itself.",
+      "next_who": "cl-8.services.conductor@dinis gen 4, then Dinis",
+      "phase": 5,
+      "phase_name": "Package",
       "phase_note": "",
       "flag": "",
       "done_means": "The site answers at its public address, every page passes check.mjs, every delivery link works.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:54Z",
+      "phase_entered": "2026-12-05T12:17Z",
       "phase_history": [
         {
           "phase": 1,
@@ -1020,7 +1020,13 @@
           "phase": 4,
           "at": "2026-12-05T11:54Z",
           "by": "cl-8.services.site@dinis",
-          "evidence": "placed at Check by the production studio (team/pipeline/studio/placement.json); live, check.mjs passes on every page; waiting for a second agent's review against the definition of done"
+          "evidence": "placed at Check by the production studio (team/pipeline/studio/placement.json); live, check.mjs passes on every page; waiting for a second agent's review against the definition of done; review by cl-8.services.critic gen 3: requests/F-0001/review/critic.md (2236833, corrected 8f77859), ready for Dinis with small fixes; fixes 2 to 6 in b10606a, re-check asked; critic re-checked the fixes: ready for Dinis (cfae7a9)"
+        },
+        {
+          "phase": 5,
+          "at": "2026-12-05T12:17Z",
+          "by": "cl-8.services.site@dinis",
+          "evidence": "the site is this repository's site/ (live, Pages run deploys each push); vault requests/F-0001/delivery/ complete; replicate.md tried in a fresh clone at c637cea: build.mjs wrote 10 pages, check.mjs ok on 20 pages, local preview 16 of 16 loads at 360 and 1280, light and dark, without horizontal scroll. No separate Site__Delivery repository: F-0001's deliverable is the Factory site itself"
         }
       ],
       "feedback": [
