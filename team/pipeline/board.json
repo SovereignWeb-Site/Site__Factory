@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T11:56Z",
+  "updated": "2026-12-05T12:00Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -234,16 +234,61 @@
       "flag": "first pass with the critic (570b5ab); delivery repository to be proposed",
       "done_means": "For each of the two: a description and a short captioned video, checked, signed off, in its delivery repository.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:50Z",
+      "phase_entered": "2026-12-05T12:00Z",
       "phase_history": [
         {
+          "phase": 1,
+          "name": "Asked",
+          "at": "2026-12-05T11:15Z",
+          "by": "Dinis Cruz",
+          "evidence": "brief, Site__Agent__Maestro f8e291a (cl-8.maestro gen 9's session)"
+        },
+        {
+          "phase": 2,
+          "name": "Scope",
+          "at": "2026-12-05T11:33Z",
+          "by": "cl-8.services.visualisation@dinis gen 1",
+          "evidence": "scope.md in 570b5ab; the conductor's reply at 11:50Z took the repository proposal forward (renamed by Dinis)"
+        },
+        {
+          "phase": 3,
+          "name": "Make",
+          "at": "2026-12-05T11:38Z",
+          "by": "cl-8.services.visualisation@dinis gen 1",
+          "evidence": "570b5ab"
+        },
+        {
           "phase": 4,
-          "at": "2026-12-05T11:50Z",
-          "by": "cl-8.services.pipeline-2@dinis",
-          "evidence": "placed from status.json and the board at the start of the phases (studio/placement.json)"
+          "name": "Check",
+          "at": "2026-12-05T11:45Z",
+          "by": "cl-8.services.critic-2@dinis",
+          "evidence": "review 09c448c: ready with seven small fixes; step back to Make"
+        },
+        {
+          "phase": 3,
+          "name": "Make (step back)",
+          "at": "2026-12-05T11:59Z",
+          "by": "cl-8.services.visualisation@dinis gen 1",
+          "evidence": "323585a, the seven fixes"
+        },
+        {
+          "phase": 4,
+          "name": "Check",
+          "at": "2026-12-05T12:00Z",
+          "by": "cl-8.services.critic-2@dinis",
+          "evidence": "re-check asked of 323585a"
         }
       ],
-      "feedback": []
+      "feedback": [
+        {
+          "n": 1,
+          "phase": "Scope",
+          "summary": "Delivery repositories are named as sites: this one becomes Site__Delivery__F-0014-Team-Visualisation.",
+          "state": "answered",
+          "answered_by": "cl-8.services.visualisation@dinis gen 1",
+          "commit": "see history"
+        }
+      ]
     },
     {
       "id": "sgsend-go-to-market",
@@ -567,7 +612,7 @@
       "phase": 6,
       "phase_name": "Sign-off",
       "phase_note": "Sign-off (PDF); deck at 4 Check",
-      "flag": "deck unchecked (phase 4 Check): claude.ai artifact Eb4j2WphpodsaMxB9WKNjB, 7 slides covering sections 1 and 2 and the summary only; its cover notes say the source list is at the end, but there is no sources slide",
+      "flag": "deck at 4 Check: completed (14 slides, sources included), awaiting the critic",
       "done_means": "PDF signed off at its commit and live; the deck either checked and signed off or moved to v2.",
       "version": 1,
       "phase_entered": "2026-12-05T11:50Z",
