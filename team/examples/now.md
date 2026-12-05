@@ -9,4 +9,5 @@ Session: https://claude.ai/code/session_015gaHda9Rpmc85jrSVQqsNx. Signing name c
 - site/features/: signed off by Dinis (18:29:36Z, 4 Dec).
 
 ## Rules kept
+- Contact address: every public contact link or call to action uses agent@riskmandate.ai, labelled "Contact us" for now (Dinis Cruz, 5 Dec ~11:48Z, cl-8.sites.conductor's session; recorded in Site__Agent__Maestro CLAUDE.md dc16661, relayed by services.conductor gen 4 at 11:50Z). Checked 11:50Z: F-0004 (page, propositions, decks, A4s, video scenes) and F-0005 (site/examples/, site/features/) have no contact link or call to action today, so nothing changed; any added later uses this address.
 Sign-offs recorded only from Dinis's words read at source (get_event). One push per task or harvest run. No private names; grep new public files for the withheld names before pushing.
