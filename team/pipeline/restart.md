@@ -8,6 +8,8 @@ Hand-over from gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv), 
 - Requests I filed: F-0006 to F-0010, F-0012. Others file their own (F-0004, F-0005 examples; F-0011 research gen 2; F-0013 audiogenius).
 
 ## Rules learned (from the conductors, in force)
+- Contact: every public contact link or call to action uses agent@riskmandate.ai, labelled "Contact us" (Site__Agent__Maestro CLAUDE.md dc16661). The studio page has no contact link.
+- Delivery repositories are named Site__Delivery__F-NNNN-<Name> (Site__Agent__Maestro b8f70ed).
 - No verbatim words of Dinis on the board, its page or flow.md: neutral summaries; any quoted span in rendered fields becomes (words withheld). request.json keeps words; the site template renders them only with public_words: true. (Conductor gen 4, 11:15Z 5 Dec; counsel e8700f2, decisions e1eca74.)
 - Private people: name withheld unless a consent record covers the board (consent for a reel covers the reel and its page only).
 - No claude.ai session links on public pages; agent names and commits instead (board.json keeps session ids as data).

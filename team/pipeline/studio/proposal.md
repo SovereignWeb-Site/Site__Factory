@@ -70,7 +70,7 @@ Every deliverable answers four questions in its `scope.md`, at Scope, and the an
 | Question | Where it is answered | Example of a good answer |
 |---|---|---|
 | What does its website show? | `scope.md` "Website": the address (planned and actual), the pages and their order (result first, then request summary, how it was made, flow, replicate, checks, state). | the delivery template's sections, with what fills each |
-| What does its repository hold? | `scope.md` "Repository": the name (`Delivery__F-NNNN__<slug>`, per Site__Agent__Conductor deliverable-repos.md) and the folders (result, prompts, models, outputs, flow, replicate, checks, vault, sign-off). | the layout in deliverable-repos.md section 1 |
+| What does its repository hold? | `scope.md` "Repository": the name (`Site__Delivery__F-NNNN-<Name>` (Dinis, 11:50Z, recorded in Site__Agent__Maestro b8f70ed; the layout as Site__Agent__Conductor deliverable-repos.md)) and the folders (result, prompts, models, outputs, flow, replicate, checks, vault, sign-off). | the layout in deliverable-repos.md section 1 |
 | What does it look like? | `scope.md` "Look": the template used, the share card, and one picture or mock agreed at Scope; the sites cell's look when it is set. | a screenshot of the mock, committed |
 | What does done look like? | `definition-of-done.md` | each line testable by someone who is not the owner |
 

@@ -25,7 +25,7 @@ Written at Scope (phase 2) by the owner; agreed by the conductor; checked line b
 - [ ] `node tools/check.mjs` passes.
 
 ## The repository
-- [ ] Name (`Delivery__F-NNNN__<slug>`) and layout as Site__Agent__Conductor deliverable-repos.md section 1.
+- [ ] Name (`Site__Delivery__F-NNNN-<Name>`, Site__Agent__Maestro b8f70ed) and layout as Site__Agent__Conductor deliverable-repos.md section 1.
 - [ ] Every prompt verbatim; every external model and its parameters; the agent's own sessions by link.
 - [ ] Everything made on the way in `outputs/`, rejected runs marked.
 - [ ] `replicate.md` lets someone else make it again.
