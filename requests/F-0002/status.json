@@ -54,13 +54,18 @@
       "state": "checking",
       "at": "2026-12-05T12:20Z",
       "note": "Made again at 167651c (eight phases); waiting for the critic's review."
+    },
+    {
+      "state": "making",
+      "at": "2026-12-05T12:22Z",
+      "note": "Step back to Make for the critic's fixes 1, 3 and 4."
     }
   ],
-  "updated": "2026-12-05T12:20Z",
+  "updated": "2026-12-05T12:22Z",
   "published": "site/deliveries/F-0002/",
   "cost_usd_reported_by_openrouter": 1.60561071,
-  "phase": 4,
-  "phase_name": "Check",
+  "phase": 3,
+  "phase_name": "Make",
   "version": "v1",
   "phase_history": [
     {
@@ -132,6 +137,13 @@
       "at": "2026-12-05T12:20Z",
       "by": "cl-8.services.infographic@dinis",
       "evidence": "167651c (owner says ready: eight-phase workflow made and self-checked, delivery/checks.md; tools/check.mjs passes); exit test waits for the critic's review against definition-of-done.md"
+    },
+    {
+      "phase": 3,
+      "phase_name": "Make",
+      "at": "2026-12-05T12:22Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "step back from 4 Check: critic gen 3's review (requests/F-0002/review/critic.md, df7ebfa) asks for Made by AI labels, result-first page order and the Checker line"
     }
   ],
   "flags": [

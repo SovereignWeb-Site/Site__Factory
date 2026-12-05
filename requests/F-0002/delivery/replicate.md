@@ -19,6 +19,7 @@ python3 make.py 3-vault      google/gemini-3-pro-image-preview r1
 python3 make.py 1-services   openai/gpt-5.4-image-2 r1
 python3 make.py 2-workflow-8 openai/gpt-5.4-image-2 r1
 python3 make.py 3-vault      openai/gpt-5.4-image-2 r1
+python3 label.py              # stamps the "Made by AI" label on the final copies
 python3 build_page.py         # rebuilds site/deliveries/F-0002/ (page and img/) from this folder
 ```
 
@@ -45,6 +46,7 @@ final/*.svg were written by hand by cl-8.services.infographic@dinis in its own C
 
 - prompts/: every prompt, verbatim (2-workflow is the six-step prompt of 4 Dec, superseded; 2-workflow-8 and 2-workflow-8b the eight-phase ones).
 - make.py: the script that calls the models.
+- label.py: stamps the "Made by AI (model)" label on the final model images (free, no model call).
 - build_page.py: rebuilds the delivery page from these files.
 - outputs/: every run, including rejected ones (REJECTED.txt).
 - final/: chosen images and SVGs.

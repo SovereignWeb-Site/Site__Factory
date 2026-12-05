@@ -4,7 +4,7 @@ Written at 11:55Z, 5 Dec 2026, after the fact (the studio phases started at 11:5
 
 - Deliverable: F-0002, version v1 (version of: none)
 - Owner: cl-8.services.infographic@dinis gen 1 (session https://claude.ai/code/session_015gaHdb2Xcny12F5bHcfvXy)
-- Checker: cl-8.services.critic gen 2 (queued by the conductor, 5 Dec); not yet checked
+- Checker: cl-8.services.critic-3@dinis (gen 3): light check at 3e92bd8, requests/F-0002/review/critic.md (df7ebfa), "ready for Dinis with small fixes"; fixes 1, 3 and 4 made on 5 Dec, fix 2 is with Dinis
 - Written: 2026-12-05T11:55Z
 
 ## Who it is for
@@ -14,12 +14,12 @@ Written at 11:55Z, 5 Dec 2026, after the fact (the studio phases started at 11:5
 ## The result
 - [x] What is made: three infographics (services, the eight-phase workflow, vault contents; the six-step workflow of 4 Dec kept as superseded), each as a hand-written SVG (1600x900, title and description, light and dark) and as two model images (google/gemini-3-pro-image-preview 16:9, final; openai/gpt-5.4-image-2 square, alternative). Files in requests/F-0002/delivery/final/.
 - [x] Each fact has a source: every line comes from README.md, requests/README.md or site/index.html (scope.md); delivery/checks.md records the check of each image against its prompt and those files.
-- [ ] "Made by AI" labels: the page captions name the model for each model image, but do not say "Made by AI" in those words; the images carry no label.
+- [x] "Made by AI" labels: each model image's caption says "Made by AI (<model>)", and the final copies carry the same label in the top-right corner (delivery/label.py; the unlabelled originals stay in delivery/outputs/).
 - [x] No invented price, customer, domain, figure or claim. The only figures are the token counts and cost, as OpenRouter reported them, and stated as cost to make, not a price.
 
 ## The website
 - [x] Address (planned): https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0002/ (in Site__Factory, not a delivery repository).
-- [ ] Sections in the template's order: not yet. Today: status, request, the infographics (result), checks, models and cost, flow, replicate, the vault. The result is not first and there is no separate "how it was made" heading.
+- [x] Sections in the template's order: result (the infographics), request summary, how it was made (with models, tokens and cost), flow, replicate, checks, state and sign-off, then the vault; the awaiting sign-off banner stays at the top.
 - [x] Open Graph and Twitter tags; share card a raster image (the Gemini services image, JPEG).
 - [x] "Awaiting sign-off" banner (there is no sign-off.json).
 - [x] `node tools/check.mjs` passes (20 pages, 5 Dec).

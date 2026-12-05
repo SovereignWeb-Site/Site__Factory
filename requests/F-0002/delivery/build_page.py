@@ -44,8 +44,8 @@ def main():
         figs += f'''<section><h3>{E(t)}</h3>
 <figure><img src="img/{k}.svg" alt="{E(svg_desc(k))}" width="1600" height="900" style="width:100%;height:auto"><figcaption>Hand-written SVG: real text, light and dark. <a href="img/{k}.svg">Open</a>.</figcaption></figure>
 <div class="pair">
-<figure><img src="img/{k}__gemini-3-pro-image-preview.jpg" alt="Model-made version of: {E(t)}. The text matches the prompt below." loading="lazy" width="1376" height="768"><figcaption>google/gemini-3-pro-image-preview (final, 16:9)</figcaption></figure>
-<figure><img src="img/{k}__gpt-5.4-image-2.png" alt="Second model-made version of: {E(t)}. The text matches the prompt below." loading="lazy" width="1024" height="1024"><figcaption>openai/gpt-5.4-image-2 (alternative, square)</figcaption></figure>
+<figure><img src="img/{k}__gemini-3-pro-image-preview.jpg" alt="Model-made version of: {E(t)}. The text matches the prompt below." loading="lazy" width="1376" height="768"><figcaption>Made by AI (google/gemini-3-pro-image-preview). Final, 16:9.</figcaption></figure>
+<figure><img src="img/{k}__gpt-5.4-image-2.png" alt="Second model-made version of: {E(t)}. The text matches the prompt below." loading="lazy" width="1024" height="1024"><figcaption>Made by AI (openai/gpt-5.4-image-2). Alternative, square.</figcaption></figure>
 </div>
 <details><summary>Prompt, verbatim ({p}.txt)</summary><pre>{E(R(f"prompts/{p}.txt"))}</pre></details>
 '''
@@ -56,8 +56,8 @@ def main():
 <p>Correct when made, when the site listed six steps. Kept as a record.</p>
 <div class="pair">
 <figure><img src="img/superseded/2-workflow-six-steps.svg" alt="Superseded: six steps, Request, Scope, Make, Check, Deliver, Publish." loading="lazy" width="1600" height="900"><figcaption>Hand-written SVG (superseded)</figcaption></figure>
-<figure><img src="img/superseded/2-workflow-six-steps__gemini-3-pro-image-preview.jpg" alt="Superseded model image: six steps." loading="lazy" width="1376" height="768"><figcaption>google/gemini-3-pro-image-preview (superseded)</figcaption></figure>
-<figure><img src="img/superseded/2-workflow-six-steps__gpt-5.4-image-2.png" alt="Superseded model image: six steps." loading="lazy" width="1024" height="1024"><figcaption>openai/gpt-5.4-image-2 (superseded)</figcaption></figure>
+<figure><img src="img/superseded/2-workflow-six-steps__gemini-3-pro-image-preview.jpg" alt="Superseded model image: six steps." loading="lazy" width="1376" height="768"><figcaption>Made by AI (google/gemini-3-pro-image-preview). Superseded.</figcaption></figure>
+<figure><img src="img/superseded/2-workflow-six-steps__gpt-5.4-image-2.png" alt="Superseded model image: six steps." loading="lazy" width="1024" height="1024"><figcaption>Made by AI (openai/gpt-5.4-image-2). Superseded.</figcaption></figure>
 </div>
 <details><summary>Prompt, verbatim (2-workflow.txt)</summary><pre>''' + E(R("prompts/2-workflow.txt")) + '''</pre></details>
 </details>
@@ -108,28 +108,39 @@ section{{margin-bottom:28px}}
 <p class="wait"><strong>Status: {E(status)}</strong></p>
 </header>
 <main>
-<h2>The request</h2>
-<p>Asked by Dinis Cruz on 4 Dec 2026, about 11:57Z, as part of setting up the Factory: its first service delivery, infographics about the Factory itself, made with image models through OpenRouter. The request is recorded in the Factory's repository at <code>requests/F-0002/request.json</code>. Content comes only from the Factory's README, its requests README and its home page, and for one line of the workflow from the studio's agreed rules.</p>
-
 <h2>The infographics</h2>
 <p>Each has a hand-written SVG (readable text, works in light and dark, screen-reader title and description) and two model-made images. Model images can misspell text, so every one was checked by eye for spelling and facts.</p>
 {figs}
-<h2>Checks</h2>
-<p>Every image returned was checked by eye. None had a spelling error. One was rejected for a wrong fact: a Gemini image of the eight phases drew an arrow from Check to Wrap-up; a clearer prompt gave a correct one. openai/gpt-5.4-image-2 made square images although 16:9 was asked for, so its versions are kept as alternatives. openai/gpt-5-image returned no image (finish reason "error") on all six attempts; those runs are rejected and kept in the vault. The six-step workflow images of 4 Dec are superseded, not wrong when made. Details in <code>delivery/checks.md</code>.</p>
 
-<h2>Models, tokens and cost</h2>
+<h2>The request</h2>
+<p>Asked by Dinis Cruz on 4 Dec 2026, about 11:57Z, as part of setting up the Factory: its first service delivery, infographics about the Factory itself, made with image models through OpenRouter. The request is recorded in the Factory's repository at <code>requests/F-0002/request.json</code>. Content comes only from the Factory's README, its requests README and its home page, and for one line of the workflow from the studio's agreed rules.</p>
+
+
+<h2>How it was made</h2>
+<p>Each infographic was written twice: by hand as SVG, and by image models through OpenRouter from a prompt that gives every word to use. <code>delivery/make.py</code> calls the models (the key is read from the environment only); <code>delivery/label.py</code> stamps the "Made by AI" label on the final copies, leaving the originals in <code>outputs/</code>; <code>delivery/build_page.py</code> builds this page from the vault. The agent's own work was done in its Claude session, linked in the flow below.</p>
+<h3>Models, tokens and cost</h3>
 <p>As OpenRouter reports it in each response's usage field ({len(u['runs'])} runs, {n_img} images). No parameters beyond the model, the prompt and <code>modalities: ["image","text"]</code>.</p>
 <div class="tbl"><table><thead><tr><th>Prompt</th><th>Model</th><th>Images</th><th>Tokens in / out</th><th>Cost (USD)</th><th>Verdict</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p>Total charged: US${u['total_cost_usd']:.4f}. This is what the delivery cost to make in model calls, not a price.</p>
 
+
 <h2>The flow</h2>
 <pre>{E(R("flow.md"))}</pre>
+
 
 <h2>How to replicate</h2>
 <pre>{E(R("replicate.md"))}</pre>
 
+
+<h2>Checks</h2>
+<p>Every image returned was checked by eye. None had a spelling error. One was rejected for a wrong fact: a Gemini image of the eight phases drew an arrow from Check to Wrap-up; a clearer prompt gave a correct one. openai/gpt-5.4-image-2 made square images although 16:9 was asked for, so its versions are kept as alternatives. openai/gpt-5-image returned no image (finish reason "error") on all six attempts; those runs are rejected and kept in the vault. The six-step workflow images of 4 Dec are superseded, not wrong when made. Details in <code>delivery/checks.md</code>.</p>
+
+
+<h2>State and sign-off</h2>
+<p>{E(status)} Sign-off is recorded in <code>requests/F-0002/sign-off.json</code> when Dinis says yes; until then this page carries the banner at the top. The phase history is in <code>requests/F-0002/status.json</code>, the review in <code>requests/F-0002/review/critic.md</code>.</p>
+
 <h2>The vault</h2>
-<p>Everything is kept in the Factory's repository under <code>requests/F-0002/</code>: the request, scope, status, definition of done, and <code>delivery/</code> with the scripts (make.py, build_page.py), the prompts, every output including rejected and superseded ones, usage.json, checks.md, flow.md and replicate.md.</p>
+<p>Everything is kept in the Factory's repository under <code>requests/F-0002/</code>: the request, scope, status, definition of done, and <code>delivery/</code> with the scripts (make.py, label.py, build_page.py), the prompts, every output including rejected and superseded ones, usage.json, checks.md, flow.md and replicate.md.</p>
 </main>
 <footer>The Factory is part of Sovereign Web. <a href="mailto:agent@riskmandate.ai">Contact us</a>. Static site: no cookies, no tracking. Text CC BY 4.0.</footer>
 </body>
