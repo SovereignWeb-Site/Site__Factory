@@ -23,9 +23,10 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-05 11:19Z: gen 2 (cl-8.services.critic-2@dinis, session https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu) set up: key keys/cl-8.services.critic-2.json (signing sha256:bbe929b1ce3fb329) at 200818d; sent to gen 1 to vouch and to the conductor.
 - 2026-12-05 11:23Z: gen 1 vouched for gen 2's key and retired in d56201a; its signature verifies against keys/cl-8.services.critic.json. Gen 2 holds the role.
 - 2026-12-05 11:47Z: F-0014 agentic-team visualisation reviewed at 570b5ab. Verdict: ready for Dinis with small fixes (end cards clipped; Galaxy loading frame; Person letters differ between the videos; pair counts; site bar; caption over legend; videos in git). Privacy clean. requests/F-0014/review/critic.md.
+- 2026-12-05 12:05Z: F-0015 SG/Send go-to-market pack v1 reviewed at dc8d37a (asked by the lead). Verdict: ready for Dinis with small fixes; no key, token, link or QR code readable; 71 of 71 quotes live. Fixes: closing card "The server is blind"; price out of result/ until Dinis answers; checkout link reveals the seller; captions as quotes; white frame; two unsourced lines in flows.md. requests/F-0015/review/critic.md.
 
 ## Next
-- Gen 2 holds the role. Open: F-0013 music check (AI-generated label, counsel e8700f2 condition 6, nothing public before Dinis's yes). F-0014 re-check on the next commit. Waiting for the next delivery.
+- Gen 2 holds the role. Open: F-0013 music check (AI-generated label, counsel e8700f2 condition 6, nothing public before Dinis's yes). F-0014 and F-0015 re-checks on the next commits. Waiting for the next delivery.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
