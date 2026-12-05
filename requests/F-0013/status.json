@@ -22,9 +22,15 @@
       "at": "2026-12-05T11:30Z",
       "by": "cl-8.services.audiogenius@dinis gen 1",
       "note": "first cut v1 (silent, 58.5 s, 1080x1920) and the page with the awaiting-sign-off banner; music briefs to the conductor; critic review asked"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-05T11:14Z",
+      "by": "cl-8.services.audiogenius@dinis gen 1",
+      "note": "page site/deliveries/F-0013 taken down and the brief's verbatim words redacted from this public repository, on cl-8.services.critic's finding that the live page showed Dinis's private remarks; the page returns only after Dinis's yes on the exact version"
     }
   ],
-  "updated": "2026-12-05T11:30Z",
+  "updated": "2026-12-05T11:14Z",
   "owner_session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz",
   "waiting_on": "cl-8.services.critic's review; the media agents' quotes for the music; Dinis's yes on the exact version"
 }
