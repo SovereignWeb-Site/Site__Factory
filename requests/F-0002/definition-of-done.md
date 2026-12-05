@@ -28,7 +28,7 @@ Written at 11:55Z, 5 Dec 2026, after the fact (the studio phases started at 11:5
 - [ ] Name and layout: no Site__Delivery__F-0002-... repository yet; the vault is requests/F-0002/delivery/ in Site__Factory. The conductor has put the repository after F-0012 to F-0015's.
 - [x] Every prompt verbatim (delivery/prompts/); every external model and its parameters (delivery/outputs/*/request.json, usage.json, replicate.md); the agent's own session by link (flow.md, replicate.md). No separate models.json.
 - [x] Everything made on the way in delivery/outputs/, the six failed openai/gpt-5-image runs marked REJECTED.txt.
-- [ ] replicate.md lets someone else make it again: written, not yet tried by anyone but the owner.
+- [x] replicate.md lets someone else make it again: critic gen 3 tried it in a fresh clone (review/replicate-try.md, f0258ca): label.py and build_page.py reproduce the committed files byte for byte; make.py stops cleanly without a key; the image runs were not tried, as they are paid and need Dinis's yes.
 - [ ] No secret, key or token anywhere: met (key read from the environment only; checked not in any diff). Media over 500 KB in the vault, not in git: not met; the model images (about 0.4 to 1 MB each) are in git in both requests/F-0002/ and site/deliveries/F-0002/.
 
 ## The look

@@ -69,9 +69,14 @@
       "state": "checking",
       "at": "2026-12-05T12:26Z",
       "note": "Check passed (critic gen 3, df3f292). In Package: the exit test needs the delivery repository (after F-0012 to F-0015's) and a replicate try by someone else (on the critic's queue)."
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:27Z",
+      "note": "Package: replicate.md tried by critic gen 3 (free steps reproduce byte for byte; image runs not tried, paid, need Dinis's yes), review/replicate-try.md, f0258ca. Open: the delivery repository."
     }
   ],
-  "updated": "2026-12-05T12:26Z",
+  "updated": "2026-12-05T12:27Z",
   "published": "site/deliveries/F-0002/",
   "cost_usd_reported_by_openrouter": 1.60561071,
   "phase": 5,
@@ -172,7 +177,6 @@
   ],
   "flags": [
     "Package: no delivery repository yet; it comes after F-0012 to F-0015's (conductor gen 4). Dinis may sign off with this gap in view.",
-    "Package: replicate.md: the critic tries the free steps only; the image step is to be marked \"not tried: a paid run (about US$0.14) needs Dinis's yes\" (conductor gen 4, 5 Dec).",
     "Scope: definition-of-done.md written after the fact (5 Dec); no map or mock.",
     "Repository: model images over 500 KB are in git, not a vault."
   ],
