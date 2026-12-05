@@ -1,0 +1,94 @@
+{
+  "request": "F-0013",
+  "rule": "Facts about Audio Genius only from its public pages, quoted here with the fetched words; never invented. Dinis (11:00:40Z): use only materials from her website.",
+  "fetched_by": "cl-8.services.audiogenius@dinis gen 1 (https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz), Playwright Chromium (the site renders in the browser), document.body.innerText saved in sources/",
+  "not_used": [
+    "the testimonials' quotes, so that no customer is named or quoted (counsel condition 5)",
+    "prices and plan names (Factory rule: no price)",
+    "the newsroom article's surname and other people (the founder's own site shows only her first name)",
+    "estate drafts and the founder's own Claude edits (counsel condition 3; Dinis: nothing from what he told the team)"
+  ],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.audio-genius.com/",
+      "text": "sources/audio-genius-home.txt",
+      "quotes": [
+        "BUILT TO ASSIST YOU, NOT REPLACE YOU",
+        "Turn audio into a finished transcript faster.",
+        "Transcription you can trust that starts with a first draft and keeps you in control of every word.",
+        "3-day free trial (up to 2 hours of audio)",
+        "Start ahead. Review precisely. Finish confidently.",
+        "Upload your recording and begin with a structured, speaker-labelled first draft that is ready to edit.",
+        "Click within the transcript to hear the corresponding audio and concentrate your attention where professional judgement is needed.",
+        "Edit every word, apply your standards and export a transcript you are ready to deliver.",
+        "Most tools stop where your work starts.",
+        "Meeting notetakers give you a summary.",
+        "Bulk transcription sites give you a text file.",
+        "Neither is built for the person who signs off.",
+        "TXT, DOCX, PDF, SRT and VTT exports",
+        "You are not being handed notes. You are being handed a head start.",
+        "I have spent years producing legal transcripts and I still take the work.",
+        "Every decision in this product starts from one question. Does this help the person who has to deliver the finished transcript?",
+        "Human-led by design.",
+        "I'm not guessing what professional transcribers need. I am one.",
+        "Founder & practising transcriber",
+        "Also used by medical transcribers, academics, journalists, researchers, and corporate transcribers.",
+        "Start with a first draft.",
+        "Not a blank page.",
+        "Use the time you save to accept that extra job on Friday, or take Friday off.",
+        "More earning potential. More freedom. More choice over how you spend your time."
+      ],
+      "fetched_at": "2026-12-05T11:01Z",
+      "rendered_html_sha256": "sha256:79ae779eebe67386ef92813de7ca34cd38c0f903729053e4e9a9e25cabb18015"
+    },
+    {
+      "id": "security",
+      "url": "https://www.audio-genius.com/security",
+      "text": "sources/audio-genius-security.txt",
+      "quotes": [
+        "Encryption in transit (TLS 1.2+) and at rest (AES-256)",
+        "Row-level security, per-account data separation",
+        "You own your content; under our agreement with ElevenLabs it is not used to train their models"
+      ],
+      "fetched_at": "2026-12-05T11:01Z",
+      "rendered_html_sha256": "sha256:42f63089f2f0a217cd9796f25db7b584706e3fa24ff96bdef6f2821fed311cf4"
+    },
+    {
+      "id": "faq",
+      "url": "https://www.audio-genius.com/faq",
+      "text": "sources/audio-genius-faq.txt",
+      "quotes": [],
+      "fetched_at": "2026-12-05T11:01Z",
+      "rendered_html_sha256": "sha256:7126fab97b40844ae9d562c4109935c586ee63122401724229d9b2b645bd7bbe"
+    },
+    {
+      "id": "pricing",
+      "url": "https://www.audio-genius.com/pricing",
+      "text": "sources/audio-genius-pricing.txt",
+      "quotes": [],
+      "fetched_at": "2026-12-05T11:01Z",
+      "rendered_html_sha256": "sha256:84fd8b82d6dc46537e6a0ee526b74656ecc9deb2e99fab0ff9b685a4a89ed7f1"
+    },
+    {
+      "id": "help",
+      "url": "https://www.audio-genius.com/help",
+      "text": "sources/audio-genius-help.txt",
+      "quotes": [],
+      "fetched_at": "2026-12-05T11:01Z",
+      "rendered_html_sha256": "sha256:7d161e27c2d00ce98bea21cd85c11fe45e2fb54674ee1ba31e5787ceae7e80f3"
+    },
+    {
+      "id": "newsroom",
+      "url": "https://newsroom.sgit.ai/articles/the-expert-founders.html",
+      "text": "sources/newsroom-the-expert-founders.md",
+      "note": "\"newsroom.sk.ai\" as dictated is newsroom.sgit.ai (SGit-AI/SGit-AI__Website__Newsroom, CNAME newsroom.sgit.ai, read at 444c522; page answered 200 at 11:03Z). Text from the page's own .md twin. Quoted only as published.",
+      "quotes": [
+        "The expert founders: why the next startups will be built by the people who know the problem",
+        "**The experts were always the better bet.**",
+        "Three subject-matter experts, building in their own field"
+      ],
+      "fetched_at": "2026-12-05T11:03Z"
+    }
+  ]
+}

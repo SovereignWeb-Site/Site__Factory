@@ -1,0 +1,81 @@
+Audio Genius uses cookies so our website works properly. Some are optional and help us understand how visitors find and use the site. By clicking "Accept all", you agree to us storing analytics cookies on your device, as set out in our Cookie Policy. We may collect anonymous data from your browser, such as pages visited, whatever your cookie choice. You can change your choice at any time. Cookie Policy.
+
+Accept all
+Reject all
+Cookie settings
+Pricing
+FAQ
+Contact
+Sign in
+Start transcribing now
+Security & Compliance
+
+Last updated: 15 August 2026
+
+Security Summary
+
+How Audio Genius handles your data
+
+Encryption in transit (TLS 1.2+) and at rest (AES-256)
+Private storage buckets; playback and export use short-lived signed links
+Row-level security, per-account data separation
+Third-party ASR-assisted transcription
+You own your content; under our agreement with ElevenLabs it is not used to train their models
+Audit logging of security-relevant events such as sign-in, export and deletion
+Transcripts are deleted from our speech-to-text provider as soon as they are saved to your workspace
+Infrastructure & Sub-processors
+
+Built on independently audited platforms
+
+Audio Genius is built on independently audited platforms. Our sub-processors hold industry-standard certifications (SOC 2, ISO 27001, PCI DSS) covering the infrastructure Audio Genius depends on. These certifications are held by the named providers and do not constitute certification of Audio Genius itself. The full sub-processor register is available on request.
+
+Audio Genius is designed for professional transcription workflows. Audio is processed by a third-party AI provider (ElevenLabs). Users should verify that this processing model meets the requirements of their organisation, clients, and applicable regulations, including employment and contractual obligations, before uploading content.
+
+Request Compliance Documents
+
+Available on request for organisational review
+
+Data Processing Agreement (DPA)
+Sub-processor Register
+Security Overview
+Data Retention Policy
+Privacy / Data Processing Statement
+Request documents
+
+Legal Policies
+
+Terms of Service
+Privacy Policy
+Cookie Policy
+
+For Data Processing Agreements, security questionnaires, or additional due diligence enquiries, please request documents or contact support.
+
+ASR-powered transcription and workflow tools for professionals.
+
+Visit
+
+Home
+Pricing
+FAQ
+
+Legal
+
+Terms of Service
+Privacy Policy
+Cookie Policy
+Accessibility
+Security & Controls
+
+Contact
+
+Contact & Support
+Help Centre
+System status
+
+© 2026 Audio Genius Ltd. All rights reserved.
+
+Audio Genius Ltd® is a registered trade mark, UK Trade Mark No. UK00004423449.
+
+Audio Genius Ltd® is registered in England and Wales under company number 17228098. Registered office: Charnwood Accountants and Business Advisors, The Point, Granite Way, Mountsorrel, Loughborough, LE12 7TZ.
+
+The platform is available to transcribers worldwide.

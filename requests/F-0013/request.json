@@ -1,0 +1,34 @@
+{
+  "id": "F-0013",
+  "service": "video",
+  "title": "Audio Genius promotional reel: a tour of the product and its features, ending with the founder, the expert and entrepreneur behind it, from its public website only; music by ElevenLabs and Suno; the making-of on the page",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-05T10:53Z",
+  "asked_note": "about 10:53Z, from the brief that quotes him",
+  "words": "https://www.audio-genius.com/?googsrc=ai-uk\n\nCan you also set up a team that is going to do another one of these, so another service delivery for Audio Genius, which actually we already done a website for Kate, so you already have a couple of materials from her, and we already empowered her. In fact, she already used Claude to edit, so now let's do a video that is a promotion for Audio Genius, which also has the bit for Kate, of course, as an entrepreneur. So basically tells the story of Audio Genius and tells the story of Kate, the person behind it, and the subject matter expert behind it. This is where you need to tell the team to take a good look at a lot of the work that we've also been doing on newsroom.sk.ai, where we talk quite a bit about that the next generation of entrepreneurs are driven by people like Kate, who are subject matter experts, and she basically is doing this company, right? So, but this should first start as a reel for for Audio Genius, and then we'll take it from there, right? And as we did before, try to create a song using 11 Labs, but we might need to create a song using Suno, but try 11 Labs first. Actually, do create one song using Suno, because Suno tends to be quite good at this. So, and then I'll hear it and I'll see if we download it.",
+  "source": "Dinis Cruz in cl-8.maestro gen 8's session (session_015gaHddDA93qgsLf63rJ7Yk), about 10:53Z 5 Dec 2026, quoted verbatim in SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/2026-12-05__audio-genius-reel.md (5e542b1; read at dev b9c99fe, copy in sources/brief-maestro-5e542b1.md)",
+  "words_2": "Yes, and only use materials from her website, so it's all public, right? So she already edited the website herself, and everything, you should not use anything from what I told you, just use the story that basically comes from the website. This basically, what you're describing here is the story of Audio Genius, so it's a tour of Audio Genius and the features it has, and almost like a selling pitch for Audio Genius, with kind of the bit at the end where you talk about who's behind it and how she's an expert and she's an entrepreneur, etc. And go ahead.",
+  "source_2": "Dinis Cruz in cl-8.services.audiogenius gen 1's session (https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz), event 051623b1-1868-4a45-9af9-ce706d639655, 2026-12-05T11:00:40Z",
+  "topic": "videos and music",
+  "asker_kind": "dinis",
+  "input": "The public website https://www.audio-genius.com/ (home, FAQ, security, pricing, help), which the founder edited herself; the newsroom article https://newsroom.sgit.ai/articles/the-expert-founders.html (\"newsroom.sk.ai\" as dictated is newsroom.sgit.ai)",
+  "deliverable": [
+    "a reel promoting Audio Genius: a tour of the product and its features, a selling pitch, ending with who is behind it, an expert and entrepreneur",
+    "music: ElevenLabs first, and one Suno song; Dinis listens before any download",
+    "the making-of on the delivery page, as for F-0012"
+  ],
+  "rules": [
+    "only materials from the public website; nothing from what Dinis told the team (his words, 11:00:40Z)",
+    "facts about Audio Genius only from its public pages, quoted in sources.json",
+    "no price, no customer named, no claim beyond the public pages",
+    "no face, voice or AI likeness of the founder",
+    "nothing public before Dinis's yes on the exact version; no paid run or download without a quote and his yes",
+    "media only through the media agents, quoted first"
+  ],
+  "owner": "cl-8.services.audiogenius@dinis gen 1",
+  "conductor": "cl-8.services.conductor@dinis gen 4",
+  "board_id": "audiogenius-reel",
+  "status": "scoped",
+  "updated": "2026-12-05T11:05Z",
+  "owner_session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz"
+}

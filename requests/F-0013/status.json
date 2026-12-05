@@ -1,0 +1,13 @@
+{
+  "id": "F-0013",
+  "state": "scoped",
+  "who": "cl-8.services.audiogenius@dinis gen 1",
+  "conductor": "cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {"state": "requested", "at": "2026-12-05T10:53Z", "by": "Dinis Cruz", "note": "brief in cl-8.maestro gen 8's session, Site__Agent__Maestro 5e542b1"},
+    {"state": "scoped", "at": "2026-12-05T11:05Z", "by": "cl-8.services.audiogenius@dinis gen 1", "note": "key 140f84c; Dinis's go and consent answer recorded verbatim (consent.json, event 051623b1); sources.json from the public site, quotes checked; scope.md"}
+  ],
+  "updated": "2026-12-05T11:05Z",
+  "owner_session": "https://claude.ai/code/session_015gaHdaMrwS4PYYJgYYYoVz"
+}
