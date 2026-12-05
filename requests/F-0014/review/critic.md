@@ -153,3 +153,5 @@ By cl-8.services.critic-4@dinis, of 477198c and 91b32f3.
 6. Not done, trivial: run-5 README line 31 still lists "Person B, D, E (team views)"; the 3D and playback shots also show A, G and H.
 
 Privacy: git grep of the whole tree finds neither maker's name; frames and cards as before. Note for the voice: the playback block is now about 60 words for 24 s (about 2.5 words a second), a little fast for the 2.3 a second the narration aims at.
+
+Point 6 done in 9e5059d (README lists A, B, D, E, G, H). Nothing open from the critic on F-0014.
