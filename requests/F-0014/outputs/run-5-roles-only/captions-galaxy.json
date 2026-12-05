@@ -1,0 +1,149 @@
+{
+ "title": [
+  "The Galaxy",
+  "The team's agents as a solar system, as it stood at Web Summit, 11 Nov 2026",
+  "Made by a team member and their agents · first pass v1, draft · captions made by AI"
+ ],
+ "end": [
+  "The code: SGit-AI/SGit-AI__Website__Web-Summit",
+  "lib/gravity and assets/cc/stand.js, built as at release v0.2.1938, Wed 11 Nov 2026 20:00 UTC",
+  "Messages: that day's 300 commits, read from the repository",
+  "Every person lettered and every agent numbered; the makers by role",
+  "Draft for review: not for publication"
+ ],
+ "label": "Captured from the team's own code · names hidden · captions made by AI",
+ "captions": [
+  {
+   "from": 0.0,
+   "to": 3.43,
+   "text": "The Galaxy, built by a team member's agents,"
+  },
+  {
+   "from": 3.43,
+   "to": 8.14,
+   "text": "as it stood on the eleventh of November, at Web Summit."
+  },
+  {
+   "from": 8.14,
+   "to": 12.0,
+   "text": "Each sun is a person; each planet, an agent."
+  },
+  {
+   "from": 12.0,
+   "to": 15.0,
+   "text": "Its dial replays that day:"
+  },
+  {
+   "from": 15.0,
+   "to": 18.0,
+   "text": "midday,"
+  },
+  {
+   "from": 18.0,
+   "to": 21.0,
+   "text": "the afternoon,"
+  },
+  {
+   "from": 21.0,
+   "to": 24.0,
+   "text": "and eight in the evening."
+  },
+  {
+   "from": 24.0,
+   "to": 27.86,
+   "text": "Each person's badges count their agents,"
+  },
+  {
+   "from": 27.86,
+   "to": 33.0,
+   "text": "and how many still have no behaviour policy."
+  },
+  {
+   "from": 33.0,
+   "to": 37.57,
+   "text": "Team: a hundred and twelve agents that day,"
+  },
+  {
+   "from": 37.57,
+   "to": 41.0,
+   "text": "ninety-four of them with a policy."
+  },
+  {
+   "from": 41.0,
+   "to": 49.57,
+   "text": "Three shields: a replay of the three hundred enforcement runs"
+  },
+  {
+   "from": 49.57,
+   "to": 53.0,
+   "text": "of that same day."
+  },
+  {
+   "from": 53.0,
+   "to": 57.09,
+   "text": "Conversation: who wrote to whom,"
+  },
+  {
+   "from": 57.09,
+   "to": 62.0,
+   "text": "read from that day's git commits."
+  },
+  {
+   "from": 62.0,
+   "to": 70.0,
+   "text": "Names are hidden: people by letter, agents by number."
+  }
+ ],
+ "shots": [
+  {
+   "label": "constellation",
+   "at": 0.0,
+   "secs": 12.0
+  },
+  {
+   "label": "09:00",
+   "at": 12.0,
+   "secs": 3.0
+  },
+  {
+   "label": "12:00",
+   "at": 15.0,
+   "secs": 3.0
+  },
+  {
+   "label": "16:00",
+   "at": 18.0,
+   "secs": 3.0
+  },
+  {
+   "label": "now",
+   "at": 21.0,
+   "secs": 3.0
+  },
+  {
+   "label": "person",
+   "at": 24.0,
+   "secs": 9.0
+  },
+  {
+   "label": "team",
+   "at": 33.0,
+   "secs": 8.0
+  },
+  {
+   "label": "shields",
+   "at": 41.0,
+   "secs": 12.0
+  },
+  {
+   "label": "conversation",
+   "at": 53.0,
+   "secs": 9.0
+  },
+  {
+   "label": "back",
+   "at": 62.0,
+   "secs": 8.0
+  }
+ ]
+}

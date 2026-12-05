@@ -29,7 +29,7 @@ Where the videos are: `result/team-views/video.mp4` is here. The Galaxy video (`
 
 ## v1: from a past moment (run 4)
 
-Needs, as well: a full clone (the build reads the whole history), `faketime`, and Python 3 for the anonymiser. From a work folder holding a full clone in `ws-full/` and the files of `src/`:
+Needs, as well: a full clone (the build reads the whole history), `faketime`, and Python 3 for the anonymiser. Set privately, never written: `APP` (the map maker's app path, `people/<id>/app`) and `GONE_NAMES` (older first names to mask, comma-separated). From a work folder holding a full clone in `ws-full/` and the files of `src/`:
 
 ```bash
 git clone https://github.com/SGit-AI/SGit-AI__Website__Web-Summit ws-full
@@ -46,4 +46,4 @@ python3 -I timeline.py prompts/voice-galaxy.txt frames-galaxy frames-galaxy-segm
 python3 -I compose.py captions-galaxy.json gx-frames galaxy.mp4
 ```
 
-The `cap-*-base.json` files are the title, end and label lines of `outputs/run-4-past-data/captions-*.json` (without `captions` and `shots`). Check before sharing: `scan.py` on every app file, and OCR of the videos searched for every name and first name in `data/team.json` (outputs/run-4-past-data/README.md, section 4).
+The `cap-*-base.json` files are the title, end and label lines of `outputs/run-5-roles-only/captions-*.json` (without `captions` and `shots`). Check before sharing: `scan.py` on every app file, and OCR of the videos searched for every name and first name in `data/team.json` (outputs/run-4-past-data/README.md, section 4).

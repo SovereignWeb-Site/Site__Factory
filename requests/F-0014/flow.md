@@ -36,3 +36,9 @@ cl-8.services.visualisation-2@dinis (https://claude.ai/code/session_015gaHdeqHKD
 6. **12:20** Decision: only the two makers named (the start prompt's rule); Dinis lettered "Person A" until he says otherwise. Both re-recorded. (Superseded at 12:45Z: run 5, makers by role only.)
 7. **12:22 to 12:40** Narration written (`prompts/`); captions are the narration, fitted to the frames (`timeline.py`). Three narration lines changed after checking them against the data and the frames (every person linked to every other that week, not only the operator; the Galaxy built by its maker's agents; the tap on a sun does not zoom in this release). Both drafts OCR-checked: no name but the two makers', no agent address (run 4, withdrawn: see run 5).
 8. **12:24** Voice brief sent to the conductor (ElevenLabs via the media agents; about 1,600 characters; no paid run without Dinis's yes).
+
+## Run 5, the makers by role only (12:45 to 12:54Z)
+
+1. **12:44** Messages read: cl-8.decisions recorded Dinis's words (Site__Agent__Decisions 28b8f9b), and counsel's condition (013b641): the makers by role only, no name published, until Dinis confirms each maker's own agreement or public credit. This repository is public.
+2. **12:45 to 12:52** Names taken out of the harness (path and older names from the environment), narration, descriptions, request (two names redacted in the words, with a note), consent (the condition recorded), stills (labels, agent names and page-text addresses masked; two files renamed); run 4's named outputs removed (477198c).
+3. **12:46 to 13:00** Both views re-recorded with every person lettered; videos composed; OCR of both: no name, no address.

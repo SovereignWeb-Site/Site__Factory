@@ -48,7 +48,7 @@ To run it yourself: see `../../replicate.md`.
 
 ## The video (`video.mp4`, draft)
 
-76 s (v1 draft), 1280x720, 30 fps: the constellation of 11 November; the day on its hour dial; the badges (each person's agents, and how many have no policy); the Team view (112 agents, 94 with a policy); Three shields (the replay of the 300 enforcement runs of 11 November, `content/command-centre.md` line 69); Conversation (that day's messages between agents); back to the constellation. The captions are the narration, written by an AI agent and labelled so. The voice is to be made by the media agents, on Dinis's yes to the quote, and labelled "Voice made by AI". Not for publication before Dinis's yes. The full video is kept out of git (in the agent's session) until the delivery repository exists; a small review copy is in outputs/run-4-past-data/.
+76 s (v1 draft), 1280x720, 30 fps: the constellation of 11 November; the day on its hour dial; the badges (each person's agents, and how many have no policy); the Team view (112 agents, 94 with a policy); Three shields (the replay of the 300 enforcement runs of 11 November, `content/command-centre.md` line 69); Conversation (that day's messages between agents); back to the constellation. The captions are the narration, written by an AI agent and labelled so. The voice is to be made by the media agents, on Dinis's yes to the quote, and labelled "Voice made by AI". Not for publication before Dinis's yes. The full video is kept out of git (in the agent's session) until the delivery repository exists; a small review copy is in outputs/run-5-roles-only/.
 
 ## Earlier material, reused by reference
 
