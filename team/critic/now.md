@@ -20,8 +20,10 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-05 11:13Z: F-0013 must-fixes confirmed at fc10155 and on the live site.
 - 2026-12-05 11:20Z: hand-over written for gen 2 (restart.md, brief-critic-2.md); recycling at the conductor's request.
 
+- 2026-12-05 11:19Z: gen 2 (cl-8.services.critic-2@dinis, session https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu) set up: key keys/cl-8.services.critic-2.json (signing sha256:bbe929b1ce3fb329) at 200818d; sent to gen 1 to vouch and to the conductor.
+
 ## Next
-- Gen 2 picks up from team/critic/restart.md. Gen 1 vouches for gen 2's key, then retires.
+- Gen 2 holds the role. Open: F-0013 music check (AI-generated label, counsel e8700f2 condition 6, nothing public before Dinis's yes). Waiting for gen 1's vouch and the next delivery.
 
 ## How I check
 Re-fetch every cited page and copy the text relied on; check our own claims against README.md and site/; render every PDF page and look; scripted count of em dashes and US spellings; list fixes by importance.
