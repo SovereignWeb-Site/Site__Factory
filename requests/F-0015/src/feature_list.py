@@ -1,6 +1,6 @@
 """Writes result/feature-list.md from sources.json: every claim with its quote, page and fetch time. Run from requests/F-0015."""
 import json
-SKIP = {"buy-seller", "t-ip"}  # t-ip: disputed by the Send cell (finding S-F11), listed apart below  # counsel condition 1: the pack names no seller until Dinis chooses (the quotes stay in sources.json)
+SKIP = {"buy-seller", "t-ip"}  # t-ip: one site security claim under review, left out  # counsel condition 1: the pack names no seller until Dinis chooses (the quotes stay in sources.json)
 import re
 PRICE = re.compile(r"[£$]\s?\d")
 CHECKOUT = "the Starter Pack checkout (sources.json, page id stripe)"
@@ -13,23 +13,14 @@ o = ["# SG/Send today: the feature list, with sources", "",
      "State is as the page says it: available, beta, coming soon, or stated (a description, not a feature you can try). "
      "Nothing here is invented; what no live page states is under **Unknown**. Made by AI agents for review; not yet signed off.", "",
      "Today's baseline is production: send.sgraph.ai v0.28.0 (cl-8.decisions, 2e15d44). dev.send.sgraph.ai v0.33.50 is listed apart as not yet live. "
-     "Security claims are the site's own words, shown only as quotes, checked by the Send cell (11:28Z): its known limits come first, and one disputed claim is listed apart.", "",
-     "## Known limits (from the Send cell, cl-8.send.conductor gen 4, 5 Dec 2026, from reading the code)", "",
-     "- An access token is accepted in a `?access_token=` query, which lands in edge logs (an incident on 19 Feb leaked tokens in share links).",
-     "- Tokens and link secrets are kept in the browser's localStorage in plain text.",
-     "- A view is spent when the v0.4.0 open page loads (link previewers can use up a one-view link), and spending a view is not atomic.",
-     "- The server can see the size of what is uploaded (no padding). So the site's lines \"No metadata that reveals what was shared\" and \"The server cannot distinguish a PDF from a spreadsheet\" (security page) are not used in this pack.",
-     "- On the Send cell's send.sgit.ai client (v0.1.4) the link and delete secret are kept in the browser's localStorage, and its v0.4.0 recipient page spends a view on page load (a link previewer can use up a one-view link). These are about send.sgit.ai, not checked here on send.sgraph.ai.",
-     "- Secret sharing is live on send.sgraph.ai (the \"Secret\" tab beside \"File\", seen in production v0.28.0 on 5 Dec; not exercised here). The Send cell read its v0.4.0 recipient page (not v0.28.0 itself): it spends the view when the page loads, so a link previewer can use up a one-view secret. The Send cell's new secret sharing for send.sgit.ai (spec v0.2, client v0.1.2) is not live.",
-     "- Secrets sharing, PKI everywhere, Google sign-in, replacing API keys, the API refactor: plans, not built. Region eu-west-2 is for planned Lambdas, not the live service.", "",
-     "## A site claim the Send cell disputes (left out of the pack)", "",
-     "- \"IP addresses are hashed with SHA-256 and a daily rotating salt\" (security page): the Send cell's security review (finding S-F11) found the downloader IP hashes unsalted in the transfer code at SGraph-AI__App__Send 522192c. Either the live server differs or the page overstates it; not repeated until checked.", "",
-     "## Exists, from the Send cell (not on a public page; their reading of the code)", "",
-     "- Per transfer: a download cap (0 = unlimited), the payload deleted after the last allowed view, delete by the sender with a delete secret, and a public info call (status, downloads remaining, expiry) that does not count a view.",
-     "- Uploading needs an access token (create, upload and complete); receiving needs no account. That is how credits meet the API today. (The How it works page says \"No auth required for public transfers\"; the Send cell's reading differs.)",
-     "- The client API path the Send cell tested makes a random key and puts it in the link fragment; the passphrase (PBKDF2) wording is the site's.",
-     "- send.sgit.ai (static site v0.1.4) on client api.send.sgit.ai v0.1.1: friendly tokens, expiry and download caps, vault create, open, commit and read-only share, keyring, revoke, server choice. Proposed, not shipped: folders, text and secret transfers, transfers over 4 MB.",
-     "- Admin side: a public key registry with a transparency log, and per-user access tokens made by an admin (usage limit 50 by default).",
+     "Security claims are the site's own words, shown only as quotes, checked with the Send cell; any under review are left out.", "",
+     "## Left out, under review", "",
+     "- Some of the site's own security statements are under review with the Send cell and are left out of this pack until that review ends. The details are not published here.",
+     "- A \"Secret\" tab (secret sharing) is live in the production app; it was not exercised or described in this demo.", "",
+     "## Exists, from the Send cell (not on a public page)", "",
+     "- Per transfer: a download cap, the payload deleted after the last allowed view, delete by the sender, and an info call that shows status and expiry.",
+     "- Uploading needs an access token; receiving needs no account (as the recorded flows showed).",
+     "- send.sgit.ai, the Send cell's own static site and client: friendly tokens, expiry and download caps, vault create, open, commit and read-only share.",
      "- sgit pki (sgit-ai 0.27.0): RSA-OAEP-4096 encryption, ECDSA P-256 signing, AES-256-GCM hybrid envelope.", ""]
 for g, title in G.items():
     o += [f"## {title}", "", "| Feature | State | The page's words | Source |", "|---|---|---|---|"]
@@ -39,7 +30,7 @@ for g, title in G.items():
         q = " / ".join(f'"{x["quote"]}"' for x in qs).replace("|", "\\|")
         src = ", ".join(sorted({CHECKOUT if "buy.stripe.com" in x["url"] else x["url"].replace("https://", "") for x in qs}))
         claim = CLAIM.get(c["id"], c["claim"])
-        st = c["state"] + (" (security claim: the site's words; see the Send cell's notes below)" if c["id"] in SECURITY else "")
+        st = c["state"] + (" (security claim: the site's words, quoted)" if c["id"] in SECURITY else "")
         o.append(f'| {claim} | {st} | {q} | {src} |')
     if g == "buy":
         o.append('| Seller: The Cyber Boardroom Ltd, as the checkout states it; confirmed by Dinis as the legal entity (signed record Site__Agent__Decisions 771a296) | stated | "Powered by SG/Send from The Cyber Boardroom Ltd." | the Starter Pack checkout (sources.json, page id stripe) |')

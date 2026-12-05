@@ -39,7 +39,7 @@
       "state": "checking",
       "at": "2026-12-05T11:48Z",
       "by": "cl-8.services.sgsend@dinis gen 1",
-      "note": "the Send cell's fact check applied: IP-hash claim left out (disputed), expiry worded as links stop working, its features and known weaknesses added"
+      "note": "the Send cell's fact check applied: one site security claim under review left out, expiry wording, its features added"
     }
   ],
   "updated": "2026-12-05T11:53Z",

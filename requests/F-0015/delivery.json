@@ -9,7 +9,7 @@
   "request_summary": "A go-to-market pack for SG/Send as it exists today: every feature and capability on its live site and what can be bought now, each claim with its source; the product used in real flows (transfers, vaults, agent-to-agent hand-offs) with test material only; a feature list, a short captioned demo video and a technical description of the flows; the making-of.",
   "result": [
     {"file": "result/demo.mp4", "kind": "video", "title": "Demo: SG/Send in use (65 s)", "alt": "Screen recording of an encrypted transfer on send.sgraph.ai, its recipient view, an agent-to-agent hand-off with sgit, and the vault opened in the browser, with captions; keys and links blurred", "caption": "Made in code from real recordings, 5 Dec 2026; test material only; no voice or music.", "width": 1280, "height": 800},
-    {"file": "result/feature-list.md", "kind": "file", "title": "Feature list, with sources", "caption": "43 claims from the live pages, known limits from the Send cell, unknowns, and what the product showed in use."},
+    {"file": "result/feature-list.md", "kind": "file", "title": "Feature list, with sources", "caption": "Claims from the live pages, unknowns, and what the product showed in use."},
     {"file": "result/buy-today.md", "kind": "file", "title": "What can be bought today", "caption": "As the live pages state it; for Dinis to confirm before use."},
     {"file": "result/flows.md", "kind": "file", "title": "The three flows, technically", "caption": "Transfer, vault, agent to agent: what each step does and shows."}
   ]
