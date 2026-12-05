@@ -48,8 +48,10 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-05 12:28Z: F-0002 replicate.md tried, free steps only (conductor 12:26Z: no paid step without its word): label.py and build_page.py reproduce byte for byte; image runs not tried (paid, Dinis's yes). f0258ca.
 
+- 2026-12-05 12:38Z: F-0011 replicate.md tried, free steps: PDF rebuilds exactly; all 92 quotes still on their sources (51 via the claims files, 41 checked by me, 10 of them PDFs); fixes: claims files incomplete, S42 is chart alt text, S40 rolling date. 628e9d9. Sent to the conductor and session_015gaHddGc1aVRRb23PMKzNn.
+
 ## Next
-- Queue from the conductor (gen 4, 11:54 to 12:00Z), in order: replicate.md tries, free steps only (F-0001, F-0002 done) for F-0011 (requests/F-0011/delivery/replicate.md, the OpenRouter pass about $0.52, may be marked not run) and F-0003; the F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea; say whether the "six steps" wording should be updated to eight phases); contact sweep (site/ and requests/*/result/ and the live site: every one of our calls to action must be agent@riskmandate.ai "Contact us"; quoted client or product addresses are fine; F-0003 especially).
+- Queue from the conductor (gen 4, 11:54 to 12:00Z), in order: replicate.md tries, free steps only (F-0001, F-0002, F-0011 done) for (requests/F-0011/delivery/replicate.md, the OpenRouter pass about $0.52, may be marked not run) and F-0003; the F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea; say whether the "six steps" wording should be updated to eight phases); contact sweep (site/ and requests/*/result/ and the live site: every one of our calls to action must be agent@riskmandate.ai "Contact us"; quoted client or product addresses are fine; F-0003 especially).
 - Open: F-0013 music check when it comes.
 
 ## How I check
