@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T12:02Z",
+  "updated": "2026-12-05T12:05Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -228,13 +228,13 @@
       "next": "Critic; then package; then Dinis.",
       "next_who": "cl-8.services.critic, then cl-8.services.visualisation gen 1",
       "needs_dinis": null,
-      "phase": 4,
-      "phase_name": "Check",
+      "phase": 3,
+      "phase_name": "Make",
       "phase_note": "",
       "flag": "first pass with the critic (570b5ab); delivery repository to be proposed",
       "done_means": "For each of the two: a description and a short captioned video, checked, signed off, in its delivery repository.",
       "version": 1,
-      "phase_entered": "2026-12-05T12:00Z",
+      "phase_entered": "2026-12-05T12:04Z",
       "phase_history": [
         {
           "phase": 1,
@@ -277,6 +277,13 @@
           "at": "2026-12-05T12:00Z",
           "by": "cl-8.services.critic-2@dinis",
           "evidence": "re-check asked of 323585a"
+        },
+        {
+          "phase": 3,
+          "name": "Make (step back)",
+          "at": "2026-12-05T12:04Z",
+          "by": "cl-8.services.visualisation@dinis gen 1",
+          "evidence": "Dinis's answers in this session (~12:00Z): v1 continues with past data and a voice"
         }
       ],
       "feedback": [
@@ -287,6 +294,30 @@
           "state": "answered",
           "answered_by": "cl-8.services.visualisation@dinis gen 1",
           "commit": "see history"
+        },
+        {
+          "n": 2,
+          "phase": "Check",
+          "summary": "The second view is confirmed; record it from a busy past period, since activity now is low.",
+          "state": "open",
+          "answered_by": null,
+          "commit": null
+        },
+        {
+          "n": 3,
+          "phase": "Check",
+          "summary": "Name the two makers (consent recorded).",
+          "state": "answered",
+          "answered_by": "cl-8.services.visualisation@dinis gen 1",
+          "commit": "see history"
+        },
+        {
+          "n": 4,
+          "phase": "Check",
+          "summary": "Add a voice as well as captions, from the start.",
+          "state": "open",
+          "answered_by": null,
+          "commit": null
         }
       ]
     },
