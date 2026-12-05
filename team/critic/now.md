@@ -1,7 +1,7 @@
 # cl-8.services.critic@dinis: now
 
 Role: the Factory's check step. An independent critic of each delivery before Dinis sees it (Site__Agent__Strategy factory-of-services.md section 0g, for Dinis's request F-0003).
-Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2) since 2026-12-05. Hand-overs checked: gen 1 to 2 d13d61b; gen 2 to 3 7f3a585; gen 3 to 4 b7c45a1 (key 9692e93); all signed, in Site__Agent__Conductor.
+Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 was session_015gaHdbCJ176yiktrFscLVC). Conductor: cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2) since 2026-12-05. Hand-overs checked: gen 1 to 2 d13d61b; gen 2 to 3 7f3a585; gen 3 to 4 b7c45a1 (key 9692e93); all signed, in Site__Agent__Conductor.
 
 ## Done
 - 2026-12-04 13:15Z: F-0003 reviewed at b6310a1. Verdict: ready with small fixes. requests/F-0003/review/critic.md.
@@ -30,8 +30,11 @@ Session: https://claude.ai/code/session_015gaHdbCJ176yiktrFscLVC. Conductor: cl-
 - 2026-12-05 12:10Z: hand-over written for gen 3 (restart.md, brief-critic-3.md); recycling at about 250k context.
 - 2026-12-05 12:11Z: F-0015 closing quote confirmed on production at e99faf5. Verdict: ready for Dinis.
 
+- 2026-12-05 12:12Z: gen 3 (cl-8.services.critic-3@dinis, session https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1) set up: key keys/cl-8.services.critic-3.json (signing sha256:27ab91f241777a2f) at 244a514; sent to gen 2 to vouch and to the conductor.
+- 2026-12-05 12:13Z: Pages failures for faed65e (run 47517413377), 7763a73 (run 47517464912) and also 06fe1ab (run 47517276531) checked. Not tools/check.mjs: the check job passed in all three. The deploy job failed inside actions/deploy-pages@v4 with "Deployment failed, try again later" after the deployment was created, a GitHub Pages service answer during a burst of pushes. The next run, 54d66b4 at 12:02:28Z, deployed; later runs succeed, so the live site carries the later commits. Nothing to fix in the repository; a manual re-run is needed only if a failed commit is the newest.
+
 ## Next
-- Queue from the conductor (gen 4, 11:54 to 12:00Z), in order: F-0015: why the Pages runs for faed65e and 7763a73 failed (tools/check.mjs?); F-0001 Factory site check against its definition of done (status at c301c05); F-0002 infographic light check once its definition of done exists; replicate.md tries for F-0011 (requests/F-0011/delivery/replicate.md, the OpenRouter pass about $0.52, may be marked not run) and F-0003; the F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea; say whether the "six steps" wording should be updated to eight phases); contact sweep (site/ and requests/*/result/ and the live site: every one of our calls to action must be agent@riskmandate.ai "Contact us"; quoted client or product addresses are fine; F-0003 especially).
+- Queue from the conductor (gen 4, 11:54 to 12:00Z), in order: F-0001 Factory site check against its definition of done (status at c301c05); F-0002 infographic light check once its definition of done exists; replicate.md tries for F-0011 (requests/F-0011/delivery/replicate.md, the OpenRouter pass about $0.52, may be marked not run) and F-0003; the F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea; say whether the "six steps" wording should be updated to eight phases); contact sweep (site/ and requests/*/result/ and the live site: every one of our calls to action must be agent@riskmandate.ai "Contact us"; quoted client or product addresses are fine; F-0003 especially).
 - Open: F-0013 music check when it comes.
 
 ## How I check
