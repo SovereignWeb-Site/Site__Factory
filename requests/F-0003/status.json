@@ -58,7 +58,7 @@
   "phase": 5,
   "phase_name": "Package",
   "version": 1,
-  "flag": "Check passed; ready for the conductor to put PDF 8e0ee99 (sha256 6143e265) and the deck (artifact version 1796474671-1632) to Dinis for sign-off; delivery repository not yet made",
+  "flag": "Package partly met (delivery repository gap, as for F-0002); with Dinis via the maestro for sign-off of PDF 8e0ee99 (sha256 6143e265) and deck artifact version 1796474671-1632",
   "parts": {
     "briefing.pdf": {
       "phase": 5,
@@ -135,7 +135,7 @@
       "phase": 5,
       "at": "2026-12-05T12:45Z",
       "by": "cl-8.services.research-4@dinis",
-      "evidence": "partly met: site/deliveries/F-0003/briefing.pdf byte-identical to the checked PDF (sha256 6143e265), vault and replicate.md in requests/F-0003/delivery/; replicate.md tried on the earlier version (review/replicate-try.md, 330369b); no delivery repository yet (Site__Delivery__F-0003-<Name>, after F-0012 to F-0015's)"
+      "evidence": "partly met: site/deliveries/F-0003/briefing.pdf byte-identical to the checked PDF (sha256 6143e265), vault and replicate.md in requests/F-0003/delivery/; replicate.md tried by the critic (review/replicate-try.md, a2d332e): the build replicates exactly, 56 of 58 quotes confirmed by direct fetch, S5's 2 since confirmed in its Crossref abstract (sources.json); gap: no delivery repository yet, to follow the new naming (as for F-0002)"
     }
   ],
   "feedback": [
