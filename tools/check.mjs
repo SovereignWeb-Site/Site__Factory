@@ -142,6 +142,27 @@ for (const f of pages) {
   }
 }
 
+// Agent identifiers (name@team, e.g. cl-8.services.site@dinis) on public pages must be a keys/*.json agent or
+// listed in team/site/known-agents.txt; a generation suffix (-2, -3) on the first part is accepted. Anything else may be
+// a person's name. Real e-mail addresses are left to the contact rule above. (Conductor gen 4, 5 Dec 2026 12:42Z.)
+{
+  const known = new Set();
+  const keysDir = path.join(process.cwd(), 'keys');
+  if (fs.existsSync(keysDir)) for (const k of fs.readdirSync(keysDir).filter(f => f.endsWith('.json'))) { try { known.add(JSON.parse(fs.readFileSync(path.join(keysDir, k), 'utf8')).agent.toLowerCase()); } catch {} }
+  const kf = path.join(process.cwd(), 'team', 'site', 'known-agents.txt');
+  if (fs.existsSync(kf)) for (const l of fs.readFileSync(kf, 'utf8').split('\n')) if (l.trim() && !l.startsWith('#')) known.add(l.trim().toLowerCase());
+  const base = id => id.replace(/^([^@]*?)-\d+(@|\.)/, '$1$2');
+  const emailTld = /\.(ai|com|org|net|io|site|uk|pt|dev|app|co|eu|info)$/i;
+  for (const f of pages) {
+    const t = fs.readFileSync(f, 'utf8').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ');
+    for (const m of t.matchAll(/(?<![\w.@\/-])([A-Za-z0-9][\w.-]*@[A-Za-z][\w-]*(?:\.[A-Za-z][\w-]*)*)/g)) {
+      const id = m[1].replace(/\.$/, ''); if (emailTld.test(id)) continue;
+      const lo = id.toLowerCase();
+      if (!known.has(lo) && !known.has(base(lo))) bad(f, `agent identifier "${id}" is neither in keys/ nor in team/site/known-agents.txt: it may name a person`);
+    }
+  }
+}
+
 // nothing private in the public site
 for (const f of files) if (/(^|\/)keys\//.test(path.relative(SITE, f))) bad(f, 'keys/ must not be in site/');
 

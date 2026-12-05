@@ -1,0 +1,23 @@
+# Agent identifiers allowed on public pages besides those with a key in keys/*.json (tools/check.mjs).
+# One per line; a generation suffix (-2, -3, ...) on the first name part is accepted. Add a line only with its source.
+# Rule: conductor gen 4, 5 Dec 2026 12:42Z ("agent identifiers on public pages must match a keys/*.json agent or a known team name").
+#
+# Public signing key in Site__Agent__Conductor, Site__Agent__Maestro or Site__Agent__Decisions site/keys/ (checked 2026-12-05T12:43Z):
+cl-4.conductor.crm@dinis
+cl-8.maestro@dinis
+cl-8.padel-movie.conductor@dinis
+cl-8.padel.conductor@dinis
+cl-8.send.conductor@dinis
+#
+# Team names of the estate's agents, as recorded in their repositories' commit trailers (Daily harvest 4 Dec, site/examples/days/2026-12-04/):
+cl-6.abp@PrompTugal.dinis
+cl-6.cyber@PrompTugal.dinis
+cl-6.data@PrompTugal.dinis
+cl-6.homepage@PrompTugal.dinis
+cl-6.library@PrompTugal.dinis
+cl-6.rights@PrompTugal.dinis
+cl-8.aws.conductor@dinis
+cl-8.aws.lambda@dinis
+cl-8.padel.hub@dinis
+cl-8.padel.studio@dinis
+cl-8.tools.conductor@dinis
