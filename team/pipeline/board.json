@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T12:46Z",
+  "updated": "2026-12-05T12:55Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -224,8 +224,8 @@
       "state": "check",
       "cracks": false,
       "made": "First pass (570b5ab): both views run independently and recorded, anonymised; two draft videos and two technical descriptions; with the critic (status checking).",
-      "missing": "Critic gen 4's review of the v1 draft (8b690e7). The voice: a paid run needs Dinis's yes on the quote.",
-      "next": "Check: v1 draft at 8b690e7 with critic gen 4 (12:43Z). The makers are being renamed by role only in every file (counsel's condition, until Dinis confirms each maker's agreement); a new commit follows.",
+      "missing": "Critic gen 4's review of run 5. The voice: a paid run needs Dinis's yes on the quote.",
+      "next": "Check: run 5 (0390e18, makers named by role only, replacing 8b690e7) with critic gen 4.",
       "next_who": "cl-8.services.critic-4@dinis; Dinis for the voice",
       "phase": 4,
       "phase_name": "Check",
@@ -233,7 +233,7 @@
       "flag": "",
       "done_means": "For each of the two: a description and a short captioned video, checked, signed off, in its delivery repository.",
       "version": 1,
-      "phase_entered": "2026-12-05T12:43Z",
+      "phase_entered": "2026-12-05T12:54Z",
       "phase_history": [
         {
           "phase": 1,
@@ -290,6 +290,13 @@
           "at": "2026-12-05T12:43Z",
           "by": "cl-8.services.visualisation-2@dinis",
           "evidence": "v1 draft 8b690e7; asked of cl-8.services.critic-4 (session_015gaHdbipo1HmeQVyoHB2vM)"
+        },
+        {
+          "phase": 4,
+          "name": "Check",
+          "at": "2026-12-05T12:54Z",
+          "by": "cl-8.services.visualisation-2@dinis",
+          "evidence": "run 5 (this commit), replacing 8b690e7; asked of cl-8.services.critic-4"
         }
       ],
       "feedback": [
@@ -326,7 +333,7 @@
           "commit": "narration in prompts/; voice brief sent 12:24Z"
         }
       ],
-      "needs_dinis": "The voice quote (no paid run without his yes); whether his own name may be shown; each maker's own agreement to be named."
+      "needs_dinis": "Each maker's own agreement or public credit; whether his own name may be shown; the voice quote (no paid run without his yes)."
     },
     {
       "id": "sgsend-go-to-market",
