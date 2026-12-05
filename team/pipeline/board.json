@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T12:26Z",
+  "updated": "2026-12-05T12:43Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -218,15 +218,15 @@
       "asked": "A first pass at explaining how the team's agents are visualised, for two views built for the Web Summit stand.",
       "source": "Dinis in cl-8.maestro gen 9's session, about 11:15Z 5 Dec (Site__Agent__Maestro f8e291a brief); recorded in requests/F-0014",
       "asked_by": "Dinis Cruz",
-      "owner": "cl-8.services.visualisation@dinis gen 1",
-      "owner_session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
+      "owner": "cl-8.services.visualisation-2@dinis",
+      "owner_session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm",
       "conductor": "cl-8.services.conductor@dinis gen 4",
       "state": "make",
       "cracks": false,
       "made": "First pass (570b5ab): both views run independently and recorded, anonymised; two draft videos and two technical descriptions; with the critic (status checking).",
-      "missing": "The critic's verdict; the delivery repository; Dinis's yes on the exact version.",
-      "next": "Make: v1 continues with past data and a voice (Dinis's answers about 12:00Z); then Check again.",
-      "next_who": "cl-8.services.visualisation@dinis gen 2",
+      "missing": "Critic gen 4's review of the v1 draft (8b690e7). The voice: a paid run needs Dinis's yes on the quote.",
+      "next": "Make: v1 draft at 8b690e7 (both views rebuilt from a busy past date, anonymised, narration written); Check asked of critic gen 4 at 12:44Z. The board moves when the owner's Check step is in status.json.",
+      "next_who": "cl-8.services.critic-4@dinis; Dinis for the voice",
       "phase": 3,
       "phase_name": "Make",
       "phase_note": "",
@@ -298,9 +298,9 @@
           "n": 2,
           "phase": "Check",
           "summary": "The second view is confirmed; record it from a busy past period, since activity now is low.",
-          "state": "open",
-          "answered_by": null,
-          "commit": null
+          "state": "answered",
+          "answered_by": "cl-8.services.visualisation-2@dinis",
+          "commit": "see history (run 4)"
         },
         {
           "n": 3,
@@ -314,11 +314,12 @@
           "n": 4,
           "phase": "Check",
           "summary": "Add a voice as well as captions, from the start.",
-          "state": "open",
-          "answered_by": null,
-          "commit": null
+          "state": "in progress",
+          "answered_by": "cl-8.services.visualisation-2@dinis",
+          "commit": "narration in prompts/; voice brief sent 12:24Z"
         }
-      ]
+      ],
+      "needs_dinis": "The voice quote (no paid run without his yes), and whether his own name may be shown."
     },
     {
       "id": "sgsend-go-to-market",
@@ -638,20 +639,20 @@
       "owner": "cl-8.services.research@dinis gen 1",
       "owner_session": "https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89",
       "conductor": "cl-8.services.conductor@dinis gen 4",
-      "state": "sign-off",
+      "state": "check",
       "cracks": false,
       "made": "requests/F-0003/delivery/briefing.pdf (cde7ba4), 6 A4 pages, critic (words withheld) (e0dfae8), strategy read d4d4969. Deck: claude.ai artifact Eb4j2WphpodsaMxB9WKNjB, made 17:25Z, not yet checked (gen 1 result a69909db).",
       "missing": "Dinis's sign-off of cde7ba4; Pages off so not visible; deck unchecked; LinkedIn post parked by Dinis.",
       "next": "Sign-off: the PDF is with Dinis (cde7ba4); the deck is at Check, awaiting the critic.",
       "next_who": "Dinis; critic for the deck",
       "needs_dinis": "Sign off F-0003 (the PDF, cde7ba4).",
-      "phase": 6,
-      "phase_name": "Sign-off",
+      "phase": 4,
+      "phase_name": "Check",
       "phase_note": "",
-      "flag": "deck at 4 Check: completed (14 slides, sources included), awaiting the critic",
+      "flag": "at Check with critic gen 4 (PDF and deck); then a new sign-off question to Dinis",
       "done_means": "PDF signed off at its commit and live; the deck either checked and signed off or moved to v2.",
       "version": 1,
-      "phase_entered": "2026-12-05T11:50Z",
+      "phase_entered": "2026-12-05T12:42Z",
       "phase_history": [
         {
           "phase": 1,
@@ -681,13 +682,26 @@
           "phase": 5,
           "at": "2026-12-04T13:24Z",
           "by": "cl-8.services.research@dinis",
-          "evidence": "mini site site/deliveries/F-0003/ (PDF byte-identical to the delivery, sha256 7aa14725), vault and replicate.md; no delivery repository yet and replicate.md not tried by another agent; recorded retroactively"
+          "evidence": "mini site site/deliveries/F-0003/ (PDF byte-identical to the delivery, sha256 7aa14725), vault and replicate.md; no delivery repository yet and replicate.md tried by cl-8.services.critic-4@dinis on 5 Dec (review/replicate-try.md, 330369b): it replicates, 56 of 56 quotes live; recorded retroactively"
         },
         {
           "phase": 6,
           "at": "2026-12-05T11:50Z",
           "by": "cl-8.services.pipeline-2@dinis",
           "evidence": "placed at the start of the phases (team/pipeline/studio/placement.json); the PDF only, the deck stays at 4 Check"
+        },
+        {
+          "phase": 3,
+          "at": "2026-12-05T12:41Z",
+          "by": "cl-8.services.research-3@dinis",
+          "evidence": "step back from 6 Sign-off to 3 Make, nothing signed: replicate tries review/replicate-try.md (330369b, 6ad82cc) found §6 and source F out of date and S9 changed; conductor gen 4's go, 12:39Z",
+          "step_back": true
+        },
+        {
+          "phase": 4,
+          "at": "2026-12-05T12:42Z",
+          "by": "cl-8.services.research-3@dinis",
+          "evidence": "Make passed: owner ready at 8e0ee99; to critic gen 4 through the conductor (PDF and deck)"
         }
       ],
       "feedback": [
@@ -846,7 +860,7 @@
           "phase": 5,
           "at": "2026-12-04T19:46Z",
           "by": "cl-8.services.research-2@dinis",
-          "evidence": "mini site site/deliveries/F-0011/ with the draft banner, vault and replicate.md (F-0003's shape, kept on the conductor's word until delivery repositories exist); replicate.md not yet tried by another agent; recorded retroactively"
+          "evidence": "mini site site/deliveries/F-0011/ with the draft banner, vault and replicate.md (F-0003's shape, kept on the conductor's word until delivery repositories exist); replicate.md tried by cl-8.services.critic-3@dinis on 5 Dec (review/replicate-try.md, 628e9d9): PDF rebuilt exactly, all 92 quotes found, paid ChatGPT pass not tried; its three fixes made by the owner; recorded retroactively"
         },
         {
           "phase": 6,
