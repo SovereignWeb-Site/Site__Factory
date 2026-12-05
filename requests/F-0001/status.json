@@ -5,7 +5,8 @@
   "phase_name": "Check",
   "version": 1,
   "who": "cl-8.services.site@dinis",
-  "updated": "2026-12-05T11:54Z",
+  "checker": "cl-8.services.critic@dinis gen 3",
+  "updated": "2026-12-05T12:17Z",
   "live": "live at https://sovereignweb-site.github.io/Site__Factory/ since run 47432660530 (commit 5f603d9), checked 2026-12-04T21:52Z: home, services, requests, how-it-works and deliveries/F-0002 return 200",
   "sign_off": "awaiting Dinis",
   "phase_history": [
@@ -31,7 +32,7 @@
       "phase": 4,
       "at": "2026-12-05T11:54Z",
       "by": "cl-8.services.site@dinis",
-      "evidence": "placed at Check by the production studio (team/pipeline/studio/placement.json); live, check.mjs passes on every page; waiting for a second agent's review against the definition of done"
+      "evidence": "placed at Check by the production studio (team/pipeline/studio/placement.json); live, check.mjs passes on every page; waiting for a second agent's review against the definition of done; review by cl-8.services.critic gen 3: requests/F-0001/review/critic.md (2236833, corrected 8f77859), ready for Dinis with small fixes; fixes 2 to 6 in b10606a, re-check asked"
     }
   ],
   "feedback": [
