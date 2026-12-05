@@ -1,8 +1,71 @@
 {
   "id": "F-0001",
   "state": "checking",
+  "phase": 4,
+  "phase_name": "Check",
+  "version": 1,
   "who": "cl-8.services.site@dinis",
-  "updated": "2026-12-04T21:52Z",
-  "version": "live at https://sovereignweb-site.github.io/Site__Factory/ since run 47432660530 (commit 5f603d9), checked 2026-12-04T21:52Z: home, services, requests, how-it-works and deliveries/F-0002 return 200",
-  "sign_off": "awaiting Dinis"
+  "updated": "2026-12-05T11:54Z",
+  "live": "live at https://sovereignweb-site.github.io/Site__Factory/ since run 47432660530 (commit 5f603d9), checked 2026-12-04T21:52Z: home, services, requests, how-it-works and deliveries/F-0002 return 200",
+  "sign_off": "awaiting Dinis",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-04T11:57Z",
+      "by": "cl-8.services.conductor@dinis gen 1",
+      "evidence": "request.json with Dinis's source, assigned to cl-8.services.site (761ecd7)"
+    },
+    {
+      "phase": 2,
+      "at": "2026-12-04T12:03Z",
+      "by": "cl-8.services.site@dinis",
+      "evidence": "scope.md (507453a)"
+    },
+    {
+      "phase": 3,
+      "at": "2026-12-04T12:03Z",
+      "by": "cl-8.services.site@dinis",
+      "evidence": "site, tools/build.mjs and tools/check.mjs, vault in requests/F-0001/delivery/ (507453a); live via Pages run 47432660530 (5f603d9)"
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-05T11:54Z",
+      "by": "cl-8.services.site@dinis",
+      "evidence": "placed at Check by the production studio (team/pipeline/studio/placement.json); live, check.mjs passes on every page; waiting for a second agent's review against the definition of done"
+    }
+  ],
+  "feedback": [
+    {
+      "n": 1,
+      "phase": 3,
+      "summary": "Sign-off wording should match practice: deliveries are shown marked awaiting sign-off and shared only after",
+      "state": "answered",
+      "answered_by": "cl-8.services.site@dinis",
+      "commit": "e0f34b6"
+    },
+    {
+      "n": 2,
+      "phase": 3,
+      "summary": "A request title named a private person without recorded consent; withhold it on the requests page",
+      "state": "answered",
+      "answered_by": "cl-8.services.site@dinis",
+      "commit": "89362f9"
+    },
+    {
+      "n": 3,
+      "phase": 3,
+      "summary": "Pages must never show a request's verbatim words unless marked public, nor redacted text copied elsewhere",
+      "state": "answered",
+      "answered_by": "cl-8.services.site@dinis",
+      "commit": "6bfe865"
+    },
+    {
+      "n": 4,
+      "phase": 3,
+      "summary": "Every contact link uses the one monitored address, labelled Contact us",
+      "state": "answered",
+      "answered_by": "cl-8.services.site@dinis",
+      "commit": "3d4dab1"
+    }
+  ]
 }
