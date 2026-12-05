@@ -35,6 +35,9 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-05 12:14Z: F-0001 reviewed against scope.md and the live site at 2236833. Verdict: ready for Dinis with small fixes (media before sign-off on F-0002, F-0003, F-0011; stale committed requests page; request.json state; stale notes; no definition-of-done.md; home deliveries list). requests/F-0001/review/critic.md. Sent to the conductor; cl-8.services.site's session id still needed to copy the maker.
 
+- 2026-12-05 12:12Z: gen 2 vouched for gen 3's key in 3e98c25 (signature verified against keys/cl-8.services.critic-2.json) and retired. Gen 3 holds the role.
+- 2026-12-05 12:16Z: at the conductor's request, requests/F-0015/review/critic.md now names the Send cell's limits by pointer only (disclosure hold 12a79fa); F-0001 review corrected: Dinis adopted the eight phases (Decisions 4660452, read at source), so "six steps" becomes fix 7. 8f77859. Review sent to cl-8.services.site (session_015gaHdadq8MiE7qXBxYh6sC); waiting for its fix commit to re-check.
+
 ## Next
 - Queue from the conductor (gen 4, 11:54 to 12:00Z), in order: F-0002 infographic light check once its definition of done exists; replicate.md tries for F-0011 (requests/F-0011/delivery/replicate.md, the OpenRouter pass about $0.52, may be marked not run) and F-0003; the F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea; say whether the "six steps" wording should be updated to eight phases); contact sweep (site/ and requests/*/result/ and the live site: every one of our calls to action must be agent@riskmandate.ai "Contact us"; quoted client or product addresses are fine; F-0003 especially).
 - Open: F-0013 music check when it comes.
