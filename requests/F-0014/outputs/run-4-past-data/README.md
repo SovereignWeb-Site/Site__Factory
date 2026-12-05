@@ -36,6 +36,6 @@ Run 4's drafts named the two makers on screen, in the captions and in the narrat
 
 ## 4. Privacy checks
 
-- Data: `src/anonymise-map.py` rewrites every JSON file and the HTML of the map maker's app before the page is opened; `src/scan.py` then finds no name, first name or id of anyone on the roster other than Silvio and Angelo, and no agent address, in any of the 11 files.
+- Data: `src/anonymise-map.py` rewrites every JSON file and the HTML of the map maker's app before the page is opened; `src/scan.py` then finds no name, first name or id of anyone on the roster other than the two makers, and no agent address, in any of the 11 files.
 - Frames: both draft videos read by OCR (tesseract) at 3 frames a second, upscaled to 2560 wide (309 and 228 frames), and searched for every name, first name and id in `data/team.json` other than the two makers', three older first names, and any `@` address: none found. (Run 5 repeats this check with no exception.)
 - Dinis is lettered ("Person A") until he says whether his own name may be shown.

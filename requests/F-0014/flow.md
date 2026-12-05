@@ -41,4 +41,4 @@ cl-8.services.visualisation-2@dinis (https://claude.ai/code/session_015gaHdeqHKD
 
 1. **12:44** Messages read: cl-8.decisions recorded Dinis's words (Site__Agent__Decisions 28b8f9b), and counsel's condition (013b641): the makers by role only, no name published, until Dinis confirms each maker's own agreement or public credit. This repository is public.
 2. **12:45 to 12:52** Names taken out of the harness (path and older names from the environment), narration, descriptions, request (two names redacted in the words, with a note), consent (the condition recorded), stills (labels, agent names and page-text addresses masked; two files renamed); run 4's named outputs removed (477198c).
-3. **12:46 to 13:00** Both views re-recorded with every person lettered; videos composed; OCR of both: no name, no address.
+3. **12:46 to 12:54** Both views re-recorded with every person lettered; videos composed; OCR of both: no name, no address.
