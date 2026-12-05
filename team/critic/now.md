@@ -44,6 +44,8 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-05 12:23Z: F-0002 light check at 3e92bd8 (owner asked, on the conductor's word). Verdict: ready for Dinis with small fixes (Made by AI labels; page order; DoD checker line; live banner lag; media before sign-off with Dinis). requests/F-0002/review/critic.md, df7ebfa.
 
+- 2026-12-05 12:25Z: F-0002 re-checked at 61b25a9 and eb29193 (infographic key verified). Verdict: ready for Dinis; media before sign-off with Dinis; replicate try owed. df3f292.
+
 ## Next
 - Queue from the conductor (gen 4, 11:54 to 12:00Z), in order: replicate.md tries (F-0001 done) for F-0011 (requests/F-0011/delivery/replicate.md, the OpenRouter pass about $0.52, may be marked not run) and F-0003; the F-0003 deck (requests/F-0003/delivery/deck/ at f5057ea; say whether the "six steps" wording should be updated to eight phases); contact sweep (site/ and requests/*/result/ and the live site: every one of our calls to action must be agent@riskmandate.ai "Contact us"; quoted client or product addresses are fine; F-0003 especially).
 - Open: F-0013 music check when it comes.
