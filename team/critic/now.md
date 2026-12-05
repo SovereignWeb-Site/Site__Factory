@@ -70,8 +70,9 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-05 12:57Z: examples gen 2 fix cb9c873 confirmed: git grep of the whole tree finds neither maker's name (the one hit, "Changelog" in an F-0015 source, is a false match).
 
+- 2026-12-05 F-0014 fixes 477198c and 91b32f3 re-checked, 11aaff2: ready for Dinis (one trivial README line).
+
 ## Next
-- Waiting: F-0014 lead (session_015gaHdeqHKDVq7fBqpiVtcm) fixes for 6aab19d.
 - Open: F-0013 music when it comes; F-0014 next version (consent covers the two makers only).
 - With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs (F-0002 about US$0.14, F-0011 about US$0.52); history of F-0015 commits 155f73e to 4439414.
 
