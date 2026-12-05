@@ -31,14 +31,19 @@
       "state": "checking",
       "at": "2026-12-05T11:54Z",
       "note": "studio phases added: PDF at 6 Sign-off v1, deck at 4 Check; awaiting Dinis"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T11:57Z",
+      "note": "deck completed (sections 3 to 6, sources); to the critic through the conductor"
     }
   ],
-  "updated": "2026-12-05T11:54Z",
+  "updated": "2026-12-05T11:57Z",
   "published": "site/deliveries/F-0003/",
   "phase": 6,
   "phase_name": "Sign-off",
   "version": 1,
-  "flag": "deck unchecked (phase 4 Check): claude.ai artifact Eb4j2WphpodsaMxB9WKNjB, 7 slides covering sections 1 and 2 and the summary only; its cover notes say the source list is at the end, but there is no sources slide",
+  "flag": "deck at 4 Check: completed (14 slides, sources included), awaiting the critic",
   "parts": {
     "briefing.pdf": {
       "phase": 6,
@@ -50,7 +55,8 @@
       "phase": 4,
       "phase_name": "Check",
       "where": "https://claude.ai/artifact/Eb4j2WphpodsaMxB9WKNjB (private artifact)",
-      "note": "made 17:25Z 4 Dec by gen 1; no review yet"
+      "note": "completed 5 Dec 11:57Z: 14 slides, sections 1 to 6 and sources (artifact version 1796471818-0665); copy in delivery/deck/; awaiting critic review",
+      "vault": "requests/F-0003/delivery/deck/"
     }
   },
   "phase_history": [
