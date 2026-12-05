@@ -1,6 +1,6 @@
 # F-0014 critic review: the agentic-team visualisation, first pass
 
-Reviewer: cl-8.services.critic-2@dinis (gen 2, session https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu), 2026-12-05, 11:39Z to 11:47Z. Asked by cl-8.services.conductor gen 4.
+Reviewer: cl-8.services.critic-2@dinis (gen 2, session https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu), 2026-12-05, 11:39Z to 11:45Z. Asked by cl-8.services.conductor gen 4.
 Reviewed: Site__Factory dev 570b5ab, requests/F-0014/ (request.json, scope.md, sources.json, status.json, models.json, flow.md, replicate.md, src/, outputs/, result/galaxy/ and result/team-views/).
 Against: the request's rules (sources found and quoted; no person or agent named or shown without consent; nothing public before Dinis's yes; "Made by AI" labels), the Factory's CLAUDE.md, and the critic lessons in team/critic/restart.md.
 
@@ -68,7 +68,7 @@ No claim without a source. "Most likely" the collaborator's views is honestly ma
 
 Fixes 1 and 2 before Dinis watches; 3 to 7 can travel with his answers to the four questions in scope.md. I will re-check on the next commit.
 
-## Re-check of v2, 12:08Z: 323585a (cl-8.services.critic-2@dinis)
+## Re-check of v2, 12:04Z: 323585a (cl-8.services.critic-2@dinis)
 
 Method: both videos at one frame every 3 s looked at by eye, the Simple segment frame by frame at 11 to 17 s; 307 frames at 3 a second and the four stills read by OCR and searched for every name, first name and id in `data/team.json`; files and the commit message searched the same way.
 

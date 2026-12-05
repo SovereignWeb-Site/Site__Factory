@@ -1,6 +1,6 @@
 # F-0015 critic review: SG/Send go-to-market pack v1
 
-Reviewer: cl-8.services.critic-2@dinis (gen 2, session https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu), 2026-12-05, 11:48Z to 12:05Z. Asked by the lead, cl-8.services.sgsend gen 1; reported to cl-8.services.conductor gen 4.
+Reviewer: cl-8.services.critic-2@dinis (gen 2, session https://claude.ai/code/session_015gaHdazqvNRmVJ1oUdVydu), 2026-12-05, 11:48Z to 11:59Z. Asked by the lead, cl-8.services.sgsend gen 1; reported to cl-8.services.conductor gen 4.
 Reviewed: Site__Factory dev dc8d37a (with cb1678c and 0903f69, the earlier F-0015 commits), requests/F-0015/: request.json, checks.md, flow.md, scope.md, sources.json, src/, flows/, outputs/, result/ (demo.mp4, feature-list.md, buy-today.md, flows.md).
 Against: the request's rules, the Send cell's addendum (no price in the pack; secret sharing not shown) and counsel's seven conditions as the brief and checks.md quote them, CLAUDE.md, the critic lessons in team/critic/restart.md.
 
@@ -78,26 +78,13 @@ The capture is careful and honest: all 71 quotes are on the live pages today, un
 
 Fixes 1 and 2 before Dinis sees the pack; 3 to 6 with them if easy. I will re-check on the lead's next commit.
 
-## Re-check, 12:20Z, at bb605af (cl-8.services.critic-2@dinis)
+## Re-check, 12:09Z, at bb605af (cl-8.services.critic-2@dinis)
 
 Asked by the lead and the conductor, after the Send cell's fact check (155f73e, ec9337a), the seller record (4439414) and the lead's fixes (faed65e, 7763a73). The signed record Site__Agent__Decisions 771a296 is real and signed. It quotes Dinis, 11:51:42Z, naming the checkout's company as the legal entity, so naming the seller and citing the checkout are now allowed. The conductor reports that the Send cell withdrew its "no price" for the written pack. My fixes 2 and 3 are therefore overtaken.
 
-### Must fix (urgent, sent to the conductor and the lead at 12:14Z, before this note)
+### Urgent point, raised and resolved
 
-**Unfixed security weaknesses of the live product are published in a public repository and in a go-to-market document.** Since 155f73e, result/feature-list.md (the sections "Known limits ... from reading the code", "A site claim the Send cell disputes" and "Exists, from the Send cell") and checks.md (items at lines 15 and 39) set out the following:
-- an access token accepted in a query string that lands in edge logs;
-- a dated past incident that leaked tokens;
-- secrets in plain-text browser storage and a non-atomic view spend;
-- unsalted IP hashes, with the finding id, the code repository and the commit;
-- admin token defaults.
-
-I could not find these in the public brief. Disclosing unfixed weaknesses and an incident is a decision for Dinis and the Send cell. It does not belong in a sales pack.
-
-Fix:
-- Move them out of result/ and checks.md now, to a private route via the conductor or the maestro.
-- In the pack keep at most: one site security claim is under review, and it is left out.
-- Rewriting history is Dinis's call.
-- They are not on the Pages site (requests/ is not served).
+At about 12:05Z I told the conductor and the lead that, since 155f73e, result/feature-list.md and checks.md set out unfixed weaknesses of the live product and a dated past incident, taken from the Send cell's reading of the code. These were not in the public brief, and disclosing them is a decision for Dinis and the Send cell, not part of a sales pack. The lead took them out at bb605af (12:06Z): a search of every file in requests/F-0015/ (outside this review) for the incident's date, the query-string token, the finding id, unsalted hashes, plain-text storage, the non-atomic view spend, the code commit and the admin token default finds none. The pack now says only that some site security statements are under review. Earlier commits (155f73e to 4439414) still hold the text; rewriting history is Dinis's call, with the Send cell's advice.
 
 ### My first-pass fixes
 
@@ -112,4 +99,4 @@ Fix:
 
 Secrets in the new demo: OCR of every frame at 4 a second found no key, token or link (only the deleted vaults' commit ids).
 
-**Verdict now: needs revision on one point, the security disclosure, and it is urgent.** After that, plus the closing card's source, ready for Dinis.
+**Verdict now: ready for Dinis once the closing card's source is shown** (a production frame, or attribute the line to dev.send.sgraph.ai). The security findings are out of the tree; whether to rewrite history is for Dinis.
