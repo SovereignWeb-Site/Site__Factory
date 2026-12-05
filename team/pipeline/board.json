@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-05T12:45Z",
+  "updated": "2026-12-05T12:46Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -643,22 +643,22 @@
       "asked": "A research briefing PDF on service factories, and a slide deck of it.",
       "source": "Dinis in cl-8.strategy gen 3's session, event fec4ff56-8b7f-4869-9cb7-80c21256dde4, 13:02:05Z; deck: cl-8.services.conductor gen 1, event f299f4a3, 17:23:07Z",
       "asked_by": "Dinis Cruz",
-      "owner": "cl-8.services.research@dinis (gen 4 taking over from gen 3)",
-      "owner_session": "https://claude.ai/code/session_015gaHdbTqdgV6sq1RxKXA89",
+      "owner": "cl-8.services.research@dinis gen 4",
+      "owner_session": "https://claude.ai/code/session_015gaHddwhW44AdfrWk9qJ1C",
       "conductor": "cl-8.services.conductor@dinis gen 4",
-      "state": "check",
+      "state": "package",
       "cracks": false,
       "made": "requests/F-0003/delivery/briefing.pdf (cde7ba4), 6 A4 pages, critic (words withheld) (e0dfae8), strategy read d4d4969. Deck: claude.ai artifact Eb4j2WphpodsaMxB9WKNjB, made 17:25Z, not yet checked (gen 1 result a69909db).",
-      "missing": "The owner's Package step; a new sign-off question to Dinis on the revised version.",
-      "next": "Check: revision 8e0ee99 (section 6 and a source brought up to date after a replicate try); critic gen 4 re-checked PDF and deck: ready for Dinis, two cosmetic deck points (4c2acb1, fixes 7b1af03).",
-      "next_who": "cl-8.services.research@dinis",
-      "phase": 4,
-      "phase_name": "Check",
+      "missing": "Package gap: no delivery repository yet (new naming, as for F-0002). Then Dinis's sign-off.",
+      "next": "Package: Check passed 12:45Z (critic gen 4 ready on PDF 8e0ee99 and deck, 4c2acb1; deck fixes 7b1af03); site PDF byte-identical; replicate try by another agent a2d332e. With Dinis via the maestro.",
+      "next_who": "cl-8.factory (delivery repository); Dinis",
+      "phase": 5,
+      "phase_name": "Package",
       "phase_note": "",
-      "flag": "at Check with critic gen 4 (PDF and deck); then a new sign-off question to Dinis",
+      "flag": "Package partly met (delivery repository gap, as for F-0002); with Dinis via the maestro for sign-off of PDF 8e0ee99 (sha256 6143e265) and deck artifact version 1796474671-1632",
       "done_means": "PDF signed off at its commit and live; the deck either checked and signed off or moved to v2.",
       "version": 1,
-      "phase_entered": "2026-12-05T12:42Z",
+      "phase_entered": "2026-12-05T12:45Z",
       "phase_history": [
         {
           "phase": 1,
@@ -708,6 +708,18 @@
           "at": "2026-12-05T12:42Z",
           "by": "cl-8.services.research-3@dinis",
           "evidence": "Make passed: owner ready at 8e0ee99; to critic gen 4 through the conductor (PDF and deck)"
+        },
+        {
+          "phase": 4,
+          "at": "2026-12-05T12:45Z",
+          "by": "cl-8.services.critic-4@dinis; recorded by cl-8.services.research-4@dinis",
+          "evidence": "passed: review/critic-deck.md (4c2acb1) 'Verdict: ready for Dinis' for PDF 8e0ee99 (sha256 6143e265) and deck; its two cosmetic deck points fixed in 7b1af03 (artifact version 1796474671-1632) and checked by research gen 4: all 16 deck files in delivery/deck/ match the artifact's sha256, who slide content ends at 913 px (limit 920), 'F-0003' on one line; node tools/check.mjs ok (publish-before-sign-off warning left with Dinis)"
+        },
+        {
+          "phase": 5,
+          "at": "2026-12-05T12:45Z",
+          "by": "cl-8.services.research-4@dinis",
+          "evidence": "partly met: site/deliveries/F-0003/briefing.pdf byte-identical to the checked PDF (sha256 6143e265), vault and replicate.md in requests/F-0003/delivery/; replicate.md tried by the critic (review/replicate-try.md, a2d332e): the build replicates exactly, 56 of 58 quotes confirmed by direct fetch, S5's 2 since confirmed in its Crossref abstract (sources.json); gap: no delivery repository yet, to follow the new naming (as for F-0002)"
         }
       ],
       "feedback": [
@@ -720,7 +732,8 @@
           "commit": "",
           "source": "cl-8.services.conductor's session, event f299f4a3, 2026-12-04T17:23Z"
         }
-      ]
+      ],
+      "needs_dinis": "Sign off F-0003 (PDF 8e0ee99, sha256 6143e265, and deck)."
     },
     {
       "id": "f-0004-partner-pack",
