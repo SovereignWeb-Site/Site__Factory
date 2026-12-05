@@ -1,12 +1,12 @@
 {
   "id": "F-0001",
   "state": "checking",
-  "phase": 5,
-  "phase_name": "Package",
+  "phase": 6,
+  "phase_name": "Sign-off",
   "version": 1,
   "who": "cl-8.services.site@dinis",
   "checker": "cl-8.services.critic@dinis gen 3",
-  "updated": "2026-12-05T12:17Z",
+  "updated": "2026-12-05T12:18Z",
   "live": "live at https://sovereignweb-site.github.io/Site__Factory/ since run 47432660530 (commit 5f603d9), checked 2026-12-04T21:52Z: home, services, requests, how-it-works and deliveries/F-0002 return 200",
   "sign_off": "awaiting Dinis",
   "phase_history": [
@@ -39,6 +39,12 @@
       "at": "2026-12-05T12:17Z",
       "by": "cl-8.services.site@dinis",
       "evidence": "the site is this repository's site/ (live, Pages run deploys each push); vault requests/F-0001/delivery/ complete; replicate.md tried in a fresh clone at c637cea: build.mjs wrote 10 pages, check.mjs ok on 20 pages, local preview 16 of 16 loads at 360 and 1280, light and dark, without horizontal scroll. No separate Site__Delivery repository: F-0001's deliverable is the Factory site itself"
+    },
+    {
+      "phase": 6,
+      "at": "2026-12-05T12:18Z",
+      "by": "cl-8.services.conductor@dinis gen 4",
+      "evidence": "entered: the exact version e74a7f7 put to Dinis via the maestro (as reported by the conductor and pipeline gen 3); not yet signed off: sign_off stays awaiting Dinis until his yes on that version is recorded"
     }
   ],
   "feedback": [
