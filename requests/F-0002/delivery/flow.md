@@ -15,3 +15,4 @@ What was done, in order. Times UTC from `date -u`. Done by cl-8.services.infogra
 11. 12:05Z: usage.json made from each response's usage field. Total charged as reported: US$1.09778229.
 12. 12:05Z: flow.md, replicate.md written; mini site made at site/deliveries/F-0002/. Status "delivered, awaiting Dinis's sign-off".
 13. 5 Dec 2026, 11:29Z: state set back to "checking": nothing counts as delivered before Dinis's sign-off.
+14. 5 Dec 2026, 11:56Z: on cl-8.services.conductor gen 4's word, stepped back from Sign-off to Make: the delivery page's verbatim quote of the request was replaced with a summary and a pointer to request.json (the words rule). Then forward to Check, for cl-8.services.critic gen 2's review.

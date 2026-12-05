@@ -37,7 +37,7 @@ Written at 11:55Z, 5 Dec 2026, after the fact (the studio phases started at 11:5
 
 ## Consent and privacy
 - [x] Consent records: nobody is named or shown in the infographics. The SVG for the workflow says that Dinis Cruz signs off deliveries, as requests/README.md does.
-- [ ] No words of Dinis in any file outside request.json `words` and consent.json: NOT met. The page site/deliveries/F-0002/index.html, section "The request", quotes his request verbatim (request.json has no `public_words`). The rest (flow.md, scripts, prompts, commit messages, SVGs) was checked: none carries his words. tools/check.mjs does not catch the page. Fixing it changes the published page, so it waits for the conductor's word (rule 3: back to Make, then Check).
+- [x] No words of Dinis in any file outside request.json `words` and consent.json: met since 5 Dec. The delivery page's verbatim quote of the request was replaced with a summary and a pointer to request.json, on the conductor's word. The rest (flow.md, scripts, prompts, commit messages, SVGs) was checked: none carries his words. tools/check.mjs does not test for this.
 
 ## Not in this version
 - A delivery repository, a mini site from the delivery template, and sign-off.json: after F-0012 to F-0015's repositories.

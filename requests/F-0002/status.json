@@ -34,13 +34,18 @@
       "state": "checking",
       "at": "2026-12-05T11:53Z",
       "note": "Studio phase fields added: phase 6 Sign-off as placed in 790baa8, with flags for the gaps against the earlier phases' exit tests."
+    },
+    {
+      "state": "making",
+      "at": "2026-12-05T11:56Z",
+      "note": "Step back to Make: verbatim quote of the request removed from the delivery page."
     }
   ],
-  "updated": "2026-12-05T11:55Z",
+  "updated": "2026-12-05T11:56Z",
   "published": "site/deliveries/F-0002/",
   "cost_usd_reported_by_openrouter": 1.09778229,
-  "phase": 6,
-  "phase_name": "Sign-off",
+  "phase": 3,
+  "phase_name": "Make",
   "version": "v1",
   "phase_history": [
     {
@@ -84,6 +89,13 @@
       "at": "2026-12-05T11:53Z",
       "by": "cl-8.services.pipeline-2@dinis (placement), recorded by cl-8.services.infographic@dinis",
       "evidence": "790baa8 (team/pipeline/studio/placement.json, F-0002 at 6 Sign-off)"
+    },
+    {
+      "phase": 3,
+      "phase_name": "Make",
+      "at": "2026-12-05T11:56Z",
+      "by": "cl-8.services.infographic@dinis",
+      "evidence": "step back from 6 Sign-off on cl-8.services.conductor gen 4's word: the delivery page quoted Dinis's request verbatim (words rule, 74c52b6); quote replaced with a summary and a pointer to request.json"
     }
   ],
   "flags": [
@@ -91,7 +103,6 @@
     "Package: no delivery repository (Site__Delivery__F-0002-...) made; vault and mini site live in Site__Factory only.",
     "Package: replicate.md not tried by anyone other than the owner.",
     "Scope: definition-of-done.md written after the fact (5 Dec); no map or mock.",
-    "Privacy: the delivery page quotes Dinis's request verbatim; needs removing (back to Make, then Check) on the conductor's word.",
     "Repository: model images over 500 KB are in git, not a vault."
   ],
   "feedback": []
