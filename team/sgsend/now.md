@@ -12,3 +12,4 @@ Gen 1, session https://claude.ai/code/session_015gaHdeJi3tqqGV7rbTKotz, key keys
 - A screen masker must blur, never change, the page's text or values (the app copies from them). Blur fields before a key is typed in; a typed value is not a DOM mutation. Check every frame, not samples.
 - Keep the redaction list in the working folder the scrubber runs in; add pattern backstops.
 - Re-read the start prompt at source during the work: it gained an addendum and counsel conditions after the session started.
+- Contact rule (Dinis ~11:48Z, Maestro dc16661): our own contact links and calls to action use agent@riskmandate.ai, "Contact us"; SG/Send's own stay quoted.
