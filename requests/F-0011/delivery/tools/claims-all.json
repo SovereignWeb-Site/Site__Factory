@@ -1,0 +1,646 @@
+[
+[
+"S01-q1",
+"KoobrikLabs, home page",
+"koobriklabs.com",
+"https://koobriklabs.com/",
+"AI software, strategy and implementation for creative companies."
+],
+[
+"S01-q2",
+"KoobrikLabs, home page",
+"koobriklabs.com",
+"https://koobriklabs.com/",
+"One team for your AI and the IT underneath it, run by people who have run creative companies."
+],
+[
+"S02-q1",
+"KoobrikLabs, pricing page",
+"koobriklabs.com",
+"https://koobriklabs.com/pricing/",
+"scripts, briefs and client data stay in accounts you control"
+],
+[
+"S03-q1",
+"Kartel, security page",
+"www.kartel.ai",
+"https://www.kartel.ai/security/",
+"AI generation runs entirely within client-isolated infrastructure"
+],
+[
+"S03-q2",
+"Kartel, security page",
+"www.kartel.ai",
+"https://www.kartel.ai/security/",
+"All deliverables are client-owned IP"
+],
+[
+"S03-q3",
+"Kartel, security page",
+"www.kartel.ai",
+"https://www.kartel.ai/security/",
+"LoRA models are client IP"
+],
+[
+"S04-q1",
+"Contender, Shadowbox page",
+"wearecontender.ai",
+"https://wearecontender.ai/shadowbox",
+"Shadowbox is private AI generation with today's top models, running on secure GPUs and storage that are only yours."
+],
+[
+"S05-q1",
+"Contender, pricing page",
+"wearecontender.ai",
+"https://wearecontender.ai/pricing",
+"custom models your brand owns"
+],
+[
+"S06-q1",
+"Contender, studio page",
+"wearecontender.ai",
+"https://wearecontender.ai/studio",
+"Directed, not automated"
+],
+[
+"S07-q1",
+"Comfy blog, Forward Deployed Creatives (4 Sep 2026)",
+"blog.comfy.org",
+"https://blog.comfy.org/p/forward-deployed-creatives",
+"Comfy experts embedded with your team, building the workflows inside your environment, and training your team to own it!"
+],
+[
+"S07-q2",
+"Comfy blog, Forward Deployed Creatives (4 Sep 2026)",
+"blog.comfy.org",
+"https://blog.comfy.org/p/forward-deployed-creatives",
+"the workflow(s) are delivered and they’re yours!"
+],
+[
+"S08-q1",
+"Vidia, home page",
+"www.vidia.tools",
+"https://www.vidia.tools/",
+"Vidia is a studio turning open AI research into tools that anyone can build on."
+],
+[
+"S08-q2",
+"Vidia, home page",
+"www.vidia.tools",
+"https://www.vidia.tools/",
+"Locally on your GPU or on any cloud."
+],
+[
+"S08-q3",
+"Vidia, home page",
+"www.vidia.tools",
+"https://www.vidia.tools/",
+"queueing, live progress, GPU orchestration"
+],
+[
+"S09-q1",
+"AInVFX, consulting page",
+"www.ainvfx.com",
+"https://www.ainvfx.com/consulting/",
+"AI consulting for VFX and animation studios"
+],
+[
+"S09-q2",
+"AInVFX, consulting page",
+"www.ainvfx.com",
+"https://www.ainvfx.com/consulting/",
+"open-source or commercial"
+],
+[
+"S10-q1",
+"Emergent, services page",
+"www.emergent.solutions",
+"https://www.emergent.solutions/services",
+"Emergent Studio is the turn-key creative and integration services arm of Emergent."
+],
+[
+"S10-q2",
+"Emergent, services page",
+"www.emergent.solutions",
+"https://www.emergent.solutions/services",
+"edge system commissioning"
+],
+[
+"S11-q1",
+"Ophelin, agencies and studios page",
+"ophelin.com",
+"https://ophelin.com/solutions/agencies/",
+"White-label AI for your clients"
+],
+[
+"S11-q2",
+"Ophelin, agencies and studios page",
+"ophelin.com",
+"https://ophelin.com/solutions/agencies/",
+"Workflow optimization with AI"
+],
+[
+"S12-q1",
+"Ophelin, enterprise page",
+"ophelin.com",
+"https://ophelin.com/solutions/enterprise/",
+"flexible deployment options"
+],
+[
+"S13-q1",
+"PopTech Studio, AI agency page",
+"poptechstudio.ai",
+"https://poptechstudio.ai/services/ai-agency/",
+"custom AI agents, agentic workflows and business process automation"
+],
+[
+"S14-q1",
+"Launchcodex, white-label services for agencies",
+"launchcodex.com",
+"https://launchcodex.com/services/partnerships/white-label-services-for-agencies/",
+"White label marketing, dev, and AI services for modern agencies"
+],
+[
+"S14-q2",
+"Launchcodex, white-label services for agencies",
+"launchcodex.com",
+"https://launchcodex.com/services/partnerships/white-label-services-for-agencies/",
+"We deliver source files, exports, and notes."
+],
+[
+"S14-q3",
+"Launchcodex, white-label services for agencies",
+"launchcodex.com",
+"https://launchcodex.com/services/partnerships/white-label-services-for-agencies/",
+"Automated checks for brand consistency, accessibility, and platform specs"
+],
+[
+"S15-q1",
+"DEV.co, for marketing agencies",
+"dev.co",
+"https://dev.co/marketing-agencies",
+"A development partner built for how agencies actually work."
+],
+[
+"S15-q2",
+"DEV.co, for marketing agencies",
+"dev.co",
+"https://dev.co/marketing-agencies",
+"Senior engineers, fixed scope, code you own."
+],
+[
+"S16-q1",
+"Superside, AI creative partner",
+"superside.com",
+"https://superside.com/ai-creative-partner",
+"Superside fuses next-gen AI and top global talent to bring your biggest ideas to life."
+],
+[
+"S17-q1",
+"AI Digital, Labs announcement",
+"aidigital.com",
+"https://aidigital.com/blog/ai-digital-unveils-dual-engine-ai-model----already-live-already-delivering",
+"AI Digital Labs is the consulting and innovation arm of AI Digital"
+],
+[
+"S17-q2",
+"AI Digital, Labs announcement",
+"aidigital.com",
+"https://aidigital.com/blog/ai-digital-unveils-dual-engine-ai-model----already-live-already-delivering",
+"The Labs help agencies and brands accelerate AI adoption through strategy, enablement, and production-grade innovation."
+],
+[
+"S18-q1",
+"Razorfish, Beta Lab",
+"www.razorfish.com",
+"https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/",
+"an innovation hub that explores the intersection of new ideas and emerging technologies"
+],
+[
+"S18-q2",
+"Razorfish, Beta Lab",
+"www.razorfish.com",
+"https://www.razorfish.com/what-we-do/products-and-platforms/beta-lab/",
+"The CIP has created custom agents modeled after character personas"
+],
+[
+"S19-q1",
+"Monks, home page",
+"www.monks.com",
+"https://www.monks.com/",
+"AI embedded across your business, from strategy to scale"
+],
+[
+"S19-q2",
+"Monks, home page",
+"www.monks.com",
+"https://www.monks.com/",
+"Your always-on agents for last-mile intelligence"
+],
+[
+"S20-q1",
+"WPP Open",
+"www.wpp.com",
+"https://www.wpp.com/open",
+"WPP Open is the pioneering agentic marketing platform that transforms how marketing operates end to end"
+],
+[
+"S20-q2",
+"WPP Open",
+"www.wpp.com",
+"https://www.wpp.com/open",
+"Powered by AI agents that work across your entire marketing process"
+],
+[
+"S21-q1",
+"Bridged Media, home page",
+"bridged.media",
+"https://bridged.media",
+"providing decision frameworks, operating systems, and measurement practices"
+],
+[
+"S21-q2",
+"Bridged Media, home page",
+"bridged.media",
+"https://bridged.media",
+"We've released an open-source library of AI agents developed in collaboration with over 100 news publishers."
+],
+[
+"S21-q3",
+"Bridged Media, home page",
+"bridged.media",
+"https://bridged.media",
+"Reduce external dependency over time"
+],
+[
+"S22-q1",
+"Lyzr, private GPT for media",
+"www.lyzr.ai",
+"https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+"Global publishers and broadcast networks rely on Lyzr to power their AI strategies securely"
+],
+[
+"S22-q2",
+"Lyzr, private GPT for media",
+"www.lyzr.ai",
+"https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+"Deploy on-premise or in your private cloud (VPC) for maximum data security and control."
+],
+[
+"S22-q3",
+"Lyzr, private GPT for media",
+"www.lyzr.ai",
+"https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+"prevents vendor lock-in to a single ecosystem or provider."
+],
+[
+"S22-q4",
+"Lyzr, private GPT for media",
+"www.lyzr.ai",
+"https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+"Automate repetitive tasks and integrate AI directly into your existing tools."
+],
+[
+"S22-q5",
+"Lyzr, private GPT for media",
+"www.lyzr.ai",
+"https://www.lyzr.ai/private-gpt/chatgpt-for-media/",
+"Create autonomous agents for research, drafting, summarization, and content localization tasks."
+],
+[
+"S23-q1",
+"Fueled (10up), Bringing AI to Rolling Stone",
+"fueled.com",
+"https://fueled.com/blog/bringing-ai-to-rolling-stone/",
+"our open-source AI toolkit for WordPress"
+],
+[
+"S24-q1",
+"Sourcefabric blog, open-source tools for newsrooms (mid-year 2026)",
+"www.sourcefabric.org",
+"https://www.sourcefabric.org/blog/7-essential-open-source-tools-for-modern-newsrooms-mid-year-2026-4mk3ka4y",
+"Because it is self-hosted, newsrooms can adapt it to their own processes without relying on proprietary systems."
+],
+[
+"S25-q1",
+"Bright Sites, home page",
+"www.brightsites.co.uk",
+"https://www.brightsites.co.uk/",
+"Flow, AI-powered CMS"
+],
+[
+"S25-q2",
+"Bright Sites, home page",
+"www.brightsites.co.uk",
+"https://www.brightsites.co.uk/",
+"Seamlessly integrate AI into your newsroom while automating boring, repetitive tasks"
+],
+[
+"S26-q1",
+"Symbolic, home page",
+"www.symbolic.ai",
+"https://www.symbolic.ai/",
+"Symbolic is an AI publishing platform for newsrooms, corporate communications teams, and publishers."
+],
+[
+"S27-q1",
+"FT Strategies, home page",
+"www.ftstrategies.com",
+"https://www.ftstrategies.com/",
+"Build the data, AI and technological capabilities required to drive innovation and growth."
+],
+[
+"S27-q2",
+"FT Strategies, home page",
+"www.ftstrategies.com",
+"https://www.ftstrategies.com/",
+"Unlike traditional consultancies, we are a unique blend of media practitioners and strategy experts."
+],
+[
+"S28-q1",
+"Agentic Giants, custom AI software engineering",
+"www.agenticgiants.com",
+"https://www.agenticgiants.com/services/custom-ai-software-engineering",
+"Your repo, your infra, your IP: a senior squad ships alongside your team."
+],
+[
+"S28-q2",
+"Agentic Giants, custom AI software engineering",
+"www.agenticgiants.com",
+"https://www.agenticgiants.com/services/custom-ai-software-engineering",
+"inside your own cloud boundary"
+],
+[
+"S28-q3",
+"Agentic Giants, custom AI software engineering",
+"www.agenticgiants.com",
+"https://www.agenticgiants.com/services/custom-ai-software-engineering",
+"All code, models, prompts, eval sets, and docs are yours"
+],
+[
+"S28-q4",
+"Agentic Giants, custom AI software engineering",
+"www.agenticgiants.com",
+"https://www.agenticgiants.com/services/custom-ai-software-engineering",
+"git pushing to your GitHub org from week one"
+],
+[
+"S28-q5",
+"Agentic Giants, custom AI software engineering",
+"www.agenticgiants.com",
+"https://www.agenticgiants.com/services/custom-ai-software-engineering",
+"same CI checks, same deployment pipeline"
+],
+[
+"S29-q1",
+"Kinisys, home page",
+"www.kinisys.in",
+"https://www.kinisys.in/",
+"using specialized AI agent fleets under senior engineer review"
+],
+[
+"S29-q2",
+"Kinisys, home page",
+"www.kinisys.in",
+"https://www.kinisys.in/",
+"Production deploy on your cloud"
+],
+[
+"S29-q3",
+"Kinisys, home page",
+"www.kinisys.in",
+"https://www.kinisys.in/",
+"100% of the IP is yours"
+],
+[
+"S29-q4",
+"Kinisys, home page",
+"www.kinisys.in",
+"https://www.kinisys.in/",
+"Code in your GitHub from commit one"
+],
+[
+"S29-q5",
+"Kinisys, home page",
+"www.kinisys.in",
+"https://www.kinisys.in/",
+"Automated tests & CI/CD"
+],
+[
+"S29-q6",
+"Kinisys, home page",
+"www.kinisys.in",
+"https://www.kinisys.in/",
+"AI agents do the building"
+],
+[
+"S30-q1",
+"Ability AI, home page",
+"www.ability.ai",
+"https://www.ability.ai/",
+"Trinity, open source under Apache 2.0, deployed by your own team."
+],
+[
+"S30-q2",
+"Ability AI, home page",
+"www.ability.ai",
+"https://www.ability.ai/",
+"Leave with them running on a platform you own"
+],
+[
+"S30-q3",
+"Ability AI, home page",
+"www.ability.ai",
+"https://www.ability.ai/",
+"For integrators and agencies, with us behind every install."
+],
+[
+"S31-q1",
+"Ability AI, agents for marketing",
+"www.ability.ai",
+"https://www.ability.ai/agents-for-marketing",
+"14 specialized subagents for parallel task execution"
+],
+[
+"S32-q1",
+"Ingram Technologies, agents page",
+"ingram.tech",
+"https://ingram.tech/agents",
+"They run on Ingram Cloud, our EU platform, or inside your own stack."
+],
+[
+"S33-q1",
+"DataRoot Labs, home page",
+"datarootlabs.com",
+"https://datarootlabs.com/",
+"Form a dedicated DRL team that works with your technical leads and priorities."
+],
+[
+"S33-q2",
+"DataRoot Labs, home page",
+"datarootlabs.com",
+"https://datarootlabs.com/",
+"Production MLOps and LLM operations"
+],
+[
+"S34-q1",
+"MagenticLabs (Magna Search Group), how we work",
+"magnasearchgroup.com",
+"https://magnasearchgroup.com/labs/how-we-work/",
+"Some companies want AI results without building an AI team."
+],
+[
+"S34-q2",
+"MagenticLabs (Magna Search Group), how we work",
+"magnasearchgroup.com",
+"https://magnasearchgroup.com/labs/how-we-work/",
+"running software inside your environment"
+],
+[
+"S35-q1",
+"Leadsourcing, home page",
+"leadsourcing.co",
+"https://leadsourcing.co/",
+"The AI Engine Room We build the engine. Your team runs it."
+],
+[
+"S35-q2",
+"Leadsourcing, home page",
+"leadsourcing.co",
+"https://leadsourcing.co/",
+"You keep everything we build"
+],
+[
+"S40-q1",
+"IT Jobs Watch, Machine Learning Engineer (UK)",
+"www.itjobswatch.co.uk",
+"https://www.itjobswatch.co.uk/jobs/uk/machine%20learning%20engineer.do",
+"The median Machine Learning Engineer salary in the UK is £70,000 per year, according to job vacancies posted during the 6 months leading to 4 December 2026."
+],
+[
+"S41-q1",
+"Incumbently, machine learning engineer salary (Nov 2026)",
+"www.incumbently.com",
+"https://www.incumbently.com/research/machine-learning-engineer-salary",
+"The median salary midpoint in machine learning engineer job postings is $205,000"
+],
+[
+"S42-q1",
+"Ashby, 2026 Talent Trends Report, recruiting operations benchmarks",
+"www.ashbyhq.com",
+"https://www.ashbyhq.com/talent-trends-report/reports/recruiting-operations-benchmarks-talent-trends?view=full",
+"technical jobs take a median 75 days to first fill compared to 60 days for business roles"
+],
+[
+"S43-q1",
+"AI Labour Market Survey 2025 (Gardiner & Theobald for DSIT, 28 Jan 2026)",
+"assets.publishing.service.gov.uk",
+"https://assets.publishing.service.gov.uk/media/6960ef384343a0da370869b7/AI_Labour_Market_Survey_2025_report.pdf",
+"35% of organisations had AI vacancies they identified as hard to fill"
+],
+[
+"S43-q2",
+"AI Labour Market Survey 2025 (Gardiner & Theobald for DSIT, 28 Jan 2026)",
+"assets.publishing.service.gov.uk",
+"https://assets.publishing.service.gov.uk/media/6960ef384343a0da370869b7/AI_Labour_Market_Survey_2025_report.pdf",
+"97% of respondents surveyed identified at least one gap in skills in the AI labour market."
+],
+[
+"S44-q1",
+"Artificial intelligence adoption research 2026 (UK government, 29 Oct 2026)",
+"assets.publishing.service.gov.uk",
+"https://assets.publishing.service.gov.uk/media/6ae202189bca21f1c5036e99/artificial-intelligence-adoption-research-report-2026.pdf",
+"Among businesses that had adopted AI, the most commonly selected barriers were limited skills, expertise or knowledge in using AI (67%)"
+],
+[
+"S44-q2",
+"Artificial intelligence adoption research 2026 (UK government, 29 Oct 2026)",
+"assets.publishing.service.gov.uk",
+"https://assets.publishing.service.gov.uk/media/6ae202189bca21f1c5036e99/artificial-intelligence-adoption-research-report-2026.pdf",
+"AI adoption was most likely through purchase of external software or ready-to-use systems"
+],
+[
+"S45-q1",
+"MIT NANDA, The GenAI Divide: State of AI in Business 2025 (July 2025, preliminary; mirror copy)",
+"intelligengroup.com",
+"https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf",
+"In our sample, external partnerships with learning-capable, customized tools reached deployment ~67% of the time, compared to ~33% for internally built tools."
+],
+[
+"S45-q2",
+"MIT NANDA, The GenAI Divide: State of AI in Business 2025 (July 2025, preliminary; mirror copy)",
+"intelligengroup.com",
+"https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf",
+"these figures reflect self-reported outcomes and may not account for all confounding variables"
+],
+[
+"S45-q3",
+"MIT NANDA, The GenAI Divide: State of AI in Business 2025 (July 2025, preliminary; mirror copy)",
+"intelligengroup.com",
+"https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf",
+"95% of organizations are getting zero return"
+],
+[
+"S45-q4",
+"MIT NANDA, The GenAI Divide: State of AI in Business 2025 (July 2025, preliminary; mirror copy)",
+"intelligengroup.com",
+"https://intelligengroup.com/MIT_State_of_AI_2025_Report.pdf",
+"Top performers reported average timelines of 90 days from pilot to full implementation. Enterprises, by comparison, took nine months or longer."
+],
+[
+"S46-q1",
+"Intelligent CIO, reporting Gartner (5 Aug 2024)",
+"www.intelligentcio.com",
+"https://www.intelligentcio.com/north-america/2024/08/05/gartner-predicts-30-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025/",
+"At least 30% of generative AI (GenAI) projects will be abandoned after proof of concept by the end of 2025"
+],
+[
+"S46-q2",
+"Intelligent CIO, reporting Gartner (5 Aug 2024)",
+"www.intelligentcio.com",
+"https://www.intelligentcio.com/north-america/2024/08/05/gartner-predicts-30-of-generative-ai-projects-will-be-abandoned-after-proof-of-concept-by-end-of-2025/",
+"ranging from US$5 million to US$20 million"
+],
+[
+"S47-q1",
+"Reuters Institute, Journalism and Technology Trends and Predictions 2026",
+"reutersinstitute.politics.ox.ac.uk",
+"https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-01/Newman%20-%20Trends%20and%20Predictions%202026%20FINAL.pdf",
+"around half (53%) identifying challenges in either attracting product people who can help define the right solutions, or the technical and design talent to deliver them"
+],
+[
+"S48-q1",
+"FT Strategies and WAN-IFRA, Future Newsrooms Study 2026",
+"www.ftstrategies.com",
+"https://www.ftstrategies.com/hubfs/PDF%20documents/FT%20Strategies%20%26%20WAN-IFRA%20%26%20Arc%20XP%20%7C%20Future%20Newsroom%20Study.pdf",
+"The top three barriers to AI adoption are skills gaps (61%)"
+],
+[
+"S49-q1",
+"Forrester press release (24 Jun 2026)",
+"www.forrester.com",
+"https://www.forrester.com/press-newsroom/forrester-nine-in-10-us-marketing-agencies-use-ai-to-cut-costs-at-the-expense-of-creativity/",
+"Nine in 10 agencies use generative AI, and half use agentic AI for marketing execution."
+],
+[
+"S49-q2",
+"Forrester press release (24 Jun 2026)",
+"www.forrester.com",
+"https://www.forrester.com/press-newsroom/forrester-nine-in-10-us-marketing-agencies-use-ai-to-cut-costs-at-the-expense-of-creativity/",
+"For AI agents specifically, lack of expertise (54%) and data infrastructure gaps (51%) further complicate adoption."
+],
+[
+"S50-q1",
+"IBM newsroom (17 Jun 2026)",
+"newsroom.ibm.com",
+"https://newsroom.ibm.com/2026-06-17-ibm-study-limited-control-and-rising-dependencies-leave-enterprises-exposed-in-the-age-of-ai",
+"71% of respondents say switching their primary AI vendor or model would be difficult"
+],
+[
+"S51-q1",
+"Zapier, AI vendor lock-in survey (undated page)",
+"zapier.com",
+"https://zapier.com/blog/ai-vendor-lock-in-survey/",
+"81% say they're at least a little concerned about their organization's dependency on specific AI vendors"
+]
+]

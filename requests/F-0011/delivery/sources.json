@@ -410,7 +410,8 @@
       "found_by": "own",
       "quotes": [
         "The median Machine Learning Engineer salary in the UK is £70,000 per year, according to job vacancies posted during the 6 months leading to 4 December 2026."
-      ]
+      ],
+      "note": "The page date is rolling (\"the 6 months leading to\" the day it is read): 4 December 2026 when read; a later check shows that day's date and may show a different figure. Rechecked 5 December 2026: figure unchanged (review/replicate-try.md)."
     },
     {
       "id": "S41",
@@ -432,7 +433,8 @@
       "quotes": [
         "technical jobs take a median 75 days to first fill compared to 60 days for business roles"
       ],
-      "note": "Ashby is an applicant tracking vendor; data from its customers. Not specific to AI roles. The quote is the chart's alt text; the body text agrees: technical roles take longer to fill than business roles (about 15 days)."
+      "note": "Ashby is an applicant tracking vendor; data from its customers. Not specific to AI roles. The quote is the chart's alt text; the body text agrees: technical roles take longer to fill than business roles (about 15 days).",
+      "quote_location": "alt text of a chart image (/images/03.png), not visible page text; a text search of the rendered page will not find it (check the image alt attribute)"
     },
     {
       "id": "S43",

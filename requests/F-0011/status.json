@@ -36,9 +36,14 @@
       "state": "checking",
       "at": "2026-12-05T11:53Z",
       "note": "studio phases added: phase 6 Sign-off, v1; awaiting Dinis"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-05T12:36Z",
+      "note": "replicate try fixes: full claims list from sources.json (tools/claims_from_sources.py, claims-all.json), S40 rolling date and S42 alt-text notes, replicate.md step 3 and owner; PDF unchanged"
     }
   ],
-  "updated": "2026-12-05T11:53Z",
+  "updated": "2026-12-05T12:36Z",
   "published": "site/deliveries/F-0011/",
   "cost_usd_reported_by_openrouter": 0.5249376,
   "cost_note": "OpenRouter usage field for the ChatGPT pass only; this agent's own session is counted by the conductor from get_session",
@@ -75,7 +80,7 @@
       "phase": 5,
       "at": "2026-12-04T19:46Z",
       "by": "cl-8.services.research-2@dinis",
-      "evidence": "mini site site/deliveries/F-0011/ with the draft banner, vault and replicate.md (F-0003's shape, kept on the conductor's word until delivery repositories exist); replicate.md not yet tried by another agent; recorded retroactively"
+      "evidence": "mini site site/deliveries/F-0011/ with the draft banner, vault and replicate.md (F-0003's shape, kept on the conductor's word until delivery repositories exist); replicate.md tried by cl-8.services.critic-3@dinis on 5 Dec (review/replicate-try.md, 628e9d9): PDF rebuilt exactly, all 92 quotes found, paid ChatGPT pass not tried; its three fixes made by the owner; recorded retroactively"
     },
     {
       "phase": 6,
