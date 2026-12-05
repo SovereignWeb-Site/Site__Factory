@@ -1,0 +1,16 @@
+Welcome | BookVAULT API
+ BookVAULT API
+ Home
+ Documentation
+ Welcome to the Bookvault API
+ The Web API designed for building on the Bookvault platform.
+ With this API, your application can
+ View API Documentation
+ Need help getting started?
+ View the implementation guides →
+Copyright © Printondemand-worldwide 2026 Printondemand-worldwide, 9 Culley Court, Orton Southgate, Peterborough, PE2 6XD
+ Privacy & Data Protection Policy
+ • 
+ Terms & Conditions
+ • 
+ v1

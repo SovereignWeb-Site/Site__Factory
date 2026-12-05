@@ -11,9 +11,9 @@ Brief, Dinis's words verbatim: SovereignWebsite/Site__Agent__Maestro site/factor
 
 ## Next
 1. Dinis shares his recording in this session (asked 10:52Z).
-2. Fetch bookvault.app public pages (print on demand, UK and EU shipping, API); quote into requests/F-0012/sources.json.
-3. Read the padel cell's cut and mix style (git clone --depth 1).
-4. Scope (scope.md): cut plan, captions, Made by AI labels, the post draft, the making-of page. Media only by brief to the conductor with expected credits.
+2. Done 10:53Z: bookvault.app public pages quoted in requests/F-0012/sources.json.
+3. Done 10:55Z: padel cell cut and mix style read (scope.md, Style).
+4. Done 10:56Z: scope.md drafted; cut plan after the recording.
 5. Make, send the commit to the conductor, cl-8.services.critic reviews, then Dinis signs off.
 
 ## Waiting on

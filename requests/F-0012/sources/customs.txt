@@ -1,0 +1,125 @@
+How Do Customs, Duties and Taxes Work With Bookvault UK?
+ Skip to content
+ English
+ Show submenu for translations
+ More support
+ Open main navigation
+ Close main navigation
+ English
+ Show submenu for translations
+ More support
+ Go to Bookvault
+ Go to Bookvault
+ How Can We Help?
+There are no suggestions because the search field is empty.
+ Help Center
+ Shipping
+ International Shipping & Compliance
+How Do Customs, Duties and Taxes Work With Bookvault UK?
+Learn how customs, duties and taxes are handled when Bookvault UK ships books internationally, including DDU/DAP, DDP and IOSS for EU orders.
+When an order is shipped internationally from Bookvault UK, customs duties and local taxes may apply depending on the destination, order value and shipping method used.
+What does DDU or DAP mean?
+With DDU/DAP shipping, any applicable customs duties, taxes or courier brokerage charges are not prepaid before the order is dispatched.
+The recipient may therefore be asked to pay these charges when the shipment reaches its destination.
+Does Bookvault UK offer DDP?
+Yes.
+Bookvault now supports DDP (Delivered Duty Paid) for eligible international shipments.
+With DDP, applicable duties and taxes are settled upfront rather than being collected from the recipient when the parcel is delivered.
+This can help avoid unexpected customs charges on delivery, particularly where the seller has already collected the relevant tax from the customer at checkout.
+What about orders being sent to the EU?
+If you're regularly selling to customers in Europe, you may also use an IOSS number where applicable.
+If VAT has already been charged to your customer through your eCommerce store, your IOSS details can be added to your Bookvault account and passed through with eligible shipments.
+This helps prevent the customer being charged the same VAT again when the order arrives.
+For instructions, see How Do I Add and Use My IOSS Code With Bookvault?
+When can't IOSS be used?
+IOSS does not apply where:
+the commercial value of the order is greater than €150
+the order is being sent to a business
+In these situations, the appropriate customs and tax treatment will depend on the shipment method and destination.
+Will my customer always have to pay customs charges?
+Not necessarily.
+Whether customs duties or taxes apply depends on factors including:
+destination country
+order value
+applicable local tax rules
+whether the shipment is sent using DDP or DDU/DAP
+whether a valid IOSS number is being used for an eligible EU order
+With DDP, applicable duties and taxes are paid upfront.
+With DDU/DAP, the recipient may instead be asked to pay applicable charges when the parcel is delivered.
+ All about Bookvault
+ Using Bookvault
+ FAQs
+ Library & Titles
+ Managing Titles
+ ISBNs
+ Proof & Setup
+ Files
+ File Setup
+ Uploading & Validation
+ Fonts
+ Images and Colour
+ Templates
+ Proofing
+ Production & Orders
+ Production
+ Proof Copies
+ Production Times & Availability
+ Print Quality & Finished Books
+ Placing & Managing Orders
+ Order Status & Problems
+ Fulfilment & Bulk Orders
+ Shipping
+ Delivery & Tracking
+ Shipping Costs & Options
+ International Shipping & Compliance
+ Distribution
+ Getting Started
+ Amazon
+ ISBN & Metadata
+ Retailers & Bookshops
+ Sales & Payments
+ TGBBS
+ Gardners
+ Selling Direct
+ Getting Started
+ Bookvault Shop
+ Shopify
+ Wix
+ WooCommerce
+ Payhip
+ Fourthwall
+ API
+ Products & Fulfilment
+ Troubleshooting
+ BookvaultBespoke
+ Getting Started
+ Foiling
+ Endpapers
+ Sprayed Edges
+ Box Sets & Slipcases
+ Global Printing
+ General
+ United States
+ Canada
+ Australia
+ Bookvault Publishing
+ Getting Started
+ Publishing Process
+ Pricing & Plans
+ Plans & Subscriptions
+ Fees & Costs
+ Payment Methods
+ Quote Tool
+ Your Bookvault Account
+ Getting Started
+ Account Details
+ Team & Users
+ Payments & Billing
+ Support
+ Tax
+ US Sales Tax
+ IOSS
+ UK VAT
+ Regulations
+ International Regulations
+Copyright © 2026, COPYTECH (UK) LTD T/A Printondemand-worldwide

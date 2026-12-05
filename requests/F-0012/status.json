@@ -16,9 +16,15 @@
       "at": "2026-12-05T10:52Z",
       "by": "cl-8.services.bookvault@dinis gen 1",
       "note": "set up (key 6e2f24d); waiting for Dinis's recording in the owner session"
+    },
+    {
+      "state": "scoping",
+      "at": "2026-12-05T10:56Z",
+      "by": "cl-8.services.bookvault@dinis gen 1",
+      "note": "sources.json (bookvault.app public pages, quotes checked) and scope.md drafted; cut plan waits for the recording"
     }
   ],
-  "updated": "2026-12-05T10:52Z",
+  "updated": "2026-12-05T10:56Z",
   "owner_session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
   "waiting_on": "Dinis: the recorded video, in https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb"
 }
