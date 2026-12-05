@@ -100,7 +100,7 @@
       "id": "10-expert-founders",
       "secs": 5,
       "theme": "dark",
-      "kicker": "The expert founders",
+      "kicker": "From the SGit newsroom",
       "head": "The next startups will be built by the people who know the problem.",
       "cite": "newsroom.sgit.ai/articles/the-expert-founders.html",
       "src": "newsroom",
@@ -115,7 +115,7 @@
       "small": "3-day free trial (up to 2 hours of audio)",
       "labels": [
         "Screens and words from audio-genius.com",
-        "Made by AI agents, approved by people"
+        "Made by AI agents, checked by people"
       ],
       "src": "home"
     }

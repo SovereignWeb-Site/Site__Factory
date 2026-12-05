@@ -5,13 +5,13 @@
   "base_url": "https://sovereignweb-site.github.io/Site__Factory/deliveries/F-0013/",
   "factory_url": "https://sovereignweb-site.github.io/Site__Factory/",
   "repository": "https://github.com/SovereignWeb-Site/Site__Factory/tree/dev/requests/F-0013",
-  "result_intro": "The first cut: eleven cards, every word on them quoted from audio-genius.com or the SGit newsroom, the screens the site's own. Silent until Dinis chooses a track.",
+  "result_intro": "v2: eleven cards, every word on them quoted from audio-genius.com or the SGit newsroom, the screens the site's own. Silent until Dinis chooses a track.",
   "result": [
     {
-      "file": "result/audio-genius-reel-v1.mp4",
+      "file": "result/audio-genius-reel-v2.mp4",
       "kind": "video",
-      "title": "Audio Genius reel, first cut (v1)",
-      "preview": "result/reel-v1-poster.jpg",
+      "title": "Audio Genius reel, v2",
+      "preview": "result/reel-v2-poster.jpg",
       "alt": "The reel's first frame: Audio Genius, Turn audio into a finished transcript faster.",
       "caption": "1080x1920, 30 fps, 58.5 s, silent. Screens and words from audio-genius.com.",
       "width": 1080,

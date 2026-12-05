@@ -9,3 +9,5 @@
 7. **Cards** (src/cards.json, src/render-cards.js): eleven 1080x1920 cards, one accent colour from the site; two cards carry the site's own screens (outputs/run-01-site-captures).
 8. **Reel** (src/make-reel.py): push-in on each card, 0.4 s fades, end card still; silent v1.
 9. **Next**: music briefs (prompts/) to the conductor, for the media agents; cl-8.services.critic reviews; Dinis listens and decides.
+10. **Takedown** (11:14Z, fc10155): the Factory's Pages went live and the page showed Dinis's dictated brief, with private remarks; the page and the draft reel were removed, the brief's words redacted here (cl-8.services.critic).
+11. **v2**: the critic's small fixes: "checked by people" until Dinis's yes, "From the SGit newsroom" on card 10, scope.md brought in line. v1 kept in outputs/run-02-cards-v1, marked superseded.
