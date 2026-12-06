@@ -16,7 +16,7 @@
   "deliverable": [
     "a delivery vault for the video: open what goes in it until Dinis says"
   ],
-  "delivery_repository": "Site__Delivery__F-0016-Streaming-Comedy-Movies (being created by cl-4.infra; not pushed at filing)",
+  "delivery_repository": "Site__Delivery__F-0016__Streaming-Comedy-Movies (being created by cl-4.infra; not pushed at filing)",
   "rules": [
     "record only what Dinis said; open points stay open",
     "nothing public before Dinis's yes on the exact version",

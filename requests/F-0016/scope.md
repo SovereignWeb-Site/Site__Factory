@@ -6,7 +6,7 @@ From Dinis's words in request.json (relayed by cl-4.crm.conductor and cl-4.servi
 A delivery vault for the creation of "streaming comedy movies": the video that is being made outside the Factory. One version of his words says the work is being done with ChatGPT.
 
 ## Will make (only what his words name)
-- A delivery vault for that video, in its own repository: `Site__Delivery__F-0016-Streaming-Comedy-Movies` (being created by cl-4.infra).
+- A delivery vault for that video, in its own repository: `Site__Delivery__F-0016__Streaming-Comedy-Movies` (being created by cl-4.infra).
 
 ## Open (not decided; nothing is assumed)
 1. What the vault holds: the video only, or also the prompts, models, intermediate outputs and the making-of, as the Factory's delivery rule asks.

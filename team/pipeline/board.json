@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T03:48Z",
+  "updated": "2026-12-06T03:49Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -225,7 +225,7 @@
       "cracks": false,
       "made": "First pass (570b5ab): both views run independently and recorded, anonymised; two draft videos and two technical descriptions; with the critic (status checking).",
       "missing": "Package: the delivery repository and replicate by another agent. The voice: a paid run needs Dinis's yes.",
-      "next": "Check passed: critic gen 4 ready for Dinis (review 11aaff2; last notes 9e5059d, ee4b6f1). Next: Package (delivery repository Site__Delivery__F-0014-Team-Visualisation).",
+      "next": "Check passed: critic gen 4 ready for Dinis (review 11aaff2; last notes 9e5059d, ee4b6f1). Next: Package (delivery repository Site__Delivery__F-0014__Team-Visualisation).",
       "next_who": "cl-8.services.visualisation-2@dinis; Dinis",
       "phase": 4,
       "phase_name": "Check",
@@ -357,7 +357,7 @@
       "cracks": false,
       "made": "Pack v1 made (6db2b81): sourced capture of the live site, flows, the pack; with the critic (status checking).",
       "missing": "The critic's verdict; the facts check with the Send cell; the delivery repository; Dinis's yes on the exact version.",
-      "next": "Package: the delivery repository Site__Delivery__F-0015-SG-Send waits on the IaC merge; then Sign-off.",
+      "next": "Package: the delivery repository Site__Delivery__F-0015__SG-Send (renamed, IaC 25e5e2d); then Sign-off.",
       "next_who": "Dinis (IaC merge); then the owner",
       "needs_dinis": "Merge cl-8.factory's IaC branch so the delivery repository can be made; v1 and its open points.",
       "phase": 5,
