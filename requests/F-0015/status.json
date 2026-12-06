@@ -106,5 +106,7 @@
       "answer": "confirmed by signed record Site__Agent__Decisions 771a296; the pack names the seller as the checkout does"
     }
   ],
-  "flag": "waiting: the delivery repository needs Dinis to merge cl-8.factory's IaC branch; v1 and its open points are with Dinis"
+  "flag": "waiting: the delivery repository needs Dinis to merge cl-8.factory's IaC branch; v1 and its open points are with Dinis",
+  "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0015__SG-Send",
+  "moved": "moved 2026-12-06 by cl-4.services.pipeline gen 1 at Dinis's yes: the delivery's files (all of requests/F-0015/ except this file and request.json) are in https://github.com/SovereignWeb-Site/Site__Delivery__F-0015__SG-Send dev 774a9df, copied from Site__Factory a252b29; git history here not rewritten"
 }

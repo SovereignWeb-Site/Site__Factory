@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T14:25Z",
+  "updated": "2026-12-06T14:27Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -357,7 +357,7 @@
       "conductor": "cl-8.services.conductor@dinis gen 4",
       "state": "package",
       "cracks": false,
-      "made": "Pack v1 made (6db2b81): sourced capture of the live site, flows, the pack; with the critic (status checking).",
+      "made": "Pack v1 made (6db2b81): sourced capture of the live site, flows, the pack; with the critic (status checking). The delivery's files moved to Site__Delivery__F-0015__SG-Send (774a9df) on 6 Dec; Site__Factory keeps request.json and status.json.",
       "missing": "The critic's verdict; the facts check with the Send cell; the delivery repository; Dinis's yes on the exact version.",
       "next": "Package: the delivery repository Site__Delivery__F-0015__SG-Send (renamed, IaC 25e5e2d); then Sign-off.",
       "next_who": "Dinis (IaC merge); then the owner",
@@ -420,7 +420,8 @@
           "summary": "seller: the legal entity is the company named at the checkout",
           "answer": "confirmed by signed record Site__Agent__Decisions 771a296; the pack names the seller as the checkout does"
         }
-      ]
+      ],
+      "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0015__SG-Send"
     },
     {
       "id": "streaming-comedy-movies",
