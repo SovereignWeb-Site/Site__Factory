@@ -1,1 +1,0 @@
-Replaced by run-2 after cl-8.services.critic's review (09c448c): clipped end card, loading screen, letters not shared across the two videos.

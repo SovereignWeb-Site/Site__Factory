@@ -29,5 +29,7 @@
   "board_id": "summit-visualisation",
   "status": "making",
   "updated": "2026-12-05T11:32Z",
-  "owner_session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB"
+  "owner_session": "https://claude.ai/code/session_015gaHdarNghcMS2WabocXRB",
+  "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation",
+  "moved": "moved 2026-12-06 by cl-4.services.pipeline gen 1 at Dinis's yes: the delivery's files (all of requests/F-0014/ except this file and request.json) are in https://github.com/SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation dev 9f7f30c, copied from Site__Factory 0f0e9c4; git history here not rewritten"
 }
