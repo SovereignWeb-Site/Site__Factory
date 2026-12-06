@@ -1,0 +1,36 @@
+{
+  "id": "F-0022",
+  "state": "asked",
+  "who": "AgileCell__Studio__Workshop (assigned by cl-4.services.conductor gen 2 at Dinis's word)",
+  "conductor": "cl-4.services.conductor@dinis gen 2 (session_015gaHdcGCRTfgHtEbsosheY)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-06T15:02Z",
+      "by": "Dinis Cruz",
+      "note": "typed in cl-4.services.conductor gen 2's session, relayed"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-06T15:03Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "filed at the conductor's ask"
+    }
+  ],
+  "updated": "2026-12-06T15:03Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-06T15:03Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "evidence": "request filed, requests/F-0022/request.json (Dinis's words relayed by cl-4.services.conductor gen 2; name withheld)"
+    }
+  ],
+  "feedback": [],
+  "waiting_on": "Dinis: which tracks and assets, where, length and channels; the person: a consent record; the Workshop: scope",
+  "flag": "name withheld until a consent record; open: which tracks and assets, where they are, consent, length and channels"
+}

@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T14:30Z",
+  "updated": "2026-12-06T15:03Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -649,6 +649,41 @@
           "answer": "recorded in request.json (words_3, input) and scope.md"
         }
       ]
+    },
+    {
+      "id": "composer-promo",
+      "group": "videos and music",
+      "request": "F-0022",
+      "title": "Promo for a composer and arranger (name withheld until consent is recorded)",
+      "asked": "Promo for a composer and arranger (whose website we made): a promo of him as composer and arranger, and a video clip of his work, from his already published music and assets.",
+      "source": "Dinis in cl-4.services.conductor gen 2's session, about 15:02Z 6 Dec, relayed; recorded in requests/F-0022",
+      "asked_by": "Dinis Cruz",
+      "owner": "AgileCell__Studio__Workshop",
+      "owner_session": "",
+      "conductor": "cl-4.services.conductor@dinis gen 2",
+      "state": "asked",
+      "cracks": false,
+      "made": "Nothing yet: request filed.",
+      "missing": "A consent record; which published tracks and assets, and where; length and channels; scope from the Workshop.",
+      "next": "The Workshop scopes the two parts; Dinis names the tracks and assets; a consent record from the person.",
+      "next_who": "AgileCell__Studio__Workshop; Dinis",
+      "needs_dinis": "Which published tracks and assets, where they are, length and channels; the consent record.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "name withheld until a consent record; open: which tracks and assets, where they are, consent, length and channels",
+      "done_means": "open until Scope: (a) a composer and arranger promo and (b) a video clip, from his published work, with his consent, signed off by Dinis at the exact version.",
+      "version": 1,
+      "phase_entered": "2026-12-06T15:03Z",
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-06T15:03Z",
+          "by": "cl-4.services.pipeline@dinis gen 1",
+          "evidence": "request filed, requests/F-0022/request.json (Dinis's words relayed by cl-4.services.conductor gen 2; name withheld)"
+        }
+      ],
+      "feedback": []
     },
     {
       "id": "padel-tracking-video",

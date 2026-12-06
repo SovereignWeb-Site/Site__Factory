@@ -1,0 +1,38 @@
+{
+  "id": "F-0022",
+  "service": "promo video",
+  "title": "Promo for a composer and arranger (name withheld)",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-06T15:02Z",
+  "asked_note": "about 15:02Z, typed, relayed by cl-4.services.conductor gen 2",
+  "words": "So another cell that I would like, or delivery that I would like us to work on, is I want to create a promo for [name withheld], which we already have done the website for. [A sentence on how he is related to Dinis withheld.] And he already published quite a chunk of it. So we can actually take some music. So I think we can do a promo of both him as a composer and arranger, but also one of like do a kind of a video clip of what he's doing.",
+  "words_note": "Dinis's words as relayed, verbatim except two spans: the person's name, and one sentence on how he is related to Dinis that also names him as having assets to use. Withheld because no consent record covers naming him in this repository (CLAUDE.md: name no private person without consent). The full words are at source: cl-4.services.conductor gen 2's session (session_015gaHdcGCRTfgHtEbsosheY), about 15:02Z 6 Dec, and its message to this session at 15:03Z.",
+  "source": "Dinis Cruz in cl-4.services.conductor gen 2's session (session_015gaHdcGCRTfgHtEbsosheY), about 15:02Z 6 Dec 2026, typed; relayed verbatim to this session at 15:03Z. No signed record yet.",
+  "public_words": false,
+  "public_summary": "Promo for a composer and arranger (whose website we made): a promo of him as composer and arranger, and a video clip of his work, from his already published music and assets.",
+  "topic": "videos and music",
+  "asker_kind": "dinis",
+  "input": "the person's already published music and assets (which, and where, open); his website, made earlier by the Factory's agents (repository named in the conductor's message, not repeated here while the name is withheld)",
+  "deliverable": [
+    "(a) a promo of him as a composer and arranger",
+    "(b) a video clip of his work"
+  ],
+  "open": [
+    "which published tracks and assets",
+    "where they are",
+    "a consent record from him (naming, use of his music and image)",
+    "length and channels"
+  ],
+  "rules": [
+    "name withheld everywhere public until a consent record covers it",
+    "only his already published music and assets, as Dinis says; nothing else",
+    "nothing public before Dinis's yes on the exact version",
+    "no paid generation without a quote and Dinis's yes"
+  ],
+  "owner": "AgileCell__Studio__Workshop (assigned by cl-4.services.conductor gen 2 at Dinis's word)",
+  "conductor": "cl-4.services.conductor@dinis gen 2",
+  "filed_by": "cl-4.services.pipeline@dinis gen 1",
+  "board_id": "composer-promo",
+  "status": "requested",
+  "updated": "2026-12-06T15:03Z"
+}
