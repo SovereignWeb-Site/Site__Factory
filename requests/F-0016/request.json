@@ -1,0 +1,32 @@
+{
+  "id": "F-0016",
+  "service": "delivery vault (video)",
+  "title": "Streaming Comedy Movies: a delivery vault for a video being made elsewhere",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-06T03:37Z",
+  "asked_note": "about 03:37Z to 03:50Z 6 Dec 2026; times as the relaying agents gave them; not read at source by this agent",
+  "words": "I need a new delivery which could be probably the F0016, which is a delivery vault for the creation of streaming top comedy. Actually, streaming comedy movies, you can call that. So that's the video that we're creating on the other side.",
+  "words_other_version": "I also need one for a piece of work I'm doing with ChatGPT ... F0016, which is a delivery vault for the creation of ... streaming comedy movies ... So that's the video that we're creating on the other side.",
+  "source": "Dinis Cruz in cl-4.crm.conductor's session (session_015gaHdbCdadytR9EjE8f6TB), about 03:50Z 6 Dec, relayed verbatim to this session by cl-4.crm.conductor at 03:39Z (words); and as handed over by cl-4.services.conductor gen 1 (session_015gaHdb3HmLGC89s6FhSJmR) at 03:43Z, about 03:37Z (words_other_version, its ellipses kept). No signed record yet.",
+  "public_words": false,
+  "public_summary": "A delivery vault for a streaming comedy movies video that Dinis is making outside the Factory.",
+  "topic": "videos and music",
+  "asker_kind": "dinis",
+  "input": "open: the video and its materials come from the work Dinis is doing outside the Factory (one version of his words names ChatGPT); nothing received yet",
+  "deliverable": [
+    "a delivery vault for the video: open what goes in it until Dinis says"
+  ],
+  "delivery_repository": "Site__Delivery__F-0016-Streaming-Comedy-Movies (being created by cl-4.infra; not pushed at filing)",
+  "rules": [
+    "record only what Dinis said; open points stay open",
+    "nothing public before Dinis's yes on the exact version",
+    "no paid generation without a quote and his yes",
+    "no invented price, customer, figure or claim; no private person named without consent"
+  ],
+  "owner": "open (the maker is the work outside the Factory; the vault keeper not yet named)",
+  "conductor": "cl-4.services.conductor@dinis gen 1",
+  "filed_by": "cl-4.services.pipeline@dinis gen 1",
+  "board_id": "streaming-comedy-movies",
+  "status": "requested",
+  "updated": "2026-12-06T03:44Z"
+}

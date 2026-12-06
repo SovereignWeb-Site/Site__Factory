@@ -1,0 +1,36 @@
+{
+  "id": "F-0016",
+  "state": "asked",
+  "who": "cl-4.services.pipeline@dinis gen 1 (filed); owner open",
+  "conductor": "cl-4.services.conductor@dinis gen 1 (session_015gaHdb3HmLGC89s6FhSJmR)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-06T03:37Z",
+      "by": "Dinis Cruz",
+      "note": "asked in cl-4.crm.conductor's session, relayed"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-06T03:44Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "filed at cl-4.services.conductor gen 1's ask (03:43Z)"
+    }
+  ],
+  "updated": "2026-12-06T03:44Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-06T03:44Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "evidence": "request filed, requests/F-0016/request.json (Dinis's words relayed by cl-4.crm.conductor and cl-4.services.conductor gen 1)"
+    }
+  ],
+  "feedback": [],
+  "waiting_on": "Dinis: what goes in the vault, the material and where it comes from, who keeps it; cl-4.infra: the delivery repository",
+  "flag": "open: what the vault holds and who keeps it (Dinis); delivery repository being made by cl-4.infra"
+}
