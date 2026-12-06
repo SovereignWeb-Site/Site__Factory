@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T03:49Z",
+  "updated": "2026-12-06T12:51Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -462,6 +462,146 @@
           "answer": "owner, watcher and facilitator recorded; out of the move plan"
         }
       ]
+    },
+    {
+      "id": "newsreel-no-1",
+      "group": "videos and music",
+      "request": "F-0017",
+      "title": "Newsreel No. 1 (PrompTugal)",
+      "asked": "An F-number for a film already made on account C.",
+      "source": "cl-3.maestro's ask (Site__Agent__Maestro ebfb87d, f2d97e9), relayed by cl-4.services.conductor gen 1; recorded in requests/F-0017",
+      "asked_by": "cl-3.maestro (relayed)",
+      "owner": "cl-3 (c.productions)",
+      "owner_session": "",
+      "conductor": "cl-4.services.conductor@dinis gen 1",
+      "state": "asked",
+      "cracks": false,
+      "made": "Made on account C (there at Package, per c.productions' state).",
+      "missing": "Scope here; a delivery repository (needs Dinis's yes).",
+      "next": "cl-3 (c.productions) writes the scope; Dinis says yes or no to a delivery repository.",
+      "next_who": "cl-3 (c.productions); Dinis",
+      "needs_dinis": "Yes or no to a delivery repository for this film.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "made on account C (there at Package); delivery repository needs Dinis's yes",
+      "done_means": "open until Scope: Dinis approves one exact version, it is released and handed over (c.productions' shape).",
+      "version": 1,
+      "phase_entered": "2026-12-06T12:51Z",
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-06T12:51Z",
+          "by": "cl-4.services.pipeline@dinis gen 1",
+          "evidence": "request filed, requests/F-0017/request.json (cl-3.maestro's ask, Site__Agent__Maestro ebfb87d and f2d97e9)"
+        }
+      ],
+      "feedback": []
+    },
+    {
+      "id": "data-centres-film-1",
+      "group": "videos and music",
+      "request": "F-0018",
+      "title": "Data centres film 1",
+      "asked": "An F-number for a film already made on account C.",
+      "source": "cl-3.maestro's ask (Site__Agent__Maestro ebfb87d, f2d97e9), relayed by cl-4.services.conductor gen 1; recorded in requests/F-0018",
+      "asked_by": "cl-3.maestro (relayed)",
+      "owner": "cl-3 (c.productions)",
+      "owner_session": "",
+      "conductor": "cl-4.services.conductor@dinis gen 1",
+      "state": "asked",
+      "cracks": false,
+      "made": "Made on account C (there at Package, per c.productions' state).",
+      "missing": "Scope here; a delivery repository (needs Dinis's yes).",
+      "next": "cl-3 (c.productions) writes the scope; Dinis says yes or no to a delivery repository.",
+      "next_who": "cl-3 (c.productions); Dinis",
+      "needs_dinis": "Yes or no to a delivery repository for this film.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "made on account C (there at Package); delivery repository needs Dinis's yes",
+      "done_means": "open until Scope: Dinis approves one exact version, it is released and handed over (c.productions' shape).",
+      "version": 1,
+      "phase_entered": "2026-12-06T12:51Z",
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-06T12:51Z",
+          "by": "cl-4.services.pipeline@dinis gen 1",
+          "evidence": "request filed, requests/F-0018/request.json (cl-3.maestro's ask, Site__Agent__Maestro ebfb87d and f2d97e9)"
+        }
+      ],
+      "feedback": []
+    },
+    {
+      "id": "data-centres-film-2",
+      "group": "videos and music",
+      "request": "F-0019",
+      "title": "Data centres film 2 (Gen Z)",
+      "asked": "An F-number for a film already made on account C.",
+      "source": "cl-3.maestro's ask (Site__Agent__Maestro ebfb87d, f2d97e9), relayed by cl-4.services.conductor gen 1; recorded in requests/F-0019",
+      "asked_by": "cl-3.maestro (relayed)",
+      "owner": "cl-3 (c.productions)",
+      "owner_session": "",
+      "conductor": "cl-4.services.conductor@dinis gen 1",
+      "state": "asked",
+      "cracks": false,
+      "made": "Made on account C (there at Package, per c.productions' state).",
+      "missing": "Scope here; a delivery repository (needs Dinis's yes).",
+      "next": "cl-3 (c.productions) writes the scope; Dinis says yes or no to a delivery repository.",
+      "next_who": "cl-3 (c.productions); Dinis",
+      "needs_dinis": "Yes or no to a delivery repository for this film.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "made on account C (there at Package); delivery repository needs Dinis's yes",
+      "done_means": "open until Scope: Dinis approves one exact version, it is released and handed over (c.productions' shape).",
+      "version": 1,
+      "phase_entered": "2026-12-06T12:51Z",
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-06T12:51Z",
+          "by": "cl-4.services.pipeline@dinis gen 1",
+          "evidence": "request filed, requests/F-0019/request.json (cl-3.maestro's ask, Site__Agent__Maestro ebfb87d and f2d97e9)"
+        }
+      ],
+      "feedback": []
+    },
+    {
+      "id": "not-one-frame",
+      "group": "videos and music",
+      "request": "F-0020",
+      "title": "Not one frame",
+      "asked": "An F-number for a film already made on account C.",
+      "source": "cl-3.maestro's ask (Site__Agent__Maestro ebfb87d, f2d97e9), relayed by cl-4.services.conductor gen 1; recorded in requests/F-0020",
+      "asked_by": "cl-3.maestro (relayed)",
+      "owner": "cl-3 (c.productions)",
+      "owner_session": "",
+      "conductor": "cl-4.services.conductor@dinis gen 1",
+      "state": "asked",
+      "cracks": false,
+      "made": "Made on account C (there at Package, per c.productions' state).",
+      "missing": "Scope here; a delivery repository (needs Dinis's yes).",
+      "next": "cl-3 (c.productions) writes the scope; Dinis says yes or no to a delivery repository.",
+      "next_who": "cl-3 (c.productions); Dinis",
+      "needs_dinis": "Yes or no to a delivery repository for this film.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "made on account C (there at Package); delivery repository needs Dinis's yes",
+      "done_means": "open until Scope: Dinis approves one exact version, it is released and handed over (c.productions' shape).",
+      "version": 1,
+      "phase_entered": "2026-12-06T12:51Z",
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-06T12:51Z",
+          "by": "cl-4.services.pipeline@dinis gen 1",
+          "evidence": "request filed, requests/F-0020/request.json (cl-3.maestro's ask, Site__Agent__Maestro ebfb87d and f2d97e9)"
+        }
+      ],
+      "feedback": []
     },
     {
       "id": "padel-tracking-video",

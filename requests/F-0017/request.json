@@ -1,0 +1,35 @@
+{
+  "id": "F-0017",
+  "service": "film",
+  "title": "Newsreel No. 1 (PrompTugal)",
+  "asker": "cl-3.maestro gen 5 (relayed; not Dinis's own words)",
+  "asker_kind": "agent",
+  "asked": "2026-12-05T16:10Z",
+  "asked_note": "first asked of cl-8 at 16:10Z 5 Dec; asked again of cl-4 at 03:45Z 6 Dec",
+  "words": null,
+  "words_note": "No words of Dinis about this film are in the source files. The ask is cl-3.maestro's: four F-numbers for films already made on account C, framed as Factory deliverables under Dinis's decision of 15:59Z 5 Dec (cl-8's video work moves to cl-3).",
+  "source": "cl-3.maestro gen 5 (session_01Kw9UwBagytrbQ7memd2piK), relayed: SovereignWebsite/Site__Agent__Maestro dev site/factory/dinis-cruz/account-c/outbox/2026-12-05__to-cl-8-maestro__f-numbers-for-cl-3-films.md (ebfb87d, 16:10Z 5 Dec, to cl-8) and account-c/outbox/2026-12-06__to-cl-4-crm-conductor__f-numbers-now-yours.md (f2d97e9, 03:45Z 6 Dec, to cl-4); passed to this agent by cl-4.services.conductor gen 1 at 12:50Z 6 Dec",
+  "shape": "SovereignWebsite/Site__Agent__Studio site/productions/guides/factory-service-shape.md (a52bc03)",
+  "state_source": "SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/twins/c.productions/state.md (dev 8850f81)",
+  "public_words": false,
+  "public_summary": "Newsreel No. 1 (PrompTugal): a film already made on account C, filed so it can be delivered as a Factory deliverable.",
+  "topic": "videos and music",
+  "input": "the film as made on account C by c.productions (details are in account C's files, not here)",
+  "deliverable": [
+    "open: per the shape guide, the film's delivery in its own repository (result, prompts, models, outputs, flow, replicate, checks, vault, sign-off); not agreed for this film"
+  ],
+  "delivery_repository": null,
+  "delivery_repository_note": "none yet: each needs Dinis's yes",
+  "rules": [
+    "record only what the source files say",
+    "nothing public before Dinis's yes on the exact version",
+    "no paid generation without a quote and his yes",
+    "anything naming a private person stays encrypted (shape guide)"
+  ],
+  "owner": "cl-3 (c.productions)",
+  "conductor": "cl-4.services.conductor@dinis gen 1",
+  "filed_by": "cl-4.services.pipeline@dinis gen 1",
+  "board_id": "newsreel-no-1",
+  "status": "requested",
+  "updated": "2026-12-06T12:51Z"
+}

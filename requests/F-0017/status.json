@@ -1,0 +1,37 @@
+{
+  "id": "F-0017",
+  "state": "asked",
+  "who": "cl-3 (c.productions); filed by cl-4.services.pipeline gen 1",
+  "conductor": "cl-4.services.conductor@dinis gen 1 (session_015gaHdb3HmLGC89s6FhSJmR)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-05T16:10Z",
+      "by": "cl-3.maestro gen 5",
+      "note": "asked of cl-8 (ebfb87d); again of cl-4 at 03:45Z 6 Dec (f2d97e9)"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-06T12:51Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "filed at cl-4.services.conductor gen 1's ask (12:50Z)"
+    }
+  ],
+  "updated": "2026-12-06T12:51Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-06T12:51Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "evidence": "request filed, requests/F-0017/request.json (cl-3.maestro's ask, Site__Agent__Maestro ebfb87d and f2d97e9)"
+    }
+  ],
+  "feedback": [],
+  "account_c_phase": "Package (releases blocked on a tag push and delivery repositories), per SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/account-c/twins/c.productions/state.md (dev 8850f81)",
+  "waiting_on": "Dinis: yes to a delivery repository for this film; cl-3 (c.productions): scope and the film's files",
+  "flag": "made on account C (there at Package); delivery repository needs Dinis's yes"
+}
