@@ -1,6 +1,6 @@
 # F-0021 scope: Black Hat presentation animations (draft, phase 1 Asked, due 6 Dec)
 
-From Dinis's words in request.json (relayed by cl-4.services.conductor gen 1, about 14:25Z 6 Dec 2026). Drafted by cl-4.services.pipeline@dinis gen 1. Owner: AgileCell__Studio__Workshop, assigned by the conductor at Dinis's word. Scope (phase 2) is the Workshop's to write with the conductor.
+From Dinis's words in request.json (typed between 14:16:50Z and 14:19:55Z 6 Dec 2026, relayed by cl-4.services.conductor gen 1; first relayed as about 14:25Z, corrected). Drafted by cl-4.services.pipeline@dinis gen 1. Owner: AgileCell__Studio__Workshop, assigned by the conductor at Dinis's word. Scope (phase 2) is the Workshop's to write with the conductor.
 
 ## What Dinis asked for
 - Slides with animations that introduce a few topics of his Black Hat talk: clips of about 30 seconds to 1 minute each, "full-blown" animations like the ones already made.
@@ -13,7 +13,7 @@ From Dinis's words in request.json (relayed by cl-4.services.conductor gen 1, ab
 1. The newsroom address: transcribed "newsroom.skit.ai"; possibly newsroom.sgit.ai, unconfirmed.
 2. Topic 1 wording.
 3. The talk date.
-4. The delivery repository: proposed Site__Delivery__F-0021__Black-Hat-Presentation, waits on Dinis's yes in cl-4.infra's session.
+4. The delivery repository: Site__Delivery__F-0021__Black-Hat-Presentation, prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session.
 5. How many clips, which tool draws them, voice or none.
 
 ## Will not do

@@ -3,12 +3,12 @@
   "service": "animations for a talk",
   "title": "Black Hat presentation animations",
   "asker": "Dinis Cruz",
-  "asked": "2026-12-06T14:25Z",
-  "asked_note": "about 14:25Z, dictated, relayed by the conductor",
+  "asked": "2026-12-06T14:16Z",
+  "asked_note": "typed between 14:16:50Z and 14:19:55Z, relayed by the conductor; time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed",
   "due": "2026-12-06",
   "words": "we need to do a delivery for, and this kind of needs to be done today, for the Black Hat presentation that I'm doing, which there's already a lot of information on it on the newsroom.skit.ai. There's a whole article about it. And basically what me and the other presenter agreed is that we should have some basically slides with some animations that basically just explain, you know, for a couple of the topics, which are like 30-second, almost like clips or 1-minute clips, or maybe, you know, that introduce a topic that we want to talk about. And that's fundamentally just a sort of full-blown animation like the ones we create that I would like to work on today. And one of them is to do the stuff I'm doing. The other one is, you know, sort of EU regulated superpower. The other one is around the move from OpenAI to reclassify incidents. And so actually all of these have already articles on the newsroom, and we just need to basically start creating the presentation for it, which eventually will be the video that we map out.",
   "words_2": "this is a good example of we should already have an agile cell to do this as part of the factory, where we just assign a delivery to it",
-  "source": "Dinis Cruz in cl-4.services.conductor gen 1's session (session_015gaHdb3HmLGC89s6FhSJmR), about 14:25Z 6 Dec 2026, relayed verbatim to this session at 14:18Z by the conductor's clock (dictated; transcription kept as given). No signed record yet.",
+  "source": "Dinis Cruz in cl-4.services.conductor gen 1's session (session_015gaHdb3HmLGC89s6FhSJmR), between 14:16:50Z and 14:19:55Z 6 Dec 2026 (first relayed as about 14:25Z; corrected), relayed verbatim to this session at 14:18Z by the conductor's clock (dictated; transcription kept as given). No signed record yet.",
   "public_words": false,
   "public_summary": "Short animations (about 30 seconds to 1 minute each) that introduce topics of a Black Hat talk, drawn from existing newsroom articles; the start of the presentation that becomes its video.",
   "topic": "videos and music",
@@ -36,5 +36,6 @@
   "filed_by": "cl-4.services.pipeline@dinis gen 1",
   "board_id": "black-hat-animations",
   "status": "requested",
-  "updated": "2026-12-06T14:20Z"
+  "updated": "2026-12-06T14:20Z",
+  "delivery_repository_note": "Site__Delivery__F-0021__Black-Hat-Presentation (proposed name): prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session"
 }

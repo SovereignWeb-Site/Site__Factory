@@ -7,9 +7,9 @@
   "history": [
     {
       "state": "requested",
-      "at": "2026-12-06T14:25Z",
+      "at": "2026-12-06T14:16Z",
       "by": "Dinis Cruz",
-      "note": "dictated in cl-4.services.conductor's session, relayed"
+      "note": "dictated in cl-4.services.conductor's session, relayed; time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
     },
     {
       "state": "requested",
@@ -33,5 +33,9 @@
   ],
   "feedback": [],
   "waiting_on": "Dinis: newsroom address, topic 1 wording, talk date, yes to the delivery repository; the Workshop: scope",
-  "flag": "due today (6 Dec); open: newsroom address, topic 1 wording, talk date, delivery repository (waits on Dinis's yes)"
+  "flag": "due today (6 Dec); open: newsroom address, topic 1 wording, talk date, delivery repository (waits on Dinis's yes)",
+  "corrections": [
+    "time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
+  ],
+  "delivery_repository_note": "prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session"
 }
