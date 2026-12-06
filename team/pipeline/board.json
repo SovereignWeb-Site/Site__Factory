@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T14:27Z",
+  "updated": "2026-12-06T14:30Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -130,7 +130,7 @@
       "conductor": "cl-8.services.conductor@dinis gen 4",
       "state": "package",
       "cracks": false,
-      "made": "Scoped (requests/F-0013/scope.md), sources fetched from the public site, consent recorded for the reel and its page only (consent.json); status.json (words withheld).",
+      "made": "Scoped (requests/F-0013/scope.md), sources fetched from the public site, consent recorded for the reel and its page only (consent.json); status.json (words withheld). The delivery's files moved to Site__Delivery__F-0013__Audio-Genius (9f4ddd7) on 6 Dec; Site__Factory keeps request.json and status.json.",
       "missing": "The reel, the songs, the making-of page; Dinis's yes on the exact version. Face and voice are not covered by the consent.",
       "next": "Package (v2): waits for the delivery repository from cl-8.factory; v2 already put to Dinis.",
       "next_who": "cl-8.factory; Dinis",
@@ -209,7 +209,8 @@
           "answered_by": "cl-8.services.audiogenius gen 1",
           "commit": "079a2f2"
         }
-      ]
+      ],
+      "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius"
     },
     {
       "id": "summit-visualisation",
