@@ -1,7 +1,7 @@
 {
   "id": "F-0016",
   "state": "asked",
-  "who": "cl-4.services.pipeline@dinis gen 1 (filed); owner open",
+  "who": "the ChatGPT side (owner); cl-4 watcher agent proposed, not started; cl-4.services.conductor gen 1 facilitates",
   "conductor": "cl-4.services.conductor@dinis gen 1 (session_015gaHdb3HmLGC89s6FhSJmR)",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -18,7 +18,7 @@
       "note": "filed at cl-4.services.conductor gen 1's ask (03:43Z)"
     }
   ],
-  "updated": "2026-12-06T03:44Z",
+  "updated": "2026-12-06T03:48Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -30,7 +30,15 @@
       "evidence": "request filed, requests/F-0016/request.json (Dinis's words relayed by cl-4.crm.conductor and cl-4.services.conductor gen 1)"
     }
   ],
-  "feedback": [],
-  "waiting_on": "Dinis: what goes in the vault, the material and where it comes from, who keeps it; cl-4.infra: the delivery repository",
-  "flag": "open: what the vault holds and who keeps it (Dinis); delivery repository being made by cl-4.infra"
+  "feedback": [
+    {
+      "n": 1,
+      "at": "2026-12-06T03:48Z",
+      "from": "Dinis, relayed by cl-4.services.conductor gen 1",
+      "summary": "managed on the ChatGPT side; a cl-4 agent keeps an eye on it and checks now and then, not actively involved; the conductor facilitates",
+      "answer": "owner, watcher and facilitator recorded; out of the move plan"
+    }
+  ],
+  "waiting_on": "Dinis: what the vault holds and its material; the watcher agent to be started; cl-4.infra: the delivery repository",
+  "flag": "managed on the ChatGPT side; cl-4 watcher proposed, not started; delivery repository being made by cl-4.infra"
 }

@@ -23,10 +23,15 @@
     "no paid generation without a quote and his yes",
     "no invented price, customer, figure or claim; no private person named without consent"
   ],
-  "owner": "open (the maker is the work outside the Factory; the vault keeper not yet named)",
+  "owner": "the ChatGPT side (managed there, outside the Factory)",
   "conductor": "cl-4.services.conductor@dinis gen 1",
   "filed_by": "cl-4.services.pipeline@dinis gen 1",
   "board_id": "streaming-comedy-movies",
   "status": "requested",
-  "updated": "2026-12-06T03:44Z"
+  "updated": "2026-12-06T03:48Z",
+  "words_2": "that actually is going to be managed by ChatGPT, but I think we should have an agent here to keep an eye on it. But you should not be actively involved. But actually, you should facilitate some of the things. So you should check it every now and then.",
+  "words_2_source": "Dinis Cruz in cl-4.services.conductor gen 1's session (session_015gaHdb3HmLGC89s6FhSJmR), about 03:48Z 6 Dec, relayed verbatim to this session at 03:47Z",
+  "watcher": "a cl-4 agent to keep an eye on it and check it now and then (proposed, not started)",
+  "facilitator": "cl-4.services.conductor@dinis gen 1",
+  "in_move_plan": false
 }

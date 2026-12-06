@@ -11,7 +11,7 @@ A delivery vault for the creation of "streaming comedy movies": the video that i
 ## Open (not decided; nothing is assumed)
 1. What the vault holds: the video only, or also the prompts, models, intermediate outputs and the making-of, as the Factory's delivery rule asks.
 2. Where the material comes from and how it reaches the vault (Dinis shares it; format and size).
-3. Who keeps the vault (the owner agent) and who checks it.
+3. Who keeps the vault: decided 03:48Z (request.json words_2): managed on the ChatGPT side; a cl-4 agent keeps an eye on it and checks it now and then, not actively involved (proposed, not started); cl-4.services.conductor facilitates. Out of the Factory's move plan.
 4. Whether anything is public (a page on the Factory site) and when.
 5. Whether a ChatGPT conversation is recorded in the vault, and how (the delivery rule asks for every external model and its parameters).
 

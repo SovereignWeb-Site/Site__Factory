@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T03:44Z",
+  "updated": "2026-12-06T03:48Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -428,20 +428,20 @@
       "asked": "A delivery vault for a streaming comedy movies video Dinis is making elsewhere.",
       "source": "Dinis in cl-4.crm.conductor's session, about 03:37Z to 03:50Z 6 Dec, relayed by cl-4.crm.conductor and cl-4.services.conductor gen 1; recorded in requests/F-0016",
       "asked_by": "Dinis Cruz",
-      "owner": "open",
+      "owner": "the ChatGPT side (outside the Factory)",
       "owner_session": "",
       "conductor": "cl-4.services.conductor gen 1",
       "state": "asked",
       "cracks": false,
       "made": "Nothing yet: request filed.",
-      "missing": "What goes in the vault; the material and where it comes from; who keeps it; the delivery repository.",
-      "next": "Dinis says what the vault holds; cl-4.infra makes Site__Delivery__F-0016-Streaming-Comedy-Movies; then Scope.",
-      "next_who": "Dinis; cl-4.infra; cl-4.services.conductor gen 1",
+      "missing": "What goes in the vault and its material; the watcher agent; the delivery repository.",
+      "next": "A cl-4 watcher agent checks it now and then (proposed, not started); the conductor facilitates; cl-4.infra makes the delivery repository.",
+      "next_who": "cl-4.services.conductor gen 1; cl-4.infra",
       "needs_dinis": "What the vault holds, where its material comes from, and who keeps it.",
       "phase": 1,
       "phase_name": "Asked",
       "phase_note": "",
-      "flag": "open: what the vault holds and who keeps it (Dinis); delivery repository being made by cl-4.infra",
+      "flag": "managed on the ChatGPT side; cl-4 watcher proposed, not started; delivery repository being made by cl-4.infra",
       "done_means": "open until Scope: a vault for the video, with whatever Dinis names, signed off by him.",
       "version": 1,
       "phase_entered": "2026-12-06T03:44Z",
@@ -453,7 +453,15 @@
           "evidence": "request filed, requests/F-0016/request.json (Dinis's words relayed by cl-4.crm.conductor and cl-4.services.conductor gen 1)"
         }
       ],
-      "feedback": []
+      "feedback": [
+        {
+          "n": 1,
+          "at": "2026-12-06T03:48Z",
+          "from": "Dinis, relayed by cl-4.services.conductor gen 1",
+          "summary": "managed on the ChatGPT side; a cl-4 agent keeps an eye on it and checks now and then, not actively involved; the conductor facilitates",
+          "answer": "owner, watcher and facilitator recorded; out of the move plan"
+        }
+      ]
     },
     {
       "id": "padel-tracking-video",
