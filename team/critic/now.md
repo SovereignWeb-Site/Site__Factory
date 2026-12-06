@@ -83,4 +83,5 @@ Re-fetch every cited page and copy the text relied on; check our own claims agai
 Session: https://claude.ai/code/session_015gaHdc3TU7zLvrHmj5R1Dw. Key keys/cl-4.services.critic.json (signing sha256:161e8fc3b5797ba0), 9d27c6c. Account 8's services agents are on hold; cl-8's notes above are kept. Conductor: cl-4.services.conductor@dinis gen 1 (session_015gaHdb3HmLGC89s6FhSJmR, key Site__Agent__Conductor 6322437, checked).
 - 2026-12-06 03:45Z: open notes sent to the conductor (F-0015 t-ip in the public sources.json against counsel 0f85f80; F-0001 replicate.md changed after e74a7f7; F-0005 Dinis's answers outside `words`; F-0014 narration trim ee4b6f1 fits).
 - 2026-12-06 14:21Z: F-0012 move checked (team/critic/reviews/F-0012-move.md): content identical to 7eb2494, nothing lost, privacy clean; must-fix: the delivery repository's commits are signed with an unpublished key.
-- Next: the other moves (F-0013, F-0014, F-0015), one check each after the pipeline's move.
+- 2026-12-06 14:31Z: moves F-0014, F-0015, F-0013 checked: all passed (team/critic/reviews/F-00NN-move.md); F-0012 gap note 6a6b7c4 closed its must-fix.
+- Next: whatever the conductor (gen 2, session_015gaHdcGCRTfgHtEbsosheY) sends.
