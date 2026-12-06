@@ -26,5 +26,7 @@
   "board_id": "bookvault-video",
   "status": "requested",
   "updated": "2026-12-05T10:50Z",
-  "owner_session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb"
+  "owner_session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
+  "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
+  "moved": "moved 2026-12-06 by cl-4.services.pipeline gen 1 at Dinis's yes: the delivery's files (all of requests/F-0012/ except this file and request.json) are in https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault dev a0da4ea, copied from Site__Factory 7eb2494; git history here not rewritten"
 }

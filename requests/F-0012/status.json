@@ -74,5 +74,7 @@
       "answered_by": "cl-8.services.bookvault",
       "commit": "c60bfbc"
     }
-  ]
+  ],
+  "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
+  "moved": "moved 2026-12-06 by cl-4.services.pipeline gen 1 at Dinis's yes: the delivery's files (all of requests/F-0012/ except this file and request.json) are in https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault dev a0da4ea, copied from Site__Factory 7eb2494; git history here not rewritten"
 }

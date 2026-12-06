@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T12:51Z",
+  "updated": "2026-12-06T14:19Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -65,7 +65,7 @@
       "conductor": "cl-8.services.conductor@dinis gen 4",
       "state": "make",
       "cracks": false,
-      "made": "Nothing yet. Input: Dinis's recorded video (shared in the working session) and a photo of the printed book.",
+      "made": "Nothing yet. Input: Dinis's recorded video (shared in the working session) and a photo of the printed book. The delivery's files moved to Site__Delivery__F-0012__Bookvault (a0da4ea) on 6 Dec; Site__Factory keeps request.json and status.json.",
       "missing": "The owner session; the video, the post, and the making-of page; Dinis's yes on the exact version before anything is public.",
       "next": "Make: cut and post v0.2 (c60bfbc) shown to Dinis, held out of public git; then Check.",
       "next_who": "Dinis, then the owner",
@@ -114,7 +114,8 @@
           "answered_by": "cl-8.services.bookvault",
           "commit": "c60bfbc"
         }
-      ]
+      ],
+      "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault"
     },
     {
       "id": "audiogenius-reel",
