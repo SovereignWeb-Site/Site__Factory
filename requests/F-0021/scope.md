@@ -10,7 +10,7 @@ From Dinis's words in request.json (typed between 14:16:50Z and 14:19:55Z 6 Dec 
 - Due today, 6 Dec.
 
 ## Open (nothing assumed)
-1. The newsroom address: transcribed "newsroom.skit.ai"; possibly newsroom.sgit.ai, unconfirmed.
+1. Decided (about 14:22Z, request.json words_3): the newsroom is newsroom.sgit.ai; the talk's article is https://newsroom.sgit.ai/articles/governing-autonomous-agents.html.
 2. Topic 1 wording.
 3. The talk date.
 4. The delivery repository: Site__Delivery__F-0021__Black-Hat-Presentation, prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session.

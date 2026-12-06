@@ -31,9 +31,17 @@
       "evidence": "request filed, requests/F-0021/request.json (Dinis's words relayed by cl-4.services.conductor gen 1)"
     }
   ],
-  "feedback": [],
-  "waiting_on": "Dinis: newsroom address, topic 1 wording, talk date, yes to the delivery repository; the Workshop: scope",
-  "flag": "due today (6 Dec); open: newsroom address, topic 1 wording, talk date, delivery repository (waits on Dinis's yes)",
+  "feedback": [
+    {
+      "n": 1,
+      "at": "2026-12-06T14:22Z",
+      "from": "Dinis, relayed by cl-4.services.conductor gen 1",
+      "summary": "newsroom address confirmed and the talk's article named",
+      "answer": "recorded in request.json (words_3, input) and scope.md"
+    }
+  ],
+  "waiting_on": "Dinis: topic 1 wording, talk date, yes to the delivery repository; the Workshop: scope",
+  "flag": "due today (6 Dec); open: topic 1 wording, talk date, delivery repository (waits on Dinis's yes)",
   "corrections": [
     "time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
   ],

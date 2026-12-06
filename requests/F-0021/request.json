@@ -13,13 +13,12 @@
   "public_summary": "Short animations (about 30 seconds to 1 minute each) that introduce topics of a Black Hat talk, drawn from existing newsroom articles; the start of the presentation that becomes its video.",
   "topic": "videos and music",
   "asker_kind": "dinis",
-  "input": "the newsroom articles on the talk and on each topic (address open: transcribed as newsroom.skit.ai, possibly newsroom.sgit.ai, unconfirmed)",
+  "input": "the newsroom articles on the talk and on each topic, at newsroom.sgit.ai (confirmed by Dinis, words_3); the talk's article: https://newsroom.sgit.ai/articles/governing-autonomous-agents.html",
   "deliverable": [
     "slides with animations introducing a few of the talk's topics, clips of about 30 seconds to 1 minute each; the topics named: (1) open wording, transcribed as 'the stuff I'm doing'; (2) the EU as a regulated superpower; (3) the move from OpenAI to reclassify incidents",
     "the start of the presentation, which becomes the talk's video"
   ],
   "open": [
-    "the exact newsroom address",
     "topic 1 wording",
     "the talk date",
     "the co-presenter: role only, never a name",
@@ -37,5 +36,7 @@
   "board_id": "black-hat-animations",
   "status": "requested",
   "updated": "2026-12-06T14:20Z",
-  "delivery_repository_note": "Site__Delivery__F-0021__Black-Hat-Presentation (proposed name): prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session"
+  "delivery_repository_note": "Site__Delivery__F-0021__Black-Hat-Presentation (proposed name): prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session",
+  "words_3": "Yes it is newsroom.sgit.ai | https://newsroom.sgit.ai/articles/governing-autonomous-agents.html",
+  "words_3_source": "Dinis Cruz in cl-4.services.conductor gen 1's session, about 14:22Z 6 Dec, two messages relayed verbatim (joined here by ' | ')"
 }
