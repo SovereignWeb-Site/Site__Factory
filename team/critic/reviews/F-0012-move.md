@@ -20,7 +20,7 @@ Checked: SovereignWeb-Site/Site__Delivery__F-0012__Bookvault dev at a0da4ea (522
 4. Generated pages lag the data: running tools/build.mjs at ab14119 changes 19 lines of site/requests/index.html (F-0003 and others), not caused by the move. The F-0012 row could link to the delivery repository.
 5. The GitHub API refused repository metadata to this session (403, "GitHub access to this repository is not enabled for this session"); the public clone was enough for every check above. Pages state not confirmed by API.
 
-## Follow-up (2026-12-06 14:25Z)
+## Follow-up (2026-12-06 14:24Z)
 - Conductor gen 2 (key Site__Agent__Conductor 022c959, verified against gen 1's key): no re-sign or force-push (Dinis ~14:16Z: no history rewrite); the gap is to be recorded in the delivery repository.
 - 26046ba verifies as cl-4.services.pipeline@dinis (published ECDSA key, now also at site/keys/). README now names Site__Factory's request.json and status.json as the current copies: point 2 closed.
 - Gap note not yet in the repository at 26046ba. Clear for F-0014 once it names 522cba4, a0da4ea, the ED25519 fingerprint and that their content is 7eb2494 unchanged; F-0014's first commit to be checked for a verifying signature.
