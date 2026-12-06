@@ -3,10 +3,10 @@
   "state": "made but not packaged",
   "who": "cl-8.padel-movie.conductor@dinis gen 2",
   "conductor": "cl-8.padel-movie.conductor@dinis (reports to cl-8.maestro gen 8)",
-  "missing": "Re-render the three drafts; a vault for files over 500 KB; Dinis's review; which account posts; music (no third-party music); any narration needs a coach's consent.",
+  "missing": "Re-render the three drafts; a vault for files over 500 KB; Dinis's review; which account posts (posting goes via Buffer); music (no third-party music); any narration needs a coach's consent.",
   "next": "Dinis answers digest item 10 (review, account, music, vault); then the owner re-renders and packages each as a vault plus a one-page PDF contact sheet.",
   "next_who": "Dinis, then cl-8.padel-movie.conductor gen 2",
-  "needs_dinis": "Item 10: review the three drafts, which account posts, the music, a vault for the videos.",
+  "needs_dinis": "Item 10: review the three drafts, which account posts (posting goes via Buffer), the music, a vault for the videos.",
   "sign_off": "awaiting Dinis",
   "history": [
     {
@@ -16,7 +16,7 @@
       "note": "filed from the pipeline board"
     }
   ],
-  "updated": "2026-12-06T15:03Z",
+  "updated": "2026-12-06T17:58Z",
   "phase": 3,
   "phase_name": "Make",
   "flag": "stuck: re-render needed; questions for Dinis on review, account, music, vault",

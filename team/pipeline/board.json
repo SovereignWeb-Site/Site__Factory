@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T15:03Z",
+  "updated": "2026-12-06T17:58Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -14,7 +14,7 @@
     "question for Dinis"
   ],
   "cracks_means": "made or half-made with no delivery, or no live owner, or waiting on Dinis in a session he may not return to",
-  "coverage": "Read at source: list_sessions (all pages, 4 Dec), last user and result events of the media, padel, services, factory, send, maestro and decisions sessions, and every cl-8 area's now.md and agent.json in Site__Agent__Conductor dev. Asks earlier than the pages read, and sessions outside cl-8, may be missing.",
+  "coverage": "Read at source: list_sessions (all pages, 4 Dec), last user and result events of the media, padel, services, factory, send, maestro and decisions sessions, and every cl-8 area's now.md and agent.json in Site__Agent__Conductor dev. Asks earlier than the pages read, and sessions outside cl-8, may be missing. Social posting goes out via the Buffer platform (Dinis, 17:50 UTC 6 Dec), on his word.",
   "numbering_note": "F-0004 and F-0005 are held by cl-8.services.examples (not yet on dev at 2026-12-05T11:19Z); new requests start at F-0006.",
   "items": [
     {
@@ -31,10 +31,10 @@
       "state": "made but not packaged",
       "cracks": true,
       "made": "Bandeja draft 2 (42 s), lob draft 2 (39 s), sides draft 3 (33 s), silent, wording checked by the padel cell; render code in Site__Agent__Conductor (423dad4, ef0b3fd, b229685). The MP4s lived only in gen 1's scratchpad and went when it was archived (gen 1 result d60218d7, 11:09Z).",
-      "missing": "Re-render the three drafts; a vault for files over 500 KB; Dinis's review; which account posts; music (no third-party music); any narration needs a coach's consent.",
+      "missing": "Re-render the three drafts; a vault for files over 500 KB; Dinis's review; which account posts (posting goes via Buffer); music (no third-party music); any narration needs a coach's consent.",
       "next": "Dinis answers digest item 10 (review, account, music, vault); then the owner re-renders and packages each as a vault plus a one-page PDF contact sheet.",
       "next_who": "Dinis, then cl-8.padel-movie.conductor gen 2",
-      "needs_dinis": "Item 10: review the three drafts, which account posts, the music, a vault for the videos.",
+      "needs_dinis": "Item 10: review the three drafts, which account posts (posting goes via Buffer), the music, a vault for the videos.",
       "phase": 3,
       "phase_name": "Make",
       "phase_note": "",
@@ -74,7 +74,7 @@
       "phase_name": "Make",
       "phase_note": "",
       "flag": "waiting on Dinis: first look at cut and post v0.2, and what may go into public git",
-      "done_means": "The video and post signed off, the making-of page live, the post published on his word.",
+      "done_means": "The video and post signed off, the making-of page live, the post published on his word, via Buffer.",
       "version": 1,
       "phase_entered": "2026-12-05T11:12Z",
       "phase_history": [
@@ -681,6 +681,41 @@
           "at": "2026-12-06T15:03Z",
           "by": "cl-4.services.pipeline@dinis gen 1",
           "evidence": "request filed, requests/F-0022/request.json (Dinis's words relayed by cl-4.services.conductor gen 2; name withheld)"
+        }
+      ],
+      "feedback": []
+    },
+    {
+      "id": "padel-stream-ad",
+      "group": "videos and music",
+      "request": "F-0023",
+      "title": "Public ad for a padel match streaming service at a club, and padel association data feed research",
+      "asked": "Public ad for a padel match streaming service at a club, with recent and upcoming matches; plus research on padel association data feeds (tournaments, player rankings).",
+      "source": "Dinis in cl-4.services.conductor gen 2's session, about 17:50Z 6 Dec, relayed; recorded in requests/F-0023",
+      "asked_by": "Dinis Cruz",
+      "owner": "AgileCell__Studio__Workshop",
+      "owner_session": "",
+      "conductor": "cl-4.services.conductor@dinis gen 2",
+      "state": "asked",
+      "cracks": false,
+      "made": "Nothing yet: request filed.",
+      "missing": "Which padel association; permission from the club and the streaming service; players by consent or role only; length; channels; scope from the cell.",
+      "next": "The cell scopes (a) the ad and (b) the research; Dinis names the association; permissions asked. Social posting goes via Buffer, on Dinis's word.",
+      "next_who": "AgileCell__Studio__Workshop; Dinis",
+      "needs_dinis": "Which padel association, length and channels; how permission from the club and the streaming service is to be asked.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "open: which padel association, permission from the club and the streaming service, players by consent or role only, length, channels (posting via Buffer)",
+      "done_means": "open until Scope: a public ad (with the club's and the service's permission, players by consent or role) and a sourced research note on the association's data feeds, signed off by Dinis; posted via Buffer on his word.",
+      "version": 1,
+      "phase_entered": "2026-12-06T17:58Z",
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-06T17:58Z",
+          "by": "cl-4.services.pipeline@dinis gen 1",
+          "evidence": "request filed, requests/F-0023/request.json (Dinis's words relayed by cl-4.services.conductor gen 2)"
         }
       ],
       "feedback": []

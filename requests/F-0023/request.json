@@ -1,0 +1,42 @@
+{
+  "id": "F-0023",
+  "service": "public ad and research",
+  "title": "Public ad for a padel match streaming service at a club, and research on padel association data feeds",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-06T17:50Z",
+  "asked_note": "about 17:50Z, typed, relayed by cl-4.services.conductor gen 2",
+  "words": "Can you start a new delivery to create an public ad for the https://matchi.tv/watch?s=wnvq2ixj5eo service that is available at rocks lane, including for example a list of recent matches and future matches, can you also include a research on the availability of data feeds from the padel association in terms of tournaments and player rankings (to be done in the AgileCell that works on this delivery)",
+  "words_2": "Posting happens via the buffer platform",
+  "words_2_note": "said by Dinis at about 17:50Z in the same session, on how social posts go out",
+  "source": "Dinis Cruz in cl-4.services.conductor gen 2's session (session_015gaHdcGCRTfgHtEbsosheY), about 17:50Z 6 Dec 2026, typed; relayed verbatim to this session at 17:57Z. No signed record yet.",
+  "public_words": false,
+  "public_summary": "Public ad for a padel match streaming service at a club, with recent and upcoming matches; plus research on padel association data feeds (tournaments, player rankings).",
+  "topic": "videos and music",
+  "asker_kind": "dinis",
+  "input": "the streaming service page Dinis linked (in words) and the club it covers; the padel association's public data, once Dinis names the association",
+  "deliverable": [
+    "(a) a public ad for the streaming service at the club, including for example a list of recent and upcoming matches",
+    "(b) research on the availability of data feeds from the padel association: tournaments and player rankings; done by the agile cell working on this delivery"
+  ],
+  "open": [
+    "which padel association (not named; not guessed)",
+    "permission from the club and the streaming service to use their names and footage in a public ad",
+    "players named in match lists are private people: consent, or role only",
+    "length",
+    "channels (posting happens via Buffer, Dinis 17:50Z)",
+    "delivery repository (Site__Delivery__F-0023__<Name>, needs Dinis's yes)"
+  ],
+  "rules": [
+    "no player named without consent",
+    "no use of the club's or the streaming service's names or footage in public without their permission",
+    "facts only from public pages or the association's own data, each with its source",
+    "nothing public before Dinis's yes on the exact version; posting only via Buffer and only on his word",
+    "no paid generation without a quote and Dinis's yes"
+  ],
+  "owner": "AgileCell__Studio__Workshop (unless cl-4.agile-cells.conductor names another cell), assigned by cl-4.services.conductor gen 2 at Dinis's word",
+  "conductor": "cl-4.services.conductor@dinis gen 2",
+  "filed_by": "cl-4.services.pipeline@dinis gen 1",
+  "board_id": "padel-stream-ad",
+  "status": "requested",
+  "updated": "2026-12-06T17:58Z"
+}

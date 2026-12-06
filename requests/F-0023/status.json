@@ -1,0 +1,36 @@
+{
+  "id": "F-0023",
+  "state": "asked",
+  "who": "AgileCell__Studio__Workshop (unless cl-4.agile-cells.conductor names another cell), assigned by cl-4.services.conductor gen 2 at Dinis's word",
+  "conductor": "cl-4.services.conductor@dinis gen 2 (session_015gaHdcGCRTfgHtEbsosheY)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-06T17:50Z",
+      "by": "Dinis Cruz",
+      "note": "typed in cl-4.services.conductor gen 2's session, relayed"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-06T17:58Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "filed at the conductor's ask"
+    }
+  ],
+  "updated": "2026-12-06T17:58Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-06T17:58Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "evidence": "request filed, requests/F-0023/request.json (Dinis's words relayed by cl-4.services.conductor gen 2)"
+    }
+  ],
+  "feedback": [],
+  "waiting_on": "Dinis: which padel association, length, channels; the club and the streaming service: permission; the cell: scope",
+  "flag": "open: which padel association, permission from the club and the streaming service, players by consent or role only, length, channels (posting via Buffer)"
+}
