@@ -1,0 +1,37 @@
+{
+  "id": "F-0021",
+  "state": "asked",
+  "who": "AgileCell__Studio__Workshop (assigned by cl-4.services.conductor gen 1 at Dinis's word)",
+  "conductor": "cl-4.services.conductor@dinis gen 1 (session_015gaHdb3HmLGC89s6FhSJmR)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-06T14:25Z",
+      "by": "Dinis Cruz",
+      "note": "dictated in cl-4.services.conductor's session, relayed"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-06T14:20Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "filed at the conductor's ask"
+    }
+  ],
+  "updated": "2026-12-06T14:20Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "due": "2026-12-06",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-06T14:20Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "evidence": "request filed, requests/F-0021/request.json (Dinis's words relayed by cl-4.services.conductor gen 1)"
+    }
+  ],
+  "feedback": [],
+  "waiting_on": "Dinis: newsroom address, topic 1 wording, talk date, yes to the delivery repository; the Workshop: scope",
+  "flag": "due today (6 Dec); open: newsroom address, topic 1 wording, talk date, delivery repository (waits on Dinis's yes)"
+}

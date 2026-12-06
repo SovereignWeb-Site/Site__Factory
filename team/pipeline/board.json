@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T14:19Z",
+  "updated": "2026-12-06T14:20Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -600,6 +600,41 @@
           "at": "2026-12-06T12:51Z",
           "by": "cl-4.services.pipeline@dinis gen 1",
           "evidence": "request filed, requests/F-0020/request.json (cl-3.maestro's ask, Site__Agent__Maestro ebfb87d and f2d97e9)"
+        }
+      ],
+      "feedback": []
+    },
+    {
+      "id": "black-hat-animations",
+      "group": "videos and music",
+      "request": "F-0021",
+      "title": "Black Hat presentation animations",
+      "asked": "Short animations introducing topics of a Black Hat talk, from existing newsroom articles; due today.",
+      "source": "Dinis in cl-4.services.conductor gen 1's session, about 14:25Z 6 Dec, relayed; recorded in requests/F-0021",
+      "asked_by": "Dinis Cruz",
+      "owner": "AgileCell__Studio__Workshop",
+      "owner_session": "",
+      "conductor": "cl-4.services.conductor@dinis gen 1",
+      "state": "asked",
+      "cracks": false,
+      "made": "Nothing yet: request filed.",
+      "missing": "Scope from the Workshop; the newsroom address; topic 1 wording; the talk date; a delivery repository.",
+      "next": "The Workshop scopes the clips from the newsroom articles; Dinis confirms the open points and the delivery repository.",
+      "next_who": "AgileCell__Studio__Workshop; Dinis",
+      "needs_dinis": "The newsroom address, topic 1 wording, the talk date, and yes to the delivery repository.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "due today (6 Dec); open: newsroom address, topic 1 wording, talk date, delivery repository (waits on Dinis's yes)",
+      "done_means": "open until Scope: a few short topic animations for the talk, signed off by Dinis at the exact version.",
+      "version": 1,
+      "phase_entered": "2026-12-06T14:20Z",
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-06T14:20Z",
+          "by": "cl-4.services.pipeline@dinis gen 1",
+          "evidence": "request filed, requests/F-0021/request.json (Dinis's words relayed by cl-4.services.conductor gen 1)"
         }
       ],
       "feedback": []
