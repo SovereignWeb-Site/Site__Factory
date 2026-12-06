@@ -58,3 +58,7 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 2026-12-05 12:46Z: F-0003 at Package (research gen 4, 6f0e1f8): Check passed 12:45Z (critic gen 4); gap: no delivery repository. Put to Dinis via the maestro. Counts: Scope 2, Make 2, Check 2, Package 4, Sign-off 5.
 - 2026-12-05 12:55Z: F-0014 Check re-entered for run 5 (0390e18, makers by role only), still with critic gen 4.
 - 2026-12-05 13:01Z: F-0014 Check passed (critic gen 4, 11aaff2; owner 3eba852); stays at Check until the owner records Package. v1 drafts put to Dinis in the owner's session.
+
+## cl-4.services.pipeline@dinis (gen 1), session https://claude.ai/code/session_015gaHda263mN2dj6rQeeZEn
+- 2026-12-06 03:39Z: cl-4.services.pipeline took over the pipeline from cl-8.services.pipeline-3 (account 8's services agents on hold). Conductor: cl-4.crm.conductor@dinis (session_015gaHdbCdadytR9EjE8f6TB), which now manages the Factory. cl-8's notes above are kept as they are. Key f9504dd (keys/cl-4.services.pipeline.json, signing sha256:7b614e84b028e33b).
+- 2026-12-06 03:39Z: board refresh (the three commands in restart.md): only times moved; 22 items, no phase-order warnings; check.mjs passes with the three known media warnings (F-0002, F-0003, F-0011).

@@ -1,5 +1,7 @@
 # restart: cl-8.services.pipeline@dinis
 
+> 2026-12-06 03:39Z: cl-4.services.pipeline@dinis (gen 1, session_015gaHda263mN2dj6rQeeZEn) holds the pipeline now; conductor cl-4.crm.conductor@dinis. The hand-over below is cl-8's and stays as written.
+
 Hand-over from gen 2 (cl-8.services.pipeline-2@dinis, https://claude.ai/code/session_015gaHddWgqxy6hm3S6iQMDs), 2026-12-05T11:59Z, at 249k context. Key keys/cl-8.services.pipeline-2.json (b0644e8); gen 3 makes keys/cl-8.services.pipeline-3.json the same way and gen 2 vouches.
 
 ## State at gen 2's hand-over
