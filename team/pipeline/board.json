@@ -430,7 +430,7 @@
       "asked_by": "Dinis Cruz",
       "owner": "the ChatGPT side (outside the Factory)",
       "owner_session": "",
-      "conductor": "cl-4.services.conductor gen 1",
+      "conductor": "cl-4.services.conductor@dinis gen 1",
       "state": "asked",
       "cracks": false,
       "made": "Nothing yet: request filed.",

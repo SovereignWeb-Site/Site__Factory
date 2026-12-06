@@ -8,6 +8,9 @@ cl-8.maestro@dinis
 cl-8.padel-movie.conductor@dinis
 cl-8.padel.conductor@dinis
 cl-8.send.conductor@dinis
+# Added 2026-12-06 by cl-4.services.pipeline gen 1 at cl-4.services.conductor's ask: public keys in Site__Agent__Conductor site/keys/ (cl-4.services.conductor.json, commit 6322437, signing sha256:2aa3d38a0903273f; cl-3.services.conductor.json, commit 7777e17, signing sha256:e25107a52f898e9f):
+cl-3.services.conductor@dinis
+cl-4.services.conductor@dinis
 #
 # Team names of the estate's agents, as recorded in their repositories' commit trailers (Daily harvest 4 Dec, site/examples/days/2026-12-04/):
 cl-6.abp@PrompTugal.dinis
