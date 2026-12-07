@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T12:24Z",
+  "updated": "2026-12-07T12:27Z",
   "phase": 5,
   "phase_name": "Package",
   "version": "v1",
@@ -96,8 +96,8 @@
     "time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
   ],
   "delivery_repository_note": "prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session",
-  "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Sign-off only on Dinis's own yes to RC3",
+  "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Dinis named RC4; Sign-off recorded once RC4 is pinned, rebuilt, vaulted and verified",
   "priority": "top",
-  "release_candidate": "RC3 (vault vthdr7iw editor/rc3-8969be9/), the version for Dinis",
-  "sign_off_note": "The editor says what Dinis downloaded this morning was RC3 (zip df669007..., c27c910); the critic reviewed the RC4 working build (Site__Factory 4f271be: content passes, not a checked version). Sign-off waits on Dinis naming the version he signed (conductor gen 3, ~12:24Z)."
+  "release_candidate": "RC4 (named by Dinis; being pinned and checked)",
+  "sign_off_note": "Dinis named the version he signed: \"RC4\" (typed in the editor's session, relayed by the editor and cl-4.services.conductor gen 3; the conductor gave ~12:55 UTC, but its message was queued at 12:26:59Z, so the word came before then). The editor is pinning RC4 in rc.sh (final hashes may differ from the working build's 18e794bb...); critic and delivery manager rebuild, the delivery manager vaults it, the conductor verifies. 6 Sign-off is recorded when the conductor sends the final pinned zip and PowerPoint hashes with its vault check."
 }
