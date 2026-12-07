@@ -1634,7 +1634,7 @@
       "missing": "The inventory of every web piece; the shared template; the playable deck site; the end-to-end view; management views; the posting record; a no-nudge workflow.",
       "next": "The researcher and the pipeline make the inventory (deliverable 1); the lead scopes and names an owner per seat.",
       "next_who": "cl-4.workshop.researcher; cl-4.services.pipeline; the delivery manager",
-      "needs_dinis": "May the F-0021 deck play publicly, and when; the Workshop history rewrite; the F-0012 signer override. (Pages approved ~18:20Z: github.io, no custom domains.)",
+      "needs_dinis": "May the F-0021 deck play publicly, and when; the Workshop history rewrite; one yes in cl-4.infra's session for IaC 378e392 (acknowledged-commits route: covers F-0012, Production Office, WebGL 79497d8, Workshop 30f6206; no force push) and IaC 9edbcf9 (F-0024 repository); RC4 coda subtitle wording (a note on the delivery page or RC5). (Pages approved ~18:20Z: github.io, no custom domains.)",
       "phase": 1,
       "phase_name": "Asked",
       "phase_note": "",
