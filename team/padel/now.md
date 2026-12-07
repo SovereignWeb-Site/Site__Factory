@@ -45,3 +45,9 @@
 ## 19:09 UTC: team started
 - By the conductor (~19:10Z), on Dinis's words read at source (this session, event 648e6410, 19:06:51Z): cl-2.services.padel-director@dinis gen 1 (session_01Kw9UwFBRcb6AuMifP2Q3M8) and cl-2.services.padel-production@dinis gen 1 (session_01Kw9UwEHhNPNasSmEvJinaY). Brief: requests/F-0028/delivery/brief.md.
 - Licence: all four reviews pass (JML ac6efa5, Accountant 8340f3d, Security 8030c5d, ABP 702dabc); issuer to issue.
+
+## 19:12 UTC
+- Licensed: team/padel/licence/licence.json (d983432, copied unchanged from Site__Agent__Licence-to-Operate 2d52516), shown in this session.
+- Team set up: director key b431170, treatment "The coach's eye" 4a66cb7; production key b46676d, area and render test 9ced84b, time fix 97c5317. Treatment summary and five questions put to Dinis.
+- Waiting on Dinis: media, on-screen words, yes to a music quote, where the production lives, the idea.
+- Cost: 4.83 USD, 238702 tokens of context (get_session, 19:10 UTC); paid tools: none; pushes today: 13.
