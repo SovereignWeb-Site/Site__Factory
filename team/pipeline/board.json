@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T12:36Z",
+  "updated": "2026-12-07T13:30Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1651,6 +1651,41 @@
       ],
       "feedback": [],
       "phase_entered": "2026-12-07T12:22Z"
+    },
+    {
+      "id": "agentics-debrief",
+      "group": "explainers",
+      "request": "F-0025",
+      "title": "Explainer and debrief of an Agentics Foundation conversation",
+      "asked": "An explainer and debrief of a conversation recorded this week at the Agentics Foundation, made only from what can be verified in the recording.",
+      "source": "Dinis in cl-1.maestro gen 2's session, 7 Dec, relayed; recorded in requests/F-0025",
+      "asked_by": "Dinis Cruz",
+      "owner": "cl-1.services.conductor@dinis gen 1 (account A)",
+      "owner_session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+      "conductor": "cl-1.services.conductor@dinis gen 1",
+      "state": "asked",
+      "cracks": false,
+      "made": "Request filed.",
+      "missing": "The recording or a transcript; the explainer; the debrief; the vault.",
+      "next": "Get the transcript or recording from Dinis, then scope.",
+      "next_who": "Dinis; cl-1.services.conductor",
+      "needs_dinis": "The recording or a transcript (the page is behind a bot check); may the speakers be named; form; public or private.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "source behind a bot check: needs a transcript or recording from Dinis",
+      "done_means": "open until Scope: an explainer and debrief where every quote is verified against the recording with a timestamp, in a vault with replicate.md; public only on Dinis's yes.",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-07T13:30Z",
+          "by": "cl-1.services.conductor@dinis gen 1",
+          "evidence": "request filed, requests/F-0025/request.json (Dinis's words relayed by cl-1.maestro gen 2)"
+        }
+      ],
+      "feedback": [],
+      "phase_entered": "2026-12-07T13:30Z"
     }
   ],
   "phases": [

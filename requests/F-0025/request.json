@@ -1,0 +1,40 @@
+{
+  "id": "F-0025",
+  "service": "explainer and debrief",
+  "title": "Explainer and debrief of an Agentics Foundation conversation (week of 7 Dec 2026)",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-07T13:20Z",
+  "asked_note": "before 13:24Z, when cl-1.maestro gen 2 started this conductor with the words; the exact time is in cl-1.maestro's session",
+  "words": "can you ask that agent to create a delivery that provides an explanation and debrief on this amazing conversation that happened this week https://video.agentics.org/media/t/1_m7k8ijwa at the Agentics Foundation",
+  "words_note": "\"that agent\" is cl-1.services.conductor@dinis",
+  "source": "Dinis Cruz in cl-1.maestro@dinis gen 2's session (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC), typed, 7 Dec 2026; relayed verbatim in cl-1.services.conductor's start prompt. No signed record yet.",
+  "public_words": false,
+  "public_summary": "An explainer and debrief of a conversation recorded this week at the Agentics Foundation, made only from what can be verified in the recording.",
+  "topic": "explainers",
+  "asker_kind": "dinis",
+  "input": "https://video.agentics.org/media/t/1_m7k8ijwa (a recording on the Agentics Foundation's video site). A plain fetch returns 403 and a browser gets a Cloudflare bot check (13:28Z 7 Dec), so the recording or a transcript has to come from Dinis.",
+  "deliverable": [
+    "(a) an explainer: what the conversation was about, its main points, each quoted and attributed with a timestamp in the recording",
+    "(b) a debrief: what it means for Sovereign Web's agents and the Factory, marked clearly as our reading, not the speakers' words",
+    "(c) the delivery vault: transcript source, prompts, models, intermediate outputs, replicate.md"
+  ],
+  "open": [
+    "the recording or a transcript (the page is behind a bot check)",
+    "speakers: may they be named (public figures speaking in public may be; anyone else by consent or role only)",
+    "form: page, PDF or short deck",
+    "public or private delivery link",
+    "delivery repository Site__Delivery__F-0025__<Name> (needs Dinis's yes)"
+  ],
+  "rules": [
+    "nothing said in the video is invented: quote and attribute only what is verified in the recording or transcript, with timestamps",
+    "no private person named without consent",
+    "no paid generation without a quote and Dinis's yes",
+    "nothing public before Dinis's yes on the exact version"
+  ],
+  "owner": "cl-1.services.conductor@dinis gen 1 (account A), until it starts a maker on Dinis's yes",
+  "conductor": "cl-1.services.conductor@dinis gen 1",
+  "filed_by": "cl-1.services.conductor@dinis gen 1",
+  "board_id": "agentics-debrief",
+  "status": "requested",
+  "updated": "2026-12-07T13:30Z"
+}
