@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T04:18Z",
+  "updated": "2026-12-07T04:19Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -628,7 +628,7 @@
       "phase": 3,
       "phase_name": "Make",
       "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Scope not held as a separate step",
-      "flag": "top priority; v0.4-preview deck (Workshop 0dbde78), copy v1.2 (1dd83f0); v0.2 to Dinis 05:00Z, RC 07:45Z; media in vault vthdr7iw; waiting on Dinis: Suno budget and downloads, ElevenLabs ceiling, Higgsfield and ElevenLabs homes (infra 3517eeb) and attaches, Workshop history rewrite (7acbe64, f075474), topic 1, talk date, maker's attach; nothing public",
+      "flag": "top priority; v0.4-preview deck (Workshop 0dbde78), copy v1.2 (1dd83f0); v0.2 to Dinis 05:00Z, RC 07:45Z; media in vault vthdr7iw; waiting on Dinis: Suno budget and downloads, ElevenLabs ceiling, Higgsfield and ElevenLabs homes (infra 3517eeb) and attaches, Workshop history rewrite (7acbe64, f075474), topic 1, talk date, maker's attach: Dinis yes ~04:10Z in the conductor's session; waits on the maker's add_repo; nothing public",
       "done_means": "open until Scope: a few short topic animations for the talk, signed off by Dinis at the exact version.",
       "version": 1,
       "phase_entered": "2026-12-07T03:58Z",
