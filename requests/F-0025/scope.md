@@ -17,7 +17,7 @@ The page returns 403 to a plain fetch and shows a Cloudflare bot check to a brow
 1. The recording or a transcript.
 2. May the speakers be named.
 3. Form: a page, a PDF or a short deck.
-4. Public or private delivery link; a delivery repository Site__Delivery__F-0025__<Name>.
+4. What may be published, and when. The delivery repository Site__Delivery__F-0025__<Name> is public, as every repository here, and needs Dinis's yes.
 
 ## Will not do
 - Invent or paraphrase as a quote anything not verified in the recording.
