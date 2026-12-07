@@ -1,0 +1,24 @@
+# Media log and plan (F-0028)
+
+Kept by cl-2.services.padel-production@dinis gen 1. Every file used in a cut is listed here: file, source, what, authorisation, processing. Large media stay out of git (ignored folder `vault/` next to this file, or the vault the maker names). Nothing is logged as used until it has an authorisation line.
+
+## Rules applied (consent.md, brief.md)
+- Never fetch or scrape Instagram, and never get round a login or bot check. Instagram material comes only from Dinis (upload or SG/Send transfer), passed on by the owner.
+- Public web images and pages: read, credit and link; log each here.
+- Other people blurred or left out; no children; no AI-animated shot of Marcelo unless Dinis confirms it is covered; no generated likeness.
+
+## Logged files
+None yet. Columns for each row: id | file (name and sha256) | source (who gave it, when, how; or URL and date read) | what it shows | authorisation (quote and source) | processing | used in cut.
+
+## Plan: what we have, what we need
+| Need | Have | From |
+|---|---|---|
+| Photos of Marcelo, high resolution, portrait and landscape | none | Dinis (Instagram posts he exports or screenshots, other images) |
+| Video clips of Marcelo playing or coaching (landscape or portrait, original files, not screen recordings of screen recordings) | none | Dinis |
+| His logo or monogram, if he has one | none | Dinis; otherwise a typographic mark made in code |
+| Facts for on-screen words, each with a public source | name and coaching role (Dinis's words); FIP profile https://www.padelfip.com/player/marcelo-capitani/ (to read and check) | director lists the words; production checks each against a page |
+| Music | none; nothing paid runs without a quote and Dinis's yes | owner takes a quote if wanted; free route: none yet identified, to be checked with licence stated |
+| Fonts | system fonts only so far; open-licence fonts as Richard's cut did (SIL OFL), pinned by version | npm packages, free |
+
+## Free-tools render path (tested, run 001)
+`tools/render.cjs` drives a page (`window.__reel.go(t)` draws any frame) with Playwright and pipes JPEG frames to ffmpeg: same frames every run. See runs/run-001.md.

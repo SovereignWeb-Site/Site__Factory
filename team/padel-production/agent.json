@@ -1,0 +1,18 @@
+{
+  "name": "cl-2.services.padel-production@dinis",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "session": "https://claude.ai/code/session_01Kw9UwEHhNPNasSmEvJinaY",
+  "parent": "cl-2.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
+  "maker": "cl-2.services.padel@dinis gen 1 (https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB)",
+  "director": "cl-2.services.padel-director@dinis",
+  "key": "keys/cl-2.services.padel-production.json",
+  "key_commit": "b46676d",
+  "signing_fingerprint": "sha256:f80438758eb679d8",
+  "areas": ["team/padel-production/", "requests/F-0028/delivery/production/"],
+  "home_repository": "SovereignWeb-Site/Site__Factory",
+  "works_on": ["requests/F-0028"],
+  "state": "set up; media plan and free-tools render test in progress",
+  "waiting_on": "owner: Instagram material from Dinis; director: treatment",
+  "recycle_at_tokens": 380000
+}

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Render test: placeholder frames</title></head>
+<body style="margin:0;background:#111">
+<!-- Placeholder only: no photo of anyone, no claim. Proves the page-to-mp4 path (go(t) -> JPEG -> ffmpeg). -->
+<canvas id="out" width="1080" height="1920" style="width:270px;height:480px"></canvas>
+<script>
+const c = document.getElementById('out'), x = c.getContext('2d'), W = 1080, H = 1920;
+const E = (u) => u < .5 ? 4*u*u*u : 1 - Math.pow(-2*u + 2, 3) / 2;
+const scenes = [['PLACEHOLDER 1', '#0b2a3d', '#e9d8a6'], ['PLACEHOLDER 2', '#3d0b2a', '#a6e9d8'], ['PLACEHOLDER 3', '#2a3d0b', '#d8a6e9']];
+function scene(i, t, a) { const [txt, bg, fg] = scenes[i % 3]; x.globalAlpha = a; x.fillStyle = bg; x.fillRect(0, 0, W, H);
+  x.fillStyle = fg; x.font = '600 96px sans-serif'; x.textAlign = 'center'; x.save(); x.translate(W/2, H/2); x.scale(1 + .08*t, 1 + .08*t); x.fillText(txt, 0, 0); x.restore(); x.globalAlpha = 1; }
+window.__reel = { total: 3, fps: 30, go(t) { const i = Math.min(2, Math.floor(t)), u = t - i; scene(i, u, 1); if (i > 0 && u < .25) { scene(i - 1, 1 + u, 1 - E(u / .25)); } } };
+document.body.dataset.ready = '1';
+</script></body></html>
