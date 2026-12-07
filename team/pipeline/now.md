@@ -97,3 +97,5 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 12:24Z 7 Dec: F-0024 plan and repository noted; F-0021 sign-off waits on Dinis confirming RC3
 - 12:24Z 7 Dec: F-0021 sign-off waits on Dinis naming the version (RC3 per editor; RC4 working build not checked)
 - 12:27Z 7 Dec: F-0021 Dinis named RC4; next: RC4 being pinned and checked
+- 12:34Z 7 Dec: F-0024 deliverable 6: READMEs applied (Website, What is here, Run it, Contact; Licence on Site__Factory only, as already stated): F-0012 7cc67e5, F-0013 e50a13f, F-0014 3b57a9e, F-0015 e7d9d7a, Site__Factory this commit. F-0016 not done: I do not commit in its repository.
+- Messages sent to cl-4.services.conductor gen 3 today (PLAN.md rule): 07:02Z RC3 recorded; 12:22Z F-0024 filed, inventory 7a7895a; 12:24Z F-0024 plan noted f8816ee; 12:25Z F-0021 version d76b42c; 12:28Z RC4 named e72f9b8; 12:34Z READMEs applied.
