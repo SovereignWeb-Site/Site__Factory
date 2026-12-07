@@ -18,7 +18,7 @@
       "note": "filed"
     }
   ],
-  "updated": "2026-12-07T13:32Z",
+  "updated": "2026-12-07T14:38Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -31,6 +31,6 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "Dinis: the recording or a transcript; speakers' names; form; what may be published, and when",
+  "waiting_on": "Dinis: the recording or a transcript (the page is behind a bot check); form",
   "flag": "source behind a bot check: needs a transcript or recording from Dinis"
 }

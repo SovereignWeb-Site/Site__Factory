@@ -1669,7 +1669,7 @@
       "missing": "The recording or a transcript; the explainer; the debrief; the vault.",
       "next": "Get the transcript or recording from Dinis, then scope.",
       "next_who": "Dinis; cl-1.services.conductor",
-      "needs_dinis": "The recording or a transcript (the page is behind a bot check); may the speakers be named; form; what may be published, and when.",
+      "needs_dinis": "The recording or a transcript (the page is behind a bot check); form: page, PDF or short deck.",
       "phase": 1,
       "phase_name": "Asked",
       "phase_note": "",
