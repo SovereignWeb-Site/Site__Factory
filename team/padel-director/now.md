@@ -8,3 +8,6 @@
 
 ## Waiting on
 - Dinis, through my maker: the source media (files or SG/Send transfer, never fetched by us); his word on what Marcelo may be shown saying or doing; a quote and yes before any paid run.
+
+## 19:15 UTC
+- Brief read (delivery/brief.md, 222dadb). Search did not confirm the two bio titles; treatment.md now lists every candidate word with source and status. Maker (19:12Z) is taking the idea and my three needs to Dinis.

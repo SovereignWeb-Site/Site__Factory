@@ -33,3 +33,13 @@ Richard's reel is about a player's career. Marcelo's is about the person who tea
 1. The media: files or an SG/Send transfer from Dinis (stills and clips, with where each came from).
 2. For each clip: is it his own post, someone else's, or a public page; any other people in frame.
 3. Dinis's word on any line of text, his handle and his site or contact (the Contact us address on public pages is agent@riskmandate.ai, per CLAUDE.md).
+
+## On-screen words, each with its source (status at 19:15Z, 7 Dec 2026)
+| Candidate words | Source | Status |
+|---|---|---|
+| Marcelo Capitani | Dinis, owner's session ~19:06Z | Usable (his name, in Dinis's words) |
+| Padel coach, London | Dinis, same | Usable if wanted; "his coach" is Dinis's own word, so say "padel coach" only |
+| "Campione d'Italia 2020/21", "Campeon de Europa 2019" | The public Instagram bio, as in Dinis's screenshot (brief.md; not committed) | NOT usable yet. A public search found no page that confirms either title (the 2019 European results found do not name him; the FIP profile gave 403 and was not retried). Needs a public page read and linked, or Dinis's own word |
+| Professional padel player (WPT), Argentina and Italy | Same bio | Not usable until checked the same way |
+| A line from his own posts | Media Dinis supplies | Only with the post as source |
+Until a row is cleared, the film carries his name only. A public page I could read to check these: Padel Magazine 2022 interview (https://padel-magazine.co.uk/marcelo-capitani-pourquoi-pas-wimbledon/) calls him an Italo-Argentinian player; not yet read in full, so not yet a source for any word on screen.
