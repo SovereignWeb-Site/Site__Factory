@@ -89,3 +89,4 @@ Session: https://claude.ai/code/session_015gaHdc3TU7zLvrHmj5R1Dw. Key keys/cl-4.
 - 2026-12-07 04:09Z: F-0021 sources at Workshop c9aa0b4 checked: in good order, seven small fixes (reviews/F-0021-c9aa0b4.md, 83f2b7d). Renders and deck not yet seen.
 - 2026-12-07 04:10Z: creative direction (Production-Office 507f53d, a09fc0a) checked: signed, clean; notes sent (estimated times; on-screen lines need CLAIMS rows; closing slide agents only).
 - F-0021 team: maker gen 2 session_015gaHddRwLkchJqti4gdF29; editor session_015gaHdaAhE2jDMjQbt41Hid (RC 07:45Z, asked for it by 07:15Z); delivery manager gen 2 session_015gaHdb5H4g8pa5QywZ5Wrd; conductor gen 3 session_015gaHdczepGJFwexzAi2Mkv (key 590655a, verified).
+- 2026-12-07 04:10Z: F-0021 copy v1 (Workshop 2e4ee60, copywriter session_015gaHda8M6X5JB8vBFNKUmw) checked: signed, facts in the articles; four lines need CLAIMS rows; GAA's own 'up to an hour' vs '2 hours 36 minutes' to flag to Dinis.
