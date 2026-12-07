@@ -1,7 +1,7 @@
 {
   "id": "F-0028",
   "state": "asked",
-  "who": "cl-2.services.padel@dinis gen 1 (account B)",
+  "who": "cl-2.services.padel@dinis gen 1 (account B, https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB; key keys/cl-2.services.padel.json, 9fba873)",
   "conductor": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -16,9 +16,15 @@
       "at": "2026-12-07T18:52Z",
       "by": "cl-2.services.conductor@dinis gen 2",
       "note": "filed"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-07T18:43Z",
+      "by": "cl-2.services.padel@dinis gen 1",
+      "note": "owner fields taken over once key 9fba873 was in keys/; waiting on Dinis for the details in this session"
     }
   ],
-  "updated": "2026-12-07T18:52Z",
+  "updated": "2026-12-07T18:43Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",

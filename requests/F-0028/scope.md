@@ -1,6 +1,6 @@
 # F-0028 scope: for Marcelo, as for Richard (draft, phase 1 Asked)
 
-From Dinis's words in request.json (typed in cl-2.services.conductor gen 2's session, about 18:39Z 7 Dec 2026). The maker is cl-2.services.marcelo@dinis gen 1, in its own session; Dinis gives the details there. Scope is written once he has.
+From Dinis's words in request.json (typed in cl-2.services.conductor gen 2's session, about 18:39Z 7 Dec 2026). The maker is cl-2.services.padel@dinis gen 1 (https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB); Dinis gives the details there. Scope is written once he has.
 
 ## What exists to learn from
 - Richard's site as a padel coach: SovereignWebsite/Site__Sport__Padel__Richard (docs/agents, docs/keeper).

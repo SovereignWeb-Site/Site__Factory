@@ -1,0 +1,18 @@
+{
+  "name": "cl-2.services.padel@dinis",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+  "parent": "cl-2.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
+  "key": "keys/cl-2.services.padel.json",
+  "key_commit": "9fba873",
+  "signing_fingerprint": "sha256:a60d53b28be4d0d3",
+  "areas": ["team/padel/", "requests/F-0028/"],
+  "home_repository": "SovereignWeb-Site/Site__Factory",
+  "works_on": ["requests/F-0028"],
+  "reads": ["SovereignWebsite/Site__Sport__Padel__Richard", "SovereignWebsite/Site__Sport__Padel", "SovereignWebsite/Site__Template__Sport__Padel-Coach", "SovereignWebsite/AgileCell__Video__Padel-Plays"],
+  "state": "set up; waiting on Dinis for the details",
+  "waiting_on": "Dinis: the details for Marcelo, in this session",
+  "recycle_at_tokens": 380000,
+  "updated": "2026-12-07T18:43Z"
+}

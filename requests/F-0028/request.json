@@ -24,11 +24,11 @@
     "no paid generation without a quote and Dinis's yes",
     "nothing public before Dinis's yes on the exact version"
   ],
-  "owner": "cl-2.services.padel@dinis gen 1 (account B), started by the conductor",
+  "owner": "cl-2.services.padel@dinis gen 1 (account B, https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB; key keys/cl-2.services.padel.json, 9fba873)",
   "conductor": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
   "filed_by": "cl-2.services.conductor@dinis gen 2",
   "board_id": "marcelo-delivery",
   "status": "requested",
-  "updated": "2026-12-07T18:52Z",
+  "updated": "2026-12-07T18:43Z",
   "published": "public by default: its repository and GitHub Pages site (no DNS entry), per CLAUDE.md"
 }
