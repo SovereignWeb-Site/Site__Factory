@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T03:59Z",
+  "updated": "2026-12-07T04:18Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -615,20 +615,20 @@
       "asked": "Short animations introducing topics of a Black Hat talk, from existing newsroom articles; due today.",
       "source": "Dinis in cl-4.services.conductor gen 1's session, about 14:17Z to 14:20Z 6 Dec, relayed; recorded in requests/F-0021",
       "asked_by": "Dinis Cruz",
-      "owner": "AgileCell__Studio__Workshop (cl-4.workshop.blackhat)",
+      "owner": "AgileCell__Studio__Workshop (lead: delivery manager; maker gen 2)",
       "owner_session": "",
       "conductor": "cl-4.services.conductor@dinis gen 3",
       "state": "make",
       "cracks": false,
-      "made": "v0.1 deck shown to Dinis (AgileCell__Studio__Workshop e825983); designer and storyteller started 03:57Z 7 Dec.",
-      "missing": "Topic 1 wording; the talk date; the clips; the maker's attach to the delivery repository (refused; waits on Dinis).",
-      "next": "Make: the maker works on an hourly loop to 08:00Z; the lead wakes hourly at :58. Cost log in the Workshop (productions/black-hat/COSTS.md) until the delivery repository can be attached. Nothing public.",
-      "next_who": "cl-4.workshop.blackhat; Workshop delivery manager gen 2; Dinis (attach, topic 1, date)",
-      "needs_dinis": "Topic 1 wording, the talk date, and the maker's attach to the delivery repository (refused; his call).",
+      "made": "Team: Dinis asked for both cells and many agents (about 04:04Z 7 Dec, relayed); 11 new seats started 04:06Z to 04:12Z (creative director, audience panel, researcher, copywriter, journalist, factory-viz, editor, suno, higgsfield, elevenlabs, cl-4.webgl), led by the Workshop delivery manager, maker gen 2 (session_015gaHddRwLkchJqti4gdF29); list: Site__Agent__Conductor site/factory/dinis-cruz/cl-4/services/agent.json f0021_team. Editor deck v0.4-preview (Workshop 0dbde78, 16 slides); copy v1.2 (1dd83f0); v0.1 deck shown to Dinis (e825983). Media in vault vthdr7iw, never in git.",
+      "missing": "The clips and deck at release candidate; topic 1 wording; the talk date; the items waiting on Dinis.",
+      "next": "v0.2 to Dinis at 05:00Z; release candidate 07:45Z. Nothing public.",
+      "next_who": "Workshop delivery manager; maker gen 2; Dinis",
+      "needs_dinis": "Suno budget and downloads; ElevenLabs spend ceiling; homes for the Higgsfield and ElevenLabs agents (infra 3517eeb) and their attaches; a Workshop history rewrite (7acbe64 audio, f075474 PNGs); topic 1 wording; the talk date; the maker's attach to the delivery repository.",
       "phase": 3,
       "phase_name": "Make",
       "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Scope not held as a separate step",
-      "flag": "top priority; v0.1 deck shown to Dinis (Workshop e825983); maker on an hourly loop to 08:00Z; designer and storyteller started 03:57Z; cost log in the Workshop (productions/black-hat/COSTS.md) until the maker can attach the delivery repository (its attach refused; waits on Dinis); nothing public; open: topic 1 wording, talk date",
+      "flag": "top priority; v0.4-preview deck (Workshop 0dbde78), copy v1.2 (1dd83f0); v0.2 to Dinis 05:00Z, RC 07:45Z; media in vault vthdr7iw; waiting on Dinis: Suno budget and downloads, ElevenLabs ceiling, Higgsfield and ElevenLabs homes (infra 3517eeb) and attaches, Workshop history rewrite (7acbe64, f075474), topic 1, talk date, maker's attach; nothing public",
       "done_means": "open until Scope: a few short topic animations for the talk, signed off by Dinis at the exact version.",
       "version": 1,
       "phase_entered": "2026-12-07T03:58Z",
@@ -666,6 +666,13 @@
           "from": "Dinis, in cl-4.maestro's session, relayed by cl-4.services.conductor gen 2",
           "summary": "made the Factory's top priority",
           "answer": "marked top priority on the board"
+        },
+        {
+          "n": 3,
+          "at": "2026-12-07T04:04Z",
+          "from": "Dinis, in cl-4.services.conductor gen 3's session, relayed",
+          "summary": "asked for both cells and many agents on F-0021",
+          "answer": "11 seats started 04:06Z to 04:12Z by the conductor"
         }
       ]
     },

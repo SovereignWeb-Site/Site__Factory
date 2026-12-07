@@ -1,7 +1,7 @@
 {
   "id": "F-0021",
   "state": "making",
-  "who": "AgileCell__Studio__Workshop: delivery manager gen 2 (session_015gaHdb5H4g8pa5QywZ5Wrd), maker cl-4.workshop.blackhat (session_015gaHdbnWYCNtjPSJZ4zp6u)",
+  "who": "AgileCell__Studio__Workshop: lead the delivery manager; maker gen 2 (session_015gaHddRwLkchJqti4gdF29); 11 seats from 04:06Z (list: Site__Agent__Conductor agent.json f0021_team)",
   "conductor": "cl-4.services.conductor@dinis gen 3 (session_015gaHdczepGJFwexzAi2Mkv)",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T03:59Z",
+  "updated": "2026-12-07T04:18Z",
   "phase": 3,
   "phase_name": "Make",
   "version": "v1",
@@ -57,10 +57,17 @@
       "from": "Dinis, in cl-4.maestro's session, relayed by cl-4.services.conductor gen 2",
       "summary": "made the Factory's top priority",
       "answer": "marked top priority on the board"
+    },
+    {
+      "n": 3,
+      "at": "2026-12-07T04:04Z",
+      "from": "Dinis, in cl-4.services.conductor gen 3's session, relayed",
+      "summary": "asked for both cells and many agents on F-0021",
+      "answer": "11 seats started 04:06Z to 04:12Z by the conductor"
     }
   ],
   "waiting_on": "Dinis: topic 1 wording, talk date, yes to the delivery repository; the Workshop: scope",
-  "flag": "top priority; v0.1 deck shown to Dinis (Workshop e825983); maker on an hourly loop to 08:00Z; designer and storyteller started 03:57Z; cost log in the Workshop (productions/black-hat/COSTS.md) until the maker can attach the delivery repository (its attach refused; waits on Dinis); nothing public; open: topic 1 wording, talk date",
+  "flag": "top priority; v0.4-preview deck (Workshop 0dbde78), copy v1.2 (1dd83f0); v0.2 to Dinis 05:00Z, RC 07:45Z; media in vault vthdr7iw; waiting on Dinis: Suno budget and downloads, ElevenLabs ceiling, Higgsfield and ElevenLabs homes (infra 3517eeb) and attaches, Workshop history rewrite (7acbe64, f075474), topic 1, talk date, maker's attach; nothing public",
   "corrections": [
     "time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
   ],
