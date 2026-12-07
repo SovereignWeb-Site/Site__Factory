@@ -1,0 +1,58 @@
+{
+  "id": "F-0024",
+  "service": "meta delivery: sites",
+  "title": "Delivery Sites: every web piece of the Factory good, consistent and reusable",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-07T12:20Z",
+  "asked_note": "before 12:21:04Z (the relay's queue time); the conductor gave ~12:25 UTC",
+  "words": "that should be a meta delivery. Why don't you create a new delivery, being the creation of the first deliveries, what's it called? Deliveries, sites, to make sure that the factory site is good, the delivery site is good, basically every web piece of here is actually well created, and then so next time we just, you know, reuse that quite effectively.",
+  "words_note": "relayed verbatim by cl-4.services.conductor gen 3",
+  "words_brief": [
+    "now that the deck is done, and it's a great set of materials, what we also now need is to make sure that all of it is wrapped up in terms of the delivery",
+    "can you use the same team to basically make sure that all the repos and all of the web page, all the relevant repos and all the relevant web pages have good good content and have good materials",
+    "the whole deck should be played online ... the site for the delivery should fundamentally be the site for this deck, where I can almost play the deck from there too",
+    "we want to make sure that the websites for the deliverers also have a consistent look and feel, that they actually work quite well",
+    "that should be a meta delivery ... Deliveries, sites, to make sure that the factory site is good, the delivery site is good, basically every web piece of here is actually well created, and then so next time we just ... reuse that",
+    "It's about managing the commits, managing the visualizations, understanding the blast radius, really understanding the communications, because this is where the license to operate now becomes so critical",
+    "go from all the dots of all the agents to kind of a small environment. But that's fundamentally the next phase",
+    "this is now a tight brief ... I should not have to nudge agents to do this, because if I need to, it means that our license to operate is not working very well, and our workflows are actually not that effective",
+    "using the Vault strategically to share the materials ... we can load the files directly from the Vault",
+    "you eventually should be able to receive information from the other agents, from the other team, that where this has been posted on Instagram, where it has been posted on YouTube, so you could also put that as part of the delivery",
+    "let's just visualize this black hat thing from beginning to end ... all the way from last night when I gave the brief to this morning when I just signed it off"
+  ],
+  "words_brief_note": "key lines as quoted in the brief (Site__Agent__Conductor 008cb89); the ellipses are the brief's",
+  "source": "Dinis Cruz in cl-4.services.conductor gen 3's session (session_015gaHdczepGJFwexzAi2Mkv), typed, 7 Dec 2026; relayed verbatim to this session (message queued 12:21:04Z). The conductor said ~12:25 UTC, but its message was queued at 12:21:04Z, so the words were typed before then. Key lines copied from Site__Agent__Conductor dev 008cb89 site/factory/dinis-cruz/cl-4/services/f-0024-brief.md. No signed record yet.",
+  "public_words": false,
+  "public_summary": "A meta delivery: check and improve every web piece of the Factory (the Factory site, each delivery site, the cell sites), give them one shared, reusable look, make the Black Hat delivery site play its deck, and show how deliveries are made.",
+  "topic": "sites",
+  "asker_kind": "dinis",
+  "input": "the brief (Site__Agent__Conductor 008cb89 site/factory/dinis-cruz/cl-4/services/f-0024-brief.md); Site__Factory and its draft/calling-card branch; the delivery repositories; the cell and agent sites; the F-0021 vault vthdr7iw",
+  "deliverable": [
+    "1 Inventory of every web piece and its repository (owner cl-4.workshop.researcher, with pipeline)",
+    "2 Shared site template (owner cl-4.workshop.designer)",
+    "3 F-0021 delivery site is the deck, playable online, private link by default (owner cl-4.workshop.editor)",
+    "4 Black Hat end to end visualisation and storyline, real data only (owner cl-4.workshop.factory-viz)",
+    "5 Management views from all agents down to one delivery (owner cl-4.webgl)",
+    "6 Apply the template to every site, checks green, critic per site (lead assigns; pipeline for Site__Factory)",
+    "7 Posting record: where each delivery was posted (owner cl-4.services.conductor via cl-4.maestro)",
+    "8 Workflow so Dinis need not nudge (owner: lead)"
+  ],
+  "open": [
+    "public or private: may the F-0021 deck play publicly on its delivery site, and when",
+    "Pages on for the delivery repositories",
+    "history rewrite of the public Workshop repository",
+    "an F-0024 vault (the lead's call)"
+  ],
+  "rules": [
+    "media lives in the vault, never in git; git holds text, code and manifest lines",
+    "nothing public (Pages on, a public link to talk media, a post) without Dinis's yes on that batch",
+    "each repository's own rules apply (CLAUDE.md, check script, signed commits, own key)",
+    "no invented fact, price, customer or figure; no private person named without consent"
+  ],
+  "owner": "AgileCell__Studio__Workshop, lead cl-4.workshop.delivery-manager gen 2 (session_015gaHdb5H4g8pa5QywZ5Wrd); same team as F-0021",
+  "conductor": "cl-4.services.conductor@dinis gen 3",
+  "filed_by": "cl-4.services.pipeline@dinis gen 1",
+  "board_id": "delivery-sites",
+  "status": "requested",
+  "updated": "2026-12-07T12:22Z"
+}

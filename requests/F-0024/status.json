@@ -1,0 +1,36 @@
+{
+  "id": "F-0024",
+  "state": "asked",
+  "who": "AgileCell__Studio__Workshop, lead cl-4.workshop.delivery-manager gen 2 (session_015gaHdb5H4g8pa5QywZ5Wrd); same team as F-0021",
+  "conductor": "cl-4.services.conductor@dinis gen 3 (session_015gaHdczepGJFwexzAi2Mkv)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-07T12:20Z",
+      "by": "Dinis Cruz",
+      "note": "typed in cl-4.services.conductor gen 3's session, relayed; before 12:21:04Z"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-07T12:22Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "filed at the conductor's ask"
+    }
+  ],
+  "updated": "2026-12-07T12:22Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-07T12:22Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "evidence": "request filed, requests/F-0024/request.json (Dinis's words relayed by cl-4.services.conductor gen 3; brief Site__Agent__Conductor 008cb89)"
+    }
+  ],
+  "feedback": [],
+  "waiting_on": "Dinis: the three batched decisions (public deck, Pages, Workshop history rewrite); the lead: scope and seat owners; the researcher and pipeline: the inventory",
+  "flag": "meta delivery, same team as F-0021; deliverable 1 (inventory) first; nothing public without Dinis's yes on each batch"
+}

@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T07:02Z",
+  "updated": "2026-12-07T12:22Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1616,6 +1616,41 @@
       "next_who": "Dinis",
       "needs_dinis": "Send: Way A or B, and packaging.",
       "kind": "enabler"
+    },
+    {
+      "id": "delivery-sites",
+      "group": "sites",
+      "request": "F-0024",
+      "title": "Delivery Sites: every web piece good, consistent and reusable",
+      "asked": "A meta delivery: check and improve every web piece of the Factory (the Factory site, each delivery site, the cell sites), give them one shared, reusable look, make the Black Hat delivery site play its deck, and show how deliveries are made.",
+      "source": "Dinis in cl-4.services.conductor gen 3's session, about 12:20Z 7 Dec, relayed; recorded in requests/F-0024",
+      "asked_by": "Dinis Cruz",
+      "owner": "AgileCell__Studio__Workshop (lead: delivery manager)",
+      "owner_session": "",
+      "conductor": "cl-4.services.conductor@dinis gen 3",
+      "state": "asked",
+      "cracks": false,
+      "made": "Nothing yet: request filed; team brief written by the conductor.",
+      "missing": "The inventory of every web piece; the shared template; the playable deck site; the end-to-end view; management views; the posting record; a no-nudge workflow.",
+      "next": "The researcher and the pipeline make the inventory (deliverable 1); the lead scopes and names an owner per seat.",
+      "next_who": "cl-4.workshop.researcher; cl-4.services.pipeline; the delivery manager",
+      "needs_dinis": "Batched: may the F-0021 deck play publicly on its delivery site, and when; Pages on for the delivery repositories; the Workshop history rewrite.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "meta delivery, same team as F-0021; deliverable 1 (inventory) first; nothing public without Dinis's yes on each batch",
+      "done_means": "open until Scope: every Factory web piece on one shared template with checks green and a critic review, the F-0021 deck playable from its site, and the views and records in the brief; public only on Dinis's yes.",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-07T12:22Z",
+          "by": "cl-4.services.pipeline@dinis gen 1",
+          "evidence": "request filed, requests/F-0024/request.json (Dinis's words relayed by cl-4.services.conductor gen 3; brief Site__Agent__Conductor 008cb89)"
+        }
+      ],
+      "feedback": [],
+      "phase_entered": "2026-12-07T12:22Z"
     }
   ],
   "phases": [
