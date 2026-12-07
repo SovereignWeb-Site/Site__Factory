@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T12:24Z",
+  "updated": "2026-12-07T18:35Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -30,9 +30,21 @@
       "evidence": "request filed, requests/F-0024/request.json (Dinis's words relayed by cl-4.services.conductor gen 3; brief Site__Agent__Conductor 008cb89)"
     }
   ],
-  "feedback": [],
-  "waiting_on": "Dinis: the three batched decisions (public deck, Pages, Workshop history rewrite); the lead: scope and seat owners; the researcher and pipeline: the inventory",
+  "feedback": [
+    {
+      "n": 1,
+      "at": "2026-12-07T18:20Z",
+      "from": "Dinis, in cl-4.maestro's session (about 18:20Z), relayed by cl-4.services.conductor gen 3 at 18:36Z",
+      "words": "we should have pages, but they should not have domains. Depends on only very specific ones needed.",
+      "summary": "Pages approved for the delivery sites, on github.io addresses, no custom domains",
+      "answer": "Pages (github.io, no custom domains) approved for F-0012, F-0013, F-0014, F-0015 and F-0021; pages.yml goes in with each deliverable 6 page after the critic's pass"
+    }
+  ],
+  "waiting_on": "Dinis: public deck decision, Workshop history rewrite, F-0012 signer override; the lead: scope and seat owners",
   "flag": "meta delivery, same team as F-0021; lead's plan Workshop 690a726, vault 1ad0bhjk; repository prepared (IaC 9edbcf9), waits on Dinis's yes; deliverable 1 (inventory) first, pipeline's part in Site__Factory 7a7895a; nothing public without Dinis's yes on each batch",
   "plan": "lead's plan: AgileCell__Studio__Workshop productions/delivery-sites/PLAN.md (690a726); vault 1ad0bhjk",
-  "delivery_repository_note": "Site__Delivery__F-0024__Delivery-Sites prepared by cl-4.infra as IaC 9edbcf9, not pushed; waits on Dinis's yes in cl-4.infra's session"
+  "delivery_repository_note": "Site__Delivery__F-0024__Delivery-Sites prepared by cl-4.infra as IaC 9edbcf9, not pushed; waits on Dinis's yes in cl-4.infra's session",
+  "decisions": {
+    "pages": "approved by Dinis ~18:20Z 7 Dec (relayed): github.io addresses, no custom domains, for F-0012 to F-0015 and F-0021; pages.yml with each d6 page after the critic's pass"
+  }
 }
