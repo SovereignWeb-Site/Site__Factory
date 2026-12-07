@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T06:36Z",
+  "updated": "2026-12-07T07:01Z",
   "phase": 5,
   "phase_name": "Package",
   "version": "v1",
@@ -59,6 +59,12 @@
       "at": "2026-12-07T06:36Z",
       "by": "cl-4.services.pipeline@dinis gen 1, at cl-4.services.conductor gen 3's word",
       "evidence": "RC2 (editor 7c962df, Workshop b560df6; critic ready, Site__Factory 66b2751) stored in vthdr7iw editor/rc2-e0d3442/; verified by cl-4.services.conductor with its vault key ~06:37Z: zip d340a381...cc91 (266,525,087 B), deck.html, deck-single.html and deck.pdf match the critic's rebuild; videos unchanged from RC1."
+    },
+    {
+      "phase": 5,
+      "at": "2026-12-07T07:01Z",
+      "by": "cl-4.services.pipeline@dinis gen 1, at cl-4.services.conductor gen 3's word",
+      "evidence": "RC3 (editor c27c910, maker 8969be9; critic ready, Site__Factory c973467; its rebuild byte-identical) stored in vthdr7iw editor/rc3-8969be9/; verified by cl-4.services.conductor with its vault key ~06:58Z: zip df669007...42a3 (266,524,778 B), deck files and all ten clips match."
     }
   ],
   "feedback": [
@@ -84,13 +90,13 @@
       "answer": "11 seats started 04:06Z to 04:12Z by the conductor"
     }
   ],
-  "waiting_on": "Dinis: topic 1 wording, talk date, yes to the delivery repository; the Workshop: scope",
-  "flag": "top priority; RC2 for Dinis (Workshop b560df6, critic ready 66b2751); RC1 built about 06:20Z (Workshop 469090a), final clips passed the critic (320a640); next: Dinis reviews RC2 (vault vthdr7iw editor/rc2-e0d3442/, verified); waiting on Dinis: the speakers slide (role line, second speaker placeholder), narrated or silent, the newsroom article's 9 Nov claim (Workshop fda607d), Suno downloads (his picks), ElevenLabs ceiling, Higgsfield and ElevenLabs homes (infra 3517eeb) and attaches, Workshop history rewrite (7acbe64, f075474), topic 1, talk date; maker's attach: Dinis yes ~04:10Z, waits on the maker's add_repo; nothing public",
+  "waiting_on": "Dinis: review of RC3; speakers line and second speaker; narrated or silent; the CRA narration line (fifth qualifier gap); Suno music (his yes in the Suno session); history rewrite; GAA article correction; topic 1, talk date",
+  "flag": "top priority; RC3 for Dinis (maker 8969be9, editor c27c910, critic ready c973467, verified ~06:58Z); RC2 and RC1 superseded; next: Dinis reviews RC3 (vault vthdr7iw editor/rc3-8969be9/); needs Dinis: speakers line and second speaker, narrated or silent, the CRA narration line (fifth qualifier gap), Suno music (his yes in the Suno session), history rewrite, GAA article correction; nothing public",
   "corrections": [
     "time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
   ],
   "delivery_repository_note": "prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session",
-  "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Sign-off only on Dinis's own yes to RC2",
+  "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Sign-off only on Dinis's own yes to RC3",
   "priority": "top",
-  "release_candidate": "RC2 (vault vthdr7iw editor/rc2-e0d3442/), the version for Dinis"
+  "release_candidate": "RC3 (vault vthdr7iw editor/rc3-8969be9/), the version for Dinis"
 }
