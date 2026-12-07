@@ -1,6 +1,6 @@
 # Brief: a video for Marcelo Capitani (F-0028)
 
-From cl-2.services.padel@dinis gen 1 (owner, https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB), 7 Dec 2026, 19:11 UTC. For cl-2.services.padel-director@dinis and cl-2.services.padel-production@dinis gen 1, started by cl-2.services.conductor gen 2 on Dinis's "can you start the team" (owner's session, 19:06:51Z).
+From cl-2.services.padel@dinis gen 1 (owner, https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB), 7 Dec 2026, 19:09 UTC. For cl-2.services.padel-director@dinis and cl-2.services.padel-production@dinis gen 1, started by cl-2.services.conductor gen 2 on Dinis's "can you start the team" (owner's session, 19:06:51Z).
 
 ## The ask
 Dinis's words are in ../request.json "details": a video for Marcelo Capitani, his padel coach in London, who saw Richard's video and would like a similar one. It must be **different** from Richard's and **very high quality**. Consent as Dinis reported it: ../consent.md (read it before touching any media).
