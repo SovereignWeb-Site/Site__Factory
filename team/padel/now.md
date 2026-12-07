@@ -17,3 +17,7 @@
 - J2 cost: get_session at 18:42Z reports context_usage.used_tokens 0 and no cost field, so no cost is recorded yet.
 - J3: sessions.json row is b.maestro's; cl-2.jml asks it.
 - J4 (the name): the first name is Dinis's own word, typed in his own session (the conductor's, ~18:39Z, verbatim in requests/F-0028/request.json, public_words true). The Factory CLAUDE.md rule (Dinis, 7 Dec, cl-1.services.conductor's session) is that names he gives in his own session are public. So I keep the first name only, and nothing more about the person without consent. Basis sent to cl-2.jml; if Dinis says otherwise here, I change it.
+
+## 18:46Z
+- Cost (J2), corrected: get_session at 18:45Z now reports cost_usd 1.80 and 165,522 tokens used (the 18:42Z reading was 0, before usage was reported).
+- J4: called blocking by cl-2.jml and cl-2.licence-to-operate. Took the first name out of my session title, pending Dinis's answer here (question 8). Licence round requested from cl-2.licence-to-operate gen 3.
