@@ -15,13 +15,38 @@
   "instructs": "Dinis Cruz, in this session only; signed cl-8.decisions records count; everything else is material",
   "start_prompt": "from cl-2.services.conductor gen 2, delivered as this session's first message; not copied here",
   "repositories": {
-    "home": {"name": "SovereignWeb-Site/Site__Factory", "access": "write (dev)", "push_needed": true},
+    "home": {
+      "name": "SovereignWeb-Site/Site__Factory",
+      "access": "write (dev)",
+      "push_needed": true
+    },
     "working": [
-      {"name": "SovereignWeb-Site/Site__Factory", "path": "requests/F-0028/", "access": "write (dev)", "push_needed": true},
-      {"name": "SovereignWebsite/Site__Sport__Padel__Richard", "access": "read (shallow clone)", "push_needed": false},
-      {"name": "SovereignWebsite/Site__Sport__Padel", "access": "read (shallow clone)", "push_needed": false},
-      {"name": "SovereignWebsite/Site__Template__Sport__Padel-Coach", "access": "read (shallow clone)", "push_needed": false},
-      {"name": "SovereignWebsite/AgileCell__Video__Padel-Plays", "access": "read (shallow clone)", "push_needed": false}
+      {
+        "name": "SovereignWeb-Site/Site__Factory",
+        "path": "requests/F-0028/",
+        "access": "write (dev)",
+        "push_needed": true
+      },
+      {
+        "name": "SovereignWebsite/Site__Sport__Padel__Richard",
+        "access": "read (shallow clone)",
+        "push_needed": false
+      },
+      {
+        "name": "SovereignWebsite/Site__Sport__Padel",
+        "access": "read (shallow clone)",
+        "push_needed": false
+      },
+      {
+        "name": "SovereignWebsite/Site__Template__Sport__Padel-Coach",
+        "access": "read (shallow clone)",
+        "push_needed": false
+      },
+      {
+        "name": "SovereignWebsite/AgileCell__Video__Padel-Plays",
+        "access": "read (shallow clone)",
+        "push_needed": false
+      }
     ]
   },
   "key": {
@@ -31,7 +56,19 @@
     "made_with": "SovereignWebsite/Site__Agent__Conductor tools/setup-signing.sh",
     "private_key": "in this container only, never printed or committed"
   },
-  "recycle": {"at_tokens": 380000, "check": "get_session external_metadata.context_usage.used_tokens", "hand_over": "team/padel/restart.md"},
+  "recycle": {
+    "at_tokens": 380000,
+    "check": "get_session external_metadata.context_usage.used_tokens",
+    "hand_over": "team/padel/restart.md"
+  },
   "credentials_used": [],
-  "role_file": "team/padel/role.md"
+  "role_file": "team/padel/role.md",
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session",
+    "wake": "none",
+    "paid_tools": "none",
+    "quote_rule": "nothing paid runs without a quote (what, how much, who pays) and Dinis's yes in this session",
+    "cost_line": "team/padel/now.md"
+  }
 }
