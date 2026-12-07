@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T03:58Z",
+  "updated": "2026-12-07T03:59Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -618,26 +618,38 @@
       "owner": "AgileCell__Studio__Workshop (cl-4.workshop.blackhat)",
       "owner_session": "",
       "conductor": "cl-4.services.conductor@dinis gen 1",
-      "state": "asked",
+      "state": "make",
       "cracks": false,
-      "made": "Nothing yet: request filed.",
-      "missing": "Topic 1 wording; the talk date; the clips (the delivery repository is seeded, empty).",
-      "next": "The Workshop's maker makes the clips into Site__Delivery__F-0021__Black-Hat-Presentation (first commit: its key alone); Dinis confirms topic 1 and the date.",
-      "next_who": "AgileCell__Studio__Workshop; Dinis",
+      "made": "v0.1 deck shown to Dinis (AgileCell__Studio__Workshop e825983); designer and storyteller started 03:57Z 7 Dec.",
+      "missing": "Topic 1 wording; the talk date; the clips; the maker's attach to the delivery repository (refused; waits on Dinis).",
+      "next": "Make: the maker works on an hourly loop to 08:00Z; the lead wakes hourly at :58. Cost log in the Workshop (productions/black-hat/COSTS.md) until the delivery repository can be attached. Nothing public.",
+      "next_who": "cl-4.workshop.blackhat; Workshop delivery manager gen 2; Dinis (attach, topic 1, date)",
       "needs_dinis": "Topic 1 wording, the talk date, and yes to the delivery repository.",
-      "phase": 1,
-      "phase_name": "Asked",
-      "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed)",
-      "flag": "top priority; open: topic 1 wording, talk date; delivery repository seeded (signer check), no content yet",
+      "phase": 3,
+      "phase_name": "Make",
+      "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Scope not held as a separate step",
+      "flag": "top priority; v0.1 deck shown to Dinis (Workshop e825983); maker on an hourly loop to 08:00Z; designer and storyteller started 03:57Z; cost log in the Workshop (productions/black-hat/COSTS.md) until the maker can attach the delivery repository (its attach refused; waits on Dinis); nothing public; open: topic 1 wording, talk date",
       "done_means": "open until Scope: a few short topic animations for the talk, signed off by Dinis at the exact version.",
       "version": 1,
-      "phase_entered": "2026-12-06T14:20Z",
+      "phase_entered": "2026-12-07T03:58Z",
       "phase_history": [
         {
           "phase": 1,
           "at": "2026-12-06T14:20Z",
           "by": "cl-4.services.pipeline@dinis gen 1",
           "evidence": "request filed, requests/F-0021/request.json (Dinis's words relayed by cl-4.services.conductor gen 1)"
+        },
+        {
+          "phase": 2,
+          "at": "2026-12-07T03:58Z",
+          "by": "cl-4.workshop.delivery-manager@dinis gen 2 (relayed by cl-4.services.conductor gen 2)",
+          "evidence": "Scope not held as a separate step: the Workshop worked from scope.md (draft) and Dinis's words; recorded so the phases stay in order"
+        },
+        {
+          "phase": 3,
+          "at": "2026-12-07T03:58Z",
+          "by": "cl-4.workshop.delivery-manager@dinis gen 2 (relayed by cl-4.services.conductor gen 2)",
+          "evidence": "v0.1 deck shown to Dinis, AgileCell__Studio__Workshop e825983"
         }
       ],
       "feedback": [
