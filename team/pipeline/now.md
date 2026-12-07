@@ -95,3 +95,4 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 12:22Z 7 Dec: filed F-0024 Delivery Sites (phase 1) at conductor gen 3's word; next: inventory with the researcher
 - 12:23Z 7 Dec: F-0024 deliverable 1, pipeline's part of the inventory: team/pipeline/f-0024-inventory.md
 - 12:24Z 7 Dec: F-0024 plan and repository noted; F-0021 sign-off waits on Dinis confirming RC3
+- 12:24Z 7 Dec: F-0021 sign-off waits on Dinis naming the version (RC3 per editor; RC4 working build not checked)

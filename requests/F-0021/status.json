@@ -99,5 +99,5 @@
   "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Sign-off only on Dinis's own yes to RC3",
   "priority": "top",
   "release_candidate": "RC3 (vault vthdr7iw editor/rc3-8969be9/), the version for Dinis",
-  "sign_off_note": "The editor says what Dinis downloaded this morning was RC3 (zip df669007..., c27c910); the conductor has asked Dinis to confirm before 6 Sign-off is recorded (relayed ~12:24Z)"
+  "sign_off_note": "The editor says what Dinis downloaded this morning was RC3 (zip df669007..., c27c910); the critic reviewed the RC4 working build (Site__Factory 4f271be: content passes, not a checked version). Sign-off waits on Dinis naming the version he signed (conductor gen 3, ~12:24Z)."
 }
