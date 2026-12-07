@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T13:30Z",
+  "updated": "2026-12-07T17:31Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -622,7 +622,7 @@
       "cracks": false,
       "made": "v0.2 sent to Dinis (render list f1af780, no media). Maker v0.3 sources (73ecb43), four clips rendering. Editor deck v0.7 (17 slides; reproducible rebuilds cd3a34e, de8b3c1). Factory City final-cut candidate 614fda9 (data to 05:43Z). Copy v1.5 frozen final (66e4ada). cl-4.webgl library v0 (Site__Agent__WebGL ca55b3b, 56 pieces), paused to 08:00Z. Team: 11 seats from 04:06Z (list: Site__Agent__Conductor agent.json f0021_team). All seats stalled 04:38Z to 05:40Z (account usage limit), resumed lean. Media in vault vthdr7iw, never in git. Final clips passed the critic (Site__Factory 320a640). RC1 built about 06:20Z by the editor (Workshop 469090a; deck source a85fa22; 17 slides; zip sha256 9d3a1280b07a9cae...; note for Dinis in final/NOTE-for-Dinis.md); Factory City vault copy verified by sha256. RC2 (editor 7c962df, Workshop b560df6), critic ready (Site__Factory 66b2751), videos unchanged from RC1.",
       "missing": "The clips and deck at release candidate; topic 1 wording; the talk date; the items waiting on Dinis.",
-      "next": "RC4 being pinned and checked: the editor pins it, the critic and the delivery manager rebuild, the delivery manager vaults it, the conductor verifies. Sign-off then recorded on Dinis's word (RC4). Nothing public.",
+      "next": "RC4 zip pinned (Workshop 8f3603c, sha256 7fa79486...fbb6); next the vault copy and the conductor's check, which wait on Dinis's song reaching the delivery manager. Sign-off then recorded on Dinis's word (RC4). Nothing public.",
       "next_who": "Dinis; Workshop delivery manager",
       "needs_dinis": "Speakers line and second speaker; narrated or silent; the CRA narration line (fifth qualifier gap); Suno music (his yes in the Suno session); Workshop history rewrite; GAA article correction; topic 1; the talk date.",
       "phase": 5,

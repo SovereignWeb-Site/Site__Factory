@@ -3,7 +3,7 @@
   "state": "package",
   "who": "AgileCell__Studio__Workshop: lead the delivery manager; maker gen 2 (session_015gaHddRwLkchJqti4gdF29); 11 seats from 04:06Z (list: Site__Agent__Conductor agent.json f0021_team)",
   "conductor": "cl-4.services.conductor@dinis gen 3 (session_015gaHdczepGJFwexzAi2Mkv)",
-  "sign_off": "awaiting Dinis",
+  "sign_off": "Dinis named RC4 as the version he signs (\"RC4\", in the editor's session, before 12:26:59 UTC 7 Dec; logged Site__Agent__Conductor ced3acf, time corrected 6f5733c). RC4 zip pinned at AgileCell__Studio__Workshop 8f3603c, sha256 7fa79486...fbb6. Vault copy and the conductor's check pending (waits on Dinis's song reaching the delivery manager). Phase stays 5 Package until the conductor's vault-check line.",
   "history": [
     {
       "state": "requested",
@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T12:27Z",
+  "updated": "2026-12-07T17:31Z",
   "phase": 5,
   "phase_name": "Package",
   "version": "v1",
@@ -98,6 +98,6 @@
   "delivery_repository_note": "SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation exists (created 03:21Z 7 Dec by the IaC bot, 5226691; signer check seeded 916a06e; README only, awaiting content); IaC 7fcd5ea was its preparation",
   "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Dinis named RC4; Sign-off recorded once RC4 is pinned, rebuilt, vaulted and verified",
   "priority": "top",
-  "release_candidate": "RC4 (named by Dinis; being pinned and checked)",
+  "release_candidate": "RC4 (named by Dinis; zip pinned at Workshop 8f3603c, sha256 7fa79486...fbb6; vault copy and check pending)",
   "sign_off_note": "Dinis named the version he signed: \"RC4\" (typed in the editor's session, relayed by the editor and cl-4.services.conductor gen 3; the conductor gave ~12:55 UTC, but its message was queued at 12:26:59Z, so the word came before then). The editor is pinning RC4 in rc.sh (final hashes may differ from the working build's 18e794bb...); critic and delivery manager rebuild, the delivery manager vaults it, the conductor verifies. 6 Sign-off is recorded when the conductor sends the final pinned zip and PowerPoint hashes with its vault check."
 }
