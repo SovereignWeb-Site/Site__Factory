@@ -1,0 +1,38 @@
+{
+  "id": "F-0026",
+  "service": "delivery after the fact",
+  "title": "Cyber Essentials: a delivery wrapping the work already made (standard as data, tools, designs, explainer film)",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-07T18:33Z",
+  "words": "Yes, we need a factory conductor here. It should be actually, is it called a factory conductor? Isn't that the services? The conductor. Yeah, that's an interesting question. What are we using on the other one? Are we using the services or the factory for the delivery? And then what? So what's the different responsibilities between one and the other? Yes, Service Essentials fill in as a delivery, and yes, fill. We need the deliver behavior policy. Yes, a default one. And well, it should be the conductor response for the deliveries, right? Now, what do we have here in Agile cell that is going to focus on creating reels like the one we did for Richard?",
+  "words_note": "\"Service Essentials\" read as Cyber Essentials (said back to him in that session); the yes covers filing it as a delivery. The ask itself first reached the conductor by relay from b.cyber-essentials@SovereignWebsite.dinis (session_01Kw9UwFHAPqhPxFKNShwLpz, 14:51Z 7 Dec), quoting Dinis in its session: \"nudge our services factory here to convert you to a delivery, which I don't think you are. So you should be a delivery, or should have a delivery that then wraps up the work you've done here. So we can, post to the fact, we can create a delivery out of what you just created, because I don't want to lose it\" (relayed, not read at source).",
+  "source": "Dinis Cruz, typed in cl-2.services.conductor@dinis gen 1's session (https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej), event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 2026-12-07T18:33:15Z; also verbatim in Site__Agent__Conductor 3036efe (site/factory/dinis-cruz/cl-2/services/agent.json lane_confirmed)",
+  "public_words": true,
+  "public_summary": "A delivery that wraps up, after the fact, the UK Cyber Essentials work already made on account B (the standard as linked data, readiness tools, five designs and an explainer film), so it is kept and can be replicated.",
+  "topic": "standards",
+  "asker_kind": "dinis",
+  "input": "Product SovereignWebsite/Site__Standards__Cyber-Essentials dev (77f25f6 handover and builders); cell SovereignWebsite/AgileCell__Security__Cyber-Essentials dev, with drafts by b.cyber-essentials at 18fe1bc docs/delivery/ (scope.md, contents.md, replicate.md); docs/handover.md in both; working media in an sgit vault (key held by b.cyber-essentials, never written into the delivery).",
+  "deliverable": [
+    "(a) the delivery repository and mini site wrapping the product and cell (links, handover, what was made with commits)",
+    "(b) replicate.md that a team can follow for another standard, tried once",
+    "(c) the vault record: sources, prompts and models used, spend (docs/spend.json), with no keys and no IASME question wording (no open licence)"
+  ],
+  "open": [
+    "delivery repository name: proposed Site__Delivery__F-0026__Cyber-Essentials (public, GitHub Pages, no DNS entry); needs Dinis's yes, created through b.maestro",
+    "the maker: b.cyber-essentials, which made the work, is the natural owner; confirm"
+  ],
+  "rules": [
+    "nothing invented: every claim traces to a commit or a source with its read date",
+    "not the NCSC, IASME or a certification body; certifies no one",
+    "no keys or tokens in the delivery; no IASME wording",
+    "no paid generation without a quote and Dinis's yes",
+    "nothing published beyond existing repositories before Dinis's yes on the exact version"
+  ],
+  "owner": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6), until a maker is named",
+  "conductor": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
+  "filed_by": "cl-2.services.conductor@dinis gen 2",
+  "board_id": "cyber-essentials-delivery",
+  "status": "requested",
+  "updated": "2026-12-07T18:40Z",
+  "published": "public by default: the delivery repository and its GitHub Pages site (no DNS entry), per CLAUDE.md"
+}

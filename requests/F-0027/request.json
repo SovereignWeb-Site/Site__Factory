@@ -1,0 +1,39 @@
+{
+  "id": "F-0027",
+  "service": "explainer and visualisation",
+  "title": "The default behaviour policy: what an agent can do when the mandate matches the reach",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-07T15:13Z",
+  "words": "I have an idea, but I want you to pass this to the services factory, which basically means the one that manages the delivery. And I would like to create, in fact, this is a good example of this should make it all the way to account A. I would like to create a delivery that is going to be focused on answering a very interesting question, which is what is the current default behavior policy that I have when the mandate matches the reach. So this will be if I just run, for example, an analysis on a default account, even here, right? If you're just running here, what can you do? What is everything you can do? And I think in the past we've done this, but we never had the ability to visualize it effectively. And I think now we do. So now what we want to do is to map this out, provide information that you have, and then give it to the services factory so that they can implement a whole set of examples and visualizations and actually use their own data to do that, right? Because you're going to see different accounts, and then we can take it from there, because I think this is also going to help a lot of people to understand what actually behavior policies actually are. Because what we're basically saying is that here's a policy that you already have. In fact, it's the whole thing of risk acceptance, right? You've already accepted this policy because you literally are running Claude, or you're running ChatGPT, or you're running Dots. So for example, like I just tried Dots, it's really cool, but I would like to control it using a behavior policy. And first I would like to understand what you can do from a behavior policy point of view. Does this make sense?",
+  "source": "Dinis Cruz, typed in cl-2.abp@dinis gen 2's session (https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB), event d8b7fbeb-2ffe-41a1-9ebb-efe7279875a2, 2026-12-07T15:13:54Z, read at source by cl-2.services.conductor gen 2. Yes to filing: Dinis in cl-2.services.conductor gen 1's session (https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej), event b0b2a71a-cd0f-4022-acb8-b0363d33ae32, 18:33:15Z: \"We need the deliver behavior policy. Yes, a default one.\"",
+  "public_words": true,
+  "public_summary": "A delivery that maps and visualises the default behaviour policy an agent session already has when nothing narrows it (its mandate equals its reach), with examples from each account's own data, so people can see what they have already accepted by running an AI agent.",
+  "topic": "behaviour policies",
+  "asker_kind": "dinis",
+  "input": "SovereignWebsite/Site__Agent__ABP dev: abp/policies.json, abp/runs/cl-2-abp/ (run reports), site/factory/dinis-cruz/cl-2/abp/ (protection.md: reach, mandate, used, enforced); each account's own session data, gathered by its agents.",
+  "deliverable": [
+    "(a) the map: every capability class a default session can reach (shell and network, git push, GitHub API, session control, scheduled tasks, environments and credentials, computer folders, connectors, publishing, paid generation), as observed, not assumed",
+    "(b) examples and visualisations per account, from that account's own data, each with its source",
+    "(c) an explainer of what a behaviour policy is and what 'mandate matches reach' means as risk accepted",
+    "(d) the vault: data, prompts, models, intermediate outputs, replicate.md"
+  ],
+  "open": [
+    "form: page, PDF, deck or a set of visualisations",
+    "which accounts take part and who gathers each account's data",
+    "the account A route (b.maestro gen 11 said it writes to the cl-1 maestro)",
+    "delivery repository Site__Delivery__F-0027__<Name> (public; needs Dinis's yes)"
+  ],
+  "rules": [
+    "observed reach only: each capability shown is evidenced by a run report, a tool listing or a refusal, with its time",
+    "no keys, tokens, secret values or private names in any example",
+    "no paid generation without a quote and Dinis's yes",
+    "nothing public before Dinis's yes on the exact version"
+  ],
+  "owner": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6), until a maker is named",
+  "conductor": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
+  "filed_by": "cl-2.services.conductor@dinis gen 2",
+  "board_id": "default-behaviour-policy",
+  "status": "requested",
+  "updated": "2026-12-07T18:42Z",
+  "published": "public by default: the delivery repository and its GitHub Pages site (no DNS entry), per CLAUDE.md"
+}

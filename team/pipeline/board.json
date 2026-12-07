@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T18:36Z",
+  "updated": "2026-12-07T18:38Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1694,6 +1694,76 @@
       ],
       "feedback": [],
       "phase_entered": "2026-12-07T13:27Z"
+    },
+    {
+      "id": "cyber-essentials-delivery",
+      "group": "sites",
+      "request": "F-0026",
+      "title": "Cyber Essentials: a delivery after the fact",
+      "asked": "A delivery that wraps up the UK Cyber Essentials work already made on account B (standard as data, tools, designs, film) so it is kept and can be replicated.",
+      "source": "Dinis in cl-2.services.conductor gen 1's session, 7 Dec 18:33Z; recorded in requests/F-0026",
+      "asked_by": "Dinis Cruz",
+      "owner": "cl-2.services.conductor@dinis gen 2 (account B)",
+      "owner_session": "https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6",
+      "conductor": "cl-2.services.conductor@dinis gen 2",
+      "state": "asked",
+      "cracks": false,
+      "made": "Request filed; the cell's drafts exist (AgileCell__Security__Cyber-Essentials 18fe1bc).",
+      "missing": "The delivery repository; replicate.md tried; the vault record.",
+      "next": "Dinis's yes on the repository name, then scope with b.cyber-essentials.",
+      "next_who": "Dinis; cl-2.services.conductor",
+      "needs_dinis": "Delivery repository name: Site__Delivery__F-0026__Cyber-Essentials (public, GitHub Pages, no DNS).",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "",
+      "done_means": "open until Scope: a delivery repository and mini site wrapping product and cell, replicate.md tried, a vault without keys; public only on Dinis's yes.",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-07T18:40Z",
+          "by": "cl-2.services.conductor@dinis gen 2",
+          "evidence": "request filed, requests/F-0026/request.json (Dinis's yes in cl-2.services.conductor gen 1's session, event b0b2a71a, 18:33:15Z)"
+        }
+      ],
+      "feedback": [],
+      "phase_entered": "2026-12-07T18:40Z"
+    },
+    {
+      "id": "default-behaviour-policy",
+      "group": "explainers",
+      "request": "F-0027",
+      "title": "The default behaviour policy: when the mandate matches the reach",
+      "asked": "Map and visualise what an agent session can do by default (mandate equals reach), with examples from each account's own data, reaching account A.",
+      "source": "Dinis in cl-2.abp gen 2's session, 7 Dec 15:13Z (read at source), and his yes in cl-2.services.conductor gen 1's session, 18:33Z; recorded in requests/F-0027",
+      "asked_by": "Dinis Cruz",
+      "owner": "cl-2.services.conductor@dinis gen 2 (account B)",
+      "owner_session": "https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6",
+      "conductor": "cl-2.services.conductor@dinis gen 2",
+      "state": "asked",
+      "cracks": false,
+      "made": "Request filed.",
+      "missing": "The map; examples and visualisations per account; the explainer; the vault.",
+      "next": "Scope with cl-2.abp's sources; ask Dinis form and accounts.",
+      "next_who": "Dinis; cl-2.services.conductor",
+      "needs_dinis": "Form (page, PDF, deck or visualisations); which accounts take part.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "",
+      "done_means": "open until Scope: an evidenced map of a default session's reach with per-account examples and an explainer, in a vault with replicate.md; public only on Dinis's yes.",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-07T18:42Z",
+          "by": "cl-2.services.conductor@dinis gen 2",
+          "evidence": "request filed, requests/F-0027/request.json (Dinis's words read at source, event d8b7fbeb, 15:13:54Z; his yes, event b0b2a71a, 18:33:15Z)"
+        }
+      ],
+      "feedback": [],
+      "phase_entered": "2026-12-07T18:42Z"
     }
   ],
   "phases": [

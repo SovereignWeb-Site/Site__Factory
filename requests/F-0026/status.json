@@ -1,0 +1,36 @@
+{
+  "id": "F-0026",
+  "state": "asked",
+  "who": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6), until a maker is named",
+  "conductor": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-07T18:33Z",
+      "by": "Dinis Cruz",
+      "note": "yes to filing, typed in cl-2.services.conductor gen 1's session, event b0b2a71a"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-07T18:40Z",
+      "by": "cl-2.services.conductor@dinis gen 2",
+      "note": "filed"
+    }
+  ],
+  "updated": "2026-12-07T18:40Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-07T18:40Z",
+      "by": "cl-2.services.conductor@dinis gen 2",
+      "evidence": "request filed, requests/F-0026/request.json (Dinis's yes in cl-2.services.conductor gen 1's session, event b0b2a71a, 18:33:15Z)"
+    }
+  ],
+  "feedback": [],
+  "waiting_on": "Dinis: the delivery repository name; b.cyber-essentials: maker confirmation",
+  "flag": ""
+}

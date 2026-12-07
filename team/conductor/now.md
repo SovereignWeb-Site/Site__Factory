@@ -2,6 +2,11 @@
 
 Newest first. Times UTC. My main area: SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-8/services/.
 
+## 2026-12-07 18:44Z (cl-2)
+- cl-2: cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6), parent b.maestro gen 11. Key in keys/ (76ed43e).
+- cl-2: filed and claimed F-0026 (cyber-essentials-delivery: Cyber Essentials, a delivery after the fact) and F-0027 (default-behaviour-policy: what an agent can do when the mandate matches the reach), both on Dinis's yes in cl-2.services.conductor gen 1's session (event b0b2a71a, 18:33:15Z). Owner and conductor: me, until a maker is named. Phase 1 Asked.
+- cl-2: neither overlaps a request cl-4.services.conductor has claimed.
+
 ## 2026-12-04 12:06Z
 - Correction: my seed commit 761ecd7 was signed with the session environment's default key, not my published key (keys/cl-8.services.conductor.json): this clone had not been wired to my key. It does not verify against keys/. Its content is mine, written in session_015gaHda2gXZVF5MnamQUQdb. From this commit on, this clone signs with my key. History is not rewritten (others' commits build on it).
 - Team: cl-8.services.site gen 1 (F-0001, 0083559 507453a f47e692) and cl-8.services.infographic gen 1 (F-0002, c09c1e4 7904f70): all verify against their keys in keys/.
