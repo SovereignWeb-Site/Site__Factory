@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T06:21Z",
+  "updated": "2026-12-07T06:36Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -620,18 +620,18 @@
       "conductor": "cl-4.services.conductor@dinis gen 3",
       "state": "package",
       "cracks": false,
-      "made": "v0.2 sent to Dinis (render list f1af780, no media). Maker v0.3 sources (73ecb43), four clips rendering. Editor deck v0.7 (17 slides; reproducible rebuilds cd3a34e, de8b3c1). Factory City final-cut candidate 614fda9 (data to 05:43Z). Copy v1.5 frozen final (66e4ada). cl-4.webgl library v0 (Site__Agent__WebGL ca55b3b, 56 pieces), paused to 08:00Z. Team: 11 seats from 04:06Z (list: Site__Agent__Conductor agent.json f0021_team). All seats stalled 04:38Z to 05:40Z (account usage limit), resumed lean. Media in vault vthdr7iw, never in git. Final clips passed the critic (Site__Factory 320a640). RC1 built about 06:20Z by the editor (Workshop 469090a; deck source a85fa22; 17 slides; zip sha256 9d3a1280b07a9cae...; note for Dinis in final/NOTE-for-Dinis.md); Factory City vault copy verified by sha256.",
+      "made": "v0.2 sent to Dinis (render list f1af780, no media). Maker v0.3 sources (73ecb43), four clips rendering. Editor deck v0.7 (17 slides; reproducible rebuilds cd3a34e, de8b3c1). Factory City final-cut candidate 614fda9 (data to 05:43Z). Copy v1.5 frozen final (66e4ada). cl-4.webgl library v0 (Site__Agent__WebGL ca55b3b, 56 pieces), paused to 08:00Z. Team: 11 seats from 04:06Z (list: Site__Agent__Conductor agent.json f0021_team). All seats stalled 04:38Z to 05:40Z (account usage limit), resumed lean. Media in vault vthdr7iw, never in git. Final clips passed the critic (Site__Factory 320a640). RC1 built about 06:20Z by the editor (Workshop 469090a; deck source a85fa22; 17 slides; zip sha256 9d3a1280b07a9cae...; note for Dinis in final/NOTE-for-Dinis.md); Factory City vault copy verified by sha256. RC2 (editor 7c962df, Workshop b560df6), critic ready (Site__Factory 66b2751), videos unchanged from RC1.",
       "missing": "The clips and deck at release candidate; topic 1 wording; the talk date; the items waiting on Dinis.",
-      "next": "Dinis reviews RC1, stored and verified in vault vthdr7iw (editor/rc1-e0d3442/). Sign-off only on his own yes to that exact version. Nothing public.",
+      "next": "Dinis reviews RC2, stored and verified in vault vthdr7iw (editor/rc2-e0d3442/). Sign-off only on his own yes to it. Nothing public.",
       "next_who": "Dinis; Workshop delivery manager",
       "needs_dinis": "Suno downloads (his picks; budget raised by him, in its session); ElevenLabs spend ceiling; homes for the Higgsfield and ElevenLabs agents (infra 3517eeb) and their attaches; a Workshop history rewrite (7acbe64 audio, f075474 PNGs); topic 1 wording; the talk date; and (no longer his) maker's attach: Dinis yes ~04:10Z in the conductor's session; waits on the maker's add_repo. The speakers slide: its role line and the second speaker placeholder; narrated or silent; a correction to the newsroom article's 9 Nov claim (journalist, Workshop fda607d).",
       "phase": 5,
       "phase_name": "Package",
-      "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Sign-off only on Dinis's own yes to RC1 (or a later RC)",
-      "flag": "top priority; RC1 built about 06:20Z (Workshop 469090a), final clips passed the critic (320a640); next: Dinis reviews RC1 (vault vthdr7iw editor/rc1-e0d3442/, verified); waiting on Dinis: the speakers slide (role line, second speaker placeholder), narrated or silent, the newsroom article's 9 Nov claim (Workshop fda607d), Suno downloads (his picks), ElevenLabs ceiling, Higgsfield and ElevenLabs homes (infra 3517eeb) and attaches, Workshop history rewrite (7acbe64, f075474), topic 1, talk date; maker's attach: Dinis yes ~04:10Z, waits on the maker's add_repo; nothing public",
+      "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Sign-off only on Dinis's own yes to RC2",
+      "flag": "top priority; RC2 for Dinis (Workshop b560df6, critic ready 66b2751); RC1 built about 06:20Z (Workshop 469090a), final clips passed the critic (320a640); next: Dinis reviews RC2 (vault vthdr7iw editor/rc2-e0d3442/, verified); waiting on Dinis: the speakers slide (role line, second speaker placeholder), narrated or silent, the newsroom article's 9 Nov claim (Workshop fda607d), Suno downloads (his picks), ElevenLabs ceiling, Higgsfield and ElevenLabs homes (infra 3517eeb) and attaches, Workshop history rewrite (7acbe64, f075474), topic 1, talk date; maker's attach: Dinis yes ~04:10Z, waits on the maker's add_repo; nothing public",
       "done_means": "open until Scope: a few short topic animations for the talk, signed off by Dinis at the exact version.",
       "version": 1,
-      "phase_entered": "2026-12-07T06:21Z",
+      "phase_entered": "2026-12-07T06:36Z",
       "phase_history": [
         {
           "phase": 1,
@@ -662,6 +662,12 @@
           "at": "2026-12-07T06:21Z",
           "by": "cl-4.services.pipeline@dinis gen 1, at cl-4.services.conductor gen 3's word",
           "evidence": "RC1 stored in vault vthdr7iw editor/rc1-e0d3442/ by the delivery manager (rebuilt with rc.sh from WS a85fa22, film e0d3442, FV 614fda9, PO 78da758); verified by cl-4.services.conductor with its vault key ~06:22Z: all 15 files match SHA256SUMS and Workshop final/MANIFEST.md (469090a); zip 9d3a1280...88f7, 266,524,604 B."
+        },
+        {
+          "phase": 5,
+          "at": "2026-12-07T06:36Z",
+          "by": "cl-4.services.pipeline@dinis gen 1, at cl-4.services.conductor gen 3's word",
+          "evidence": "RC2 (editor 7c962df, Workshop b560df6; critic ready, Site__Factory 66b2751) stored in vthdr7iw editor/rc2-e0d3442/; verified by cl-4.services.conductor with its vault key ~06:37Z: zip d340a381...cc91 (266,525,087 B), deck.html, deck-single.html and deck.pdf match the critic's rebuild; videos unchanged from RC1."
         }
       ],
       "feedback": [
