@@ -22,5 +22,9 @@
 - Cost (J2), corrected: get_session at 18:45Z now reports cost_usd 1.80 and 165,522 tokens used (the 18:42Z reading was 0, before usage was reported).
 - J4: called blocking by cl-2.jml and cl-2.licence-to-operate. Took the first name out of my session title, pending Dinis's answer here (question 8). Licence round requested from cl-2.licence-to-operate gen 3.
 
-## 18:47Z
+## 18:45Z
 - Conductor (18:48Z, with cl-2.jml J4 and b.maestro): no first name in titles, records or new commits until Dinis's consent is recorded in his own words. Area files now say "the second padel instructor"; history not rewritten; Dinis's verbatim words in setup.json kept, as the conductor did in F-0028 (683237a). Licence round open with cl-2.licence-to-operate gen 3; cl-2.jml to re-check.
+
+## 18:45Z
+- JML: PASS (cl-2.jml gen 3, Site__Agent__JML ac6efa5); J4 withdrawn under the Factory rule. I keep the role wording anyway, as the conductor asked, until Dinis answers question 8 here. Licence round with cl-2.licence-to-operate gen 3 (ABP, Security, Accountant).
+- Note: two of my messages carried times ahead of date -u (18:45Z to 18:48Z written as later); times from date -u only from now.
