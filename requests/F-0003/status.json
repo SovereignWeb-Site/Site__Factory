@@ -148,5 +148,7 @@
       "commit": "",
       "source": "cl-8.services.conductor's session, event f299f4a3, 2026-12-04T17:23Z"
     }
-  ]
+  ],
+  "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0002__First-Deliveries",
+  "delivery_repository_note": "combined with the other first mini deliveries (F-0002, F-0003, F-0011) at Dinis Cruz's word, 7 Dec 2026 in cl-1.services.conductor's session: \"yes, combine them and turn Pages on\"; laid out at Site__Delivery__F-0002__First-Deliveries 3811998, deliveries/F-0003/; site https://sovereignweb-site.github.io/Site__Delivery__F-0002__First-Deliveries/F-0003/ (results shown there at sign-off). The mini site here stays until then."
 }
