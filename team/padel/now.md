@@ -6,7 +6,7 @@
 - Area written: role.md, now.md, restart.md, agent.json. Took over F-0028's owner fields.
 
 ## Waiting on
-- Dinis, in this session: the details for Marcelo (what to make, what he may be named and shown with, and whether a repository is wanted).
+- Dinis, in this session: the details for the second padel instructor (what to make, what they may be named and shown with, and whether a repository is wanted).
 
 ## 18:43Z
 - Conductor's material (18:42Z, 18:44Z): look at richard.b's work in the Studio too; ask Dinis which cell this delivery sits in and whether "on the studio" means a session sourced from the Studio repository. Site__Agent__Studio (shallow clone) has no file naming Richard; asked Dinis which studio he means.
@@ -21,3 +21,6 @@
 ## 18:46Z
 - Cost (J2), corrected: get_session at 18:45Z now reports cost_usd 1.80 and 165,522 tokens used (the 18:42Z reading was 0, before usage was reported).
 - J4: called blocking by cl-2.jml and cl-2.licence-to-operate. Took the first name out of my session title, pending Dinis's answer here (question 8). Licence round requested from cl-2.licence-to-operate gen 3.
+
+## 18:47Z
+- Conductor (18:48Z, with cl-2.jml J4 and b.maestro): no first name in titles, records or new commits until Dinis's consent is recorded in his own words. Area files now say "the second padel instructor"; history not rewritten; Dinis's verbatim words in setup.json kept, as the conductor did in F-0028 (683237a). Licence round open with cl-2.licence-to-operate gen 3; cl-2.jml to re-check.
