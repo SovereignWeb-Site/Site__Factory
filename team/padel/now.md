@@ -41,3 +41,7 @@
 - Website: none found. His Instagram links www.vyberx.it, which does not resolve from here (DNS fails) and has no search results; the FIP has a player profile (padelfip.com/player/marcelo-capitani/).
 - Team: asked of the conductor (parent starts sessions).
 - Cost: 3.74 USD, 200277 tokens of context (get_session, 19:06 UTC); paid tools: none; pushes today: 10.
+
+## 19:09 UTC: team started
+- By the conductor (~19:10Z), on Dinis's words read at source (this session, event 648e6410, 19:06:51Z): cl-2.services.padel-director@dinis gen 1 (session_01Kw9UwFBRcb6AuMifP2Q3M8) and cl-2.services.padel-production@dinis gen 1 (session_01Kw9UwEHhNPNasSmEvJinaY). Brief: requests/F-0028/delivery/brief.md.
+- Licence: all four reviews pass (JML ac6efa5, Accountant 8340f3d, Security 8030c5d, ABP 702dabc); issuer to issue.
