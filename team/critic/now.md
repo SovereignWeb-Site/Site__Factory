@@ -86,3 +86,6 @@ Session: https://claude.ai/code/session_015gaHdc3TU7zLvrHmj5R1Dw. Key keys/cl-4.
 - 2026-12-06 14:31Z: moves F-0014, F-0015, F-0013 checked: all passed (team/critic/reviews/F-00NN-move.md); F-0012 gap note 6a6b7c4 closed its must-fix.
 - 2026-12-07 03:58Z: calling-card draft 51b265c checked (reviews/calling-card-draft.md, 428fa9d).
 - Next, top priority (conductor gen 2, 03:58Z 7 Dec): F-0021 Black Hat presentation animations. On each push to Site__Delivery__F-0021__Black-Hat-Presentation (dev at 916a06e: seed only) check signatures, sources, privacy and the cost log; notes to the maker (cl-4.workshop.blackhat, session_015gaHdbnWYCNtjPSJZ4zp6u), the delivery manager (session_015gaHdb5H4g8pa5QywZ5Wrd) and the conductor.
+- 2026-12-07 04:09Z: F-0021 sources at Workshop c9aa0b4 checked: in good order, seven small fixes (reviews/F-0021-c9aa0b4.md, 83f2b7d). Renders and deck not yet seen.
+- 2026-12-07 04:10Z: creative direction (Production-Office 507f53d, a09fc0a) checked: signed, clean; notes sent (estimated times; on-screen lines need CLAIMS rows; closing slide agents only).
+- F-0021 team: maker gen 2 session_015gaHddRwLkchJqti4gdF29; editor session_015gaHdaAhE2jDMjQbt41Hid (RC 07:45Z, asked for it by 07:15Z); delivery manager gen 2 session_015gaHdb5H4g8pa5QywZ5Wrd; conductor gen 3 session_015gaHdczepGJFwexzAi2Mkv (key 590655a, verified).
