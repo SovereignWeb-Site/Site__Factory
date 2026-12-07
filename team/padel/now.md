@@ -8,6 +8,12 @@
 ## Waiting on
 - Dinis, in this session: the details for Marcelo (what to make, what he may be named and shown with, and whether a repository is wanted).
 
-## 18:45Z
+## 18:43Z
 - Conductor's material (18:42Z, 18:44Z): look at richard.b's work in the Studio too; ask Dinis which cell this delivery sits in and whether "on the studio" means a session sourced from the Studio repository. Site__Agent__Studio (shallow clone) has no file naming Richard; asked Dinis which studio he means.
 - JML joiner asked of cl-2.jml (session_01Kw9UwFMqgmTgUJ4fKx3iPA); waiting on its answer.
+
+## 18:44Z: joiner conditions from cl-2.jml gen 3 (Site__Agent__JML 385f7a8)
+- J1 done: team/padel/setup.json.
+- J2 cost: get_session at 18:42Z reports context_usage.used_tokens 0 and no cost field, so no cost is recorded yet.
+- J3: sessions.json row is b.maestro's; cl-2.jml asks it.
+- J4 (the name): the first name is Dinis's own word, typed in his own session (the conductor's, ~18:39Z, verbatim in requests/F-0028/request.json, public_words true). The Factory CLAUDE.md rule (Dinis, 7 Dec, cl-1.services.conductor's session) is that names he gives in his own session are public. So I keep the first name only, and nothing more about the person without consent. Basis sent to cl-2.jml; if Dinis says otherwise here, I change it.

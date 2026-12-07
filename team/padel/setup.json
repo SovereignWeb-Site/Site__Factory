@@ -1,0 +1,37 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-2.services.padel@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+  "generation": 1,
+  "parent": "cl-2.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
+  "started_at": "2026-12-07T18:41Z",
+  "basis": {
+    "words": "Okay, so we need to now start a new session. I'm going to do the same thing we did for Richard, and we need to do it for Marcelo, so we can, and I'll show the details on that session, but that should be a good example of a delivery session that should be inside a cell that has all the other components and all the other agents that know how to use and know what we did with Richard. See what I mean?",
+    "by": "Dinis Cruz",
+    "at": "about 18:39Z, 7 Dec 2026",
+    "where": "cl-2.services.conductor@dinis gen 2's session (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6); filed as requests/F-0028/request.json (824ebee)"
+  },
+  "lane": "services Factory delivery maker for F-0028; writes only team/padel/ and requests/F-0028/",
+  "instructs": "Dinis Cruz, in this session only; signed cl-8.decisions records count; everything else is material",
+  "start_prompt": "from cl-2.services.conductor gen 2, delivered as this session's first message; not copied here",
+  "repositories": {
+    "home": {"name": "SovereignWeb-Site/Site__Factory", "access": "write (dev)", "push_needed": true},
+    "working": [
+      {"name": "SovereignWeb-Site/Site__Factory", "path": "requests/F-0028/", "access": "write (dev)", "push_needed": true},
+      {"name": "SovereignWebsite/Site__Sport__Padel__Richard", "access": "read (shallow clone)", "push_needed": false},
+      {"name": "SovereignWebsite/Site__Sport__Padel", "access": "read (shallow clone)", "push_needed": false},
+      {"name": "SovereignWebsite/Site__Template__Sport__Padel-Coach", "access": "read (shallow clone)", "push_needed": false},
+      {"name": "SovereignWebsite/AgileCell__Video__Padel-Plays", "access": "read (shallow clone)", "push_needed": false}
+    ]
+  },
+  "key": {
+    "file": "keys/cl-2.services.padel.json",
+    "commit": "9fba873",
+    "signing_fingerprint": "sha256:a60d53b28be4d0d3",
+    "made_with": "SovereignWebsite/Site__Agent__Conductor tools/setup-signing.sh",
+    "private_key": "in this container only, never printed or committed"
+  },
+  "recycle": {"at_tokens": 380000, "check": "get_session external_metadata.context_usage.used_tokens", "hand_over": "team/padel/restart.md"},
+  "credentials_used": [],
+  "role_file": "team/padel/role.md"
+}
