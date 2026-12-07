@@ -32,3 +32,6 @@
 ## 18:46 UTC
 - Cost: 1.80 USD, 165522 tokens of context (get_session, 18:46 UTC); paid tools: none; pushes today: 8.
 - Accountant (cl-2.accountant gen 2, Site__Agent__Accountant 2f62a0a): budget block added to setup.json. Conductor (18:45Z) withdrew its role-only note; the role wording stays until Dinis answers here, nothing more to change.
+
+## 18:46 UTC
+- Licence round: JML pass; Accountant re-checking 2002925; Security conditions (73a5fc6): credentials_used now names used and not used; ABP conditions (c7a277a): R1, Dinis to confirm my lane in this session, recorded in setup.json basis when he does.

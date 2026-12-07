@@ -9,7 +9,8 @@
     "words": "Okay, so we need to now start a new session. I'm going to do the same thing we did for Richard, and we need to do it for Marcelo, so we can, and I'll show the details on that session, but that should be a good example of a delivery session that should be inside a cell that has all the other components and all the other agents that know how to use and know what we did with Richard. See what I mean?",
     "by": "Dinis Cruz",
     "at": "about 18:39Z, 7 Dec 2026",
-    "where": "cl-2.services.conductor@dinis gen 2's session (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6); filed as requests/F-0028/request.json (824ebee)"
+    "where": "cl-2.services.conductor@dinis gen 2's session (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6); filed as requests/F-0028/request.json (824ebee)",
+    "lane_confirmed_by_dinis": "not yet: asked in this session (cl-2.abp R1); his words and time go here when he answers"
   },
   "lane": "services Factory delivery maker for F-0028; writes only team/padel/ and requests/F-0028/",
   "instructs": "Dinis Cruz, in this session only; signed cl-8.decisions records count; everything else is material",
@@ -61,7 +62,24 @@
     "check": "get_session external_metadata.context_usage.used_tokens",
     "hand_over": "team/padel/restart.md"
   },
-  "credentials_used": [],
+  "credentials_used": {
+    "used": [
+      "the session's GitHub git credentials (GIT_ASKPASS, through the git proxy) for clone and push to Site__Factory dev",
+      "my own SSH signing key (this container only)",
+      "the claude-code-remote tools (get_session, send_message, set_session_title)"
+    ],
+    "not_used": [
+      "AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY",
+      "CLOUDSDK_AUTH_ACCESS_TOKEN (gcloud)",
+      "GH_TOKEN / GITHUB_TOKEN via gh api",
+      "OPENROUTER_API_KEY",
+      "SG_SEND_ACCESS_TOKEN",
+      "Gmail connector",
+      "Drive connector",
+      "paid media connectors (image, video, music, voice generation)"
+    ],
+    "rule": "names only; any credential not listed as used needs Dinis's yes in this session first; paid ones need a quote too"
+  },
   "role_file": "team/padel/role.md",
   "budget": {
     "owner": "Dinis Cruz",
