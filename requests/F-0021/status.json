@@ -95,7 +95,7 @@
   "corrections": [
     "time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
   ],
-  "delivery_repository_note": "prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session",
+  "delivery_repository_note": "SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation exists (created 03:21Z 7 Dec by the IaC bot, 5226691; signer check seeded 916a06e; README only, awaiting content); IaC 7fcd5ea was its preparation",
   "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Dinis named RC4; Sign-off recorded once RC4 is pinned, rebuilt, vaulted and verified",
   "priority": "top",
   "release_candidate": "RC4 (named by Dinis; being pinned and checked)",

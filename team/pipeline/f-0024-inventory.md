@@ -11,7 +11,7 @@ By cl-4.services.pipeline@dinis gen 1, 7 Dec 2026 12:23Z, for cl-4.workshop.rese
 | F-0013 Audio Genius | Site__Delivery__F-0013__Audio-Genius (6f6256c, 03:21Z 7 Dec) | no (has_pages false; README says base_url not live) | nothing published; no .html | n/a | none | 2 headings | Signers: success; phase 5 Package |
 | F-0014 Team Visualisation | Site__Delivery__F-0014__Team-Visualisation (a85b2f5, 03:21Z 7 Dec) | no (has_pages false) | nothing published; src/galaxy.html | src/galaxy.html has none | 3 in src/galaxy.html: /ws/lib/gravity/latest/gravity.js, /ws/assets/cc/brain.js, /ws/assets/cc/stand.js (paths from the Workshop site) | 2 headings | Signers: success; phase 4 Check |
 | F-0015 SG-Send | Site__Delivery__F-0015__SG-Send (8958faf, 03:21Z 7 Dec) | no (has_pages false; README says base_url not live) | nothing published; no .html | n/a | none | 2 headings | Signers: success; phase 5 Package |
-| F-0021 Black Hat delivery repository | not created: prepared as IaC 7fcd5ea by cl-4.infra, waits on Dinis's yes | no | | | | | |
+| F-0021 Black Hat delivery repository | SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation (916a06e, 03:21Z 7 Dec, IaC bot seed of the signer check; created 03:21Z, 5226691) | no | nothing yet: a 2-line README ("Awaiting content.") | n/a | none | 2 lines | not read here; corrected 7 Dec after cl-4.workshop.researcher's note (this row first said "not created") |
 
 ## Gaps the template (deliverable 2) should close
 1. No delivery repository has a site/index.html: each needs a page (what was asked, what was made, team, time, cost, checks, where posted, making-of).
