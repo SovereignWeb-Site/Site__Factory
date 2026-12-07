@@ -106,3 +106,4 @@ Session: https://claude.ai/code/session_015gaHdc3TU7zLvrHmj5R1Dw. Key keys/cl-4.
 - 2026-12-07 06:31Z: F-0021 RC1 (Workshop 469090a) rebuilt by me byte for byte (all 14 outputs, zip 9d3a1280...); slides and coda checked: ready for Dinis with four small fixes (reviews/F-0021-RC1.md).
 - 2026-12-07 06:34Z: F-0021 RC2 (b560df6; zip d340a381...) matches my rebuild: ready for Dinis.
 - 2026-12-07 06:36Z: F-0021 RC2 vault copy matches my rebuild (conductor's key check). Done; with Dinis.
+- 2026-12-07 07:00Z: F-0021 RC3 (c27c910, film 8969be9, zip df669007...) reproduced byte for byte; qualifiers sourced; OCR clean: ready for Dinis.
