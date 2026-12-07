@@ -1,0 +1,36 @@
+{
+  "id": "F-0028",
+  "state": "asked",
+  "who": "cl-2.services.padel@dinis gen 1 (account B)",
+  "conductor": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-07T18:39Z",
+      "by": "Dinis Cruz",
+      "note": "typed in cl-2.services.conductor gen 2's session"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-07T18:52Z",
+      "by": "cl-2.services.conductor@dinis gen 2",
+      "note": "filed"
+    }
+  ],
+  "updated": "2026-12-07T18:52Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-07T18:52Z",
+      "by": "cl-2.services.conductor@dinis gen 2",
+      "evidence": "request filed, requests/F-0028/request.json (Dinis's words in cl-2.services.conductor gen 2's session, ~18:39Z)"
+    }
+  ],
+  "feedback": [],
+  "waiting_on": "Dinis: the details, in the maker's session",
+  "flag": ""
+}

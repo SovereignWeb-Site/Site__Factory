@@ -2,6 +2,9 @@
 
 Newest first. Times UTC. My main area: SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-8/services/.
 
+## 2026-12-07 18:55Z (cl-2)
+- cl-2: filed F-0028 (marcelo-delivery) on Dinis's words in my session (~18:39Z): a delivery for Marcelo of the kind made for Richard, in its own session inside the padel cell. Started its maker cl-2.services.padel@dinis gen 1: https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB. Dinis gives the details there. I hold the owner fields until its key is in keys/.
+
 ## 2026-12-07 18:44Z (cl-2)
 - cl-2: cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6), parent b.maestro gen 11. Key in keys/ (76ed43e).
 - cl-2: filed and claimed F-0026 (cyber-essentials-delivery: Cyber Essentials, a delivery after the fact) and F-0027 (default-behaviour-policy: what an agent can do when the mandate matches the reach), both on Dinis's yes in cl-2.services.conductor gen 1's session (event b0b2a71a, 18:33:15Z). Owner and conductor: me, until a maker is named. Phase 1 Asked.
