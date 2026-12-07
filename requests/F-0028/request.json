@@ -1,23 +1,24 @@
 {
   "id": "F-0028",
-  "service": "personal delivery (as for Richard)",
-  "title": "For a second padel instructor: the same kind of delivery made for Richard",
+  "service": "video (a reel, as made for Richard)",
+  "title": "For Marcelo Capitani: a high-quality video of his own, as made for Richard",
   "asker": "Dinis Cruz",
   "asked": "2026-12-07T18:39Z",
   "words": "Okay, so we need to now start a new session. I'm going to do the same thing we did for Richard, and we need to do it for Marcelo, so we can, and I'll show the details on that session, but that should be a good example of a delivery session that should be inside a cell that has all the other components and all the other agents that know how to use and know what we did with Richard. See what I mean?",
   "source": "Dinis Cruz, typed in cl-2.services.conductor@dinis gen 2's session (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6), about 18:39Z 7 Dec 2026",
   "public_words": true,
-  "public_summary": "A delivery for a second instructor, of the same kind made for Richard, worked in its own session inside the padel cell, with the details given by Dinis in that session.",
+  "public_summary": "A different, very high quality video for Marcelo Capitani, padel coach, of the kind made for Richard, made by a team in the padel cell.",
   "topic": "people's sites",
   "asker_kind": "dinis",
-  "input": "What was made for Richard: SovereignWebsite/Site__Sport__Padel__Richard (his site as a padel coach; docs/agents, docs/keeper), the hub SovereignWebsite/Site__Sport__Padel, the template Site__Template__Sport__Padel-Coach, the film cell AgileCell__Video__Padel-Plays; richard.b's session (archived, session_01Kw9UwEbj53sieAP6TFi314). The details for Marcelo come from Dinis in the maker's session.",
+  "input": "What was made for Richard: SovereignWebsite/Site__Sport__Padel__Richard (his site as a padel coach; docs/agents, docs/keeper), the hub SovereignWebsite/Site__Sport__Padel, the template Site__Template__Sport__Padel-Coach, the film cell AgileCell__Video__Padel-Plays; richard.b's session (archived, session_01Kw9UwEbj53sieAP6TFi314). Details from Dinis in the maker's session, ~19:06Z (see details).",
   "deliverable": [
-    "to be set by Dinis in the maker's session; by his words, the same thing made for Richard"
+    "a video for Marcelo Capitani: different from Richard's reel, at the same very high quality (Dinis, ~19:06Z)"
   ],
   "open": [
-    "the details (Dinis, in the maker's session)",
-    "a repository for the instructor: needs Dinis's yes, created through b.maestro",
-    "the instructor's consent to be named (asked of Dinis, 7 Dec ~18:47Z); until then a role, not a name, in titles and records"
+    "Dinis: where the source media comes from (agents do not fetch from Instagram; for Richard Dinis sent screen recordings and files)",
+    "Dinis: a quote and his yes before any paid generation (music, animation, voice)",
+    "Dinis: whether the production lives in this request's delivery/ folder or a new repository (a repository needs his yes, through b.maestro)",
+    "the team: asked of cl-2.services.conductor gen 2 (the parent starts sessions)"
   ],
   "rules": [
     "Dinis's words in his own session are public (CLAUDE.md); anything else about Marcelo needs his consent",
@@ -29,7 +30,14 @@
   "filed_by": "cl-2.services.conductor@dinis gen 2",
   "board_id": "marcelo-delivery",
   "status": "requested",
-  "updated": "2026-12-07T18:43Z",
+  "updated": "2026-12-07T19:08Z",
   "published": "public by default: its repository and GitHub Pages site (no DNS entry), per CLAUDE.md",
-  "words_note": "Kept verbatim: the Factory's CLAUDE.md counts words Dinis gives in his own session as public. cl-2.jml (385f7a8, J4) and b.maestro ask for a role, not the name, in titles, records and new commits until consent is recorded; asked of Dinis."
+  "words_note": "Kept verbatim: the Factory's CLAUDE.md counts words Dinis gives in his own session as public. cl-2.jml (385f7a8, J4) and b.maestro ask for a role, not the name, in titles, records and new commits until consent is recorded; asked of Dinis.",
+  "details": {
+    "words": "Yes, so this is for Marcelo Capitani (who like Richard is my coach here in London) who I showed Richard's video , he would like a similar one done for him :)\n\nHe gave us the permission to use materials from his Instagram and other videos and images we can find\n\nDoes he have a website?\n\nThis needs to be a different but also very high quality video (like Richard) so can you start the team (which should be able to run on [a lighter model, named by Dinis] in most cases)",
+    "by": "Dinis Cruz",
+    "at": "2026-12-07, about 19:06Z (typed in this session; his screenshot of Marcelo Capitani's Instagram profile came with it, not committed)",
+    "where": "cl-2.services.padel@dinis gen 1's session (https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB)",
+    "note": "the one model name in his words is replaced here, since pushed files carry no model names"
+  }
 }

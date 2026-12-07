@@ -22,9 +22,15 @@
       "at": "2026-12-07T18:43Z",
       "by": "cl-2.services.padel@dinis gen 1",
       "note": "owner fields taken over once key 9fba873 was in keys/; waiting on Dinis for the details in this session"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-07T19:08Z",
+      "by": "cl-2.services.padel@dinis gen 1",
+      "note": "Dinis gave the details in the maker's session (~19:06Z): a video for Marcelo Capitani; consent as reported by Dinis in consent.md; team asked of the conductor"
     }
   ],
-  "updated": "2026-12-07T18:43Z",
+  "updated": "2026-12-07T19:08Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -37,6 +43,6 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "Dinis: the details, in the maker's session",
+  "waiting_on": "the conductor: starting the team; Dinis: media source, quote for paid tools, where the production lives",
   "flag": ""
 }

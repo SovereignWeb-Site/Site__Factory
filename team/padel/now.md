@@ -35,3 +35,9 @@
 
 ## 18:46 UTC
 - Licence round: JML pass; Accountant re-checking 2002925; Security conditions (73a5fc6): credentials_used now names used and not used; ABP conditions (c7a277a): R1, Dinis to confirm my lane in this session, recorded in setup.json basis when he does.
+
+## 19:08 UTC: Dinis's details
+- Dinis, in this session (~19:06Z): the delivery is a video for Marcelo Capitani, his padel coach in London, who saw Richard's video and would like a similar one: different, very high quality; Marcelo gave permission to use material from his Instagram and other videos and images we can find; start the team, mostly on the lighter model he named. Recorded in requests/F-0028 (request.json details, consent.md, scope.md). Name now used (Dinis's own words, plus reported consent).
+- Website: none found. His Instagram links www.vyberx.it, which does not resolve from here (DNS fails) and has no search results; the FIP has a player profile (padelfip.com/player/marcelo-capitani/).
+- Team: asked of the conductor (parent starts sessions).
+- Cost: 3.74 USD, 200277 tokens of context (get_session, 19:06 UTC); paid tools: none; pushes today: 10.

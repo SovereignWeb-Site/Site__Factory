@@ -12,7 +12,7 @@
   "works_on": ["requests/F-0028"],
   "reads": ["SovereignWebsite/Site__Sport__Padel__Richard", "SovereignWebsite/Site__Sport__Padel", "SovereignWebsite/Site__Template__Sport__Padel-Coach", "SovereignWebsite/AgileCell__Video__Padel-Plays"],
   "state": "set up; waiting on Dinis for the details",
-  "waiting_on": "Dinis: the details for the second padel instructor, the cell and the studio, in this session; cl-2.jml: joiner",
+  "waiting_on": "conductor: start the team; Dinis: media source, quote for paid tools, where the production lives",
   "recycle_at_tokens": 380000,
   "updated": "2026-12-07T18:43Z"
 }
