@@ -93,3 +93,4 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 2026-12-07 06:36Z: F-0021 RC2 is the version for Dinis: Package step added with the conductor's line (vthdr7iw editor/rc2-e0d3442/, verified ~06:37Z; critic ready 66b2751). Sign-off only on his yes to RC2.
 - 2026-12-07T07:01Z: F-0021 RC3 recorded (phase 5 step), board and page refreshed (conductor gen 3's word)
 - 12:22Z 7 Dec: filed F-0024 Delivery Sites (phase 1) at conductor gen 3's word; next: inventory with the researcher
+- 12:23Z 7 Dec: F-0024 deliverable 1, pipeline's part of the inventory: team/pipeline/f-0024-inventory.md
