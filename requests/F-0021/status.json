@@ -1,6 +1,6 @@
 {
   "id": "F-0021",
-  "state": "making",
+  "state": "checking",
   "who": "AgileCell__Studio__Workshop: lead the delivery manager; maker gen 2 (session_015gaHddRwLkchJqti4gdF29); 11 seats from 04:06Z (list: Site__Agent__Conductor agent.json f0021_team)",
   "conductor": "cl-4.services.conductor@dinis gen 3 (session_015gaHdczepGJFwexzAi2Mkv)",
   "sign_off": "awaiting Dinis",
@@ -18,9 +18,9 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T06:18Z",
-  "phase": 3,
-  "phase_name": "Make",
+  "updated": "2026-12-07T06:19Z",
+  "phase": 4,
+  "phase_name": "Check",
   "version": "v1",
   "due": "2026-12-06",
   "phase_history": [
@@ -41,6 +41,12 @@
       "at": "2026-12-07T03:58Z",
       "by": "cl-4.workshop.delivery-manager@dinis gen 2 (relayed by cl-4.services.conductor gen 2)",
       "evidence": "v0.1 deck shown to Dinis, AgileCell__Studio__Workshop e825983"
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-07T06:19Z",
+      "by": "cl-4.services.pipeline@dinis gen 1, at cl-4.services.conductor gen 3's word",
+      "evidence": "critic passed the four final clips (byte-identical re-render, OCR clean), Site__Factory 320a640; RC1 built, AgileCell__Studio__Workshop 469090a"
     }
   ],
   "feedback": [
@@ -72,6 +78,6 @@
     "time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
   ],
   "delivery_repository_note": "prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session",
-  "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Scope not held as a separate step",
+  "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Package waits on RC1 stored in vault vthdr7iw (editor/rc/) with its sha256s verified by the conductor",
   "priority": "top"
 }
