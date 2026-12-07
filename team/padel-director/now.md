@@ -1,0 +1,10 @@
+# Now: cl-2.services.padel-director@dinis (gen 1)
+
+## 7 Dec 2026, 19:09Z to 19:11Z: set up
+- Key pushed: b431170 (keys/cl-2.services.padel-director.json). First attempt carried my parent's session URL by mistake; redone with my own before anything was committed.
+- Read F-0028 (request, scope, consent) and Richard's reel (README, final, storyboard, video-plan, v0.11, sound/music.md). Learned: a 120 bpm grid; arc of mark, athlete, career, man, mark; every word from his own site; AI only for abstract plates, labelled; no AI-animated shot of him; music from Suno, credited as AI; nothing out before Dinis's yes on the exact cut by manifest digest.
+- Marcelo facts held: only Dinis's words (his coach in London, saw Richard's video, wants a similar one, gave permission for material from his Instagram and other videos and images we can find). The FIP player page (padelfip.com/player/marcelo-capitani/) answered 403 to a fetch: not retried, nothing taken from it.
+- Written: requests/F-0028/delivery/director/ treatment.md, shot-list.md, music-brief.md, review-checklist.md (v0, no source media yet).
+
+## Waiting on
+- Dinis, through my maker: the source media (files or SG/Send transfer, never fetched by us); his word on what Marcelo may be shown saying or doing; a quote and yes before any paid run.

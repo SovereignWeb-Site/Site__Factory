@@ -1,0 +1,18 @@
+{
+  "name": "cl-2.services.padel-director@dinis",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "session": "https://claude.ai/code/session_01Kw9UwFBRcb6AuMifP2Q3M8",
+  "parent": "cl-2.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
+  "maker": "cl-2.services.padel@dinis gen 1 (https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB)",
+  "key": "keys/cl-2.services.padel-director.json",
+  "key_commit": "b431170",
+  "signing_fingerprint": "sha256:6fe4c0cc12ad30e0",
+  "areas": ["team/padel-director/", "requests/F-0028/delivery/director/"],
+  "home_repository": "SovereignWeb-Site/Site__Factory",
+  "works_on": ["requests/F-0028"],
+  "reads": ["SovereignWebsite/Site__Sport__Padel", "SovereignWebsite/Site__Sport__Padel__Richard", "SovereignWebsite/AgileCell__Video__Padel-Plays"],
+  "state": "set up; first treatment written; waiting on source media",
+  "waiting_on": "Dinis, through the maker: source media for Marcelo (files or SG/Send), quote and yes for any paid run",
+  "recycle_at_tokens": 380000
+}
