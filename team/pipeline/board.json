@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-06T17:58Z",
+  "updated": "2026-12-07T03:22Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -14,7 +14,7 @@
     "question for Dinis"
   ],
   "cracks_means": "made or half-made with no delivery, or no live owner, or waiting on Dinis in a session he may not return to",
-  "coverage": "Read at source: list_sessions (all pages, 4 Dec), last user and result events of the media, padel, services, factory, send, maestro and decisions sessions, and every cl-8 area's now.md and agent.json in Site__Agent__Conductor dev. Asks earlier than the pages read, and sessions outside cl-8, may be missing. Social posting goes out via the Buffer platform (Dinis, 17:50 UTC 6 Dec), on his word.",
+  "coverage": "Read at source: list_sessions (all pages, 4 Dec), last user and result events of the media, padel, services, factory, send, maestro and decisions sessions, and every cl-8 area's now.md and agent.json in Site__Agent__Conductor dev. Asks earlier than the pages read, and sessions outside cl-8, may be missing. Social posting goes out via the Buffer platform (Dinis, 17:50 UTC 6 Dec), on his word. Delivery repositories F-0012 to F-0016 and F-0021 check every dev commit's signer (cl-4.infra, IaC 68f1a29, 7 Dec).",
   "numbering_note": "F-0004 and F-0005 are held by cl-8.services.examples (not yet on dev at 2026-12-05T11:19Z); new requests start at F-0006.",
   "items": [
     {
@@ -621,7 +621,7 @@
       "state": "asked",
       "cracks": false,
       "made": "Nothing yet: request filed.",
-      "missing": "Scope from the Workshop; topic 1 wording; the talk date; a delivery repository.",
+      "missing": "Scope from the Workshop; topic 1 wording; the talk date; the delivery repository exists (Site__Delivery__F-0021__Black-Hat-Presentation, IaC 68f1a29), empty.",
       "next": "The Workshop scopes the clips from the newsroom articles; Dinis confirms the open points and the delivery repository.",
       "next_who": "AgileCell__Studio__Workshop; Dinis",
       "needs_dinis": "Topic 1 wording, the talk date, and yes to the delivery repository.",

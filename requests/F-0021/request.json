@@ -21,8 +21,7 @@
   "open": [
     "topic 1 wording",
     "the talk date",
-    "the co-presenter: role only, never a name",
-    "delivery repository name (proposed Site__Delivery__F-0021__Black-Hat-Presentation; waits on Dinis's yes in cl-4.infra's session)"
+    "the co-presenter: role only, never a name"
   ],
   "rules": [
     "facts only from the newsroom articles or Dinis's words",
@@ -36,7 +35,8 @@
   "board_id": "black-hat-animations",
   "status": "requested",
   "updated": "2026-12-06T14:20Z",
-  "delivery_repository_note": "Site__Delivery__F-0021__Black-Hat-Presentation (proposed name): prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session",
+  "delivery_repository_note": "created by cl-4.infra at Dinis's yes (IaC 68f1a29, 7 Dec); signer check on dev; public, Pages off",
   "words_3": "Yes it is newsroom.sgit.ai | https://newsroom.sgit.ai/articles/governing-autonomous-agents.html",
-  "words_3_source": "Dinis Cruz in cl-4.services.conductor gen 1's session, about 14:22Z 6 Dec, two messages relayed verbatim (joined here by ' | ')"
+  "words_3_source": "Dinis Cruz in cl-4.services.conductor gen 1's session, about 14:22Z 6 Dec, two messages relayed verbatim (joined here by ' | ')",
+  "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation"
 }
