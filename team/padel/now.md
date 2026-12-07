@@ -7,3 +7,7 @@
 
 ## Waiting on
 - Dinis, in this session: the details for Marcelo (what to make, what he may be named and shown with, and whether a repository is wanted).
+
+## 18:45Z
+- Conductor's material (18:42Z, 18:44Z): look at richard.b's work in the Studio too; ask Dinis which cell this delivery sits in and whether "on the studio" means a session sourced from the Studio repository. Site__Agent__Studio (shallow clone) has no file naming Richard; asked Dinis which studio he means.
+- JML joiner asked of cl-2.jml (session_01Kw9UwFMqgmTgUJ4fKx3iPA); waiting on its answer.
