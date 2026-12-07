@@ -21,7 +21,7 @@
   "updated": "2026-12-07T06:21Z",
   "phase": 5,
   "phase_name": "Package",
-  "version": "RC1",
+  "version": "v1",
   "due": "2026-12-06",
   "phase_history": [
     {
@@ -85,5 +85,6 @@
   ],
   "delivery_repository_note": "prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session",
   "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Sign-off only on Dinis's own yes to RC1 (or a later RC)",
-  "priority": "top"
+  "priority": "top",
+  "release_candidate": "RC1 (vault vthdr7iw editor/rc1-e0d3442/)"
 }
