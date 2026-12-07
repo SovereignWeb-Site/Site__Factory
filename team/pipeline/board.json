@@ -624,7 +624,7 @@
       "missing": "The clips and deck at release candidate; topic 1 wording; the talk date; the items waiting on Dinis.",
       "next": "v0.2 to Dinis at 05:00Z; release candidate 07:45Z. Nothing public.",
       "next_who": "Workshop delivery manager; maker gen 2; Dinis",
-      "needs_dinis": "Suno budget and downloads; ElevenLabs spend ceiling; homes for the Higgsfield and ElevenLabs agents (infra 3517eeb) and their attaches; a Workshop history rewrite (7acbe64 audio, f075474 PNGs); topic 1 wording; the talk date; the maker's attach to the delivery repository.",
+      "needs_dinis": "Suno budget and downloads; ElevenLabs spend ceiling; homes for the Higgsfield and ElevenLabs agents (infra 3517eeb) and their attaches; a Workshop history rewrite (7acbe64 audio, f075474 PNGs); topic 1 wording; the talk date; and (no longer his) maker's attach: Dinis yes ~04:10Z in the conductor's session; waits on the maker's add_repo.",
       "phase": 3,
       "phase_name": "Make",
       "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Scope not held as a separate step",
