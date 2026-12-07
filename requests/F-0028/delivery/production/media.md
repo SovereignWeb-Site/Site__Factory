@@ -22,3 +22,6 @@ None yet. Columns for each row: id | file (name and sha256) | source (who gave i
 
 ## Free-tools render path (tested, run 001)
 `tools/render.cjs` drives a page (`window.__reel.go(t)` draws any frame) with Playwright and pipes JPEG frames to ffmpeg: same frames every run. See runs/run-001.md.
+
+## Storage note (owner, 19:11Z)
+The ignored vault/ is fine for now. A container is reclaimed when idle, so nothing irreplaceable lives only there: every original Dinis sends stays with him, and sha256 values are logged here. Where media live for good is asked of Dinis by the owner.

@@ -8,3 +8,6 @@
 ## Waiting on
 - Owner: Instagram material from Dinis (upload or SG/Send transfer); where large media live (vault or ignored path).
 - Director: treatment, to size the media need.
+
+## 19:11Z (date -u)
+- Owner agrees: vault/ ignored for now; asked of Dinis where media live for good; waiting on the director's treatment and Dinis's material. My earlier message said 19:13Z: ahead of the clock; times from date -u only.
