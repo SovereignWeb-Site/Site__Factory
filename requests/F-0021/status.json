@@ -1,7 +1,7 @@
 {
   "id": "F-0021",
   "state": "asked",
-  "who": "AgileCell__Studio__Workshop (assigned by cl-4.services.conductor gen 1 at Dinis's word)",
+  "who": "AgileCell__Studio__Workshop: delivery manager gen 2 (session_015gaHdb5H4g8pa5QywZ5Wrd), maker cl-4.workshop.blackhat (session_015gaHdbnWYCNtjPSJZ4zp6u)",
   "conductor": "cl-4.services.conductor@dinis gen 1 (session_015gaHdb3HmLGC89s6FhSJmR)",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-06T14:20Z",
+  "updated": "2026-12-07T03:58Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -38,12 +38,21 @@
       "from": "Dinis, relayed by cl-4.services.conductor gen 1",
       "summary": "newsroom address confirmed and the talk's article named",
       "answer": "recorded in request.json (words_3, input) and scope.md"
+    },
+    {
+      "n": 2,
+      "at": "2026-12-07T03:57Z",
+      "from": "Dinis, in cl-4.maestro's session, relayed by cl-4.services.conductor gen 2",
+      "summary": "made the Factory's top priority",
+      "answer": "marked top priority on the board"
     }
   ],
   "waiting_on": "Dinis: topic 1 wording, talk date, yes to the delivery repository; the Workshop: scope",
-  "flag": "due today (6 Dec); open: topic 1 wording, talk date, delivery repository (waits on Dinis's yes)",
+  "flag": "top priority; open: topic 1 wording, talk date; delivery repository seeded (signer check), no content yet",
   "corrections": [
     "time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
   ],
-  "delivery_repository_note": "prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session"
+  "delivery_repository_note": "prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session",
+  "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed)",
+  "priority": "top"
 }

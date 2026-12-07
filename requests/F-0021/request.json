@@ -34,9 +34,11 @@
   "filed_by": "cl-4.services.pipeline@dinis gen 1",
   "board_id": "black-hat-animations",
   "status": "requested",
-  "updated": "2026-12-06T14:20Z",
-  "delivery_repository_note": "created by cl-4.infra at Dinis's yes (IaC 68f1a29, 7 Dec); signer check on dev; public, Pages off",
+  "updated": "2026-12-07T03:58Z",
+  "delivery_repository_note": "created by cl-4.infra at Dinis's yes (IaC 68f1a29); dev holds only the seed (5226691, 916a06e: signer check, site/keys/README.md); public, Pages off",
   "words_3": "Yes it is newsroom.sgit.ai | https://newsroom.sgit.ai/articles/governing-autonomous-agents.html",
   "words_3_source": "Dinis Cruz in cl-4.services.conductor gen 1's session, about 14:22Z 6 Dec, two messages relayed verbatim (joined here by ' | ')",
-  "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation"
+  "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0021__Black-Hat-Presentation",
+  "priority": "top",
+  "priority_source": "Dinis about 03:57Z 7 Dec in cl-4.maestro's session, relayed verbatim by cl-4.services.conductor gen 2: \"put this into the services factory as a top priority\""
 }
