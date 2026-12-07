@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T07:01Z",
+  "updated": "2026-12-07T12:24Z",
   "phase": 5,
   "phase_name": "Package",
   "version": "v1",
@@ -98,5 +98,6 @@
   "delivery_repository_note": "prepared by cl-4.infra as IaC 7fcd5ea (public, Pages off, signer check with site/keys/), not pushed; waits on Dinis's yes in cl-4.infra's session",
   "phase_note": "TOP PRIORITY for the Factory (Dinis, about 03:57Z 7 Dec, relayed); Sign-off only on Dinis's own yes to RC3",
   "priority": "top",
-  "release_candidate": "RC3 (vault vthdr7iw editor/rc3-8969be9/), the version for Dinis"
+  "release_candidate": "RC3 (vault vthdr7iw editor/rc3-8969be9/), the version for Dinis",
+  "sign_off_note": "The editor says what Dinis downloaded this morning was RC3 (zip df669007..., c27c910); the conductor has asked Dinis to confirm before 6 Sign-off is recorded (relayed ~12:24Z)"
 }

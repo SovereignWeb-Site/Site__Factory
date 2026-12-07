@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T12:22Z",
+  "updated": "2026-12-07T12:24Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -32,5 +32,7 @@
   ],
   "feedback": [],
   "waiting_on": "Dinis: the three batched decisions (public deck, Pages, Workshop history rewrite); the lead: scope and seat owners; the researcher and pipeline: the inventory",
-  "flag": "meta delivery, same team as F-0021; deliverable 1 (inventory) first; nothing public without Dinis's yes on each batch"
+  "flag": "meta delivery, same team as F-0021; lead's plan Workshop 690a726, vault 1ad0bhjk; repository prepared (IaC 9edbcf9), waits on Dinis's yes; deliverable 1 (inventory) first, pipeline's part in Site__Factory 7a7895a; nothing public without Dinis's yes on each batch",
+  "plan": "lead's plan: AgileCell__Studio__Workshop productions/delivery-sites/PLAN.md (690a726); vault 1ad0bhjk",
+  "delivery_repository_note": "Site__Delivery__F-0024__Delivery-Sites prepared by cl-4.infra as IaC 9edbcf9, not pushed; waits on Dinis's yes in cl-4.infra's session"
 }
