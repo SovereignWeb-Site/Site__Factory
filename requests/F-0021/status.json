@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T05:43Z",
+  "updated": "2026-12-07T06:18Z",
   "phase": 3,
   "phase_name": "Make",
   "version": "v1",
@@ -67,7 +67,7 @@
     }
   ],
   "waiting_on": "Dinis: topic 1 wording, talk date, yes to the delivery repository; the Workshop: scope",
-  "flag": "top priority; v0.2 sent to Dinis (f1af780); deck v0.7, copy v1.5 final (66e4ada), Factory City candidate 614fda9; final film by 07:30Z, RC 07:45Z, deadline 08:00Z; stalled 04:38Z to 05:40Z (usage limit); media in vault vthdr7iw; waiting on Dinis: Suno downloads (his picks), ElevenLabs ceiling, Higgsfield and ElevenLabs homes (infra 3517eeb) and attaches, Workshop history rewrite (7acbe64, f075474), topic 1, talk date; maker's attach: Dinis yes ~04:10Z, waits on the maker's add_repo; nothing public",
+  "flag": "top priority; RC1 built about 06:20Z (Workshop 469090a), final clips passed the critic (320a640); next: Dinis reviews RC1; waiting on Dinis: the speakers slide (role line, second speaker placeholder), narrated or silent, the newsroom article's 9 Nov claim (Workshop fda607d), Suno downloads (his picks), ElevenLabs ceiling, Higgsfield and ElevenLabs homes (infra 3517eeb) and attaches, Workshop history rewrite (7acbe64, f075474), topic 1, talk date; maker's attach: Dinis yes ~04:10Z, waits on the maker's add_repo; nothing public",
   "corrections": [
     "time corrected by the conductor at 14:21Z: Dinis's words were typed between 14:16:50Z and 14:19:55Z, not about 14:25Z as first relayed"
   ],
