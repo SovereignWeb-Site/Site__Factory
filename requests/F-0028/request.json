@@ -1,13 +1,13 @@
 {
   "id": "F-0028",
   "service": "personal delivery (as for Richard)",
-  "title": "For Marcelo: the same kind of delivery made for Richard",
+  "title": "For a second padel instructor: the same kind of delivery made for Richard",
   "asker": "Dinis Cruz",
   "asked": "2026-12-07T18:39Z",
   "words": "Okay, so we need to now start a new session. I'm going to do the same thing we did for Richard, and we need to do it for Marcelo, so we can, and I'll show the details on that session, but that should be a good example of a delivery session that should be inside a cell that has all the other components and all the other agents that know how to use and know what we did with Richard. See what I mean?",
   "source": "Dinis Cruz, typed in cl-2.services.conductor@dinis gen 2's session (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6), about 18:39Z 7 Dec 2026",
   "public_words": true,
-  "public_summary": "A delivery for Marcelo, of the same kind made for Richard, worked in its own session inside the padel cell, with the details given by Dinis in that session.",
+  "public_summary": "A delivery for a second instructor, of the same kind made for Richard, worked in its own session inside the padel cell, with the details given by Dinis in that session.",
   "topic": "people's sites",
   "asker_kind": "dinis",
   "input": "What was made for Richard: SovereignWebsite/Site__Sport__Padel__Richard (his site as a padel coach; docs/agents, docs/keeper), the hub SovereignWebsite/Site__Sport__Padel, the template Site__Template__Sport__Padel-Coach, the film cell AgileCell__Video__Padel-Plays; richard.b's session (archived, session_01Kw9UwEbj53sieAP6TFi314). The details for Marcelo come from Dinis in the maker's session.",
@@ -16,8 +16,8 @@
   ],
   "open": [
     "the details (Dinis, in the maker's session)",
-    "a repository for Marcelo (for example Site__Sport__Padel__Marcelo): needs Dinis's yes, created through b.maestro",
-    "Marcelo's consent to be named beyond Dinis's own words"
+    "a repository for the instructor: needs Dinis's yes, created through b.maestro",
+    "the instructor's consent to be named (asked of Dinis, 7 Dec ~18:47Z); until then a role, not a name, in titles and records"
   ],
   "rules": [
     "Dinis's words in his own session are public (CLAUDE.md); anything else about Marcelo needs his consent",
@@ -30,5 +30,6 @@
   "board_id": "marcelo-delivery",
   "status": "requested",
   "updated": "2026-12-07T18:43Z",
-  "published": "public by default: its repository and GitHub Pages site (no DNS entry), per CLAUDE.md"
+  "published": "public by default: its repository and GitHub Pages site (no DNS entry), per CLAUDE.md",
+  "words_note": "Kept verbatim: the Factory's CLAUDE.md counts words Dinis gives in his own session as public. cl-2.jml (385f7a8, J4) and b.maestro ask for a role, not the name, in titles, records and new commits until consent is recorded; asked of Dinis."
 }

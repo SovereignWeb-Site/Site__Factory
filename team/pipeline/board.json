@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T18:42Z",
+  "updated": "2026-12-07T18:44Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1769,8 +1769,8 @@
       "id": "marcelo-delivery",
       "group": "sites",
       "request": "F-0028",
-      "title": "For Marcelo, as for Richard",
-      "asked": "A delivery for Marcelo of the same kind made for Richard, worked in its own session inside the padel cell; details from Dinis there.",
+      "title": "For a second padel instructor, as for Richard",
+      "asked": "A delivery for a second instructor of the same kind made for Richard, worked in its own session inside the padel cell; details from Dinis there.",
       "source": "Dinis in cl-2.services.conductor gen 2's session, 7 Dec ~18:39Z; recorded in requests/F-0028",
       "asked_by": "Dinis Cruz",
       "owner": "cl-2.services.padel@dinis gen 1 (account B)",
