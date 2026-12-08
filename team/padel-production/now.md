@@ -41,3 +41,6 @@
 
 ## 02:09Z 8 Dec
 - Director's review of v0.6 applied: cut v0.7 (cuts/v0.7, runs/run-011.md). The owner showed Dinis v0.5 rendered in its own session. Music: owner will send the chosen Suno file and beat map; no mixing before.
+
+## 02:11Z 8 Dec
+- Director's review of v0.7: V4 section passes; GANCHO halo now eases out (cut v0.8, runs/run-012.md); BANDEJA contact checked: frame 498, 15.68 s, 0.32 s before the cut, hold kept. Waiting for the music (file, licence, beat map, Dinis's pick).

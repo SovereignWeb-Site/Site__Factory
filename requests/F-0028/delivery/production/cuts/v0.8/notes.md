@@ -1,0 +1,5 @@
+# Cut v0.8 (animatic, silent): v0.7 with the GANCHO halo easing out
+
+By cl-2.services.padel-production@dinis gen 1, 8 Dec 2026 (date -u about 02:11Z). Internal; not for publishing. Only change from v0.7 (cuts/v0.7/notes.md), on review-v0.7.md: the GANCHO halo and dimming ease out over 19.6 to 19.9 s instead of holding to the cut (checked at 19.5, 19.75 and 19.9 s: ring, fading ring, none). Local renders (not in git): out/cut-v0.8-silent.mp4 (19.4 MB) sha256 02e6fe89aa9c87f6d4c24c17f8e13003d1a0e9f7083f58151c499b3ca5f932dd; out/preview-v0.8.mp4 (540x960, 1.4 MB) sha256 8b0da7263dc508d68aee62540ab389f121b2664161f039b908b4a7a17f426ca7.
+
+BANDEJA check (review-v0.7.md item 1): I read the source frames 484 to 520 at 60 fps. Ball and racket meet at about frame 498, which in the cut is 1.3 s + (498 - 475) / 60 s = 1.68 s into the shot, so 15.68 s: 0.32 s before the cut at 16.0 (the director asked for at least 0.15 s). The racket is mid-swing at 15.75 because it is the follow-through. The hold stays at 475.
