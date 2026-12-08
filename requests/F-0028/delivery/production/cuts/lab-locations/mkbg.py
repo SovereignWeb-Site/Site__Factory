@@ -1,7 +1,7 @@
 import sys; sys.path.insert(0,'.')
 from seg import *
 SP='/tmp/claude-0/s/535252526508/scratchpad/'
-def bg_percentile(ref_i,win,step=2,pct=0.78,cache=None):
+def bg_percentile(ref_i,win,step=2,pct=0.82,cache=None):
     rf=feats(cv2.imread(D%ref_i)); fr=[]
     for i in range(win[0],win[1]+1,step):
         im=cv2.imread(D%i); H=homog(rf,feats(im))
