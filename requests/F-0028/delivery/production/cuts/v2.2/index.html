@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>F-0028 trailer cut v2.2 (animatic)</title>
+<script type="importmap">{"imports":{"three":"./assets/three/build/three.module.js"}}</script></head>
+<body style="margin:0;background:#000">
+<canvas id="out" width="1080" height="1920" style="width:270px;height:480px"></canvas>
+<script type="module">
+// Trailer cut v2.2 (v2.1 plus the director's review of v2.0) on the director's shot-list-v4 and v5, cut to music take A (picture time = music time). Public-vault material only; free tools in code; no audio yet (hits on the nominal 120 bpm grid, to be re-timed to the chosen track).
+// 3D crown: the traced logo extruded with three.js, brushed gold, light sweep; the V4 section (12 to 20 s) is kept from v0.8.
+import * as THREE from 'three';
+import { SVGLoader } from './assets/three/examples/jsm/loaders/SVGLoader.js';
+import { RoomEnvironment } from './assets/three/examples/jsm/environments/RoomEnvironment.js';
+const W = 1080, H = 1920, FPS = 30, TOTAL = 34.5, GOLD = '#e3c33a', CREAM = '#f3ead2';
+const c = document.getElementById('out'), x = c.getContext('2d');
+const img = {}, load = (k, src) => new Promise((ok) => { const i = new Image(); i.onload = () => { img[k] = i; ok(); }; i.src = src; });
+const seq = (dir, max) => { const m = {}; return (n) => { n = Math.max(1, Math.min(max, n)); return m[n] ? Promise.resolve(m[n]) : new Promise((ok) => { const i = new Image(); i.onload = () => { m[n] = i; ok(i); }; i.src = `assets/${dir}/` + String(n).padStart(4, '0') + '.jpg'; }); }; };
+const v4f = seq('v4', 994), v2f = seq('v2', 48), v1f = seq('v1', 126), v3f = seq('v3', 807), hfs = { 2: seq('hf/c2', 121), 3: seq('hf/c3', 121), 5: seq('hf/c5', 121), 6: seq('hf/c6', 121), 7: seq('hf/c7', 121) };
+const clamp = (u) => Math.max(0, Math.min(1, u)), ease = (u) => u < .5 ? 4*u*u*u : 1 - Math.pow(-2*u + 2, 3) / 2, out3 = (u) => 1 - Math.pow(1 - u, 3), lerp = (a, b, u) => a + (b - a) * u;
+// ---------- 3D crown ----------
+const gl = document.createElement('canvas'); gl.width = W; gl.height = H;
+const renderer = new THREE.WebGLRenderer({ canvas: gl, antialias: true, alpha: true, preserveDrawingBuffer: true }); renderer.setSize(W, H, false); renderer.setClearColor(0x000000, 0); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+const scene = new THREE.Scene(); const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(new RoomEnvironment(), 0.03).texture;
+const cam = new THREE.PerspectiveCamera(28, W / H, 100, 40000);
+const gold = new THREE.MeshStandardMaterial({ color: 0xe9bb3a, metalness: 1, roughness: .26, envMapIntensity: 1.5 });
+const crownG = new THREE.Group(), wordG = new THREE.Group(), root = new THREE.Group(); root.add(crownG, wordG); scene.add(root);
+const key = new THREE.DirectionalLight(0xfff0c8, 2.2); key.position.set(-400, 500, 800); scene.add(key); const rim = new THREE.DirectionalLight(0xffd37a, 1.4); rim.position.set(600, -200, -300); scene.add(rim);
+let VB = [1766, 1718], WC = [883, 1200];
+{ const svg = await (await fetch('assets/crown-lockup.svg')).text(); const vb = /viewBox="0 0 (\d+) (\d+)"/.exec(svg); VB = [+vb[1], +vb[2]];
+  const data = new SVGLoader().parse(svg); const depth = 150; var wb = { x0: 1e9, x1: -1e9, y0: 1e9, y1: -1e9 };
+  for (const p of data.paths) for (const sh of SVGLoader.createShapes(p)) {
+    const pts = sh.getPoints(8); let y0 = 1e9, y1 = -1e9; for (const q of pts) { y0 = Math.min(y0, q.y); y1 = Math.max(y1, q.y); }
+    const word = (y0 + y1) / 2 > VB[1] * .64; if (word) { wb.x0 = Math.min(wb.x0, ...pts.map((q) => q.x)); wb.x1 = Math.max(wb.x1, ...pts.map((q) => q.x)); wb.y0 = Math.min(wb.y0, y0); wb.y1 = Math.max(wb.y1, y1); } const g = new THREE.ExtrudeGeometry(sh, { depth: word ? 60 : depth, bevelEnabled: true, bevelThickness: word ? 8 : 18, bevelSize: word ? 6 : 14, bevelSegments: 5, curveSegments: 14 });
+    const m = new THREE.Mesh(g, gold); (word ? wordG : crownG).add(m); } }
+WC = [(wb.x0 + wb.x1) / 2, (wb.y0 + wb.y1) / 2];
+for (const g of [crownG, wordG]) { g.scale.set(1, -1, 1); g.position.set(-VB[0] / 2, VB[1] / 2, 0); } // SVG y is down; centre on the origin
+const S = 1; // world units are source pixels
+function renderCrown(o) { // o: rotY, rotX, camDist, camY, camX, word (0..1 shown), wordScale, sweep (env rotation), exposure, fadeIn
+  root.rotation.set(o.rotX || 0, o.rotY || 0, 0); cam.position.set(o.camX || 0, o.camY || 0, o.camDist); cam.lookAt(o.camX || 0, o.camY || 0, 0);
+  wordG.visible = (o.word || 0) > 0; const k = (o.wordScale || 1) * 1.3; wordG.scale.set(k, -k, k); wordG.position.set(WC[0] - VB[0] / 2 - WC[0] * k, VB[1] / 2 - WC[1] + WC[1] * k - 40, 0);
+  scene.environmentRotation.set(0, o.sweep || 0, 0); renderer.toneMappingExposure = o.exposure ?? 1; key.intensity = 2.2 * (o.exposure ?? 1); rim.intensity = 1.4 * (o.exposure ?? 1);
+  renderer.render(scene, cam); return gl; }
+const fitDist = (fov, wFrac) => { const wUnits = VB[0] / wFrac; return (wUnits / 2 / Math.tan(THREE.MathUtils.degToRad(fov / 2)) / (W / H)) * 1; };
+const D0 = (VB[0] / 0.92) / 2 / Math.tan(THREE.MathUtils.degToRad(14)) / (W / H) * (H / W) * (W / H); // distance at which the logo fills ~92% of the width
+// ---------- 2D helpers ----------
+function cover(im, fx, fy, scale, cutBottom = 1, punch = 0, dxo = 0, dyo = 0) { const ih = im.height * cutBottom, s = Math.max(W / im.width, H / ih) * scale * (1 + punch); const dw = im.width * s, dh = im.height * s; let dx = W / 2 - fx * dw, dy = H / 2 - fy * (ih * s); dx = Math.min(0, Math.max(W - dw, dx)); dy = Math.min(0, Math.max(H - ih * s, dy)); x.drawImage(im, dx + dxo, dy + dyo, dw, dh); }
+function fitP5(t, u) { x.save(); x.filter = 'blur(40px) brightness(.55)'; cover(img.p5, .55, .5, 1.15); x.restore(); const s = H / img.p5.height * .8 * (1 + .03 * u), dw = img.p5.width * s, dh = img.p5.height * s; x.drawImage(img.p5, W / 2 - .54 * dw, (H - dh) / 2 - 60, dw, dh); }
+function slam(text, f) { // one band for every card (y 1230, 230 tall), 70 px gold capitals, one or two lines; 4-frame scale 1.15 to 1.0 and a gold edge flash on every hit
+  const lines = Array.isArray(text) ? text : [text], y = 1230, a = clamp(f / 2), k = f < 4 ? lerp(1.15, 1, clamp(f / 4)) : 1; x.save(); x.globalAlpha = a; x.translate(W / 2, y + 115); x.scale(k, k); x.translate(-W / 2, -(y + 115));
+  x.fillStyle = 'rgba(6,8,12,.94)'; x.fillRect(0, y, W, 230); x.fillStyle = GOLD; x.fillRect(65, y, 8, 230);
+  const fs = 70; x.font = `800 ${fs}px Inter, "DejaVu Sans", sans-serif`; x.fillStyle = GOLD; x.textAlign = 'left'; x.textBaseline = 'middle';
+  lines.forEach((ln, i) => { const mw = x.measureText(ln).width, sx = Math.min(1, 880 / mw), cy = y + 115 + (i - (lines.length - 1) / 2) * 78; x.save(); x.translate(108, cy); x.scale(sx, 1); x.fillText(ln, 0, 0); x.restore(); }); x.restore();
+  if (f >= 0 && f < 4) { x.save(); x.strokeStyle = GOLD; x.lineWidth = 16; x.globalAlpha = .9 * (1 - f / 4); x.strokeRect(8, 8, W - 16, H - 16); x.restore(); } }
+function sweepBar(u, a = 1) { x.save(); x.globalAlpha = a; x.globalCompositeOperation = 'lighter'; const gx = lerp(-500, W + 500, u), g = x.createLinearGradient(gx - 260, 0, gx + 260, 0); g.addColorStop(0, 'rgba(227,195,58,0)'); g.addColorStop(.5, 'rgba(255,236,170,.9)'); g.addColorStop(1, 'rgba(227,195,58,0)'); x.fillStyle = g; x.save(); x.translate(W / 2, H / 2); x.rotate(-.35); x.translate(-W / 2, -H / 2); x.fillRect(-300, -600, W + 600, H + 1200); x.restore(); x.restore(); }
+function flare(u, cx = W / 2, cy = H / 2, r = 700) { if (u <= 0 || u >= 1) return; x.save(); x.globalCompositeOperation = 'lighter'; const g = x.createRadialGradient(cx, cy, 0, cx, cy, r * (.4 + u)); g.addColorStop(0, `rgba(255,240,190,${.85 * (1 - u)})`); g.addColorStop(1, 'rgba(255,200,80,0)'); x.fillStyle = g; x.fillRect(0, 0, W, H); x.restore(); }
+function whip(draw, t, dur = .22, dir = 1) { // image whips in from the side with motion blur
+  const u = clamp(t / dur), e = out3(u), off = (1 - e) * W * dir, v = (1 - u); x.save(); if (u < 1) x.filter = `blur(${Math.round(26 * v)}px)`; x.translate(off, 0); draw(); x.restore(); x.filter = 'none'; }
+function credits(a, y = 1440) { x.save(); x.globalAlpha = a; x.fillStyle = CREAM; x.font = '500 28px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; x.fillText('Photos and video: Marcelo Capitani', W / 2, y); x.restore(); }
+function coachLine(a) { x.save(); x.globalAlpha = a; x.fillStyle = CREAM; x.font = '600 40px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; x.fillText('Coach at Rocks Lane Padel Academy, Chiswick, London', W / 2, 1330, 950); x.restore(); }
+function grain(a) { x.save(); x.globalAlpha = a; for (let i = 0; i < 900; i++) { x.fillStyle = Math.random() < .5 ? '#000' : '#fff'; x.fillRect(Math.random() * W, Math.random() * H, 3, 3); } x.restore(); }
+// ---------- V4 section (kept from v0.8) ----------
+const WY = 313, WS = 1080 / 900;
+function v4draw(im, z, cx, cy) { x.save(); x.beginPath(); x.rect(0, WY, W, 1294); x.clip(); const ax = cx * WS, ay = WY + cy * WS; x.translate(ax, ay); x.scale(z, z); x.translate(-ax, -ay); x.drawImage(im, 0, WY, W, 1294); x.restore(); return [ax, ay]; }
+function haloDraw(ax, ay, rx, ry, z, hu) { x.save(); x.beginPath(); x.rect(0, WY, W, 1294); x.clip(); x.fillStyle = `rgba(0,0,0,${.42 * ease(hu)})`; x.beginPath(); x.rect(0, WY, W, 1294); x.ellipse(ax, ay, rx * WS * z, ry * WS * z, 0, 0, Math.PI * 2, true); x.fill('evenodd');
+  const d = out3(clamp(hu * 1.6)); x.lineWidth = 9; x.strokeStyle = GOLD; x.shadowColor = 'rgba(227,195,58,.8)'; x.shadowBlur = 18; x.globalAlpha = Math.min(1, hu * 3); x.beginPath(); x.ellipse(ax, ay, rx * WS * z, ry * WS * z, 0, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * d); x.stroke(); x.restore(); }
+function ticks(i) { x.save(); for (let k = 0; k < 4; k++) { const tx = W / 2 - (4 * 140 + 3 * 20) / 2 + k * 160; if (k === i) { x.fillStyle = GOLD; x.fillRect(tx, 1697, 140, 6); } else { x.strokeStyle = 'rgba(227,195,58,.6)'; x.lineWidth = 2; x.strokeRect(tx + 1, 1698, 138, 4); } } x.restore(); }
+async function stroke(t, hold, halo, idx, pre = .8, freeze = .5, keep = false) { let fn, u = 0, d = 0; const pf = Math.round(pre * 60), lead = 4 / 30;
+  if (t < pre) { fn = hold - pf + Math.round(t * 60); d = clamp((t - (pre - lead)) / lead); } else if (t < pre + freeze) { fn = hold; u = clamp((t - pre) / freeze); d = 1; } else { fn = hold + Math.round((t - pre - freeze) * 60); u = keep ? 1 : 1 - clamp((t - pre - freeze) / (4 / 30)); d = keep ? 1 - clamp((t - 1.6) / .3) : u; }
+  const im = await v4f(fn), z = 1.03 + .12 * ease(u), [cx, cy, rx, ry] = halo; const [ax, ay] = v4draw(im, z, cx, cy); if (d > 0) haloDraw(ax, ay, rx, ry, z, d); ticks(idx); }
+async function smash(t) { const fn = 190 + Math.round(t * 30), hu = clamp((fn - 211) / 14), cc = [330 + (fn - 190) * 1.7, 475 - (fn - 190) * .1]; const im = await v4f(fn), z = 1.03 + .12 * ease(clamp((fn - 200) / 50)); const [ax, ay] = v4draw(im, z, cc[0], cc[1]); if (hu > 0) haloDraw(ax, ay, 170, 290, z, hu); ticks(0); }
+function chapter(text, f) { // small gold capitals in the black margin above the window, slams on the chapter's first frames
+  const a = clamp(f / 2), k = f < 4 ? lerp(1.15, 1, clamp(f / 4)) : 1; x.save(); x.globalAlpha = a; x.translate(W / 2, 250); x.scale(k, k); x.fillStyle = GOLD; x.font = '800 56px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(text, 0, 0); x.restore();
+  if (f >= 0 && f < 4) { x.save(); x.strokeStyle = GOLD; x.lineWidth = 16; x.globalAlpha = .9 * (1 - f / 4); x.strokeRect(8, 8, W - 16, H - 16); x.restore(); } }
+const F = (t) => Math.round(t * 30);
+const half = (t) => .02 * (1 - clamp((t % .5) / .2)); // 2% scale punch on every half-beat
+function stillShot(t, draw, tight, text, sweep) { // 2 s: wide for 1 s, then a tight crop; whip (or gold sweep) between; one card for the still
+  const tt = t < 1 ? t : t - 1; if (t < 1) draw(tt, false); else { draw(tt, false, true); whip(() => tight(tt), t - 1, .22, sweep ? 1 : -1); if (sweep && t - 1 < .4) sweepBar((t - 1) / .4, .8); }
+  slam(text, F(t)); }
+function flash(a) { if (a <= 0) return; x.save(); x.fillStyle = `rgba(255,238,180,${Math.min(1, a)})`; x.fillRect(0, 0, W, H); x.restore(); }
+// ---------- v2.1: panels ----------
+function panel(x0, y0, w, h, f, drawFn) { const k = f < 4 ? lerp(1.08, 1, clamp(f / 4)) : 1, a = clamp(f / 2); x.save(); x.globalAlpha = a; x.translate(x0 + w / 2, y0 + h / 2); x.scale(k, k); x.translate(-(x0 + w / 2), -(y0 + h / 2)); x.shadowColor = 'rgba(0,0,0,.7)'; x.shadowBlur = 40; x.fillStyle = '#000'; x.fillRect(x0, y0, w, h); x.shadowBlur = 0; x.save(); x.beginPath(); x.rect(x0, y0, w, h); x.clip(); drawFn(); x.restore(); x.strokeStyle = GOLD; x.lineWidth = 6; x.strokeRect(x0 + 3, y0 + 3, w - 6, h - 6); x.restore(); }
+// ---------- v2.0 additions ----------
+const camD = (wFrac) => { const h = Math.tan(THREE.MathUtils.degToRad(14)); return (VB[0] / wFrac / 2) / (h * (W / H)); };
+const punch = (f, k = .08) => 1 + k * (1 - clamp(f / 4)); // 4-frame scale punch from a hit
+async function plate(n, ct, a = 1, fit = false, k = 1) { const im = await hfs[n](Math.floor(ct * 24) + 1); x.save(); x.globalAlpha = a; if (fit) { x.save(); x.filter = 'blur(40px) brightness(.55)'; x.drawImage(im, -60, -60, W + 120, H + 120); x.restore(); const sc = .88 * k, o = document.createElement('canvas'); o.width = W; o.height = H; const q = o.getContext('2d'); q.drawImage(im, 0, 0, W, H); q.globalCompositeOperation = 'destination-out'; const fe = 90; for (const [x0, y0, x1, y1, rx, ry, rw, rh] of [[0, 0, fe, 0, 0, 0, fe, H], [W, 0, W - fe, 0, W - fe, 0, fe, H], [0, 0, 0, fe, 0, 0, W, fe], [0, H, 0, H - fe, 0, H - fe, W, fe]]) { const g = q.createLinearGradient(x0, y0, x1, y1); g.addColorStop(0, 'rgba(0,0,0,1)'); g.addColorStop(1, 'rgba(0,0,0,0)'); q.fillStyle = g; q.fillRect(rx, ry, rw, rh); } x.drawImage(o, W * (1 - sc) / 2, H * (1 - sc) / 2, W * sc, H * sc); } else x.drawImage(im, 0, 0, W, H); x.restore(); grain(.05 * a); }
+function aiLabel(a = 1) { x.save(); x.globalAlpha = .6 * a; x.fillStyle = CREAM; x.font = '500 22px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; x.fillText('Made by AI (background)', W / 2, 1535); x.restore(); }
+function gloss(text) { x.save(); x.fillStyle = CREAM; x.globalAlpha = .9; x.font = 'italic 600 44px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; x.fillText(text, W / 2, 1650); x.restore(); }
+function kword(text, f) { const k = f < 4 ? lerp(1.2, 1, clamp(f / 4)) : 1; x.save(); x.translate(W / 2, 1180); x.scale(k, k); x.fillStyle = 'rgba(6,8,12,.55)'; x.fillRect(-W / 2, -110, W, 220); x.fillStyle = GOLD; x.font = '800 150px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(text, 0, 0); x.restore(); }
+function sellLine(a, y = 1380) { x.save(); x.globalAlpha = a; x.fillStyle = 'rgba(6,8,12,.85)'; x.fillRect(0, y - 70, W, 130); x.fillStyle = CREAM; x.font = '600 44px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('Learn padel from a former world top 20 player.', W / 2, y - 5, 960); x.restore(); }
+function sellBig(a) { x.save(); x.globalAlpha = a; x.fillStyle = CREAM; x.shadowColor = 'rgba(0,0,0,.8)'; x.shadowBlur = 24; x.font = '700 66px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; x.fillText('Learn padel from a', W / 2, 1150); x.fillText('former world top 20 player.', W / 2, 1232, 980); x.restore(); }
+function screenBlend(draw) { x.save(); x.globalCompositeOperation = 'screen'; draw(); x.restore(); }
+function flyOver(T) { const k = (T - 11.26) / .72; if (k <= 0) return; const e = clamp(k), ee = Math.pow(ease(e), 2.2); renderCrown({ rotY: 0, camDist: camD(.9) * lerp(2.25, .03, ee), camX: lerp(0, 57, ee), camY: lerp(250, 19, ee), word: 0, sweep: lerp(2.2, 3.2, e), exposure: 1.05 }); x.globalAlpha = k > .9 ? 0 : 1; x.drawImage(gl, 0, 0); x.globalAlpha = 1; if (T > 11.94 && T < 12.12) flash(1 - (T - 11.94) / .18); }
+async function stroke2(t, hold, halo, idx, rel) { // v0.8 section; rel = time (in the shot) at which a kept halo releases
+  let fn, u = 0, d = 0; const pre = .8, freeze = .5, pf = Math.round(pre * 60), lead = 4 / 30;
+  if (t < pre) { fn = hold - pf + Math.round(t * 60); d = clamp((t - (pre - lead)) / lead); } else if (t < pre + freeze) { fn = hold; u = clamp((t - pre) / freeze); d = 1; } else { fn = hold + Math.round((t - pre - freeze) * 60); u = rel ? 1 : 1 - clamp((t - pre - freeze) / (4 / 30)); d = rel ? 1 - clamp((t - rel) / .25) : u; }
+  const im = await v4f(fn), z = 1.03 + .12 * ease(u), [cx, cy, rx, ry] = halo; const [ax, ay] = v4draw(im, z, cx, cy); if (d > 0) haloDraw(ax, ay, rx, ry, z, d); ticks(idx); }
+function barsBg(im) { x.save(); x.filter = 'blur(36px) brightness(.45)'; x.drawImage(im, -120, -60, W + 240, H + 120); x.restore(); }
+const sup = [ // supercut, one shot per 0.5 s from 25.25
+  async (tl, f) => { const im = await v4f(205 + Math.round(tl * 60)); barsBg(im); v4draw(im, 1.2 * punch(f, .05), 390, 480); },
+  async (tl, f) => { x.save(); x.translate(W / 2, H / 2); x.scale(punch(f), punch(f)); x.translate(-W / 2, -H / 2); x.drawImage(await v3f(232 + Math.round(tl * 30)), 0, 0, W, H); x.restore(); },
+  async (tl, f) => cover(img.p2, .56, .12, 1.8 + .1 * tl, .91, punch(f, .05) - 1),
+  async (tl, f) => { x.save(); x.translate(W / 2, H / 2); x.scale(punch(f), punch(f)); x.translate(-W / 2, -H / 2); x.drawImage(await v3f(350 + Math.round(tl * 30)), 0, 0, W, H); x.restore(); },
+  async (tl, f) => { const im = await v4f(925 + Math.round(tl * 60)); barsBg(im); v4draw(im, 1.2 * punch(f, .05), 370, 430); },
+  async (tl, f) => cover(img.p1, .3, .42, 1.8 + .1 * tl, .91, punch(f, .05) - 1),
+  async (tl, f) => { x.save(); x.translate(W / 2, H / 2); x.scale(punch(f), punch(f)); x.translate(-W / 2, -H / 2); x.drawImage(await v3f(460 + Math.round(tl * 30)), 0, 0, W, H); x.restore(); },
+  async (tl, f) => { cover(img.p8, .5, .38, 1.1 + .05 * tl, 1, punch(f, .05) - 1); },
+];
+const shots = [
+  [0, 5.26, async (t) => { x.fillStyle = '#000'; x.fillRect(0, 0, W, H); await plate(2, t - .25, t < .25 ? 0 : 1, true, t > 4.25 && t < 4.38 ? lerp(1.06, 1, (t - 4.25) / .13) : 1); if (t > 1.18 && t < 1.5) flare((t - 1.18) / .32, W * .5, H * .3, 520); if (t > 4.25 && t < 4.5) flash(.6 * (1 - (t - 4.25) / .25)); if (t > 4.25 && t < 4.85) sweepBar((t - 4.25) / .6, .55); if (t >= .25) aiLabel(); }],
+  [5.26, 6.0, async (t) => { cover(img.p7, .45 - .02 * t, .55, 1.0 + .03 * t, 1, punch(F(t))-1); if (t >= .37) cover(img.p7, .5, .2, 1.7 * punch(F(t - .37), .06), 1); slam(['ITALIAN CHAMPION 2020'], F(t)); }],
+  [6.0, 7.0, async (t) => { cover(img.p1, .5, .5, 1 + .05 * t, .91, punch(F(t)) - 1 + half(t)); slam(['EUROPEAN CHAMPION'], F(t)); }],
+  [7.0, 9.25, async (t) => { if (t < 1.25) { x.save(); const kk = 1 + half(t + .0); x.translate(W / 2, H / 2); x.scale(kk, kk); x.translate(-W / 2, -H / 2); fitP5(t, t / 2); x.restore(); } else cover(img.p5, .55, .24, 2.0 * punch(F(t - 1.25), .06), 1); slam(['ITALIAN NUMBER 1', '2021 AND 2022'], F(t)); if (t > 1.5) { await plate(5, 3.0 + (t - 1.5) * 2, 1); aiLabel(); } }],
+  [9.25, 11.26, async (t) => { if (t < 1.26) cover(img.p2, .45, .55, 1 + .06 * t, .91, punch(F(t)) - 1 + half(t)); else cover(img.p2, .56, .12, 1.8 * punch(F(t - 1.26), .06), .91); slam(['FORMER WORLD TOP 20'], F(t)); }],
+  [11.26, 12.0, async (t, u, T) => { cover(img.p2, .56, .12, 1.8 + .08 * t, .91); slam(['FORMER WORLD TOP 20'], 99); flyOver(T); }],
+  [12.0, 14.0, async (t, u, T) => { await smash(t); chapter('OVERHEADS', F(t)); gloss('the smash'); flyOver(T); }],
+  [14.0, 16.0, async (t) => { await stroke2(t, 475, [410, 540, 140, 215], 1); chapter('OVERHEADS', 99); gloss('the tray'); }],
+  [16.0, 18.0, async (t) => { await stroke2(t, 693, [380, 535, 130, 195], 2); chapter('OVERHEADS', 99); gloss('the viper'); }],
+  [18.0, 20.0, async (t) => { await stroke2(t, 936, [370, 430, 140, 260], 3, 1.25); chapter('OVERHEADS', 99); gloss('the hook'); }],
+  [20.0, 22.0, async (t) => { const T = 20 + t; if (t < .4) { await plate(6, 3.25 + t); slam(['FOOTWORK'], F(t)); aiLabel(); } else { const f = F(t - .4); x.save(); x.filter = 'blur(18px) brightness(.45)'; x.drawImage(await v1f(Math.round((0.2 + t - .4) * 30) + 1), -60, -60, W + 120, H + 120); x.restore(); chapter('FOOTWORK', 99);
+      const im = await v2f(Math.min(48, Math.floor((T - 20.4) * 30) + 1)); panel(40, 330, 1000, 800, f, () => x.drawImage(im, 0, 80, 576, 461, 40, 330, 1000, 800)); slam(['REMEMBER THIS.'], f); } }],
+  [22.0, 24.0, async (t) => { const T = 22 + t, f = F(t); x.fillStyle = '#05070a'; x.fillRect(0, 0, W, H); chapter('VIDEO ANALYSIS', F(t));
+    const i1 = await v1f(Math.round((2.0 + t) * 30) + 1), i4 = await v4f(442 + Math.round(t * 60));
+    panel(40, 310, 1000, 560, f, () => x.drawImage(i1, 0, 330, 576, 346, 40, 310, 1000, 560)); panel(40, 920, 1000, 560, Math.max(0, f - 4), () => x.drawImage(i4, 0, 230, 900, 504, 40, 920, 1000, 560)); }],
+  [24.0, 25.25, async (t) => { cover(img.p8, .5, .38, 1 + .03 * t, 1); grain(.1); }],
+  [25.25, 29.25, async (t, u, T) => { const i = Math.min(7, Math.floor(t / .5)), tl = t - i * .5; await sup[i](tl, F(tl)); if (T < 26.25) { x.save(); x.globalCompositeOperation = 'screen'; await plate(7, 1.3 + (T - 25.25), 1 - clamp((T - 25.9) / .35)); x.restore(); aiLabel(); } }],
+  [29.25, 33.5, async (t, u, T) => { x.fillStyle = '#000'; x.fillRect(0, 0, W, H); const ct = T - 29.45; if (ct >= 0) await plate(3, ct, 1, true); if (T < 31.0 && T > 29.7) sellBig(clamp((T - 29.7) / .3)); if (T >= 31.0 && T < 31.3) sellBig(1 - (T - 31.0) / .3); if (ct >= 0) aiLabel();
+    if (T >= 32.0) coachLine(clamp((T - 32.0) / .3)); if (T >= 32.4) { const a = clamp((T - 32.4) / .3); x.save(); x.globalAlpha = a; x.fillStyle = CREAM; x.font = '500 30px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; ['Photos and video: Marcelo Capitani', 'Music: made with Suno (AI-generated)', 'Logo animation and backgrounds: made with Higgsfield (AI)'].forEach((ln, i) => x.fillText(ln, W / 2, 1405 + i * 40)); x.restore(); }
+    if (T > 33.24 && T < 33.5) flash(.8 * (1 - (T - 33.24) / .26)); }],
+  [33.5, 34.5, async () => { x.fillStyle = '#000'; x.fillRect(0, 0, W, H); }],
+];
+window.__reel = { total: TOTAL, fps: FPS, async go(t) { x.fillStyle = '#000'; x.fillRect(0, 0, W, H); x.filter = 'none'; const s = shots.find(([a, b]) => t >= a && t < b) || shots[shots.length - 1]; await s[2](t - s[0], (t - s[0]) / (s[1] - s[0]), t); } };
+await Promise.all([['p1', 'marcelo-p1-ready'], ['p2', 'marcelo-p2-overhead'], ['p3', 'marcelo-p3-back'], ['p5', 'marcelo-p5-net'], ['p7', 'marcelo-p7-medal'], ['p8', 'marcelo-p8-microphone']].map(([k, f]) => load(k, `assets/${f}.jpg`)));
+document.body.dataset.ready = '1';
+</script></body></html>
