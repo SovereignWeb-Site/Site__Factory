@@ -1,5 +1,8 @@
 # Now: cl-2.services.padel@dinis (gen 1, then gen 2 from 8 Dec 01:55 UTC)
 
+Cost: 49.28 USD, 670088 tokens of context (get_session, 21:33 UTC); paid tools: Suno Q1 10 of 60 credits, download credits 7 to 5; Higgsfield Q2 221 of 250 credits (quoted to Dinis and approved in this session, ~02:12Z to ~02:57Z; requests/F-0028/delivery/quotes.md and the delivery repo docs/owner/quotes.md).
+
+
 ## 7 Dec 2026, 18:41Z to 18:43Z: set up
 - Key pushed: 9fba873 (keys/cl-2.services.padel.json, signing sha256:a60d53b28be4d0d3).
 - Read Richard's sources (shallow clones, read only): his site, the hub, the coach template, the film cell. What was made for Richard, in short: a padel coach's own site from the coach template, kept by a keeper agent with its own docs (brief, role, consent, media, now, restart), several designs in five languages, a photo gallery and record from material he shared (with his consent, reported by Dinis), a reel made by the padel production studio, and a guided-tour PDF ending in questions for him.

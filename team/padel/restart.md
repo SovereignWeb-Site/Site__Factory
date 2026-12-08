@@ -8,12 +8,14 @@
 - Uploads in this session's container (they do not move): Archive_3.zip at /root/.claude/uploads/1cf059e2-37ad-57a5-8cc3-6a35ade295d2/5068df80-Archive_3.zip (sha256 d780eff874e66c4b..., same as batch 1)
 - Rule from Dinis (~01:59Z 8 Dec, this session): do not refresh (recycle) until F-0028 is finished; let compaction happen.
 
-## State at 02:01 UTC 8 Dec (gen 2)
-- Music Q1: run 1 made takes A 0dbcdf4b-8162-43ae-a458-880545ad1e78 and B 6d199001-338b-47ec-8d09-3f4603a1f5a1 (quotes.md). Dinis picks; one download credit only.
-- Chiswick last line: in (Dinis ~02:01Z; director pushed it to shot-list-v2).
-- Open with Dinis: blurred V2 into the public vault or not; route for production's v0.3 preview (its SG/Send upload was refused in its session).
-- Licence round (issuer gen 7, session_01Kw9UwCR3poaRaKQxFAKh4L): conditions from JML 9bb5718, ABP 6493feb, Security 6abe71b, Accountant f700c8c; compact hook is the conductor's.
-
+## State at 21:38 UTC 8 Dec (gen 2)
+- Delivery repository: SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani (dev; clone at /home/user/site__delivery__f-0028__marcelo-capitani). Owner records in docs/owner/ (brief, quotes, consent, vault, higgsfield/). Director docs/director/, production docs/production/ and production/ (code only). No media in git (Dinis's rule).
+- Vaults (public): marcelo-media 3q0yhh8w (sources, music take A, Higgsfield picks; write key in ~/.sg-send/vault-keys/, opened from team/padel/sealed/), marcelo-drafts c5mtqn2z (production's renders and experiments; write key in production's container). Pushing needs SG_SEND_ACCESS_TOKEN from the environment (--token, never printed). marcelo-held osi5vqw4 (not public; write key as above).
+- Uploads in this container: Archive_3.zip (/root/.claude/uploads/1cf059e2-37ad-57a5-8cc3-6a35ade295d2/5068df80-Archive_3.zip) and screenshots in /tmp/claude-0/-home-user-Site--Factory/1cf059e2-37ad-57a5-8cc3-6a35ade295d2/images/ (1, 2 in the vault as reference S4, S5).
+- Current cut: v3.8, the post candidate, marcelo-drafts renders/cut-v3.8-take-a.mp4, sha256 6c7033244727fa8b2bccabfff78aedb0e9ac4dcdc7f87421ccf9801ad8387f6b (1080x1920, 34.5 s, 39.6 MB). Sent to Dinis; faces checked at full size. Marcelo approved v3.6 (Dinis's report) but v3.6 shows a bystander at the fence: advised v3.8 instead.
+- Footwork clip: marcelo-media video/marcelo-v2-footwork-posizione-hq.mp4 (0bc88556...). Withdrawn: marcelo-v2-0-1.6s and 4.0-13.2s clips (blur faults). Lesson: the face blur fails when he turns or crouches; check every face at full size.
+- Open with Dinis: his and Marcelo's yes on v3.8 by digest (then record it in docs/owner/ and the status); publishing is by Dinis or Marcelo on Instagram, not by us.
+- Rule: no recycle until F-0028 is delivered (Dinis ~01:59Z); let compaction happen; keep this file and now.md current.
 
 ## Hand-over from gen 1 (8 Dec 2026, about 01:57 UTC, at about 355k tokens, near the 380k line)
 gen 1: https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB . Parent: cl-2.services.conductor@dinis gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6); it starts you.
