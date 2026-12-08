@@ -32,3 +32,6 @@
 
 ## 02:00Z 8 Dec
 - Owner is now gen 2 (cl-2.services.padel-2@dinis, session_01Kw9UwELxZkoei5WedN4kjj); send cuts and digests there. Cut v0.4 on shot list v2 (V4 spine, SMASH half speed, halos): cuts/v0.4, runs/run-008.md. Preview route to Dinis unresolved (my SG/Send upload was refused; not retried). Waiting: director review, V2/P4 upload, music (owner runs the quote).
+
+## 02:03Z 8 Dec
+- Director's relay of Dinis's yes (via the owner): last line "Coach at Rocks Lane Padel Academy, Chiswick, London" added: cut v0.5 (cuts/v0.5, runs/run-009.md).
