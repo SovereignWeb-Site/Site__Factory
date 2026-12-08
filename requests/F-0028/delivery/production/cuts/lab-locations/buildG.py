@@ -13,7 +13,7 @@ for i in range(1,995,6):
     if H is None or inl.sum()<25: print('skip',i); continue
     w=cv2.warpPerspective(im,H,(W_,H_),borderMode=cv2.BORDER_CONSTANT,borderValue=(0,0,0))
     fr.append(w)
-fr=np.stack(fr); print(len(fr))
+fr=np.stack(fr); print(len(fr)); np.save(SP+'pool.npy',fr)
 def med(fr):
     G=np.zeros((H_,W_,3),np.float32)
     for y in range(0,H_,100):
