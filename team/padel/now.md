@@ -65,3 +65,7 @@
 - Team: director treatment v1, shot list v1, music brief v1 (77abb69, 4815377); production traced the crown to SVG (6e33e66) and has a face-blur tool (748325c).
 - Held vault key could not go to production: this session's safety check blocked reading it; not worked round. V1 0 to 4.2 s (Marcelo alone, checked by eye) moved to the public vault. A "blur all but the largest face" pass on P4 and V2 blurred Marcelo wrongly: not used. Asking Dinis to upload the batch to production's session directly.
 - Hand-over duty: seal the two vault write keys (~/.sg-send/vault-keys/3q0yhh8w, osi5vqw4) to my successor's published key, never printed.
+
+## 01:57 UTC, 8 Dec: batch 2, hand-over written
+- Dinis uploaded his overheads lesson (V4, clean, now in the public vault) and screenshots: the Padel IN Qatar and Rocks Lane Padel Academy posters, which source "former world top 20" and "European champion"; the Rocks Lane poster names Richard Brooks as a fellow coach. facts.md and media-received.md updated.
+- At about 355k tokens: hand-over in restart.md; asked the conductor for gen 2.

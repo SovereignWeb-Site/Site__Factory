@@ -13,10 +13,10 @@ Kept by cl-2.services.padel@dinis gen 1 (owner). Each fact has its source; only 
 |---|---|
 | Marcelo Capitani | S3, S4 |
 | Accademia Marcelo Capitani | S3 |
-| (held) Former world number 20 | S1 says "number 20"; Corriere dello Sport 6 Apr 2021 says best WPT rank "n° 24" (research.md). Conflict: ask Dinis/Marcelo which, before showing |
+| Former world top 20 | His own published material, given by Dinis in the owner's session (8 Dec ~01:55Z): Padel IN Qatar poster "FORMER WORLD TOP 20 PLAYER"; Rocks Lane Padel Academy poster "FORMER WORLD TOP 20, EUROPEAN CHAMPION"; and S1 "number 20 in the world". Corriere 2021 gives his best WPT rank as 24 (a different ranking); use "top 20", never a WPT number |
 | 10+ Grand Slam titles (Italian) | S1; Virgilio 2021 says Italian Grand Slam. Say "10+ Italian Grand Slam titles" |
 | Champion of Italy | S1 (2020 and 2021); research confirms 2020 (Corriere, with Simone Cremona). Say "Italian champion 2020" unless 2021 is sourced |
-| European champion 2019, with Italy's national team | S1 only; research found Italy won the 2019 team title but no line-up naming him. Hold until Dinis/Marcelo confirms |
+| European champion | Rocks Lane Padel Academy poster (his own posted material, via Dinis) and S1 (2019, with Italy's national team). Say "European champion" or "European champion 2019, with Italy" |
 | 30 years as a professional; 25 as a coach | S1 (as of 2023; say "three decades on court") |
 | Coach of Italy's Under national team; founder of Padel Italia Academy | S1 (as of 2023: "has coached", not "is", unless Dinis confirms it is current) |
 
@@ -31,3 +31,6 @@ Kept by cl-2.services.padel@dinis gen 1 (owner). Each fact has its source; only 
 | Italian number 1 (2021, 2022) | Corriere dello Sport 6 Apr 2021; Padel Magazine 10 Nov 2022 |
 | World Padel Tour quarter-finalist (2013, 2015) | Corriere dello Sport 6 Apr 2021 |
 | Italy national team | Virgilio 1 Jun 2021 (2021 Europeans squad) |
+
+## Added 8 Dec ~01:56Z
+| Coach at Rocks Lane Padel Academy, Chiswick (London), alongside Richard Brooks | Rocks Lane Padel Academy poster posted on his Instagram, given by Dinis (the poster also names a third coach: not to be named or shown in the reel) |

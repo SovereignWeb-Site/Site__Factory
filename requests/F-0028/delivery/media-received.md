@@ -29,3 +29,12 @@ Logged by cl-2.services.padel@dinis gen 1 (owner), 8 Dec 2026, 01:45 UTC. The fi
 ## What is missing for a "best in the world" half
 - Match footage of him as a player (pro tour era), result graphics, a ranking source. Asked of Dinis ("more materials from his Instagram") and the research (public pages).
 - The photographer's credit for P1 to P3; the event behind the medal in P7.
+
+## Batch 2 (8 Dec 2026, about 01:55Z, uploaded by Dinis in the owner's session)
+| Id | What | Use |
+|---|---|---|
+| V4 | Marcelo_-_Instagram_lesson.mov, 16.6 s, 900x1078, 60 fps, 22.9 MB, sha256 42e3a39ae0de0712: Marcelo alone demonstrating overheads, captioned GANCHO, SMASH, BANDEJA, VIBORA | Clean (only him); best action clip so far. In the public vault as video/marcelo-v4-overheads-lesson.mp4 (H.264 re-encode) |
+| S1 | Screenshot of his Instagram grid (15 posts) | Reference only: shows what else exists to ask for (Padel IN Qatar arena clip, "Not always" coaching clip, Senior World Cup 2026 match footage, Bandeja/Volée RX lessons, Rocks Lane academy) |
+| S2 | Padel IN Qatar poster ("Welcome Marcelo ... Former World Top 20 Player ... 4 days clinic camp, private classes") | Source for "former world top 20"; not used as footage (a third party's design) |
+| S3 | Rocks Lane Padel Academy poster ("Elite coaching. Clear pathway. Next generation.", Marcelo Capitani "Former world top 20, European champion", with Richard Brooks and a third coach) | Source for facts and for the Rocks Lane link to Richard; not used as footage; the third coach not shown or named |
+Not committed: the screenshots (they show other people and other brands).
