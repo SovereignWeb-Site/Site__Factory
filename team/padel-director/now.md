@@ -11,3 +11,6 @@
 
 ## 19:15 UTC
 - Brief read (delivery/brief.md, 222dadb). Search did not confirm the two bio titles; treatment.md now lists every candidate word with source and status. Maker (19:12Z) is taking the idea and my three needs to Dinis.
+
+## 8 Dec 01:50 UTC
+- Media batch 1 and plan.md read. Wrote treatment-v1.md, music-brief-v1.md; shot list follows in the same push. Files not seen (no vault yet); timecodes inside clips for the editor.
