@@ -1,0 +1,26 @@
+# Facts about Marcelo Capitani: what may go on screen
+
+Kept by cl-2.services.padel@dinis gen 1 (owner). Each fact has its source; only "Safe" lines may be shown. Updated 8 Dec 2026, 01:48 UTC.
+
+## Sources
+- S1: Floky (Australia), "Padel, game and strategy: stories and advice from Marcelo Capitani", https://floky.com.au/blogs/ambassador/padel-game-and-strategy-stories-and-advice-from-marcelo-capitani (page metadata 2023-08-31). Read at source by the owner, 8 Dec 01:47Z; also given by Dinis in the owner's session (~01:46Z, with screenshots). Verbatim: "30 years as a professional padel player and 25 as a trainer and coach: Marcelo Capitani was number 20 in the world, more than 10 times Grand Slam champion, champion of Italy in 2020 and 2021 and of Europe (with the Italian national team) in 2019. A long and exciting sports career, which at the age of 46 still hasn't stopped and which today sees him also selector and coach of the Italian Under national team and founder of the Padel Italia Academy."
+- S2: FIP player profile, https://www.padelfip.com/player/marcelo-capitani/ . Returns 403 to us; its search snippet was shown by Dinis (screenshot, owner's session ~01:46Z): plays left. Not read at source.
+- S3: the academy logo sent by Marcelo (media-received.md P6): "ACCADEMIA MARCELO CAPITANI".
+- S4: Dinis, owner's session, 7 Dec ~19:06Z: Marcelo is his padel coach in London.
+
+## Safe for on-screen text
+| Line | Source |
+|---|---|
+| Marcelo Capitani | S3, S4 |
+| Accademia Marcelo Capitani | S3 |
+| Former world number 20 / Former world top 20 | S1 ("was number 20 in the world") |
+| 10+ Grand Slam titles | S1 ("more than 10 times Grand Slam champion") |
+| Champion of Italy 2020 and 2021 | S1 |
+| European champion 2019, with Italy's national team | S1 (team title: say "with Italy") |
+| 30 years as a professional; 25 as a coach | S1 (as of 2023; say "three decades on court") |
+| Coach of Italy's Under national team; founder of Padel Italia Academy | S1 (as of 2023: "has coached", not "is", unless Dinis confirms it is current) |
+
+## Not on screen
+- Date and place of birth, age, height (personal; not needed).
+- Which tour or year he reached number 20 (no source yet).
+- Anything from an AI summary in a search page (not a source).
