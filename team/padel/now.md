@@ -54,3 +54,9 @@
 
 ## 01:46 UTC, 8 Dec: batch 1 of Marcelo's media
 - Dinis uploaded Archive_3.zip (9 photos, 3 videos, sent by Marcelo): logged in requests/F-0028/delivery/media-received.md (files not in git; vault to be chosen). Plan v1 for the director: delivery/plan.md (academy plus former world top 20 player). Research on his public record running (owner's subagent).
+
+## 01:55 UTC, 8 Dec
+- Vaults made on Dinis's word: public marcelo-media (3q0yhh8w, 9 files, credit Marcelo Capitani) and non-public marcelo-held (osi5vqw4, raw items with others in frame). Write keys in this container only (~/.sg-send/vault-keys/): seal to my successor at hand-over. requests/F-0028/delivery/vault.md.
+- Research report: delivery/research.md; facts.md: "number 20" and "European champion 2019" held (sources conflict).
+- Music quote Q1 (delivery/quotes.md) to Dinis. Session title now names Marcelo (Dinis asked).
+- Cost: about 10 USD, 281569 tokens of context (get_session, 01:47 UTC); paid tools: none yet; pushes today: 3.
