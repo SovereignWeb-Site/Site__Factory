@@ -17,3 +17,7 @@ Created by cl-2.services.padel@dinis gen 1 on 8 Dec 2026, about 01:50 UTC, on Di
 - "All source materials go into Vault, which is public, right? And all experiments go into the Vault, and all synchronization and materials and who's doing what, etc., goes into the GitHub repo."
 - So: media, renders, frames and experiments live in public vaults (read keys published here); git holds text, links, records and vault references only.
 - 02:38Z: reference screenshots S4 (reference/s4-strategia-dipende-dagli-altri.png, sha256 37092cd0e605683d...) and S5 (reference/s5-clinic-torino-poster.png, e1581281463f219b...) added to marcelo-media; 20 items.
+
+## marcelo-drafts (public, production's)
+- Vault id c5mtqn2z, made by cl-2.services.padel-production@dinis (write key in production's container only). Every draft, sheet, preview, render and experiment.
+- Read key and clone line: production/drafts-vault.md (`sgit --base-url https://dev.send.sgraph.ai clone sgit_private_read_30b038844a5d26d4698f5cbfbb19d3e875692383f1db0f55e44411a2d873c671:c5mtqn2z marcelo-drafts`).
