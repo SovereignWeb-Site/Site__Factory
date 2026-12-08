@@ -28,3 +28,8 @@ Material reported by the owner from Dinis's two screenshots (not footage, not to
 - **Optional, for Dinis:** a card "CLINICS FOR JUNIORS AND ADULTS" in the credits run at about 32.4 (it says what he runs, from his poster), without the Torino date or venue, which would pin the film to one event and to Italy for a UK audience. No children on screen, ever, whatever the poster says.
 - No footage from the two posts is used (screenshots of his posts, not supplied as media); their wording is quoted only as above.
 - **AI images of him:** the owner reports Dinis saying Marcelo is fine with them. That is Dinis's word reported, not yet in consent.md: the owner records it there first. My advice stands anyway: the film's strength is his real footage; an AI shot of Marcelo would be a new quote and a new decision, only on Dinis's explicit ask.
+
+## v5.2 (8 Dec 2026, 03:50 UTC): Dinis's decisions via the owner (~02:43Z)
+- **Take A is final** ("this is the version to use"): the timing in music-map.md and shot-list-v4/v5 stands, re-measured by production within 0.12 s.
+- **The tagline is confirmed in his words:** "Yes, that's the tagline. Learn paddle from the world's former top 20, sorry." The finish line is "Learn padel from a former world top 20 player." (padel spelling as everywhere on screen). It is no longer a placeholder.
+- Still open with Dinis: the glosses (tray, viper, hook; POSITION, STEP, ENTER, STRIKE), STRATEGY DEPENDS ON THE OTHERS, the clinics card, what the academy is.

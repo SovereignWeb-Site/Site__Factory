@@ -47,3 +47,6 @@
 
 ## 8 Dec 03:40 UTC
 - Rule from Dinis (via conductor gen 3 and padel-2): data to the vault, text and references to Git. My area holds only text; role.md says so. Conductor is now cl-2.services.conductor@dinis gen 3 (session_01Kw9UwCSsxvwz3Ufcq9SQ9a). AI images of Marcelo: consent recorded by the owner in consent.md.
+
+## 8 Dec 03:50 UTC
+- Dinis: take A final; tagline confirmed (v5.2 in shot-list-v5.md). Waiting on the conductor word for the delivery repo grant, padel-2 on layout; production v2.0 sheets.
