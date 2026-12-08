@@ -24,8 +24,9 @@ def select(rawlist):
         areas=st[1:,4]; cand=[k+1 for k in range(n-1) if areas[k]>=40]
         main=1+int(np.argmax(areas))
         if prev is not None:
-            pd=cv2.dilate(prev,K(31)); ov=[k for k in cand if areas[k-1]>=400 and (pd[l==k]>0).mean()>0.2]
-            if ov: main=max(ov,key=lambda k:areas[k-1])
+            pd=cv2.dilate(prev,K(31)); ov=[(int((pd[l==k]>0).sum()),k) for k in cand if areas[k-1]>=150]
+            ov=[x for x in ov if x[0]>0.25*areas[x[1]-1]]
+            if ov: main=max(ov)[1]
         core=(l==main).astype(np.uint8); near=cv2.dilate(core,K(17)); keep=core.copy()
         for k in cand:
             if k!=main and areas[k-1]>=80 and (near[l==k]>0).mean()>0.3: keep|=(l==k).astype(np.uint8)
@@ -41,7 +42,7 @@ sel1=select([raw_of(f.astype(np.float32),bg1) for f in wf])
 stack=np.stack(wf); bg2=bg1.copy()
 for y in range(0,H_,120):
     blk=stack[:,y:y+120].astype(np.float32)
-    ex=np.stack([cv2.dilate(s[y:y+120],K(13))>0 for s in sel1])
+    ex=np.stack([cv2.dilate(s[y:y+120],K(25))>0 for s in sel1])
     blk[ex]=np.nan
     with np.errstate(all='ignore'): md=np.nanmedian(blk,axis=0)
     bad=np.isnan(md); md[bad]=bg1[y:y+120][bad]; bg2[y:y+120]=md
