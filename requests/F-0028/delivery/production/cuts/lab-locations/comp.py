@@ -5,7 +5,7 @@ SP='/tmp/claude-0/s/535252526508/scratchpad/'
 OUT='/home/user/Site__Factory/requests/F-0028/delivery/production/out/lab/locations/'
 S=2.9; X0,Y0=86,144
 def prep(name):
-    z=np.load(SP+'ali_%s.npz'%name); fr=z['frames'].astype(np.float32); al=z['masks'].astype(np.float32); bg=z['bg'].astype(np.float32)
+    z=np.load(SP+'ali_%s.npz'%name); fr=z['frames'].astype(np.float32)[...,::-1]; al=z['masks'].astype(np.float32); bg=z['bg'].astype(np.float32)[...,::-1]
     a=al[...,None]
     F=np.where(a>0.04,(fr-(1-a)*bg)/np.maximum(a,0.2),fr)
     # edge pixels: trust the interior colour more; clip

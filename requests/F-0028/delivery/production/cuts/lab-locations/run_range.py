@@ -34,10 +34,14 @@ if not os.path.exists(SP+'bgp0_%s.npy'%name):
     bg1=inpaint_ghost(apply_patches(bg1)); np.save(SP+'bgp0_%s.npy'%name,bg1); cv2.imwrite(SP+'bgp0_%s.png'%name,bg1.astype(np.uint8))
 else: bg1=np.load(SP+'bgp0_%s.npy'%name)
 GATE={'smash':[(300,400,490,650)]}
-def gate(f,m):
+def gate(f,m,fm=None,fp=None):
     hsv=cv2.cvtColor(np.clip(f,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV)
     h,s,v=hsv[...,0].astype(int),hsv[...,1].astype(int),hsv[...,2].astype(int)
-    ok=(v<80)|(((h<=28)|(h>=170))&(s>18)&(v>85))|((s<40)&(v>185))|((h>=92)&(h<=135)&(s>50)&(v>55))
+    ok=(v<50)|((h>=90)&(h<=145)&(v<90))|((s<45)&(v<90))|(((h<=28)|(h>=170))&(s>18)&(v>85))|((s<40)&(v>185))|((h>=92)&(h<=135)&(s>50)&(v>55))
+    dark=(v<90)
+    if fm is not None:
+        chg=np.minimum(np.abs(f-fm).max(2),np.abs(f-fp).max(2)); chg=cv2.GaussianBlur(chg.astype(np.float32),(0,0),2.0)
+        ok&=~((~dark)&(chg<14))
     ok=cv2.morphologyEx(ok.astype(np.uint8),cv2.MORPH_CLOSE,K(5))>0
     for (x0,y0,x1,y1) in GATE.get(name,[]):
         z=m[y0:y1,x0:x1]; z[~ok[y0:y1,x0:x1]]=0; z[:]=cv2.morphologyEx(z,cv2.MORPH_OPEN,K(7))
@@ -46,8 +50,8 @@ def gate(f,m):
         sk=(((h<=28)|(h>=170))&(s>25)&(v>70))|(v<55)
         z=m[y0:y1,x0:x1]; z[~sk[y0:y1,x0:x1]]=0
     return m
-def raw_of(f,bg):
-    dist,sh=raw_mask(f,bg); m=hyst(dist,sh).astype(np.uint8); m=gate(f,m)
+def raw_of(f,bg,fm=None,fp=None):
+    dist,sh=raw_mask(f,bg); m=hyst(dist,sh).astype(np.uint8); m=gate(f,m,fm,fp)
     m[:, :10]=0; m[:, -10:]=0; m[-10:]=0; m[:10]=0
     m=cv2.morphologyEx(m,cv2.MORPH_OPEN,K(3)); return cv2.morphologyEx(m,cv2.MORPH_CLOSE,K(7))
 def select(rawlist):
@@ -76,9 +80,11 @@ def select(rawlist):
     return out
 # pass 1 over the whole window to find where he is, then rebuild the background without him
 bg=bg1
-frames=list(range(a-1,b+2)); ali={}; rl=[]
+frames=list(range(a-1,b+2)); ali={}; rl=[]; fl={}
+for i in range(a-9,b+10):
+    fl[i]=aligned(min(max(i,1),994),rf,bg)
 for i in frames:
-    f=aligned(min(max(i,1),994),rf,bg); ali[i]=f.astype(np.uint8); rl.append(raw_of(f,bg))
+    f=fl[i]; ali[i]=f.astype(np.uint8); rl.append(raw_of(f,bg,fl[i-8],fl[i+8]))
 def grab(img,m):
     ys,xs=np.where(m>0)
     if len(ys)==0: return m
