@@ -71,3 +71,6 @@ v3.6 rendered (three parallel parts, 71 s), muxed, in the drafts vault and previ
 
 ## 2026-12-08 03:48Z
 v3.7 (director polish list) rendered, in the vault, run-021.md. Awaiting review.
+
+## 2026-12-08 14:22Z
+v3.8 (post candidate) rendered and in the vault with 44 full-size stills; run-022.md. Awaiting the owner and director face check.
