@@ -26,3 +26,6 @@
 
 ## 8 Dec 02:30 UTC
 - Reviewed v0.6 rhythm sheet (director/review-v0.6.md): PASS WITH CHANGES; holds for BANDEJA and VIBORA land after contact (move about 0.25 s earlier), push crops captions, ticks too small, centre the window.
+
+## 8 Dec 02:45 UTC
+- Reviewed v0.7 V4 section (director/review-v0.7.md): PASS, two small checks (BANDEJA contact near the cut; GANCHO halo ease-out). Worker restarted once; state reloaded from restart.md and this file.
