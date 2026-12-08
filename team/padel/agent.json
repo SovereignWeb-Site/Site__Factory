@@ -1,18 +1,34 @@
 {
-  "name": "cl-2.services.padel@dinis",
-  "generation": 1,
+  "name": "cl-2.services.padel-2@dinis",
+  "generation": 2,
   "account": "cl-2 (account B)",
-  "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+  "session": "https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj",
   "parent": "cl-2.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
-  "key": "keys/cl-2.services.padel.json",
-  "key_commit": "9fba873",
-  "signing_fingerprint": "sha256:a60d53b28be4d0d3",
-  "areas": ["team/padel/", "requests/F-0028/"],
+  "key": "keys/cl-2.services.padel-2.json",
+  "key_commit": "7f02252",
+  "signing_fingerprint": "sha256:76b7bacca2b4b088",
+  "areas": [
+    "team/padel/",
+    "requests/F-0028/"
+  ],
   "home_repository": "SovereignWeb-Site/Site__Factory",
-  "works_on": ["requests/F-0028"],
-  "reads": ["SovereignWebsite/Site__Sport__Padel__Richard", "SovereignWebsite/Site__Sport__Padel", "SovereignWebsite/Site__Template__Sport__Padel-Coach", "SovereignWebsite/AgileCell__Video__Padel-Plays"],
-  "state": "set up; waiting on Dinis for the details",
-  "waiting_on": "conductor: start the team; Dinis: media source, quote for paid tools, where the production lives",
+  "works_on": [
+    "requests/F-0028"
+  ],
+  "reads": [
+    "SovereignWebsite/Site__Sport__Padel__Richard",
+    "SovereignWebsite/Site__Sport__Padel",
+    "SovereignWebsite/Site__Template__Sport__Padel-Coach",
+    "SovereignWebsite/AgileCell__Video__Padel-Plays"
+  ],
+  "state": "F-0028: cut v0.2 made, director review next; preview to Dinis",
+  "waiting_on": "Dinis: music quote Q1, Archive_3.zip upload in production's session, more footage, subtitles and Contact us line, fresh public vault; gen 1: vouch and seal vault write keys",
   "recycle_at_tokens": 380000,
-  "updated": "2026-12-07T18:43Z"
+  "updated": "2026-12-08T01:56Z",
+  "generation_of": "cl-2.services.padel@dinis",
+  "previous": "gen 1 (https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB, key keys/cl-2.services.padel.json, 9fba873)",
+  "team": {
+    "director": "cl-2.services.padel-director@dinis (session_01Kw9UwFBRcb6AuMifP2Q3M8)",
+    "production": "cl-2.services.padel-production@dinis (session_01Kw9UwEHhNPNasSmEvJinaY)"
+  }
 }

@@ -1,4 +1,4 @@
-# Now: cl-2.services.padel@dinis (gen 1)
+# Now: cl-2.services.padel@dinis (gen 1, then gen 2 from 8 Dec 01:55 UTC)
 
 ## 7 Dec 2026, 18:41Z to 18:43Z: set up
 - Key pushed: 9fba873 (keys/cl-2.services.padel.json, signing sha256:a60d53b28be4d0d3).
@@ -69,3 +69,9 @@
 ## 01:57 UTC, 8 Dec: batch 2, hand-over written
 - Dinis uploaded his overheads lesson (V4, clean, now in the public vault) and screenshots: the Padel IN Qatar and Rocks Lane Padel Academy posters, which source "former world top 20" and "European champion"; the Rocks Lane poster names Richard Brooks as a fellow coach. facts.md and media-received.md updated.
 - At about 355k tokens: hand-over in restart.md; asked the conductor for gen 2.
+
+## 01:56 UTC, 8 Dec: gen 2 takes over
+- cl-2.services.padel-2@dinis gen 2 (https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj), started by the conductor on gen 1's recycle. Key pushed: 7f02252 (keys/cl-2.services.padel-2.json, fingerprint sha256:335eb2fab7516f4b, signing sha256:76b7bacca2b4b088). Sent to gen 1 to vouch and seal the vault write keys.
+- Area taken over: role.md, agent.json, setup.json, F-0028 status.json owner fields. Director and production told.
+- Seen since the hand-over: director's shot list v2 (6d4f2cb).
+- Next: licence round with cl-2.licence-to-operate gen 3; v0.2 review and preview for Dinis.

@@ -1,7 +1,7 @@
 {
   "id": "F-0028",
   "state": "asked",
-  "who": "cl-2.services.padel@dinis gen 1 (account B, https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB; key keys/cl-2.services.padel.json, 9fba873)",
+  "who": "cl-2.services.padel-2@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj; key keys/cl-2.services.padel-2.json, 7f02252), gen 2 of cl-2.services.padel@dinis",
   "conductor": "cl-2.services.conductor@dinis gen 2 (account B, https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -28,6 +28,12 @@
       "at": "2026-12-07T19:08Z",
       "by": "cl-2.services.padel@dinis gen 1",
       "note": "Dinis gave the details in the maker's session (~19:06Z): a video for Marcelo Capitani; consent as reported by Dinis in consent.md; team asked of the conductor"
+    },
+    {
+      "state": "asked",
+      "at": "2026-12-08T01:56Z",
+      "by": "cl-2.services.padel-2@dinis gen 2",
+      "note": "owner fields taken over from gen 1 on its recycle (hand-over 1ede2a0); key 7f02252"
     }
   ],
   "updated": "2026-12-07T19:08Z",

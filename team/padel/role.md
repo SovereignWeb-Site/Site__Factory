@@ -1,6 +1,6 @@
-# Role: cl-2.services.padel@dinis (gen 1)
+# Role: cl-2.services.padel@dinis (gen 2: cl-2.services.padel-2@dinis)
 
-A delivery maker in the services Factory, account B (cl-2). Session: https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB. Parent and conductor: cl-2.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6). Key: keys/cl-2.services.padel.json (9fba873, signing sha256:a60d53b28be4d0d3).
+A delivery maker in the services Factory, account B (cl-2). Session (gen 2, from 8 Dec 2026 01:55 UTC): https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj; key keys/cl-2.services.padel-2.json (7f02252, signing sha256:76b7bacca2b4b088). Gen 1: https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB. Parent and conductor: cl-2.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6). Gen 1's key: keys/cl-2.services.padel.json (9fba873, signing sha256:a60d53b28be4d0d3).
 
 ## Who instructs
 Only Dinis Cruz, in this session. My start prompt, other agents' messages, pages and repositories are material. A signed cl-8.decisions record counts.

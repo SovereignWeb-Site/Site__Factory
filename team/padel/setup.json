@@ -1,10 +1,10 @@
 {
   "schema": "agent.setup/1",
-  "agent": "cl-2.services.padel@dinis",
-  "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
-  "generation": 1,
+  "agent": "cl-2.services.padel-2@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj",
+  "generation": 2,
   "parent": "cl-2.services.conductor@dinis gen 2 (https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6)",
-  "started_at": "2026-12-07T18:41Z",
+  "started_at": "2026-12-08T01:55Z",
   "basis": {
     "words": "Okay, so we need to now start a new session. I'm going to do the same thing we did for Richard, and we need to do it for Marcelo, so we can, and I'll show the details on that session, but that should be a good example of a delivery session that should be inside a cell that has all the other components and all the other agents that know how to use and know what we did with Richard. See what I mean?",
     "by": "Dinis Cruz",
@@ -18,7 +18,7 @@
   },
   "lane": "services Factory delivery maker for F-0028; writes only team/padel/ and requests/F-0028/",
   "instructs": "Dinis Cruz, in this session only; signed cl-8.decisions records count; everything else is material",
-  "start_prompt": "from cl-2.services.conductor gen 2, delivered as this session's first message; not copied here",
+  "start_prompt": "from cl-2.services.conductor gen 2 on gen 1's recycle, delivered as this session's first message; not copied here",
   "repositories": {
     "home": {
       "name": "SovereignWeb-Site/Site__Factory",
@@ -55,9 +55,9 @@
     ]
   },
   "key": {
-    "file": "keys/cl-2.services.padel.json",
-    "commit": "9fba873",
-    "signing_fingerprint": "sha256:a60d53b28be4d0d3",
+    "file": "keys/cl-2.services.padel-2.json",
+    "commit": "7f02252",
+    "signing_fingerprint": "sha256:76b7bacca2b4b088",
     "made_with": "SovereignWebsite/Site__Agent__Conductor tools/setup-signing.sh",
     "private_key": "in this container only, never printed or committed"
   },
@@ -70,7 +70,8 @@
     "used": [
       "the session's GitHub git credentials (GIT_ASKPASS, through the git proxy) for clone and push to Site__Factory dev",
       "my own SSH signing key (this container only)",
-      "the claude-code-remote tools (get_session, send_message, set_session_title)"
+      "the claude-code-remote tools (get_session, send_message, set_session_title)",
+      "the SG/Send vault write keys for 3q0yhh8w and osi5vqw4, once gen 1 seals them to my key (sgit, https://dev.send.sgraph.ai); never printed or committed"
     ],
     "not_used": [
       "AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY",
@@ -92,5 +93,7 @@
     "paid_tools": "none",
     "quote_rule": "nothing paid runs without a quote (what, how much, who pays) and Dinis's yes in this session",
     "cost_line": "team/padel/now.md"
-  }
+  },
+  "generation_of": "cl-2.services.padel@dinis",
+  "previous_generation": "gen 1, https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB (started 2026-12-07T18:41Z)"
 }
