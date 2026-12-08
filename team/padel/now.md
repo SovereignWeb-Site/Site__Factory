@@ -82,3 +82,10 @@
 - Music Q1 run 1: 2 takes, 10 credits (quotes.md). P4 left out (a possibly young person behind him; not in shot list v2).
 - Licence: conditions from all four reviewers; fixing in my area (this commit: R14 in role.md, Q1 in setup.json, this cost line).
 - Cost: 3.62 USD, 250101 tokens of context (get_session, 02:01 UTC); paid tools: Suno Q1, 10 credits so far; pushes today: 3.
+
+## 02:10 UTC, 8 Dec
+- Dinis, in this session (https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj), about 02:02Z: "if the compactation doesn't have the hook, doesn't matter. It's okay." (JML J4, compact hook for Site__Factory.)
+- Dinis, this session, about 02:01Z: "Can you also add Marcelo to your title? So I think it should be cl2 paddle.marcelo". Title is "cl-2.padel.marcelo"; my agent name in files stays cl-2.services.padel-2@dinis.
+- Reel: production cuts v0.4 to v0.7 rendered here from the public vault and shown to Dinis in this session (v0.7 sha256 77bf5d13...; renders differ by encoder from production's). Waiting on his comments and music pick (take A or B, quotes.md).
+- Gen 1's key retired: d1aaec2. Sealing the vault write keys to b.maestro (security S1) was refused by this session's permission check; put to Dinis.
+- Delivery repository Site__Delivery__F-0028__Marcelo-Capitani asked of infra via the conductor (Dinis's words, ~02:02Z).
