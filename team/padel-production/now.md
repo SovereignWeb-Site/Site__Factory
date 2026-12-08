@@ -47,3 +47,7 @@
 
 ## 02:19Z 8 Dec
 - Dinis wants a trailer (director's treatment-v2, shot-list-v3, via the owner): trailer cut v1.0 with the 3D crown, slam cards, fly-through, chapter cards and stinger (cuts/v1.0, runs/run-013.md). V4 section kept from v0.8. Sent the preview, a sheet and the mp4 to Dinis in this session. Waiting: director on the crown (sheet 0 to 12 s), the chosen track's file and measured hits (owner), V2 blurred, selling copy choice.
+
+## 02:36Z 8 Dec: Dinis in this session
+- Dinis (in my session): wants the music in; the flashy bit and the slide moves do not work, "it just feels like a slide"; wants real animation between the images, several images at once, camera movement, special effects; try Higgsfield and WebGL; show experiments (no full renders needed); put the coach in different locations in the lesson (V4). Answered my questions: yes to 1 Suno download credit; "try both (code and higgsfield)". Music downloaded and measured (music.md). Two helper agents running: a WebGL transitions lab and a cut-out and backdrop test (code only). Higgsfield experiments (abstract plate and one still animated, 35 credits each, quoted, on Dinis's account) running; the animated still is an internal experiment for Dinis only: AI on Marcelo needs Marcelo's yes before anything enters the cut.
+- Dinis also asked me to push to the vault. I hold only the public vault's read key; write keys are the owner's. Asked Dinis/owner for a route.

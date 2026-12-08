@@ -59,3 +59,6 @@ Care: his captions sit low in frame (the lower third): keep or crop, and place a
 
 ## Update 8 Dec ~01:53Z (run 006)
 Public vault pulled: P7 replaced by the owner's crop (other person removed); V1 added as video/marcelo-v1-analysis-alone-0-4s.mp4 (0 to 4.2 s, Marcelo alone, checked by owner). V1 used in cut v0.2 shot 10 (2.0 to 4.0 s); new P7 used in shot 4. P4, P9, V2: held by the owner; V2 and P4 wait for Dinis's upload to this session for blur work; P9 left out.
+
+## Music (8 Dec ~02:35Z)
+The trailer's track is the Suno mambo and trumpet take, downloaded with one of Dinis's download credits after his yes; provenance, prompt, measured map and rights statement in music.md. The mp3 stays local (not in git).
