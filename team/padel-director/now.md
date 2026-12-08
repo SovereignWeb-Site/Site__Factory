@@ -32,3 +32,6 @@
 
 ## 8 Dec 02:40 UTC
 - Dinis on v0.7 (via padel-2): needs wow, 3D logo, strong transitions, explain the academy, proper trailer, music central, him teaching. Wrote treatment-v2.md and shot-list-v3.md (trailer: 3D crown, four slam cards, match cut P2 to V4 SMASH, chapters, stinger). Re-read Richard reel published mp4 for lessons.
+
+## 8 Dec 02:55 UTC
+- Reviewed trailer v1.0 0-12 s (director/review-v1.0.md): PASS WITH CHANGES; 3D crown strong; stills too static, black dip at first hit, wordmark small, P5 card two lines, fly-through needs a finer sheet.
