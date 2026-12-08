@@ -95,3 +95,7 @@
 - Higgsfield round 1 (7 clips, 105 credits, 480p) in the public vault; Dinis's picks: 2 open, 3 close, 5, 6, 7 transitions. Director shot list v5.
 - Dinis: Marcelo is fine with AI images of him (consent.md). No data in git; sources and experiments to public vaults; git for text, links, sync and who does what (vault.md). Relayed to team, conductor gen 3 and b.maestro, with the missing F-0028 delivery repo ("a big bug").
 - Production to make its own public drafts vault (no key passing); I link its read key.
+
+## 02:41 UTC, 8 Dec
+- Dinis: take A final ("this is the version to use", 0dbcdf4b...); tagline "Learn padel from a former world top 20 player" (his words in quotes.md).
+- Dinis: "So remove them, move them once the vault is here. And then add a note to the services factory that ... that repo needs to be cleaned up." F-0028's 12 production images (5.8 MB) moved to marcelo-media drafts/production/ (32 items, all sha256 checked from a fresh public clone) and removed from the tip; list in requests/F-0028/delivery/media-in-vault.md. Cleanup note for the rest of Site__Factory (about 49 MB of media across F-0001 to F-0011, site/deliveries, templates) sent to the conductor.

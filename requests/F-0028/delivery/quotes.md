@@ -41,3 +41,7 @@
 ### Q2 picks (Dinis, this session, ~02:25Z)
 - Verbatim: "Okay, I really like the multi the second into the molded, and the third one, maybe you could finish with that. The 5th and 6th are also pretty cool. I like the shortened to chord, but we might need to do something, and then you need to figure out what you're going to do when you show them in chord, right? And I like the music options that you have here."
 - Read as: open with 2 (molten gold logo), finish with 3 (ball streak into logo), transitions 5, 6 and 7 (7 cuts on the hit into him on court). 1 and 4 not used. No more Higgsfield spend asked for.
+
+### Q1: song confirmed (02:41 UTC)
+- Dinis, this session (~02:41Z): "this is the version to use https://suno.com/song/0dbcdf4b-8162-43ae-a458-880545ad1e78". Take A is final; take B (downloaded by production from his words in its session, a second download credit) is not used.
+- Tagline, Dinis (~02:40Z): "Yes, that's the tagline. Learn paddle from the world's former top 20, sorry." (reply to "Learn padel from a former world top 20 player").
