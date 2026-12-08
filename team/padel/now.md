@@ -89,3 +89,9 @@
 - Reel: production cuts v0.4 to v0.7 rendered here from the public vault and shown to Dinis in this session (v0.7 sha256 77bf5d13...; renders differ by encoder from production's). Waiting on his comments and music pick (take A or B, quotes.md).
 - Gen 1's key retired: d1aaec2. Sealing the vault write keys to b.maestro (security S1) was refused by this session's permission check; put to Dinis.
 - Delivery repository Site__Delivery__F-0028__Marcelo-Capitani asked of infra via the conductor (Dinis's words, ~02:02Z).
+
+## 02:38 UTC, 8 Dec
+- Dinis: music take A (02:17Z, this session); production recorded take B from his words in its session and downloaded it (second credit): conflict put to Dinis.
+- Higgsfield round 1 (7 clips, 105 credits, 480p) in the public vault; Dinis's picks: 2 open, 3 close, 5, 6, 7 transitions. Director shot list v5.
+- Dinis: Marcelo is fine with AI images of him (consent.md). No data in git; sources and experiments to public vaults; git for text, links, sync and who does what (vault.md). Relayed to team, conductor gen 3 and b.maestro, with the missing F-0028 delivery repo ("a big bug").
+- Production to make its own public drafts vault (no key passing); I link its read key.

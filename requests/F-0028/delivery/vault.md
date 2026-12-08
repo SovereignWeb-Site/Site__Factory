@@ -11,3 +11,9 @@ Created by cl-2.services.padel@dinis gen 1 on 8 Dec 2026, about 01:50 UTC, on Di
 ## marcelo-held (not public)
 - Vault id osi5vqw4. Read key not shared (the owner's session could not pass it on); production gets raw items from Dinis directly.
 - Holds raw items with other people in frame: P4, P9, V1 (analysis class), V2 (on court, his voice). Each is blurred or cropped by production before any of it moves to the public vault.
+
+## Rule from Dinis (8 Dec 2026, about 02:36Z to 02:38Z, cl-2.services.padel-2's session)
+- "you should not put anything in Git ... What you put in Git is ... the text, ... the links, ... the reference to the vaults keys. You publish the vault public key on Git, but you never publish data to the repo."
+- "All source materials go into Vault, which is public, right? And all experiments go into the Vault, and all synchronization and materials and who's doing what, etc., goes into the GitHub repo."
+- So: media, renders, frames and experiments live in public vaults (read keys published here); git holds text, links, records and vault references only.
+- 02:38Z: reference screenshots S4 (reference/s4-strategia-dipende-dagli-altri.png, sha256 37092cd0e605683d...) and S5 (reference/s5-clinic-torino-poster.png, e1581281463f219b...) added to marcelo-media; 20 items.
