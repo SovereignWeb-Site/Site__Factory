@@ -13,3 +13,12 @@
 - Run 1 (01:58:46 UTC): custom mode, instrumental, model label v6 (plan default), duration 34, title "F-0028 Gold and Black (run 1)". Style: "instrumental, 120 bpm, 4/4, confident warm Latin percussion, congas, claps, shaker, muted bass line, cinematic hits, sports promo, gold and black, clean ending". Negative style: "vocals, choir, orchestral strings, dark hybrid trailer, dubstep". Lyrics field (section tags only): "[Intro: 0 to 4 s, low pulse, reverse riser] [Hit at 4 s] [Groove: 4 to 12 s, driving, accents every bar] [Groove opens: 12 to 20 s] [Breakdown: 20 to 22 s, bed ducks low] [Build: 22 to 24 s] [Drop to one held note: 24 to 28 s] [Final hit at 28 s, ring out, silence by 32 s] [End]". Takes: A 0dbcdf4b-8162-43ae-a458-880545ad1e78, B 6d199001-338b-47ec-8d09-3f4603a1f5a1, both 34.76 s.
 - Usage after run 1 (02:00 UTC): 9,495 credits (10 for two takes), 7 download credits.
 - Dinis (this session, ~02:01Z): "you're only going to use one download credit ... I'll help to choose the music". Waiting on his pick.
+
+## Q2: Higgsfield "wow" elements (8 Dec 2026, 02:13 UTC, cl-2.services.padel-2@dinis gen 2)
+- Dinis, this session (~02:12Z): "what's missing is the wow factor ... you have Higgsfield access here. So can you go to Higgsfield and can you make something special? For example, you can make the logo in 3D. You can make all sorts of powerful transitions ... show me some examples here so that we can pick the best ones ... everything you do should go into the vault".
+- What: round 1, examples to pick from, 720p, 9:16, 5 s, no audio (the music carries sound): up to 3 takes of a 3D gold crown logo reveal (start image: the academy logo from the public vault) and up to 4 transition tests (gold light sweep, padel ball streak wipe, crown shatter to court, glass-wall flash). Round 2: the picks remade at 1080p, up to 3 clips.
+- Model: Higgsfield default video model at the time of the run (recorded per job); prices from estimate_video_cost at 02:12Z: 35 credits per 5 s clip at 720p, 80 at 1080p.
+- How much: round 1 up to 7 x 35 = 245 credits; round 2 up to 3 x 80 = 240 credits; cap 500 credits. Balance at 02:12Z: 5,245.27 credits (Ultra plan).
+- Who pays: Dinis (his Higgsfield plan).
+- Limits: logo and abstract elements only; no AI-generated or AI-animated image of Marcelo (not in consent.md). Every output saved to the public vault marcelo-media with its prompt, model and job id; credited on screen as AI-generated.
+- Status: waiting on Dinis's yes.
