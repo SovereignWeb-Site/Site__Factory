@@ -28,3 +28,17 @@ The ignored vault/ is fine for now. A container is reclaimed when idle, so nothi
 
 ## Tools ready for batch 1 (run 002)
 - Crown (P6): `tools/trace-logo.py`. Face blur for V1, V2, P4, P9: `tools/blur-faces.py` (with `--keep` for Marcelo's own box). Both tested on synthetic inputs only; real-file checks pending the vault.
+
+## Logged files, batch 1 public vault (run 003)
+Source for all: sent by Marcelo Capitani to Dinis Cruz, 7 Dec 2026; vault marcelo-media (3q0yhh8w), fetched 8 Dec 2026 ~01:48Z; sha256 as in the vault's index.json (verified). Authorisation: consent.md, and Dinis's word on the owner's session that the vault is public and credited to Marcelo. Credit line: "Marcelo Capitani". Photographer's mark in P1 to P3 (bottom right): credit asked of Dinis, mark cropped or kept as the director decides.
+| Id | File | Used in cut |
+|---|---|---|
+| P1 | photos/marcelo-p1-ready.jpg (5972215185d5...) | not yet |
+| P2 | photos/marcelo-p2-overhead.jpg (41c5d2075091...) | not yet |
+| P3 | photos/marcelo-p3-back.jpg (7b41577ddd3e...) | not yet |
+| P5 | photos/marcelo-p5-net.jpg | not yet |
+| P7 | photos/marcelo-p7-medal.jpg | not yet |
+| P8 | photos/marcelo-p8-microphone.jpg | not yet |
+| P6 | logo/accademia-marcelo-capitani.jpg; traced to assets/crown-lockup.svg (processing: potrace, run 003) | not yet |
+| V3 | video/marcelo-v3-volley-types.mp4 | not yet |
+Held vault (P4, P9, V1, V2): not yet received (key missing); to be blurred before any use.

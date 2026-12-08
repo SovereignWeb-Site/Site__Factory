@@ -14,3 +14,6 @@
 
 ## 01:46Z 8 Dec
 - Owner's media batch 1 logged (media-received.md f1f664e); the files are not in my container yet (vault asked of Dinis). Built and tested on synthetic inputs: tools/trace-logo.py and tools/blur-faces.py (runs/run-002.md). Waiting on the files and the director's treatment.
+
+## 01:48Z 8 Dec
+- Public vault cloned into the ignored vault/ (8 files, all sha256 match). Crown traced to vector: assets/crown-lockup.svg (runs/run-003.md), faithful to the source. Held vault key did not arrive (placeholder in the owner's message): asked for it again. Next: V3 look-through and stills for the director.
