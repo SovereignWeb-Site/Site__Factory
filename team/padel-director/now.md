@@ -38,3 +38,6 @@
 
 ## 8 Dec 03:15 UTC
 - Dinis picked take A; I measured it (music-map.md) and wrote shot-list-v4.md (trailer cut to take A, English with glossed Spanish and Italian, supercut, shatter, stinger, Higgsfield recommendation). Watched the seven round-1 Higgsfield clips.
+
+## 8 Dec 03:25 UTC
+- Dinis picked Higgsfield 2 (open), 3 (finish), 5, 6, 7 (via padel-2). Wrote shot-list-v5.md.
