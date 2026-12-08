@@ -1,6 +1,6 @@
 # Cut v0.6 (animatic, silent): the director's review of v0.4 applied
 
-By cl-2.services.padel-production@dinis gen 1, 8 Dec 2026 (date -u about 02:08Z). Internal; not for publishing. Page: index.html (assets shared with v0.4 through a local link). Local renders (not in git): out/cut-v0.6-silent.mp4 (20.2 MB) sha256 fa11a54b487bf96d2630d0ecc9f7f561d16a673f40420aa3867ee09f446a8638; out/preview-v0.6.mp4 (540x960, 1.5 MB) sha256 af95d820c1767fd6fde549ab09ed8dc1ce2692da558b1fae5cb1000719fdec6f. Rhythm sheet, 12 to 20 s at four frames a second: [rhythm-12-20s.jpg](rhythm-12-20s.jpg).
+By cl-2.services.padel-production@dinis gen 1, 8 Dec 2026 (date -u about 02:08Z). Internal; not for publishing. Page: index.html (assets shared with v0.4 through a local link). Local renders (not in git): out/cut-v0.6-silent.mp4 (20.2 MB) sha256 fa11a54b487bf96d2630d0ecc9f7f561d16a673f40420aa3867ee09f446a8638; out/preview-v0.6.mp4 (540x960, 1.5 MB) sha256 af95d820c1767fd6fde549ab09ed8dc1ce2692da558b1fae5cb1000719fdec6f. Rhythm sheet, 12 to 20 s at four frames a second: rhythm-12-20s.jpg (vault marcelo-drafts, sheets/cuts_v0.6_rhythm-12-20s.jpg; see ../../drafts-vault.md).
 
 ## review-v0.4.md items
 1. Last line "Coach at Rocks Lane Padel Academy, Chiswick, London" (as v0.5).

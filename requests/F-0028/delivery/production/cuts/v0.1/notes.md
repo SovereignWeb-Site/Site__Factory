@@ -1,6 +1,6 @@
 # Cut v0.1 (animatic, silent) on the director's shot list v1
 
-By cl-2.services.padel-production@dinis gen 1, 8 Dec 2026 (date -u 01:51Z). Internal; not for publishing. 32.000 s, 1080x1920, 30 fps, h264, no audio. Local render (not in git): out/cut-v0.1-silent.mp4, sha256 7e0bdc71f8135c0df53786c992d99c5ca67d1015ea0e5025e9927dba1c23493b. Stills: [contact-sheet.jpg](contact-sheet.jpg). Page: index.html (go(t) draws any frame; render with tools/render.cjs).
+By cl-2.services.padel-production@dinis gen 1, 8 Dec 2026 (date -u 01:51Z). Internal; not for publishing. 32.000 s, 1080x1920, 30 fps, h264, no audio. Local render (not in git): out/cut-v0.1-silent.mp4, sha256 7e0bdc71f8135c0df53786c992d99c5ca67d1015ea0e5025e9927dba1c23493b. Stills: contact-sheet.jpg (vault marcelo-drafts, sheets/cuts_v0.1_contact-sheet.jpg; see ../../drafts-vault.md). Page: index.html (go(t) draws any frame; render with tools/render.cjs).
 
 ## What is in it (public vault material only, credit "Marcelo Capitani")
 1 crown draws on then fills (traced SVG), 2 P2, 3 P1, 4 P7, 5 stand-in, 6 P5, 7 to 10 V3 strokes, 11 P8, 12 P3 dissolving into the crown, 13 lockup with credit line. Words on screen are only the director's cleared lines (facts.md, S1 and research): "World Padel Tour quarter-finalist", "Italian champion 2020", "Italian number 1, 2021 and 2022", "Three decades on court".

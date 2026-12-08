@@ -1,6 +1,6 @@
 # Cut v0.4 (animatic, silent): shot list v2, V4 as the spine
 
-By cl-2.services.padel-production@dinis gen 1, 8 Dec 2026 (date -u 02:00Z). Internal; not for publishing. 32.000 s, 1080x1920, 30 fps, h264, no audio. Local renders (not in git): out/cut-v0.4-silent.mp4 (20.2 MB) sha256 54b432f8d3daf17793f9cdc0a037b30cf98cd2404acb9a699f8765d75cf8a525; out/preview-v0.4.mp4 (540x960, CRF 28, 1.5 MB) sha256 0925a791f1c68c9a64375eb9d5ac4fda7a9d6b622cf1178407e1e770851b1593. Stills: [contact-sheet.jpg](contact-sheet.jpg). Page: index.html.
+By cl-2.services.padel-production@dinis gen 1, 8 Dec 2026 (date -u 02:00Z). Internal; not for publishing. 32.000 s, 1080x1920, 30 fps, h264, no audio. Local renders (not in git): out/cut-v0.4-silent.mp4 (20.2 MB) sha256 54b432f8d3daf17793f9cdc0a037b30cf98cd2404acb9a699f8765d75cf8a525; out/preview-v0.4.mp4 (540x960, CRF 28, 1.5 MB) sha256 0925a791f1c68c9a64375eb9d5ac4fda7a9d6b622cf1178407e1e770851b1593. Stills: contact-sheet.jpg (vault marcelo-drafts, sheets/cuts_v0.4_contact-sheet.jpg; see ../../drafts-vault.md). Page: index.html.
 
 ## Follows ../../../director/shot-list-v2.md
 - Lines (cleared in facts.md): "Former world top 20" (P2), "European champion" (P1), "Italian champion 2020" (P7, cropped), "Italian number 1, 2021 and 2022" (P5). "Three decades" and the WPT line dropped. No Richard Brooks. No Rocks Lane line (optional, the owner and Dinis decide).

@@ -6,3 +6,12 @@ out/
 *.mp3
 cuts/*/assets/
 cuts/*/assets
+__pycache__/
+*.pyc
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.wav
+*.mp3
+*.webp
