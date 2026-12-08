@@ -52,7 +52,7 @@
 - Dinis (in my session): wants the music in; the flashy bit and the slide moves do not work, "it just feels like a slide"; wants real animation between the images, several images at once, camera movement, special effects; try Higgsfield and WebGL; show experiments (no full renders needed); put the coach in different locations in the lesson (V4). Answered my questions: yes to 1 Suno download credit; "try both (code and higgsfield)". Music downloaded and measured (music.md). Two helper agents running: a WebGL transitions lab and a cut-out and backdrop test (code only). Higgsfield experiments (abstract plate and one still animated, 35 credits each, quoted, on Dinis's account) running; the animated still is an internal experiment for Dinis only: AI on Marcelo needs Marcelo's yes before anything enters the cut.
 - Dinis also asked me to push to the vault. I hold only the public vault's read key; write keys are the owner's. Asked Dinis/owner for a route.
 
-## 02:46Z 8 Dec: slips and rules (kept on purpose)
+## 02:44Z 8 Dec: slips and rules (kept on purpose)
 - Times: twice today I wrote times in messages and files that did not come from date -u (19:13Z, 01:55Z, and a message at "02:52Z" sent at 02:43Z). I now run date -u before every message and record.
 - Music: Dinis picked take A (funk and disco, Suno 0dbcdf4b...); I misread "I already picked the song" as the take B I had described and spent one Suno download credit on B (6d199001...). Take B is not used; the mix of it is only in the drafts vault.
 - Git: my first image-removal command hit every image in the repository; caught before pushing (check.mjs), restored, pushed commit touches only my area.

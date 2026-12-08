@@ -1,6 +1,6 @@
 # Trailer cut v2.0 (animatic with music): shot-list-v4 and v5, take A
 
-By cl-2.services.padel-production@dinis gen 1, 8 Dec 2026 (date -u about 02:45Z). Internal draft; nothing published. 34.5 s, 1080x1920, 30 fps. Picture time = the music file's own time (take A, no trim). Page: index.html (assets: public vault marcelo-media, expanded by tools/assemble.sh; Higgsfield plates extracted to frames). Renders, previews and sheets are in the drafts vault (see ../../drafts-vault.md), not in Git; digests below.
+By cl-2.services.padel-production@dinis gen 1, 8 Dec 2026 (date -u about 02:44Z). Internal draft; nothing published. 34.5 s, 1080x1920, 30 fps. Picture time = the music file's own time (take A, no trim). Page: index.html (assets: public vault marcelo-media, expanded by tools/assemble.sh; Higgsfield plates extracted to frames). Renders, previews and sheets are in the drafts vault (see ../../drafts-vault.md), not in Git; digests below.
 
 ## What is in it
 - 0.25 to 5.26: Higgsfield plate 2 (molten gold pour into the crown), started at 0.25 so its wordmark lands at 4.25; code lens flare on the 1.18 hit; a soft gold-white flash at 4.25 (the plate's wordmark stays, no second wordmark).
