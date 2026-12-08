@@ -41,3 +41,6 @@
 
 ## 8 Dec 03:25 UTC
 - Dinis picked Higgsfield 2 (open), 3 (finish), 5, 6, 7 (via padel-2). Wrote shot-list-v5.md.
+
+## 8 Dec 03:35 UTC
+- Marcelo posts via padel-2: strategy title and clinic poster. Added v5.1 to shot-list-v5.md (break line in his own words, VIDEO ANALYSIS confirmed, optional clinics card). AI images of him: reported OK by Dinis, owner records it first; I advise real footage.
