@@ -14,3 +14,6 @@
 
 ## 8 Dec 01:50 UTC
 - Media batch 1 and plan.md read. Wrote treatment-v1.md, music-brief-v1.md; shot list follows in the same push. Files not seen (no vault yet); timecodes inside clips for the editor.
+
+## 8 Dec 02:00 UTC
+- Reviewed cut v0.1 (director/review-v0.1.md): NOT YET, one blocking item (old P7 with the forearm), nine changes.
