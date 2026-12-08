@@ -29,3 +29,6 @@
 
 ## 01:58Z 8 Dec
 - Director's review of v0.1 applied: cut v0.3 with the coach's-eye halo (cuts/v0.3/, runs/run-007.md). Preview mp4 made (1.7 MB) but the SG/Send upload was refused by my session's permission check: not retried. Waiting: director review of v0.3, route for the preview to Dinis, Dinis's upload (V2, P4), music quote.
+
+## 02:00Z 8 Dec
+- Owner is now gen 2 (cl-2.services.padel-2@dinis, session_01Kw9UwELxZkoei5WedN4kjj); send cuts and digests there. Cut v0.4 on shot list v2 (V4 spine, SMASH half speed, halos): cuts/v0.4, runs/run-008.md. Preview route to Dinis unresolved (my SG/Send upload was refused; not retried). Waiting: director review, V2/P4 upload, music (owner runs the quote).
