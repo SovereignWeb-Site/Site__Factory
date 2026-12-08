@@ -26,3 +26,6 @@
 
 ## 01:53Z 8 Dec
 - Cut v0.2 (silent animatic): new P7 crop and V1 in shot 10 (runs/run-006.md, cuts/v0.2/notes.md). Waiting: director's review, Dinis's upload of the held batch (V2, P4) for blur work, music quote via the owner.
+
+## 01:58Z 8 Dec
+- Director's review of v0.1 applied: cut v0.3 with the coach's-eye halo (cuts/v0.3/, runs/run-007.md). Preview mp4 made (1.7 MB) but the SG/Send upload was refused by my session's permission check: not retried. Waiting: director review of v0.3, route for the preview to Dinis, Dinis's upload (V2, P4), music quote.
