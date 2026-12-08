@@ -54,9 +54,10 @@ def raw_of(f,bg,fm=None,fp=None):
     dist,sh=raw_mask(f,bg); m=hyst(dist,sh).astype(np.uint8); m=gate(f,m,fm,fp)
     m[:, :10]=0; m[:, -10:]=0; m[-10:]=0; m[:10]=0
     m=cv2.morphologyEx(m,cv2.MORPH_OPEN,K(3)); return cv2.morphologyEx(m,cv2.MORPH_CLOSE,K(7))
-def select(rawlist):
+def select(rawlist,imgs=None):
     prev=None; out=[]
-    for r in rawlist:
+    for idx,r in enumerate(rawlist):
+        cur=imgs[idx] if imgs is not None else np.zeros(r.shape+(3,),np.float32)
         if prev is not None:
             ys,xs=np.where(prev>0)
             if len(ys):
@@ -73,7 +74,10 @@ def select(rawlist):
         for k in cand:
             if k!=main and areas[k-1]>=80 and (near[l==k]>0).mean()>0.3: keep|=(l==k).astype(np.uint8)
         keep=cv2.morphologyEx(keep,cv2.MORPH_CLOSE,K(9))
-        low=cv2.morphologyEx(keep,cv2.MORPH_CLOSE,K(21)); keep[520:]=low[520:]
+        low=cv2.morphologyEx(keep,cv2.MORPH_CLOSE,K(21)); add=(low>0)&(keep==0)
+        hv=cv2.cvtColor(np.clip(cur,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV); hh,ss,vv=[hv[...,q].astype(int) for q in range(3)]
+        okc=(((hh<=28)|(hh>=170))&(ss>18)&(vv>70))|(vv<70)|((ss<40)&(vv>170))
+        add&=okc; add[:520]=False; keep[add]=1
         pad=np.pad(keep,1); h,w=keep.shape; fm=np.zeros((h+4,w+4),np.uint8)
         cv2.floodFill(pad,fm,(0,0),2); keep=(pad[1:-1,1:-1]!=2).astype(np.uint8)
         out.append(keep); prev=keep
@@ -108,7 +112,7 @@ def grab(img,m):
             if k!=main and st[k,4]>=60 and cv2.dilate(keep,K(13))[l==k].mean()>0.3: keep|=(l==k).astype(np.uint8)
         out=keep
     return out
-sel=dict(zip(frames,select(rl)))
+sel=dict(zip(frames,select(rl,[fl[i] for i in frames])))
 res={}
 for i in range(a,b+1):
     v=(sel[i-1].astype(np.int32)+sel[i].astype(np.int32)*2+sel[i+1].astype(np.int32))>=2
