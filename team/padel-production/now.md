@@ -35,3 +35,6 @@
 
 ## 02:03Z 8 Dec
 - Director's relay of Dinis's yes (via the owner): last line "Coach at Rocks Lane Padel Academy, Chiswick, London" added: cut v0.5 (cuts/v0.5, runs/run-009.md).
+
+## 02:08Z 8 Dec
+- Director's review of v0.4 applied: cut v0.6 (cuts/v0.6, runs/run-010.md) with a four-per-second rhythm sheet. restart.md hand-over kept current (owner: no recycle until delivered). A delivery repo is being asked of b.maestro; carry on here until it exists.
