@@ -65,3 +65,6 @@
 
 ## 03:30Z 8 Dec
 - v3.5 rendered (rooftop for all four strokes, wall, credits, his V2 words POSITION and STEP), in the drafts vault; sent to Dinis and the owner (digests in runs/run-019.md). The first render hung on four missing frames; fixed and re-rendered in three parts. restart.md current.
+
+## 2026-12-08 03:42Z
+v3.6 rendered (three parallel parts, 71 s), muxed, in the drafts vault and previewed to Dinis. run-020.md written; tools/render-parts.sh and tools/mux-v36.sh added. Awaiting owner/director/Dinis review.

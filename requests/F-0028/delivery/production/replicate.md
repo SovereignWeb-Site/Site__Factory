@@ -11,3 +11,6 @@ Clone the public vault (vault.md has the read key and the clone line) into vault
 
 ## One command (from cut v0.6)
 From requests/F-0028/delivery/production: `bash tools/assemble.sh` (clones or pulls the public vault, verifies every sha256 against its index.json, copies photos and the traced crown, expands V1, V3 and V4 to frames, links the cut folders to the shared assets), then `node tools/render.cjs cuts/v0.8 out/cut-v0.8-silent.mp4` (earlier cuts render the same way). Needs sgit, ffmpeg, Node with Playwright. Same frames every run.
+
+## Rendering a cut (default: parallel parts)
+Every cut is rendered in three parallel parts and joined without re-encoding, with one command: `tools/render-parts.sh cuts/<version> out/<name>-silent.mp4 [parts=3] [total=34.5]`. For v3.6 the sound is added with `tools/mux-v36.sh out/cut-v3.6-silent.mp4 out/cut-v3.6-take-a.mp4`. See runs/run-020.md.
