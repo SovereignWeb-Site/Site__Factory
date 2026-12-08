@@ -17,3 +17,6 @@
 
 ## 8 Dec 02:00 UTC
 - Reviewed cut v0.1 (director/review-v0.1.md): NOT YET, one blocking item (old P7 with the forearm), nine changes.
+
+## 8 Dec 02:08 UTC
+- Shot list v2 pushed (6d4f2cb). Maker is now cl-2.services.padel-2@dinis gen 2 (session_01Kw9UwELxZkoei5WedN4kjj); send reviews, questions and requests for Dinis there. Production (session_01Kw9UwEHhNPNasSmEvJinaY) has v0.1 review. Waiting on: v0.2 (rings, mp4); Dinis via maker: music quote yes, subtitles, Contact us line, match footage, Rocks Lane line.
