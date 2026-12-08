@@ -12,7 +12,16 @@ bgf=SP+'bg_%s.npy'%name
 if os.path.exists(bgf): bg1=np.load(bgf)
 else:
     _,bg1=bg_percentile(ref,(b0,b1)); np.save(bgf,bg1)
-PATCH={'smash':[(262,560,368,790,(309,323,1))]}
+PATCH={}
+INPAINT={'smash':(296,580,356,745)}
+def inpaint_ghost(bg):
+    for (x0,y0,x1,y1) in INPAINT.get(name,[]) if isinstance(INPAINT.get(name),list) else [INPAINT[name]] if name in INPAINT else []:
+        u=np.clip(bg,0,255).astype(np.uint8); hsv=cv2.cvtColor(u,cv2.COLOR_BGR2HSV)
+        h,s,v=hsv[...,0].astype(int),hsv[...,1].astype(int),hsv[...,2].astype(int)
+        g=(((h<=28)|(h>=170))&(s>25))|(v<85)
+        m=np.zeros(g.shape,np.uint8); m[y0:y1,x0:x1]=g[y0:y1,x0:x1]
+        m=cv2.dilate(m,K(9)); u=cv2.inpaint(u,m,7,cv2.INPAINT_TELEA); bg=u.astype(np.float32)
+    return bg
 def apply_patches(bg):
     bg=bg.copy()
     for (x0,y0,x1,y1,(f0,f1,st)) in PATCH.get(name,[]):
@@ -22,7 +31,7 @@ def apply_patches(bg):
         bg[y0:y1,x0:x1]=bg[y0:y1,x0:x1]*(1-m)+med*m
     return bg
 if not os.path.exists(SP+'bgp0_%s.npy'%name):
-    bg1=apply_patches(bg1); np.save(SP+'bgp0_%s.npy'%name,bg1); cv2.imwrite(SP+'bgp0_%s.png'%name,bg1.astype(np.uint8))
+    bg1=inpaint_ghost(apply_patches(bg1)); np.save(SP+'bgp0_%s.npy'%name,bg1); cv2.imwrite(SP+'bgp0_%s.png'%name,bg1.astype(np.uint8))
 else: bg1=np.load(SP+'bgp0_%s.npy'%name)
 GATE={'smash':[(300,400,490,650)]}
 def gate(f,m):
@@ -56,6 +65,7 @@ def select(rawlist):
         for k in cand:
             if k!=main and areas[k-1]>=80 and (near[l==k]>0).mean()>0.3: keep|=(l==k).astype(np.uint8)
         keep=cv2.morphologyEx(keep,cv2.MORPH_CLOSE,K(9))
+        low=cv2.morphologyEx(keep,cv2.MORPH_CLOSE,K(21)); keep[520:]=low[520:]
         pad=np.pad(keep,1); h,w=keep.shape; fm=np.zeros((h+4,w+4),np.uint8)
         cv2.floodFill(pad,fm,(0,0),2); keep=(pad[1:-1,1:-1]!=2).astype(np.uint8)
         out.append(keep); prev=keep
