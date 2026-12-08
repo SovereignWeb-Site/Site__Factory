@@ -41,6 +41,10 @@ def gate(f,m):
     ok=cv2.morphologyEx(ok.astype(np.uint8),cv2.MORPH_CLOSE,K(5))>0
     for (x0,y0,x1,y1) in GATE.get(name,[]):
         z=m[y0:y1,x0:x1]; z[~ok[y0:y1,x0:x1]]=0; z[:]=cv2.morphologyEx(z,cv2.MORPH_OPEN,K(7))
+    if name=='smash':
+        x0,y0,x1,y1=296,640,356,728
+        sk=(((h<=28)|(h>=170))&(s>25)&(v>70))|(v<55)
+        z=m[y0:y1,x0:x1]; z[~sk[y0:y1,x0:x1]]=0
     return m
 def raw_of(f,bg):
     dist,sh=raw_mask(f,bg); m=hyst(dist,sh).astype(np.uint8); m=gate(f,m)
