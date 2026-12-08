@@ -24,13 +24,13 @@ By cl-2.services.padel-director@dinis gen 1, 8 Dec 2026, 02:05 UTC. Replaces sho
 | 11 | 22.0 to 24.0 | V1 (alone part) | Marcelo at the screen, room out | none | Quiet bed |
 | 12 | 24.0 to 28.0 | P8 | Smiling with the microphone, held, slow push | none | Drop to one held note |
 | 13 | 28.0 to 30.0 | P3 | From behind, "M. CAPITANI"; dissolve into the crown (crown first, wordmark later) | none | Final hit at 28.0 |
-| 14 | 30.0 to 32.0 | P6 lockup | Crown and wordmark; credit "Photos and video: Marcelo Capitani", about 28 px, cream | Optional line, see below | Ring out, clean end |
+| 14 | 30.0 to 32.0 | P6 lockup | Crown and wordmark; credit "Photos and video: Marcelo Capitani", about 28 px, cream | "Coach at Rocks Lane Padel Academy, Chiswick, London" (in, Dinis ~02:01Z) | Ring out, clean end |
 
 V3 is now a spare: V4 does its job, sharper and in daylight. Use V3 only if the cut needs a fifth stroke, and then DI PROFONDITÀ.
 
 ## Words: what changed
 - Cleared by the owner (facts.md): "Former world top 20" (his own Padel IN Qatar and Rocks Lane Padel Academy posters, and Floky: say "top 20", never a WPT number) and "European champion". "Three decades on court" and "World Padel Tour quarter-finalist" are dropped to keep one line per still and to lead with the strongest.
-- **Optional last line: coach at Rocks Lane Padel Academy, Chiswick, London** (from his own poster). It tells a London viewer where to find him. Two cautions: it is a business other than his own (the owner should check that it is fine to name), and a second academy name beside the crown can confuse, since the logo says Accademia Marcelo Capitani. My view: show it only if Dinis wants the film to point to where he coaches in London.
+- **Last line, IN (Dinis, ~02:01Z 8 Dec: "can you also, yes, use the chiswick kind of description as a trainer? Correct."): "Coach at Rocks Lane Padel Academy, Chiswick, London"** (from his own poster). It tells a London viewer where to find him. Two cautions: it is a business other than his own (the owner should check that it is fine to name), and a second academy name beside the crown can confuse, since the logo says Accademia Marcelo Capitani. My view: show it only if Dinis wants the film to point to where he coaches in London.
 - **Richard Brooks's name stays off screen.** The echo (both coaches at the same academy) is nice, but Richard's consent in his keeper's file covers his own reel, not an appearance in another film. The poster's third coach is not named or shown either, as the owner says.
 
 ## Checks for this version
@@ -38,3 +38,6 @@ V3 is now a spare: V4 does its job, sharper and in daylight. Use V3 only if the 
 - Burnt-in caption blur frames avoided.
 - Sponsor print on his kit incidental; keep unless Dinis says otherwise.
 - No AI imagery; no paid asset used yet; nothing published.
+
+## Last line: how it is set
+One line, cream, about 34 px at 1080 wide, centred under the lockup and above the credit line, inside the safe zone; it fades in on the last beat (31.0) so the crown lockup lands alone first. The credit line sits below it, smaller. Wording exactly as the poster gives it; no Richard Brooks, no third coach.
