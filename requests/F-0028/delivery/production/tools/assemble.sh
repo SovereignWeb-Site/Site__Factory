@@ -18,5 +18,7 @@ cp $V/photos/*.jpg $A/; cp assets/crown-lockup.svg $A/
 ffmpeg -v error -y -i $V/video/marcelo-v1-analysis-alone-0-4s.mp4 -vf fps=30 -q:v 3 $A/v1/%04d.jpg
 ffmpeg -v error -y -i $V/video/marcelo-v3-volley-types.mp4 -vf "fps=30,unsharp=5:5:0.6:5:5:0" -q:v 3 $A/v3/%04d.jpg
 ffmpeg -v error -y -i $V/video/marcelo-v4-overheads-lesson.mp4 -vf fps=60 -q:v 3 $A/v4/%04d.jpg
-for v in 0.5 0.6 0.7 0.8; do mkdir -p cuts/v$v; ln -sfn ../v0.4/assets cuts/v$v/assets; done
-echo "assets ready in $A. Render: node tools/render.cjs cuts/v0.8 out/cut-v0.8-silent.mp4"
+# three.js 0.187.0 (MIT) for the 3D crown, from the npm registry (version pinned)
+if [ ! -f $A/three/build/three.module.js ]; then T="$(mktemp -d)"; (cd "$T" && npm pack three@0.187.0 >/dev/null 2>&1 && tar xzf three-0.187.0.tgz); mkdir -p $A/three/build $A/three/examples/jsm/loaders $A/three/examples/jsm/environments; cp "$T"/package/build/three.module.js "$T"/package/build/three.core.js $A/three/build/; cp "$T"/package/examples/jsm/loaders/SVGLoader.js $A/three/examples/jsm/loaders/; cp "$T"/package/examples/jsm/environments/RoomEnvironment.js $A/three/examples/jsm/environments/; fi
+for v in 0.5 0.6 0.7 0.8 1.0; do mkdir -p cuts/v$v; ln -sfn ../v0.4/assets cuts/v$v/assets; done
+echo "assets ready in $A. Render: node tools/render.cjs cuts/v1.0 out/cut-v1.0-silent.mp4"

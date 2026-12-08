@@ -44,3 +44,6 @@
 
 ## 02:11Z 8 Dec
 - Director's review of v0.7: V4 section passes; GANCHO halo now eases out (cut v0.8, runs/run-012.md); BANDEJA contact checked: frame 498, 15.68 s, 0.32 s before the cut, hold kept. Waiting for the music (file, licence, beat map, Dinis's pick).
+
+## 02:19Z 8 Dec
+- Dinis wants a trailer (director's treatment-v2, shot-list-v3, via the owner): trailer cut v1.0 with the 3D crown, slam cards, fly-through, chapter cards and stinger (cuts/v1.0, runs/run-013.md). V4 section kept from v0.8. Sent the preview, a sheet and the mp4 to Dinis in this session. Waiting: director on the crown (sheet 0 to 12 s), the chosen track's file and measured hits (owner), V2 blurred, selling copy choice.
