@@ -91,11 +91,11 @@
     "owner": "Dinis Cruz",
     "model": "read from get_session",
     "wake": "none",
-    "paid_tools": "Suno quote Q1 (requests/F-0028/delivery/quotes.md): music cue from Dinis's existing Suno plan credits, about 40 credits, stop at 60, one download credit only (Dinis, ~02:01Z 8 Dec, this session); Dinis pays; yes by Dinis in gen 1's session ~01:56Z 8 Dec, verified at source (event a06e8aa6). Usage before run 1: 9,505 credits, 7 downloads; after run 1: 9,495, 7.",
+    "paid_tools": "Suno quote Q1 (requests/F-0028/delivery/quotes.md): music cue from Dinis's existing Suno plan credits, about 40 credits, stop at 60, one download credit only (Dinis, ~02:01Z 8 Dec, this session); Dinis pays; yes by Dinis in gen 1's session ~01:56Z 8 Dec, verified at source (event a06e8aa6). Usage before run 1: 9,505 credits, 7 downloads; after run 1: 9,495, 7. | Second Suno download (take B) was made by production in its session on Dinis's words there (\"Yes, use 1 credit\"); Dinis then confirmed take A as final in this session (~02:41Z). Download credits 7 to 5. | Higgsfield quote Q2 (Dinis's plan, Dinis pays): 480p only (Dinis ~02:15Z: \"on higgsfield always use 480\"), cap 250 credits; used: round 1, 7 clips, 105 credits; round 2, 2 V4 restyles, 116 credits; total 221 of 250. Production also ran 2 Higgsfield experiments at 35 credits each in its own session (recorded in its runs).",
     "quote_rule": "nothing paid runs without a quote (what, how much, who pays) and Dinis's yes in this session",
     "cost_line": "team/padel/now.md"
   },
   "generation_of": "cl-2.services.padel@dinis",
   "previous_generation": "gen 1, https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB (started 2026-12-07T18:41Z)",
-  "updated_at": "2026-12-08T02:22Z"
+  "updated_at": "2026-12-08T21:38Z"
 }

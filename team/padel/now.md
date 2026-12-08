@@ -99,3 +99,8 @@
 ## 02:41 UTC, 8 Dec
 - Dinis: take A final ("this is the version to use", 0dbcdf4b...); tagline "Learn padel from a former world top 20 player" (his words in quotes.md).
 - Dinis: "So remove them, move them once the vault is here. And then add a note to the services factory that ... that repo needs to be cleaned up." F-0028's 12 production images (5.8 MB) moved to marcelo-media drafts/production/ (32 items, all sha256 checked from a fresh public clone) and removed from the tip; list in requests/F-0028/delivery/media-in-vault.md. Cleanup note for the rest of Site__Factory (about 49 MB of media across F-0001 to F-0011, site/deliveries, templates) sent to the conductor.
+
+## 21:38 UTC, 8 Dec
+- Since 02:41Z: delivery repository Site__Delivery__F-0028__Marcelo-Capitani live (owner records in docs/owner/); Higgsfield round 2 (London rooftop restyle, Dinis's pick); cuts v3.5, v3.6 and the post candidate v3.8 (sha256 6c7033244727fa8b2bccabfff78aedb0e9ac4dcdc7f87421ccf9801ad8387f6b) shown to Dinis. Marcelo approved v3.6 for Instagram (Dinis's report); v3.6 has blur faults (a bystander at the fence visible), so Dinis was advised to publish v3.8 instead, after Marcelo sees it. No yes on v3.8 yet.
+- Cost: 49.28 USD, 670088 tokens of context (get_session, 21:33 UTC); paid tools: Suno Q1 10 of 60 credits, download credits 7 to 5 (one mine, one production's); Higgsfield Q2 221 of 250 credits (plus production's 70 in its own runs); pushes today: about 25.
+- Context past the 380k recycle mark on purpose: Dinis asked that this session not refresh until F-0028 is finished (~01:59Z); autocompact at 784k; restart.md carries the reload list.
