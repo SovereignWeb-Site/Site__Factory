@@ -25,3 +25,6 @@ None yet. Columns for each row: id | file (name and sha256) | source (who gave i
 
 ## Storage note (owner, 19:11Z)
 The ignored vault/ is fine for now. A container is reclaimed when idle, so nothing irreplaceable lives only there: every original Dinis sends stays with him, and sha256 values are logged here. Where media live for good is asked of Dinis by the owner.
+
+## Tools ready for batch 1 (run 002)
+- Crown (P6): `tools/trace-logo.py`. Face blur for V1, V2, P4, P9: `tools/blur-faces.py` (with `--keep` for Marcelo's own box). Both tested on synthetic inputs only; real-file checks pending the vault.

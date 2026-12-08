@@ -11,3 +11,6 @@
 
 ## 19:11Z (date -u)
 - Owner agrees: vault/ ignored for now; asked of Dinis where media live for good; waiting on the director's treatment and Dinis's material. My earlier message said 19:13Z: ahead of the clock; times from date -u only.
+
+## 01:55Z 8 Dec
+- Owner's media batch 1 logged (media-received.md f1f664e); the files are not in my container yet (vault asked of Dinis). Built and tested on synthetic inputs: tools/trace-logo.py and tools/blur-faces.py (runs/run-002.md). Waiting on the files and the director's treatment.
