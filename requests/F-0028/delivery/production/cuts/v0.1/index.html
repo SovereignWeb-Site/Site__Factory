@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>F-0028 cut v0.1 (animatic)</title></head>
+<body style="margin:0;background:#000">
+<canvas id="out" width="1080" height="1920" style="width:270px;height:480px"></canvas>
+<svg id="meas" width="0" height="0" style="position:absolute"><path id="crownmeasure"/></svg>
+<script>
+// Cut v0.1: an animatic on the director's shot list v1. Public-vault material only. No audio. Stand-ins are marked in notes.md.
+const W = 1080, H = 1920, FPS = 30, TOTAL = 32, GOLD = '#e3c33a', CREAM = '#f3ead2';
+const c = document.getElementById('out'), x = c.getContext('2d');
+const img = {}, load = (k, src) => new Promise((ok) => { const i = new Image(); i.onload = () => { img[k] = i; ok(); }; i.src = src; });
+const v3 = {}; const v3f = (n) => { n = Math.max(1, Math.min(807, n)); return v3[n] ? Promise.resolve(v3[n]) : new Promise((ok) => { const i = new Image(); i.onload = () => { v3[n] = i; ok(i); }; i.src = 'assets/v3/' + String(n).padStart(4, '0') + '.jpg'; }); };
+const clamp = (u) => Math.max(0, Math.min(1, u)), ease = (u) => u < .5 ? 4*u*u*u : 1 - Math.pow(-2*u + 2, 3) / 2, out3 = (u) => 1 - Math.pow(1 - u, 3);
+let crownD = '', crownLen = 1, crownVB = [1766, 1718];
+function cover(im, fx, fy, scale, cutBottom = 1, punch = 0) { // fill the 9:16 frame; focal (fx,fy) in image fractions; cutBottom keeps the top fraction of the image
+  const ih = im.height * cutBottom, s = Math.max(W / im.width, H / ih) * scale * (1 + punch);
+  const dw = im.width * s, dh = im.height * s; let dx = W / 2 - fx * dw, dy = H / 2 - fy * (ih * s); dx = Math.min(0, Math.max(W - dw, dx)); dy = Math.min(0, Math.max(H - ih * s, dy));
+  x.drawImage(im, dx, dy, dw, dh);
+}
+function band(text, a = 1) { // lower third in the safe zone (y 270 to 1500)
+  x.save(); x.globalAlpha = a; x.fillStyle = 'rgba(8,10,14,.72)'; x.fillRect(0, 1290, W, 150);
+  x.fillStyle = GOLD; x.fillRect(65, 1290, 6, 150); x.fillStyle = CREAM; x.font = '600 52px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillText(text, 100, 1366); x.restore();
+}
+function crown(t, drawEnd, fillAt, alpha = 1, sweep = -1) { // draw-on then fill, centred
+  const s = Math.min(W * .92 / crownVB[0], H * .5 / crownVB[1]) * 1.0, ox = (W - crownVB[0] * s) / 2, oy = (H - crownVB[1] * s) / 2 - 40;
+  x.save(); x.globalAlpha = alpha; x.translate(ox, oy); x.scale(s, s); const p = new Path2D(crownD);
+  const u = out3(clamp(t / drawEnd)); x.strokeStyle = GOLD; x.lineWidth = 3 / s * 1.6; x.setLineDash([crownLen]); x.lineDashOffset = crownLen * (1 - u); if (u > 0) x.stroke(p);
+  const f = clamp((t - fillAt) / .9); if (f > 0) { x.setLineDash([]); x.globalAlpha = alpha * f; x.fillStyle = GOLD; x.fill(p, 'evenodd'); }
+  if (sweep >= 0) { x.setLineDash([]); x.globalCompositeOperation = 'source-atop'; x.globalAlpha = alpha; const gx = -300 + sweep * (crownVB[0] + 600), g = x.createLinearGradient(gx - 140, 0, gx + 140, 0); g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(.5, 'rgba(255,255,255,.75)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fill(p, 'evenodd'); }
+  x.restore();
+}
+function credits(a) { x.save(); x.globalAlpha = a; x.fillStyle = CREAM; x.font = '500 38px Inter, "DejaVu Sans", sans-serif'; x.textAlign = 'center'; x.fillText('Photos and video: Marcelo Capitani', W / 2, 1420); x.restore(); }
+function grain(a) { x.save(); x.globalAlpha = a; for (let i = 0; i < 900; i++) { x.fillStyle = Math.random() < .5 ? '#000' : '#fff'; x.fillRect(Math.random() * W, Math.random() * H, 3, 3); } x.restore(); }
+let seed = 1; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const V3 = (s) => Math.round(s * 30) + 1;
+// shots: [start, end, fn(t, u)]
+const shots = [
+  [0, 4, async (t) => { x.fillStyle = '#000'; x.fillRect(0, 0, W, H); crown(t, 2.6, 2.4); }],
+  [4, 5, async (t, u) => { cover(img.p2, .45, .5, 1, .91, .03 * (1 - clamp(t / .25))); band('World Padel Tour quarter-finalist', clamp(t / .3)); }],
+  [5, 7, async (t, u) => { cover(img.p1, .5, .5, 1 + .05 * u, .91, .03 * (1 - clamp(t / .25))); band('Italian champion 2020', clamp(t / .3)); }],
+  [7, 9, async (t, u) => { cover(img.p7, .45 - .1 * u, .5 + .05 * u, 1 + .12 * u, 1, .03 * (1 - clamp(t / .25))); band('Italian number 1, 2021 and 2022', clamp(t / .3)); }],
+  [9, 10, async (t, u) => { cover(img.p2, .5, .25, 1.5, .91, .03 * (1 - clamp(t / .25))); }],   // STAND-IN for shot 5 (match footage not received)
+  [10, 12, async (t, u) => { cover(img.p5, .56, .5, 1 + .04 * u, 1, .03 * (1 - clamp(t / .25))); band('Three decades on court', clamp(t / .3)); }],
+  [12, 14, async (t) => { x.drawImage(await v3f(V3(0 + t)), 0, 0, W, H); }],           // V3 0 to 2 s
+  [14, 16, async (t) => { x.drawImage(await v3f(V3(3.5 + t)), 0, 0, W, H); }],         // DI PROFONDITA
+  [16, 18, async (t) => { x.drawImage(await v3f(V3(7.5 + t)), 0, 0, W, H); }],         // ATTACCO
+  [18, 20, async (t) => { x.drawImage(await v3f(V3(10.5 + t)), 0, 0, W, H); }],        // CHANCLETAZO
+  [20, 22, async (t) => { x.drawImage(await v3f(V3(21.5 + t)), 0, 0, W, H); }],        // STAND-IN for V2 (X4)
+  [22, 24, async (t) => { x.drawImage(await v3f(V3(15 + t)), 0, 0, W, H); }],          // STAND-IN for V1 (BLOCCO)
+  [24, 28, async (t, u) => { cover(img.p8, .5, .38, 1 + .07 * u, 1, 0); grain(.10); }],
+  [28, 32, async (t, u) => { // P3 dissolves into the crown lockup
+    const d = clamp((t - 0.6) / 1.2); cover(img.p3, .5, .5, 1 + .03 * (t / 4), .91, 0); x.fillStyle = `rgba(0,0,0,${ease(d)})`; x.fillRect(0, 0, W, H);
+    if (d > 0) crown(1e3, 1, -1e3, ease(d), t > 3 ? clamp((t - 3) / 1) : -1); credits(clamp((t - 2.2) / .6)); }],
+];
+window.__reel = { total: TOTAL, fps: FPS, async go(t) { seed = Math.round(t * 30) + 7; x.fillStyle = '#000'; x.fillRect(0, 0, W, H);
+  const s = shots.find(([a, b]) => t >= a && t < b) || shots[shots.length - 1]; await s[2](t - s[0], (t - s[0]) / (s[1] - s[0])); } };
+(async () => { const lock = await (await fetch('assets/crown-lockup.svg')).text(); crownD = /d="([^"]+)"/.exec(lock)[1]; const vb = /viewBox="0 0 (\d+) (\d+)"/.exec(lock); crownVB = [+vb[1], +vb[2]];
+  const m = document.getElementById('crownmeasure'); m.setAttribute('d', crownD); crownLen = m.getTotalLength();
+  await Promise.all([['p1', 'marcelo-p1-ready'], ['p2', 'marcelo-p2-overhead'], ['p3', 'marcelo-p3-back'], ['p5', 'marcelo-p5-net'], ['p7', 'marcelo-p7-medal'], ['p8', 'marcelo-p8-microphone']].map(([k, f]) => load(k, `assets/${f}.jpg`)));
+  document.body.dataset.ready = '1'; })();
+</script></body></html>

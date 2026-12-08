@@ -20,3 +20,6 @@
 
 ## 01:50Z 8 Dec
 - Owner corrected: use only the public vault; P4, P9, V1, V2 stay with the owner, who blurs and moves what is needed. V3 looked through (segment table in media.md, run 004). Next: V3 cut tests once the director's treatment arrives.
+
+## 01:51Z 8 Dec
+- Cut v0.1 rendered (animatic, silent, 32 s) on the director's shot list v1: cuts/v0.1/ (index.html, notes.md, contact-sheet.jpg), runs/run-005.md. Stand-ins and open points in notes.md. Next: director review, correction rings, V3 sharpness, music quote (owner).
