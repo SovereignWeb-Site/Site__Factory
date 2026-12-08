@@ -39,7 +39,9 @@ def gate(f,m,fm=None,fp=None):
     h,s,v=hsv[...,0].astype(int),hsv[...,1].astype(int),hsv[...,2].astype(int)
     ok=(v<50)|((h>=90)&(h<=145)&(v<90))|((s<45)&(v<90))|(((h<=28)|(h>=170))&(s>18)&(v>85))|((s<40)&(v>185))|((h>=92)&(h<=135)&(s>50)&(v>55))
     dark=(v<90)
-    flo=(h>=78)&(h<=130)&(s>40)&(v>100); flo[:560]=False; ok&=~flo
+    flo=((h>=78)&(h<=130)&(s>40)&(v>100)).astype(np.uint8); flo[:560]=0
+    nn,ll,ss_,_=cv2.connectedComponentsWithStats(flo); big=[]
+    flo=np.isin(ll,big)
     if fm is not None:
         chg=np.minimum(np.abs(f-fm).max(2),np.abs(f-fp).max(2)); chg=cv2.GaussianBlur(chg.astype(np.float32),(0,0),2.0)
         st=(~dark)&(chg<14); st[:,:385]=False; ok&=~st
