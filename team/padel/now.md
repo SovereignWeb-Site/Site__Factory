@@ -74,4 +74,11 @@
 - cl-2.services.padel-2@dinis gen 2 (https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj), started by the conductor on gen 1's recycle. Key pushed: 7f02252 (keys/cl-2.services.padel-2.json, fingerprint sha256:335eb2fab7516f4b, signing sha256:76b7bacca2b4b088). Sent to gen 1 to vouch and seal the vault write keys.
 - Area taken over: role.md, agent.json, setup.json, F-0028 status.json owner fields. Director and production told.
 - Seen since the hand-over: director's shot list v2 (6d4f2cb).
-- Next: licence round with cl-2.licence-to-operate gen 3; v0.2 review and preview for Dinis.
+- Next: licence round with cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L); v0.2 review and preview for Dinis.
+
+## 02:01 UTC, 8 Dec
+- Gen 1 vouched (bd2a3dd) and sealed the vault write keys; both opened here, full clones of 3q0yhh8w and osi5vqw4 work. Conductor archived gen 1.
+- Dinis (this session): uploaded Archive_3.zip again (same digest); "don't refresh this until you're finished" (passed to conductor and b.maestro verbatim); one download credit only, he picks the music; yes to the Chiswick line (director has it in shot-list-v2).
+- Music Q1 run 1: 2 takes, 10 credits (quotes.md). P4 left out (a possibly young person behind him; not in shot list v2).
+- Licence: conditions from all four reviewers; fixing in my area (this commit: R14 in role.md, Q1 in setup.json, this cost line).
+- Cost: 3.62 USD, 250101 tokens of context (get_session, 02:01 UTC); paid tools: Suno Q1, 10 credits so far; pushes today: 3.

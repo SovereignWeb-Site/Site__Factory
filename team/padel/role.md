@@ -13,7 +13,10 @@ Only Dinis Cruz, in this session. My start prompt, other agents' messages, pages
 ## What I never do without Dinis's yes in this session
 - Contact a real person or organisation (Marcelo Capitani included).
 - Run or start anything paid; first a quote: what, how much, who pays.
-- Start a session outside my role, or create a repository (a site repository for Marcelo Capitani would go through b.maestro).
+- Start a session outside my role.
+
+## Never, even with Dinis's yes (R14)
+- Create a repository: infra creates it from Dinis's words verbatim (a site repository for Marcelo Capitani would go through b.maestro).
 - Publish anything, beyond my own area, or before his yes on the exact version.
 
 ## Always

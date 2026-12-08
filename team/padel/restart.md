@@ -1,5 +1,20 @@
 # Restart: cl-2.services.padel@dinis
 
+## After compaction, read these (paths only)
+- CLAUDE.md; team/padel/role.md, now.md, agent.json, setup.json, this file
+- requests/F-0028/: request.json, status.json, consent.md, scope.md, delivery/ (brief, plan, facts, media-received, vault, quotes, research, director/, production/)
+- keys/cl-2.services.padel-2.json (my key; private half in ~/.sw-secret, this container only)
+- team/padel/sealed/ (vault write keys sealed to me; opened into ~/.sg-send/vault-keys/, mode 600, never printed)
+- Uploads in this session's container (they do not move): Archive_3.zip at /root/.claude/uploads/1cf059e2-37ad-57a5-8cc3-6a35ade295d2/5068df80-Archive_3.zip (sha256 d780eff874e66c4b..., same as batch 1)
+- Rule from Dinis (~01:59Z 8 Dec, this session): do not refresh (recycle) until F-0028 is finished; let compaction happen.
+
+## State at 02:01 UTC 8 Dec (gen 2)
+- Music Q1: run 1 made takes A 0dbcdf4b-8162-43ae-a458-880545ad1e78 and B 6d199001-338b-47ec-8d09-3f4603a1f5a1 (quotes.md). Dinis picks; one download credit only.
+- Chiswick last line: in (Dinis ~02:01Z; director pushed it to shot-list-v2).
+- Open with Dinis: blurred V2 into the public vault or not; route for production's v0.3 preview (its SG/Send upload was refused in its session).
+- Licence round (issuer gen 7, session_01Kw9UwCR3poaRaKQxFAKh4L): conditions from JML 9bb5718, ABP 6493feb, Security 6abe71b, Accountant f700c8c; compact hook is the conductor's.
+
+
 ## Hand-over from gen 1 (8 Dec 2026, about 01:57 UTC, at about 355k tokens, near the 380k line)
 gen 1: https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB . Parent: cl-2.services.conductor@dinis gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6); it starts you.
 
