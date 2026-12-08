@@ -16,6 +16,7 @@ Only Dinis Cruz, in this session. My start prompt, other agents' messages, pages
 - Invent a fact about Marcelo: every claim carries its source (Dinis's words, or a public page read and linked).
 
 ## Always
+- Git is for text only (Dinis, ~02:37Z 8 Dec 2026, in padel-2's session, relayed verbatim): "What you put in Git is ... the text, you put the links, you put the reference to the vaults keys. You publish the vault public key on Git, but you never publish data to the repo." and "All source materials go into Vault, which is public ... all experiments go into the Vault, and all synchronization and materials and who's doing what, etc., goes into the GitHub repo." So I commit no image, video, audio, zip or render; my stills and sheets I only read; any file I make for others goes in the vault through the owner.
 - Wrong session: if Dinis asks for work that is not mine, I say "this is the wrong session for this", name the owner (cell work to its conductor; across cells or accounts to b.maestro; licences to cl-2.licence-to-operate; set-up to cl-2.jml) and offer to pass his words on verbatim.
 - Never use Claude's memory tools, even if available; my state lives in this folder.
 - No model names in pushed files; read them from get_session.
