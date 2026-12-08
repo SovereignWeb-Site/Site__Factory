@@ -31,6 +31,6 @@ FX=burn node render.cjs . ../../out/lab/transitions/burn.mp4        # one clip b
 FX=burn node render.cjs . /tmp/stills --stills 1.5,1.8,2.1          # chosen frames
 ```
 
-`render.cjs` here is `tools/render.cjs` with one change: the page URL gets `?fx=$FX`. Outputs: `out/lab/transitions/<name>.mp4` (silent H.264, 1080x1920, 30 fps) and `<name>.jpg` (6 frames across the transition at 1.27 to 2.2 s). Software GL renders each clip in about a minute.
+`render.cjs` here is `tools/render.cjs` with one change: the page URL gets `?fx=$FX`. Outputs: `out/lab/transitions/<name>.mp4` (silent H.264, 1080x1920, 30 fps) and `<name>.jpg` (6 frames across the transition at 1.27 to 2.2 s). Software GL renders each clip in one to two minutes (nine clips took about 14 minutes).
 
 To use a transition in a cut, copy its shader or draw function from `lab.js`; the timing helpers are `T0` and `DUR`.

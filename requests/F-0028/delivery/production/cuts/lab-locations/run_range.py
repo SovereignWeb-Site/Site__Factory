@@ -19,6 +19,10 @@ def raw_of(f,bg):
 def select(rawlist):
     prev=None; out=[]
     for r in rawlist:
+        if prev is not None:
+            ys,xs=np.where(prev>0)
+            if len(ys):
+                box=np.zeros_like(r); box[max(0,ys.min()-70):ys.max()+70,max(0,xs.min()-70):xs.max()+70]=1; r=r*box
         n,l,st,c=cv2.connectedComponentsWithStats(r,connectivity=8)
         if n<=1: out.append(np.zeros_like(r)); continue
         areas=st[1:,4]; cand=[k+1 for k in range(n-1) if areas[k]>=40]
@@ -36,18 +40,7 @@ def select(rawlist):
         out.append(keep); prev=keep
     return out
 # pass 1 over the whole window to find where he is, then rebuild the background without him
-win=list(range(b0,b1+1,2)); wf=[]; 
-for i in win: wf.append(aligned(i,rf,bg1).astype(np.uint8))
-sel1=select([raw_of(f.astype(np.float32),bg1) for f in wf])
-stack=np.stack(wf); bg2=bg1.copy()
-for y in range(0,H_,120):
-    blk=stack[:,y:y+120].astype(np.float32)
-    ex=np.stack([cv2.dilate(s[y:y+120],K(25))>0 for s in sel1])
-    blk[ex]=np.nan
-    with np.errstate(all='ignore'): md=np.nanmedian(blk,axis=0)
-    bad=np.isnan(md); md[bad]=bg1[y:y+120][bad]; bg2[y:y+120]=md
-del stack,wf
-bg=cv2.medianBlur(bg2.astype(np.uint8),3).astype(np.float32); np.save(SP+'bg2_%s.npy'%name,bg); cv2.imwrite(SP+'bg2_%s.png'%name,bg.astype(np.uint8))
+bg=bg1
 frames=list(range(a-1,b+2)); ali={}; rl=[]
 for i in frames:
     f=aligned(min(max(i,1),994),rf,bg); ali[i]=f.astype(np.uint8); rl.append(raw_of(f,bg))

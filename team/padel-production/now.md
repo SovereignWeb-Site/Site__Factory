@@ -59,3 +59,6 @@
 - Rules from Dinis (via the owner and conductor): Git holds text, links and vault references only; media, renders, sheets and experiments go in my public drafts vault (marcelo-drafts, id c5mtqn2z; read key in drafts-vault.md). Higgsfield at 480p. AI images of Marcelo are now allowed (his words via the owner).
 - Delivery repository SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani exists; waiting for the conductor's word that the push grant has run; first commit there only site/keys/cl-2.services.padel-production.json. Layout from the owner: docs/production/ (notes, runs, replicate.md, music.md), production/cuts/<version>/index.html and production/tools/ (code only).
 - Cut: v2.0 (shot-list v4 and v5, take A, Higgsfield plates 2, 3, 5, 6, 7 as Dinis picked) sent to Dinis as a preview; re-rendering with the ball wipe fixed.
+
+## 02:51Z 8 Dec
+- Cut v2.1 (panels, his V2 clip "ricordatevi questo" with the voice over ducked music): runs/run-016.md; preview sent to Dinis; render in the drafts vault. Waiting: helper results (transitions lab, locations), delivery-repo push grant from the conductor, more V2 seconds from the owner if wanted.
