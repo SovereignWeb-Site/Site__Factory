@@ -28,19 +28,21 @@ A player's power, then a coach's eye, under one gold crown. Two halves, one mark
 | ACCADEMIA MARCELO CAPITANI | Logo P6, sent by Marcelo (media-received.md) | Usable |
 | M. CAPITANI | On his shirt in P3 | Usable, part of the photo |
 | The Italian captions (DI PROFONDITÀ, ATTACCO, CHANCLETAZO, BLOCCO, "passito", "entro", etc.) | Burnt into V2 and V3 by Marcelo | Usable as they are. English subtitles are a question for Dinis; I will not translate on screen without his word |
-| Former world number 20 | facts.md, S1 (Floky ambassador profile: "was number 20 in the world"), read at source by the owner | Usable (owner cleared). Say "number 20", not "top 20": the source's words |
-| Champion of Italy 2020 and 2021 | facts.md, S1 | Usable |
-| European champion 2019, with Italy | facts.md, S1 (team title: "with Italy" stays on screen) | Usable |
-| Three decades on court | facts.md, S1 (30 years as a professional, as of 2023) | Usable as the calm line over P5 |
-| 10+ Grand Slam titles | facts.md, S1 | Held back: "Grand Slam" in padel is not defined by the source, so a viewer may read it wrongly. Use only if Dinis says what it means |
-| Founder of Padel Italia Academy; coach of Italy's Under team | facts.md, S1 (as of 2023) | Not used: the logo says Accademia Marcelo Capitani and a second academy name would confuse; the coach line is dated. Ask Dinis |
+| World Padel Tour quarter-finalist | facts.md (Corriere dello Sport 6 Apr 2021: 2013, 2015) | Usable; years stay off screen unless asked |
+| Italian champion 2020 | facts.md (Floky; research: Corriere, with Simone Cremona) | Usable. "2021" stays off until sourced beyond Floky |
+| Italian number 1, 2021 and 2022 | facts.md (Corriere 6 Apr 2021; Padel Magazine 10 Nov 2022) | Usable |
+| Three decades on court | facts.md (Floky: 30 years as a professional, as of 2023) | Usable as the calm line over P5 |
+| 10+ Italian Grand Slam titles | facts.md (Floky; Virgilio 2021) | Usable only worded "Italian Grand Slam"; optional, not placed yet |
+| Former world number 20 | Floky says 20; Corriere 2021 says best WPT rank 24 | HELD by the owner: conflict. Off screen |
+| European champion 2019, with Italy | Floky only; no line-up names him | HELD. Off screen |
+| Founder of Padel Italia Academy; coach of Italy's Under team | facts.md (as of 2023) | Not used: the logo says Accademia Marcelo Capitani and a second academy name would confuse; the coach line is dated. Ask Dinis |
 | The medal's event, "Campione d'Italia" as an Instagram bio line | Not needed: the lines above replace them | Off screen |
 | Photographer's credit for P1 to P3 (white sun mark) | Asked of Dinis | Needed in the credit line, or the mark cropped |
 
 ## Rules checks (before any cut)
 - Faces: P4, P9, V1 (room), V2 (staff and players behind): other people blurred or cropped, none a child, before a frame is used. If a frame cannot be cleaned, it is dropped.
 - No AI image or animation of Marcelo; no AI plate is needed in this treatment.
-- Credits: "Photos and video: sent by Marcelo Capitani" plus the photographer's credit when known; "Music: made with Suno (AI-generated)" if Suno is used.
+- Credits: "Photos and video: Marcelo Capitani" (credit as Dinis asked, 8 Dec) plus the photographer's credit when known; "Music: made with Suno (AI-generated)" if Suno is used.
 
 ## Music (see music-brief-v1.md)
 Gold and black: confident, warm, Latin-percussion edge; hits at 4.0 and 28.0, drop 24 to 28.
