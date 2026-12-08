@@ -51,3 +51,6 @@
 - Team set up: director key b431170, treatment "The coach's eye" 4a66cb7; production key b46676d, area and render test 9ced84b, time fix 97c5317. Treatment summary and five questions put to Dinis.
 - Waiting on Dinis: media, on-screen words, yes to a music quote, where the production lives, the idea.
 - Cost: 4.83 USD, 238702 tokens of context (get_session, 19:10 UTC); paid tools: none; pushes today: 13.
+
+## 01:46 UTC, 8 Dec: batch 1 of Marcelo's media
+- Dinis uploaded Archive_3.zip (9 photos, 3 videos, sent by Marcelo): logged in requests/F-0028/delivery/media-received.md (files not in git; vault to be chosen). Plan v1 for the director: delivery/plan.md (academy plus former world top 20 player). Research on his public record running (owner's subagent).
