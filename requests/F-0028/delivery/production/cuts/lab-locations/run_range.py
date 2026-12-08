@@ -12,7 +12,7 @@ bgf=SP+'bg_%s.npy'%name
 if os.path.exists(bgf): bg1=np.load(bgf)
 else:
     _,bg1=bg_percentile(ref,(b0,b1)); np.save(bgf,bg1)
-PATCH={}
+PATCH={'smash':[(262,560,368,790,(309,323,1))]}
 def apply_patches(bg):
     bg=bg.copy()
     for (x0,y0,x1,y1,(f0,f1,st)) in PATCH.get(name,[]):
@@ -24,8 +24,17 @@ def apply_patches(bg):
 if not os.path.exists(SP+'bgp0_%s.npy'%name):
     bg1=apply_patches(bg1); np.save(SP+'bgp0_%s.npy'%name,bg1); cv2.imwrite(SP+'bgp0_%s.png'%name,bg1.astype(np.uint8))
 else: bg1=np.load(SP+'bgp0_%s.npy'%name)
+GATE={'smash':[(300,400,490,650)]}
+def gate(f,m):
+    hsv=cv2.cvtColor(np.clip(f,0,255).astype(np.uint8),cv2.COLOR_BGR2HSV)
+    h,s,v=hsv[...,0].astype(int),hsv[...,1].astype(int),hsv[...,2].astype(int)
+    ok=(v<80)|(((h<=28)|(h>=170))&(s>18)&(v>85))|((s<40)&(v>185))|((h>=92)&(h<=135)&(s>50)&(v>55))
+    ok=cv2.morphologyEx(ok.astype(np.uint8),cv2.MORPH_CLOSE,K(5))>0
+    for (x0,y0,x1,y1) in GATE.get(name,[]):
+        z=m[y0:y1,x0:x1]; z[~ok[y0:y1,x0:x1]]=0; z[:]=cv2.morphologyEx(z,cv2.MORPH_OPEN,K(7))
+    return m
 def raw_of(f,bg):
-    dist,sh=raw_mask(f,bg); m=hyst(dist,sh).astype(np.uint8)
+    dist,sh=raw_mask(f,bg); m=hyst(dist,sh).astype(np.uint8); m=gate(f,m)
     m[:, :10]=0; m[:, -10:]=0; m[-10:]=0; m[:10]=0
     m=cv2.morphologyEx(m,cv2.MORPH_OPEN,K(3)); return cv2.morphologyEx(m,cv2.MORPH_CLOSE,K(7))
 def select(rawlist):
@@ -80,7 +89,6 @@ def grab(img,m):
         out=keep
     return out
 sel=dict(zip(frames,select(rl)))
-for i in frames: sel[i]=grab(ali[i],sel[i])
 res={}
 for i in range(a,b+1):
     v=(sel[i-1].astype(np.int32)+sel[i].astype(np.int32)*2+sel[i+1].astype(np.int32))>=2
