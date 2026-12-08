@@ -12,6 +12,18 @@ bgf=SP+'bg_%s.npy'%name
 if os.path.exists(bgf): bg1=np.load(bgf)
 else:
     _,bg1=bg_percentile(ref,(b0,b1)); np.save(bgf,bg1)
+PATCH={'smash':[(330,400,490,640,(1,160,6)),(270,560,365,790,(309,323,1))]}
+def apply_patches(bg):
+    bg=bg.copy()
+    for (x0,y0,x1,y1,(f0,f1,st)) in PATCH.get(name,[]):
+        fs=[aligned(i,rf,bg) for i in range(f0,f1+1,st)]
+        med=np.median(np.stack(fs),axis=0)[y0:y1,x0:x1]
+        m=np.zeros((y1-y0,x1-x0),np.float32); m[8:-8,8:-8]=1; m=cv2.GaussianBlur(m,(0,0),5)[...,None]
+        bg[y0:y1,x0:x1]=bg[y0:y1,x0:x1]*(1-m)+med*m
+    return bg
+if not os.path.exists(SP+'bgp_%s.npy'%name):
+    bg1=apply_patches(bg1); np.save(SP+'bgp_%s.npy'%name,bg1); cv2.imwrite(SP+'bgp_%s.png'%name,bg1.astype(np.uint8))
+else: bg1=np.load(SP+'bgp_%s.npy'%name)
 def raw_of(f,bg):
     dist,sh=raw_mask(f,bg); m=hyst(dist,sh).astype(np.uint8)
     m[:, :10]=0; m[:, -10:]=0; m[-10:]=0; m[:10]=0
