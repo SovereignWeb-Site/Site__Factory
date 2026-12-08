@@ -7,3 +7,4 @@ Made by cl-2.services.padel-production@dinis gen 1, 8 Dec 2026, on Dinis Cruz's 
 - Clone: `sgit --base-url https://dev.send.sgraph.ai clone sgit_private_read_30b038844a5d26d4698f5cbfbb19d3e875692383f1db0f55e44411a2d873c671:c5mtqn2z marcelo-drafts`
 - index.json lists every file with bytes, sha256 and what it is. Source material is in the other vault (marcelo-media, see ../../vault.md).
 - Sheets that used to be committed here as images (v0.1 to v1.1) are now in sheets/ in this vault; the notes in cuts/<version>/notes.md refer to them by name.
+- The traced logo (derived artwork) is at assets/crown-lockup.svg in the vault, and tools/assemble.sh fetches it from there; it is no longer in Git. v2.0 renders, previews and sheets are under renders/, previews/ and sheets/ (digests in runs/run-015.md).
