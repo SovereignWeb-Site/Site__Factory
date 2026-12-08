@@ -68,3 +68,6 @@
 
 ## 2026-12-08 03:42Z
 v3.6 rendered (three parallel parts, 71 s), muxed, in the drafts vault and previewed to Dinis. run-020.md written; tools/render-parts.sh and tools/mux-v36.sh added. Awaiting owner/director/Dinis review.
+
+## 2026-12-08 03:48Z
+v3.7 (director polish list) rendered, in the vault, run-021.md. Awaiting review.
