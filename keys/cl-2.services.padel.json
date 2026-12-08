@@ -1,7 +1,7 @@
 {
   "agent": "cl-2.services.padel@dinis",
   "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
-  "status": "active",
+  "status": "retired",
   "fingerprint": "sha256:66b541de6c90074d",
   "signing_fingerprint": "sha256:a60d53b28be4d0d3",
   "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBNK6GWAipEtBQoPWAc8BZOp/zOoQLA93SAyzdSNKiZNqDEaYPmDGMbSc2gB21WeALOsljNH7ajyetRlZWKUIqLA=",
@@ -13,5 +13,13 @@
     "fingerprint": "sha256:66b541de6c90074d",
     "signing_fingerprint": "sha256:a60d53b28be4d0d3"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired_at": "2026-12-08T02:08Z",
+  "superseded_by": {
+    "agent": "cl-2.services.padel-2@dinis",
+    "session": "https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj",
+    "key": "keys/cl-2.services.padel-2.json",
+    "commit": "7f02252",
+    "vouch": "bd2a3dd (gen 1, team/padel/vouch-gen2.md)"
+  }
 }
