@@ -1,0 +1,66 @@
+{
+  "service": "Higgsfield (Dinis's plan)",
+  "quote": "Q2 (../quotes.md)",
+  "submitted_utc": "2026-12-08T02:16Z",
+  "common": {
+    "model": "seedance_2_5 (requested auto)",
+    "resolution": "480p",
+    "duration_s": 5,
+    "aspect_ratio": "9:16",
+    "generate_audio": false
+  },
+  "reference_media": {
+    "c70a39be-2db6-4ba6-993e-317d583812a5": "public vault marcelo-media logo/accademia-marcelo-capitani.jpg"
+  },
+  "jobs": [
+    {
+      "index": 1,
+      "job_id": "ff9341fa-3179-4a7f-9a89-0b069e90bcd4",
+      "mode": "omni_reference",
+      "prompt": "Premium sports trailer logo reveal on pure black. The gold crown emblem from the reference image (a crown holding a padel racket and ball, with the words ACCADEMIA MARCELO CAPITANI beneath) is rebuilt as a solid polished 3D gold object. It rotates slowly into place from a side angle, a sharp light sweep glints across the metal, fine gold dust settles, ending front-on and centred, still, the lettering crisp and exactly as in the reference. No people.",
+      "reference": "c70a39be-2db6-4ba6-993e-317d583812a5 as image_references"
+    },
+    {
+      "index": 2,
+      "job_id": "056d005b-cf9e-4e4a-a80e-ac6456776a1c",
+      "mode": "omni_reference",
+      "prompt": "Cinematic trailer opener. Molten gold pours into a crown-shaped mould on a black background, cools and hardens into the 3D gold crown emblem from the reference image (crown with padel racket and ball), then the words ACCADEMIA MARCELO CAPITANI engrave themselves in gold underneath. Warm rim light, slow push in, ends front-on and still. No people.",
+      "reference": "c70a39be-2db6-4ba6-993e-317d583812a5 as image_references"
+    },
+    {
+      "index": 3,
+      "job_id": "81b08aec-d2a4-4931-ae7d-a31c56c1c5e4",
+      "mode": "omni_reference",
+      "prompt": "A padel ball streaks towards camera through darkness leaving a gold light trail, strikes the centre and bursts into gold particles that assemble into the 3D gold crown emblem from the reference image (crown, padel racket and ball, ACCADEMIA MARCELO CAPITANI), glowing edges, ending front-on and still on black. Energetic, sports promo. No people.",
+      "reference": "c70a39be-2db6-4ba6-993e-317d583812a5 as image_references"
+    },
+    {
+      "index": 4,
+      "job_id": "218e1b4f-400b-42e4-940c-08af7f557234",
+      "mode": "t2v",
+      "prompt": "Abstract transition element for a sports trailer: a fast diagonal sweep of warm gold light and lens flare across a pure black frame, bright flash in the middle then back to black. Clean, premium, no text, no people.",
+      "reference": null
+    },
+    {
+      "index": 5,
+      "job_id": "1d7572d8-7bac-4c42-ae0a-f58dcae7a07a",
+      "mode": "t2v",
+      "prompt": "Abstract transition for a padel trailer: a yellow padel ball rockets through the frame in slow motion from left to right leaving a long glowing gold streak that wipes the whole frame to gold, then fades to black. No people, no text.",
+      "reference": null
+    },
+    {
+      "index": 6,
+      "job_id": "1769936e-cd5c-4042-9550-ca82b066bf88",
+      "mode": "t2v",
+      "prompt": "Transition for a padel academy trailer: an empty blue indoor padel court seen from above, the glass walls catch a bright gold flash that ripples across the glass and floods the frame with light. No people, no text, cinematic.",
+      "reference": null
+    },
+    {
+      "index": 7,
+      "job_id": "37ecf3da-5219-412b-abfb-acda31545a03",
+      "mode": "t2v",
+      "prompt": "Transition for a sports trailer: a gold metallic crown shatters into hundreds of glowing gold shards that fly towards camera and dissolve into an empty blue padel court surface. Black background, dramatic, no people, no text.",
+      "reference": null
+    }
+  ]
+}

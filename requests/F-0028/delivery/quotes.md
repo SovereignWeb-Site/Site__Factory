@@ -22,3 +22,9 @@
 - Who pays: Dinis (his Higgsfield plan).
 - Limits: logo and abstract elements only; no AI-generated or AI-animated image of Marcelo (not in consent.md). Every output saved to the public vault marcelo-media with its prompt, model and job id; credited on screen as AI-generated.
 - Status: waiting on Dinis's yes.
+
+### Q2 revised and run (02:16 UTC)
+- Dinis, this session (~02:15Z): "on higgsfield always use 480 since we don't need more than that". Taken with his ask at ~02:12Z ("go to Higgsfield and ... make something special ... show me some examples here") as the yes to Q2 at 480p.
+- Price at 480p (estimate_video_cost, 02:15Z): 15 credits per 5 s clip. Round 1: 7 clips, 105 credits. Cap for Q2 now 250 credits.
+- Start image: the academy logo from the public vault (logo/accademia-marcelo-capitani.jpg), uploaded to Higgsfield as media c70a39be-2db6-4ba6-993e-317d583812a5.
+- Round 1 jobs (model seedance_2_5, 480p, 9:16, 5 s, no audio; prompts in delivery/higgsfield/round-1.json): 1 ff9341fa-3179-4a7f-9a89-0b069e90bcd4 (3D gold logo, rotate and glint), 2 056d005b-cf9e-4e4a-a80e-ac6456776a1c (molten gold pour), 3 81b08aec-d2a4-4931-ae7d-a31c56c1c5e4 (ball streak bursts into logo), 4 218e1b4f-400b-42e4-940c-08af7f557234 (gold light sweep), 5 1d7572d8-7bac-4c42-ae0a-f58dcae7a07a (ball streak wipe), 6 1769936e-cd5c-4042-9550-ca82b066bf88 (glass-wall flash), 7 37ecf3da-5219-412b-abfb-acda31545a03 (crown shatters to court).
