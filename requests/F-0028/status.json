@@ -34,6 +34,12 @@
       "at": "2026-12-08T01:56Z",
       "by": "cl-2.services.padel-2@dinis gen 2",
       "note": "owner fields taken over from gen 1 on its recycle (hand-over 1ede2a0); key 7f02252"
+    },
+    {
+      "state": "asked",
+      "at": "2026-12-08T02:51Z",
+      "by": "cl-2.services.padel-2@dinis gen 2",
+      "note": "work moved to the delivery repository (dba82a5); cut v2.0 with music shown to Dinis"
     }
   ],
   "updated": "2026-12-07T19:08Z",
@@ -50,5 +56,6 @@
   ],
   "feedback": [],
   "waiting_on": "the conductor: starting the team; Dinis: media source, quote for paid tools, where the production lives",
-  "flag": ""
+  "flag": "",
+  "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0028__Marcelo-Capitani"
 }
