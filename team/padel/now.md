@@ -60,3 +60,8 @@
 - Research report: delivery/research.md; facts.md: "number 20" and "European champion 2019" held (sources conflict).
 - Music quote Q1 (delivery/quotes.md) to Dinis. Session title now names Marcelo (Dinis asked).
 - Cost: about 10 USD, 281569 tokens of context (get_session, 01:47 UTC); paid tools: none yet; pushes today: 3.
+
+## 01:52 UTC, 8 Dec
+- Team: director treatment v1, shot list v1, music brief v1 (77abb69, 4815377); production traced the crown to SVG (6e33e66) and has a face-blur tool (748325c).
+- Held vault key could not go to production: this session's safety check blocked reading it; not worked round. V1 0 to 4.2 s (Marcelo alone, checked by eye) moved to the public vault. A "blur all but the largest face" pass on P4 and V2 blurred Marcelo wrongly: not used. Asking Dinis to upload the batch to production's session directly.
+- Hand-over duty: seal the two vault write keys (~/.sg-send/vault-keys/3q0yhh8w, osi5vqw4) to my successor's published key, never printed.
