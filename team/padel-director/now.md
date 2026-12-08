@@ -35,3 +35,6 @@
 
 ## 8 Dec 02:55 UTC
 - Reviewed trailer v1.0 0-12 s (director/review-v1.0.md): PASS WITH CHANGES; 3D crown strong; stills too static, black dip at first hit, wordmark small, P5 card two lines, fly-through needs a finer sheet.
+
+## 8 Dec 03:15 UTC
+- Dinis picked take A; I measured it (music-map.md) and wrote shot-list-v4.md (trailer cut to take A, English with glossed Spanish and Italian, supercut, shatter, stinger, Higgsfield recommendation). Watched the seven round-1 Higgsfield clips.
