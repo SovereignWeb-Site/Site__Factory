@@ -50,3 +50,6 @@
 
 ## 8 Dec 03:50 UTC
 - Dinis: take A final; tagline confirmed (v5.2 in shot-list-v5.md). Waiting on the conductor word for the delivery repo grant, padel-2 on layout; production v2.0 sheets.
+
+## 8 Dec 04:05 UTC
+- Reviewed trailer v2.0 (director/review-v2.0.md): PASS WITH CHANGES; strongest cut. Read via sgit clone --sparse of the drafts vault c5mtqn2z (plain clone fails on size).
