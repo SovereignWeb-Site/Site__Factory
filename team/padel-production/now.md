@@ -23,3 +23,6 @@
 
 ## 01:51Z 8 Dec
 - Cut v0.1 rendered (animatic, silent, 32 s) on the director's shot list v1: cuts/v0.1/ (index.html, notes.md, contact-sheet.jpg), runs/run-005.md. Stand-ins and open points in notes.md. Next: director review, correction rings, V3 sharpness, music quote (owner).
+
+## 01:53Z 8 Dec
+- Cut v0.2 (silent animatic): new P7 crop and V1 in shot 10 (runs/run-006.md, cuts/v0.2/notes.md). Waiting: director's review, Dinis's upload of the held batch (V2, P4) for blur work, music quote via the owner.
