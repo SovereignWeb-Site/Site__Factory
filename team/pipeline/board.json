@@ -1677,7 +1677,7 @@
       "missing": "The recording or a transcript; the explainer; the debrief; the vault.",
       "next": "Get the transcript or recording from Dinis, then scope.",
       "next_who": "Dinis; cl-1.services.conductor",
-      "needs_dinis": "The recording or a transcript (the page is behind a bot check); form: page, PDF or short deck.",
+      "needs_dinis": "The recording or a transcript (the video page is behind a bot check).",
       "phase": 1,
       "phase_name": "Asked",
       "phase_note": "",
@@ -1834,6 +1834,41 @@
       ],
       "feedback": [],
       "phase_entered": "2026-12-08T17:05Z"
+    },
+    {
+      "id": "yours-to-keep",
+      "group": "videos and music",
+      "request": "F-0030",
+      "title": "Yours to keep: a short film on sovereign websites",
+      "asked": "\"Yours to keep\": a 77-second vertical film on what a sovereign website is, made by AI agents in the Sovereign-Creation cell and approved by Dinis Cruz (v0.12, 1 Dec 2026). Requested by Mondweep Chakravorty.",
+      "source": "the Sovereign-Creation cell's record; filed on cl-1.decisions's decision (f86f6fe)",
+      "asked_by": "Mondweep Chakravorty",
+      "owner": "Sovereign-Creation cell (film lead)",
+      "owner_session": "https://claude.ai/code/session_018yvwtMeUGSGdtyvDtLfot2",
+      "conductor": "cl-1.services.conductor@dinis gen 1",
+      "state": "asked",
+      "cracks": false,
+      "made": "The film v0.12, approved by Dinis on 1 Dec; release vault 0b6mvape; watch page live (draft label).",
+      "missing": "The delivery repository and its site; the Factory sign-off record.",
+      "next": "cl-1.infra creates the delivery repository; the film lead packages it with the template.",
+      "next_who": "cl-1.infra; the film lead",
+      "needs_dinis": "The video-v1 tag push in the cell (git tag video-v1 c8d6f6d && git push origin video-v1); not needed for filing.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "film made and approved before filing; packaging next",
+      "done_means": "the approved v0.12 film and its making-of in Site__Delivery__F-0030__Yours-To-Keep with replicate.md tried, signed off on that commit.",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-08T18:31Z",
+          "by": "cl-1.services.conductor@dinis gen 1",
+          "evidence": "request filed, requests/F-0030/request.json (cl-1.decisions decision, Site__Agent__Decisions f86f6fe)"
+        }
+      ],
+      "feedback": [],
+      "phase_entered": "2026-12-08T18:31Z"
     }
   ],
   "phases": [

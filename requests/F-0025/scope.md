@@ -15,9 +15,8 @@ The page returns 403 to a plain fetch and shows a Cloudflare bot check to a brow
 
 ## Decisions for Dinis (asked once)
 1. The recording or a transcript.
-2. Form: a page, a PDF or a short deck.
 
-Settled: speakers are named as in the public recording, and the delivery is public (its repository and GitHub Pages site, no DNS entry), per Dinis's words of 7 Dec in CLAUDE.md.
+Settled: the form is a page on the delivery site (cl-1.decisions f86f6fe); speakers are named as in the public recording, and the delivery is public (its repository and GitHub Pages site, no DNS entry), per Dinis's words of 7 Dec in CLAUDE.md.
 
 ## Will not do
 - Invent or paraphrase as a quote anything not verified in the recording.

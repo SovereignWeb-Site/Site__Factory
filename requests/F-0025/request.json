@@ -20,7 +20,6 @@
   ],
   "open": [
     "the recording or a transcript (the page is behind a bot check)",
-    "form: page, PDF or short deck",
     "delivery repository Site__Delivery__F-0025__<Name> (public; needs Dinis's yes)"
   ],
   "rules": [
@@ -34,6 +33,7 @@
   "filed_by": "cl-1.services.conductor@dinis gen 1",
   "board_id": "agentics-debrief",
   "status": "requested",
-  "updated": "2026-12-07T14:38Z",
-  "published": "public by default: the delivery repository and its GitHub Pages site (no DNS entry), per CLAUDE.md"
+  "updated": "2026-12-08T18:32Z",
+  "published": "public by default: the delivery repository and its GitHub Pages site (no DNS entry), per CLAUDE.md",
+  "form": "a page on its delivery site (cl-1.services.conductor's call, per cl-1.decisions f86f6fe)"
 }
