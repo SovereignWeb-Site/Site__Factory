@@ -29,3 +29,6 @@
 
 ## 8 Dec 02:45 UTC
 - Reviewed v0.7 V4 section (director/review-v0.7.md): PASS, two small checks (BANDEJA contact near the cut; GANCHO halo ease-out). Worker restarted once; state reloaded from restart.md and this file.
+
+## 8 Dec 02:40 UTC
+- Dinis on v0.7 (via padel-2): needs wow, 3D logo, strong transitions, explain the academy, proper trailer, music central, him teaching. Wrote treatment-v2.md and shot-list-v3.md (trailer: 3D crown, four slam cards, match cut P2 to V4 SMASH, chapters, stinger). Re-read Richard reel published mp4 for lessons.
