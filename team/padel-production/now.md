@@ -38,3 +38,6 @@
 
 ## 02:08Z 8 Dec
 - Director's review of v0.4 applied: cut v0.6 (cuts/v0.6, runs/run-010.md) with a four-per-second rhythm sheet. restart.md hand-over kept current (owner: no recycle until delivered). A delivery repo is being asked of b.maestro; carry on here until it exists.
+
+## 02:09Z 8 Dec
+- Director's review of v0.6 applied: cut v0.7 (cuts/v0.7, runs/run-011.md). The owner showed Dinis v0.5 rendered in its own session. Music: owner will send the chosen Suno file and beat map; no mixing before.

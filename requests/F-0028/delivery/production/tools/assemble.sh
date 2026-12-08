@@ -18,5 +18,5 @@ cp $V/photos/*.jpg $A/; cp assets/crown-lockup.svg $A/
 ffmpeg -v error -y -i $V/video/marcelo-v1-analysis-alone-0-4s.mp4 -vf fps=30 -q:v 3 $A/v1/%04d.jpg
 ffmpeg -v error -y -i $V/video/marcelo-v3-volley-types.mp4 -vf "fps=30,unsharp=5:5:0.6:5:5:0" -q:v 3 $A/v3/%04d.jpg
 ffmpeg -v error -y -i $V/video/marcelo-v4-overheads-lesson.mp4 -vf fps=60 -q:v 3 $A/v4/%04d.jpg
-for v in 0.5 0.6; do mkdir -p cuts/v$v; ln -sfn ../v0.4/assets cuts/v$v/assets; done
-echo "assets ready in $A. Render: node tools/render.cjs cuts/v0.6 out/cut-v0.6-silent.mp4"
+for v in 0.5 0.6 0.7; do mkdir -p cuts/v$v; ln -sfn ../v0.4/assets cuts/v$v/assets; done
+echo "assets ready in $A. Render: node tools/render.cjs cuts/v0.7 out/cut-v0.7-silent.mp4"

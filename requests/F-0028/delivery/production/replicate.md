@@ -10,4 +10,4 @@
 Clone the public vault (vault.md has the read key and the clone line) into vault/marcelo-media; copy the photos and `assets/crown-lockup.svg` into cuts/v0.1/assets/; expand V3 to frames (command in runs/run-005.md); `node tools/render.cjs cuts/v0.1 out/cut-v0.1-silent.mp4`. Same frames every run.
 
 ## One command (from cut v0.6)
-From requests/F-0028/delivery/production: `bash tools/assemble.sh` (clones or pulls the public vault, verifies every sha256 against its index.json, copies photos and the traced crown, expands V1, V3 and V4 to frames, links the cut folders to the shared assets), then `node tools/render.cjs cuts/v0.6 out/cut-v0.6-silent.mp4`. Needs sgit, ffmpeg, Node with Playwright. Same frames every run.
+From requests/F-0028/delivery/production: `bash tools/assemble.sh` (clones or pulls the public vault, verifies every sha256 against its index.json, copies photos and the traced crown, expands V1, V3 and V4 to frames, links the cut folders to the shared assets), then `node tools/render.cjs cuts/v0.7 out/cut-v0.7-silent.mp4` (v0.6 renders the same way). Needs sgit, ffmpeg, Node with Playwright. Same frames every run.
