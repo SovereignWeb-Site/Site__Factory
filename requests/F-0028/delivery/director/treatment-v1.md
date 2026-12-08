@@ -15,7 +15,7 @@ A player's power, then a coach's eye, under one gold crown. Two halves, one mark
 | Bars | Time | Beat | Media | Device |
 |---|---|---|---|---|
 | 1 to 2 | 0 to 4 | **The crown.** Black. The crown draws stroke by stroke over a rising pulse; the hit at 4.0 sets the wordmark ACCADEMIA MARCELO CAPITANI | P6 traced to SVG | Flat gold line draw; flare on the hit |
-| 3 to 6 | 4 to 12 | **The player.** Power stills on the beat: P2 overhead (hit), P1 ready, P7 the medal (slow push, held two beats), P5 walking at the net as the calm. Sourced text only, slot kept: [one line, if cleared] | P2, P1, P7, P5 | 2% punch per cut; hard cuts; no speed ramps (stills) |
+| 3 to 6 | 4 to 12 | **The player.** Power stills on the beat: P2 overhead (hit), P1 ready, P7 the medal (slow push, held two beats), P5 walking at the net as the calm. Sourced text only, slot kept: three sourced lines, one per still (see words table and shot list) | P2, P1, P7, P5 | 2% punch per cut; hard cuts; no speed ramps (stills) |
 | 7 to 10 | 12 to 20 | **The coach's eye.** Match cut from P1's ready stance to V3's first volley. One caption per bar (V3's own, in file order): each stroke holds, a gold ring marks the one thing, then the stroke plays clean | V3 | Ring drawn in code; caption stays his, in Italian |
 | 11 | 20 to 22 | **His voice.** Two spoken words from V2 ("passito", "entro") over the footwork, his captions kept | V2 | Music ducks under the voice |
 | 12 | 22 to 24 | **The room.** Marcelo alone at the screen, first seconds of V1; the room is cropped or blurred, no one else shown | V1 (alone part only) | Slow push; crop to him |
@@ -28,7 +28,13 @@ A player's power, then a coach's eye, under one gold crown. Two halves, one mark
 | ACCADEMIA MARCELO CAPITANI | Logo P6, sent by Marcelo (media-received.md) | Usable |
 | M. CAPITANI | On his shirt in P3 | Usable, part of the photo |
 | The Italian captions (DI PROFONDITÀ, ATTACCO, CHANCLETAZO, BLOCCO, "passito", "entro", etc.) | Burnt into V2 and V3 by Marcelo | Usable as they are. English subtitles are a question for Dinis; I will not translate on screen without his word |
-| "Former world top 20", titles, the medal's event, "Campione d'Italia", "Campeon de Europa" | Not yet sourced (research running; Dinis's words are "Top 20, I think") | Off screen until a public page read and linked, or Dinis's own sure word |
+| Former world number 20 | facts.md, S1 (Floky ambassador profile: "was number 20 in the world"), read at source by the owner | Usable (owner cleared). Say "number 20", not "top 20": the source's words |
+| Champion of Italy 2020 and 2021 | facts.md, S1 | Usable |
+| European champion 2019, with Italy | facts.md, S1 (team title: "with Italy" stays on screen) | Usable |
+| Three decades on court | facts.md, S1 (30 years as a professional, as of 2023) | Usable as the calm line over P5 |
+| 10+ Grand Slam titles | facts.md, S1 | Held back: "Grand Slam" in padel is not defined by the source, so a viewer may read it wrongly. Use only if Dinis says what it means |
+| Founder of Padel Italia Academy; coach of Italy's Under team | facts.md, S1 (as of 2023) | Not used: the logo says Accademia Marcelo Capitani and a second academy name would confuse; the coach line is dated. Ask Dinis |
+| The medal's event, "Campione d'Italia" as an Instagram bio line | Not needed: the lines above replace them | Off screen |
 | Photographer's credit for P1 to P3 (white sun mark) | Asked of Dinis | Needed in the credit line, or the mark cropped |
 
 ## Rules checks (before any cut)
