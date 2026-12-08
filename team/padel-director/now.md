@@ -23,3 +23,6 @@
 
 ## 8 Dec 02:15 UTC
 - Reviewed cut v0.4 (director/review-v0.4.md): PASS WITH CHANGES, no blocker; Rocks Lane line missing (crossed), P7 band hides the shirt crown, empty black under V4, freeze 0.5 s on grid. No watchable mp4 yet.
+
+## 8 Dec 02:30 UTC
+- Reviewed v0.6 rhythm sheet (director/review-v0.6.md): PASS WITH CHANGES; holds for BANDEJA and VIBORA land after contact (move about 0.25 s earlier), push crops captions, ticks too small, centre the window.
