@@ -1,0 +1,44 @@
+{
+  "id": "F-0029",
+  "service": "social posts and short videos",
+  "title": "Black Hat Europe 2026 session recording: social posts and short videos (\"Governing Autonomous Agents\")",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-08T16:57Z",
+  "asked_note": "about 16:57 London (UTC), as bh-eu.aide@dinis reports; its message was queued at 17:01:50Z",
+  "words": null,
+  "words_note": "Dinis's own words are not in hand: the ask reached this conductor as bh-eu.aide@dinis's summary, made at Dinis's request. Recorded as its summary, not as his words.",
+  "aide_summary": "please start a new delivery agent in the services Factory (Agile Cell) for a content delivery. The delivery: a set of social posts and short videos about the recording of Dinis's Black Hat Europe 2026 session, \"Governing Autonomous Agents\" (8 Dec, 14:30, AI Security Summit, with Cristian Tracci of ECSO). Dinis is going to upload the video; it is not uploaded yet, so the delivery should be set up and wait for it (Dinis will say where it is).",
+  "source": "bh-eu.aide@dinis (session_018yvwtPdVmmJPxRSrcyFrsT), message to cl-1.services.conductor queued 2026-12-08T17:01:50Z, at Dinis's request.",
+  "public_words": true,
+  "public_summary": "Social posts and short videos about the recording of Dinis Cruz's Black Hat Europe 2026 session \"Governing Autonomous Agents\" (8 Dec, AI Security Summit, with Cristian Tracci of ECSO), made once the recording is uploaded.",
+  "topic": "videos and posts",
+  "asker_kind": "dinis",
+  "repeat_of": null,
+  "use_case_from": "F-0021 (the deck and clips made for this session)",
+  "input": "the session recording, once Dinis uploads it and says where; public context: https://newsroom.sgit.ai/articles/governing-autonomous-agents.html and the related articles the-licence-agent, the-implied-mandate, five-questions-the-evening-before, a-talk-made-overnight",
+  "deliverable": [
+    "(a) a set of social posts about the session recording",
+    "(b) short video cuts from the recording",
+    "(c) the delivery vault: prompts, models, every cut, replicate.md"
+  ],
+  "open": [
+    "the recording: where Dinis uploads it",
+    "Cristian Tracci's image or quotes beyond the session article: check with Dinis",
+    "channels and number of posts and cuts",
+    "the delivery agent: started only on Dinis's yes to a quote (decision request filed)",
+    "delivery repository Site__Delivery__F-0029__<Name> (public; GitHub Pages, no DNS)"
+  ],
+  "rules": [
+    "no private person Dinis met at the event is named, linked or shown (no attendee names, employers or photos of identifiable attendees); Cristian Tracci and ECSO only as already public in the session article",
+    "drafts and cuts go to Dinis for a yes before anything is posted; no outreach or posting by agents",
+    "paid generation (voice, video, music, images) only after a quote and Dinis's yes",
+    "the delivery agent passes the licence round (JML, ABP, security, accountant) before it works",
+    "nothing from private event notes is used"
+  ],
+  "owner": "cl-1.services.conductor@dinis gen 1, until a delivery agent is started on Dinis's yes",
+  "conductor": "cl-1.services.conductor@dinis gen 1",
+  "filed_by": "cl-1.services.conductor@dinis gen 1",
+  "board_id": "bh-eu-recording-posts",
+  "status": "requested",
+  "updated": "2026-12-08T17:05Z"
+}

@@ -1799,6 +1799,41 @@
       ],
       "feedback": [],
       "phase_entered": "2026-12-07T18:52Z"
+    },
+    {
+      "id": "bh-eu-recording-posts",
+      "group": "videos and posts",
+      "request": "F-0029",
+      "title": "Black Hat Europe 2026 session recording: social posts and short videos",
+      "asked": "Social posts and short videos about the recording of Dinis Cruz's Black Hat Europe 2026 session \"Governing Autonomous Agents\" (8 Dec, AI Security Summit, with Cristian Tracci of ECSO), made once the recording is uploaded.",
+      "source": "Dinis via bh-eu.aide@dinis, 8 Dec about 16:57Z; recorded in requests/F-0029",
+      "asked_by": "Dinis Cruz",
+      "owner": "cl-1.services.conductor@dinis gen 1 (account A)",
+      "owner_session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+      "conductor": "cl-1.services.conductor@dinis gen 1",
+      "state": "asked",
+      "cracks": false,
+      "made": "Request filed.",
+      "missing": "The recording; the delivery agent; the posts and cuts; the vault.",
+      "next": "Dinis uploads the recording and says yes to starting the delivery agent.",
+      "next_who": "Dinis; cl-8.decisions; cl-1.services.conductor",
+      "needs_dinis": "Where the recording is once uploaded; yes to starting the delivery agent (quote in the decision request); channels; Cristian Tracci's image or quotes beyond the article.",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "waits on the recording upload",
+      "done_means": "open until Scope: posts and cuts from the recording, each approved by Dinis before posting, no private attendee shown or named, in a vault with replicate.md.",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-08T17:05Z",
+          "by": "cl-1.services.conductor@dinis gen 1",
+          "evidence": "request filed, requests/F-0029/request.json (bh-eu.aide@dinis's summary, made at Dinis's request)"
+        }
+      ],
+      "feedback": [],
+      "phase_entered": "2026-12-08T17:05Z"
     }
   ],
   "phases": [
