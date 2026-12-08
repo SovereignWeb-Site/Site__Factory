@@ -17,3 +17,6 @@
 
 ## 01:48Z 8 Dec
 - Public vault cloned into the ignored vault/ (8 files, all sha256 match). Crown traced to vector: assets/crown-lockup.svg (runs/run-003.md), faithful to the source. Held vault key did not arrive (placeholder in the owner's message): asked for it again. Next: V3 look-through and stills for the director.
+
+## 01:50Z 8 Dec
+- Owner corrected: use only the public vault; P4, P9, V1, V2 stay with the owner, who blurs and moves what is needed. V3 looked through (segment table in media.md, run 004). Next: V3 cut tests once the director's treatment arrives.

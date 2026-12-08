@@ -41,4 +41,18 @@ Source for all: sent by Marcelo Capitani to Dinis Cruz, 7 Dec 2026; vault marcel
 | P8 | photos/marcelo-p8-microphone.jpg | not yet |
 | P6 | logo/accademia-marcelo-capitani.jpg; traced to assets/crown-lockup.svg (processing: potrace, run 003) | not yet |
 | V3 | video/marcelo-v3-volley-types.mp4 | not yet |
-Held vault (P4, P9, V1, V2): not yet received (key missing); to be blurred before any use.
+Held items (P4, P9, V1, V2): in a non-public vault the owner keeps; production never handles raw faces. The owner blurs what is needed and moves it to the public vault (owner, 01:54Z).
+
+## V3 look-through (run 004, from 1 fps stills, by eye)
+576x1024, 30 fps, 26.9 s, h264 + aac. Marcelo alone in the frame throughout; distant figures on other courts are tiny and unrecognisable but should be checked at full resolution (and any child left out) before a cut is final. Burnt-in white captions are his. Approximate segments:
+| Seconds | Caption | Shot |
+|---|---|---|
+| 0 to 2 | TIPI DI VOLEE | close, indoor court, ready stance, arms wide; bigger in frame than the rest (different camera set-up) |
+| 2 to 3 | none | wide step, one stroke, a cut to the main set-up |
+| 3 to 7 | DI PROFONDITA | main set-up, full body, behind the net line |
+| 7 to 10 | ATTACCO | same |
+| 10 to 14 | CHANCLETAZO | same |
+| 14 to 18 | BLOCCO | same |
+| 18 to 21 | APPOGGIO | same |
+| 21 to 26.9 | X4 | same, four strokes in a row |
+Care: his captions sit low in frame (the lower third): keep or crop, and place any of our own text above them. The 0 to 2 s shot is the strongest still; the main set-up is full-body and works for the "coach's eye" ring device.
