@@ -13,10 +13,10 @@ Kept by cl-2.services.padel@dinis gen 1 (owner). Each fact has its source; only 
 |---|---|
 | Marcelo Capitani | S3, S4 |
 | Accademia Marcelo Capitani | S3 |
-| Former world number 20 / Former world top 20 | S1 ("was number 20 in the world") |
-| 10+ Grand Slam titles | S1 ("more than 10 times Grand Slam champion") |
-| Champion of Italy 2020 and 2021 | S1 |
-| European champion 2019, with Italy's national team | S1 (team title: say "with Italy") |
+| (held) Former world number 20 | S1 says "number 20"; Corriere dello Sport 6 Apr 2021 says best WPT rank "n° 24" (research.md). Conflict: ask Dinis/Marcelo which, before showing |
+| 10+ Grand Slam titles (Italian) | S1; Virgilio 2021 says Italian Grand Slam. Say "10+ Italian Grand Slam titles" |
+| Champion of Italy | S1 (2020 and 2021); research confirms 2020 (Corriere, with Simone Cremona). Say "Italian champion 2020" unless 2021 is sourced |
+| European champion 2019, with Italy's national team | S1 only; research found Italy won the 2019 team title but no line-up naming him. Hold until Dinis/Marcelo confirms |
 | 30 years as a professional; 25 as a coach | S1 (as of 2023; say "three decades on court") |
 | Coach of Italy's Under national team; founder of Padel Italia Academy | S1 (as of 2023: "has coached", not "is", unless Dinis confirms it is current) |
 
@@ -24,3 +24,10 @@ Kept by cl-2.services.padel@dinis gen 1 (owner). Each fact has its source; only 
 - Date and place of birth, age, height (personal; not needed).
 - Which tour or year he reached number 20 (no source yet).
 - Anything from an AI summary in a search page (not a source).
+
+## Added from research.md (8 Dec)
+| Line | Source |
+|---|---|
+| Italian number 1 (2021, 2022) | Corriere dello Sport 6 Apr 2021; Padel Magazine 10 Nov 2022 |
+| World Padel Tour quarter-finalist (2013, 2015) | Corriere dello Sport 6 Apr 2021 |
+| Italy national team | Virgilio 1 Jun 2021 (2021 Europeans squad) |
