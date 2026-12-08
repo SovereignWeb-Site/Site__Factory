@@ -12,7 +12,7 @@ bgf=SP+'bg_%s.npy'%name
 if os.path.exists(bgf): bg1=np.load(bgf)
 else:
     _,bg1=bg_percentile(ref,(b0,b1)); np.save(bgf,bg1)
-PATCH={'smash':[(330,400,490,640,(1,160,6)),(270,560,365,790,(309,323,1))]}
+PATCH={}
 def apply_patches(bg):
     bg=bg.copy()
     for (x0,y0,x1,y1,(f0,f1,st)) in PATCH.get(name,[]):
@@ -21,9 +21,9 @@ def apply_patches(bg):
         m=np.zeros((y1-y0,x1-x0),np.float32); m[8:-8,8:-8]=1; m=cv2.GaussianBlur(m,(0,0),5)[...,None]
         bg[y0:y1,x0:x1]=bg[y0:y1,x0:x1]*(1-m)+med*m
     return bg
-if not os.path.exists(SP+'bgp_%s.npy'%name):
-    bg1=apply_patches(bg1); np.save(SP+'bgp_%s.npy'%name,bg1); cv2.imwrite(SP+'bgp_%s.png'%name,bg1.astype(np.uint8))
-else: bg1=np.load(SP+'bgp_%s.npy'%name)
+if not os.path.exists(SP+'bgp0_%s.npy'%name):
+    bg1=apply_patches(bg1); np.save(SP+'bgp0_%s.npy'%name,bg1); cv2.imwrite(SP+'bgp0_%s.png'%name,bg1.astype(np.uint8))
+else: bg1=np.load(SP+'bgp0_%s.npy'%name)
 def raw_of(f,bg):
     dist,sh=raw_mask(f,bg); m=hyst(dist,sh).astype(np.uint8)
     m[:, :10]=0; m[:, -10:]=0; m[-10:]=0; m[:10]=0
@@ -56,7 +56,32 @@ bg=bg1
 frames=list(range(a-1,b+2)); ali={}; rl=[]
 for i in frames:
     f=aligned(min(max(i,1),994),rf,bg); ali[i]=f.astype(np.uint8); rl.append(raw_of(f,bg))
-sel=dict(zip(frames,select(rl))); res={}
+def grab(img,m):
+    ys,xs=np.where(m>0)
+    if len(ys)==0: return m
+    y0,y1,x0,x1=max(0,ys.min()-45),min(H_,ys.max()+45),max(0,xs.min()-45),min(W_,xs.max()+45)
+    im=img[y0:y1,x0:x1].copy(); mm=m[y0:y1,x0:x1]
+    gc=np.full(mm.shape,cv2.GC_BGD,np.uint8)
+    gc[cv2.dilate(mm,K(41))>0]=cv2.GC_PR_BGD
+    gc[mm>0]=cv2.GC_PR_FGD
+    hsv=cv2.cvtColor(im,cv2.COLOR_BGR2HSV)
+    core=(cv2.erode(mm,K(13))>0)&(hsv[...,2]<80)
+    gc[core]=cv2.GC_FGD
+    bgm=np.zeros((1,65)); fgm=np.zeros((1,65))
+    try: cv2.grabCut(im,gc,None,bgm,fgm,4,cv2.GC_INIT_WITH_MASK)
+    except Exception as e: return m
+    out=np.zeros_like(m); out[y0:y1,x0:x1]=((gc==cv2.GC_FGD)|(gc==cv2.GC_PR_FGD)).astype(np.uint8)
+    # keep the grabcut result connected to the largest part
+    n,l,st,c=cv2.connectedComponentsWithStats(out)
+    if n>1:
+        main=1+int(np.argmax(st[1:,4])); keep=(l==main).astype(np.uint8)
+        for k in range(1,n):
+            if k!=main and st[k,4]>=60 and cv2.dilate(keep,K(13))[l==k].mean()>0.3: keep|=(l==k).astype(np.uint8)
+        out=keep
+    return out
+sel=dict(zip(frames,select(rl)))
+for i in frames: sel[i]=grab(ali[i],sel[i])
+res={}
 for i in range(a,b+1):
     v=(sel[i-1].astype(np.int32)+sel[i].astype(np.int32)*2+sel[i+1].astype(np.int32))>=2
     m=cv2.erode(v.astype(np.uint8),K(3)).astype(np.float32)
