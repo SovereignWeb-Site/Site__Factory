@@ -62,3 +62,6 @@
 
 ## 02:51Z 8 Dec
 - Cut v2.1 (panels, his V2 clip "ricordatevi questo" with the voice over ducked music): runs/run-016.md; preview sent to Dinis; render in the drafts vault. Waiting: helper results (transitions lab, locations), delivery-repo push grant from the conductor, more V2 seconds from the owner if wanted.
+
+## 03:30Z 8 Dec
+- v3.5 rendered (rooftop for all four strokes, wall, credits, his V2 words POSITION and STEP), in the drafts vault; sent to Dinis and the owner (digests in runs/run-019.md). The first render hung on four missing frames; fixed and re-rendered in three parts. restart.md current.
