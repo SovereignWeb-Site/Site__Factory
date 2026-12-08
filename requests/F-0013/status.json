@@ -112,5 +112,6 @@
     }
   ],
   "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius",
-  "moved": "moved 2026-12-06 by cl-4.services.pipeline gen 1 at Dinis's yes: the delivery's files (all of requests/F-0013/ except this file and request.json) are in https://github.com/SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius dev 9f4ddd7 (copied unchanged from Site__Factory 66dd9da), with delivery.json's base_url and repository set to it in b96163d; git history here not rewritten (the media stay in it)"
+  "moved": "moved 2026-12-06 by cl-4.services.pipeline gen 1 at Dinis's yes: the delivery's files (all of requests/F-0013/ except this file and request.json) are in https://github.com/SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius dev 9f4ddd7 (copied unchanged from Site__Factory 66dd9da), with delivery.json's base_url and repository set to it in b96163d; git history here not rewritten (the media stay in it)",
+  "site": "https://sovereignweb-site.github.io/Site__Delivery__F-0013__Audio-Genius/ (live since 7 Dec about 18:34Z, Pages by cl-1.services.conductor on head aca95cc; F-0024 deliverable 6)"
 }

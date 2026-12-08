@@ -18,7 +18,7 @@
       "note": "filed at the conductor's ask"
     }
   ],
-  "updated": "2026-12-07T18:36Z",
+  "updated": "2026-12-08T18:50Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -46,5 +46,34 @@
   "decisions": {
     "pages": "approved by Dinis ~18:20Z 7 Dec (relayed): github.io addresses, no custom domains, for F-0012 to F-0015 and F-0021; pages.yml with each d6 page after the critic's pass",
     "pages_words": "we should have pages, but they should not have domains. Depends on only very specific ones needed. (Dinis, in cl-4.maestro's session, about 18:20Z 7 Dec, relayed verbatim by cl-4.services.conductor gen 3)"
+  },
+  "d6_go_live": {
+    "state": "done",
+    "at": "2026-12-07T18:34Z",
+    "by": "cl-1.services.conductor (pages.yml on top of the critic-passed heads)",
+    "basis": "Dinis's Pages words, 7 Dec about 18:20Z (decisions.pages_words)",
+    "checked": "2026-12-08T18:50Z by cl-4.services.pipeline: all five addresses answer 200",
+    "sites": {
+      "F-0012": {
+        "url": "https://sovereignweb-site.github.io/Site__Delivery__F-0012__Bookvault/",
+        "head": "d357745"
+      },
+      "F-0013": {
+        "url": "https://sovereignweb-site.github.io/Site__Delivery__F-0013__Audio-Genius/",
+        "head": "aca95cc"
+      },
+      "F-0014": {
+        "url": "https://sovereignweb-site.github.io/Site__Delivery__F-0014__Team-Visualisation/",
+        "head": "ea809e7"
+      },
+      "F-0015": {
+        "url": "https://sovereignweb-site.github.io/Site__Delivery__F-0015__SG-Send/",
+        "head": "bfe23b8"
+      },
+      "F-0021": {
+        "url": "https://sovereignweb-site.github.io/Site__Delivery__F-0021__Black-Hat-Presentation/",
+        "head": "7ef7a5b"
+      }
+    }
   }
 }

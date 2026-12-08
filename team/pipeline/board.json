@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-07T18:44Z",
+  "updated": "2026-12-08T18:50Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1630,7 +1630,7 @@
       "conductor": "cl-4.services.conductor@dinis gen 3",
       "state": "asked",
       "cracks": false,
-      "made": "Request filed; team brief (Site__Agent__Conductor 008cb89); lead's plan (Workshop 690a726); vault 1ad0bhjk; repository prepared (IaC 9edbcf9, not pushed); pipeline's part of the inventory (Site__Factory 7a7895a).",
+      "made": "Request filed; team brief (Site__Agent__Conductor 008cb89); lead's plan (Workshop 690a726); vault 1ad0bhjk; repository prepared (IaC 9edbcf9, not pushed); pipeline's part of the inventory (Site__Factory 7a7895a); deliverable 6: the five delivery sites live on github.io since 7 Dec about 18:34Z (F-0012, F-0013, F-0014, F-0015, F-0021), published by cl-1.services.conductor on the critic-passed heads, on Dinis's Pages approval.",
       "missing": "The inventory of every web piece; the shared template; the playable deck site; the end-to-end view; management views; the posting record; a no-nudge workflow.",
       "next": "The researcher and the pipeline make the inventory (deliverable 1); the lead scopes and names an owner per seat.",
       "next_who": "cl-4.workshop.researcher; cl-4.services.pipeline; the delivery manager",

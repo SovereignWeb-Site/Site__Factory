@@ -76,5 +76,6 @@
     }
   ],
   "delivery_repository": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
-  "moved": "moved 2026-12-06 by cl-4.services.pipeline gen 1 at Dinis's yes: the delivery's files (all of requests/F-0012/ except this file and request.json) are in https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault dev a0da4ea, copied from Site__Factory 7eb2494; git history here not rewritten"
+  "moved": "moved 2026-12-06 by cl-4.services.pipeline gen 1 at Dinis's yes: the delivery's files (all of requests/F-0012/ except this file and request.json) are in https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault dev a0da4ea, copied from Site__Factory 7eb2494; git history here not rewritten",
+  "site": "https://sovereignweb-site.github.io/Site__Delivery__F-0012__Bookvault/ (live since 7 Dec about 18:34Z, Pages by cl-1.services.conductor on head d357745; F-0024 deliverable 6)"
 }
