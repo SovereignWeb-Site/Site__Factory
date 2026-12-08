@@ -71,14 +71,15 @@
       "the session's GitHub git credentials (GIT_ASKPASS, through the git proxy) for clone and push to Site__Factory dev",
       "my own SSH signing key (this container only)",
       "the claude-code-remote tools (get_session, send_message, set_session_title)",
-      "the SG/Send vault write keys for 3q0yhh8w and osi5vqw4, once gen 1 seals them to my key (sgit, https://dev.send.sgraph.ai); never printed or committed"
+      "the SG/Send vault write keys for 3q0yhh8w and osi5vqw4, once gen 1 seals them to my key (sgit, https://dev.send.sgraph.ai); never printed or committed",
+      "SG_SEND_ACCESS_TOKEN (read from the environment, never printed) to push to the public vault 3q0yhh8w, on Dinis's word in this session (~02:12Z): \"everything you do should go into the vault\"",
+      "Higgsfield and Suno connectors (Dinis's plans) under quotes Q1 and Q2"
     ],
     "not_used": [
       "AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY",
       "CLOUDSDK_AUTH_ACCESS_TOKEN (gcloud)",
       "GH_TOKEN / GITHUB_TOKEN via gh api",
       "OPENROUTER_API_KEY",
-      "SG_SEND_ACCESS_TOKEN",
       "Gmail connector",
       "Drive connector",
       "paid media connectors (image, video, music, voice generation)"
@@ -96,5 +97,5 @@
   },
   "generation_of": "cl-2.services.padel@dinis",
   "previous_generation": "gen 1, https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB (started 2026-12-07T18:41Z)",
-  "updated_at": "2026-12-08T02:01Z"
+  "updated_at": "2026-12-08T02:22Z"
 }

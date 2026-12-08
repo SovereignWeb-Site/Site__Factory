@@ -28,3 +28,12 @@
 - Price at 480p (estimate_video_cost, 02:15Z): 15 credits per 5 s clip. Round 1: 7 clips, 105 credits. Cap for Q2 now 250 credits.
 - Start image: the academy logo from the public vault (logo/accademia-marcelo-capitani.jpg), uploaded to Higgsfield as media c70a39be-2db6-4ba6-993e-317d583812a5.
 - Round 1 jobs (model seedance_2_5, 480p, 9:16, 5 s, no audio; prompts in delivery/higgsfield/round-1.json): 1 ff9341fa-3179-4a7f-9a89-0b069e90bcd4 (3D gold logo, rotate and glint), 2 056d005b-cf9e-4e4a-a80e-ac6456776a1c (molten gold pour), 3 81b08aec-d2a4-4931-ae7d-a31c56c1c5e4 (ball streak bursts into logo), 4 218e1b4f-400b-42e4-940c-08af7f557234 (gold light sweep), 5 1d7572d8-7bac-4c42-ae0a-f58dcae7a07a (ball streak wipe), 6 1769936e-cd5c-4042-9550-ca82b066bf88 (glass-wall flash), 7 37ecf3da-5219-412b-abfb-acda31545a03 (crown shatters to court).
+
+### Q1: pick and download (02:20 UTC)
+- Dinis, this session (~02:17Z): "this is the song to use https://suno.com/song/0dbcdf4b-8162-43ae-a458-880545ad1e78". Take A.
+- One download credit spent (his limit): wav, 34.76 s, 48 kHz stereo, sha256 5c1cde4798515333f0bda25d6db95df9f0edaaec8b74bec4b560cf1f9f47dcd2. Download credits 7 to 6. Song credits used for Q1: 10 of 60.
+- Analysis (Suno, free): 120.1 bpm, 4/4, A minor; sections A 0 to 7.2, B 7.2 to 16.0, C 16.0 to 34.76; tags funk, disco, guitar, energetic.
+- In the public vault marcelo-media: music/f0028-gold-and-black-take-a.wav.
+
+### Q2 round 1 results (02:19 UTC)
+- All 7 jobs completed (round-1.json). 7 x 15 = 105 credits. Saved to the public vault under generated/hf-r1-<n>-<name>.mp4 with job ids in index.json; shown to Dinis in this session as one numbered reel (sha256 5c97cb00...).
