@@ -53,3 +53,6 @@
 
 ## 8 Dec 04:05 UTC
 - Reviewed trailer v2.0 (director/review-v2.0.md): PASS WITH CHANGES; strongest cut. Read via sgit clone --sparse of the drafts vault c5mtqn2z (plain clone fails on size).
+
+## 8 Dec 04:20 UTC
+- Delivery repo attached (push): key commit 7166e60, docs/director/ 38a0cb6 (text only). Site__Factory directory now a pointer. New director files go to the delivery repo from now.
