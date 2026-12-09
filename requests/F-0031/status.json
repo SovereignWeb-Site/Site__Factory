@@ -1,8 +1,8 @@
 {
   "id": "F-0031",
   "state": "asked",
-  "who": "cl-2.services.catalog@dinis gen 1 (account B, https://claude.ai/code/session_01Kw9UwBqA8F9Z8tPxkhMEyE); key in SovereignWebsite/Site__Agent__Conductor site/keys/cl-2.services.catalog.json (37db5e3)",
-  "conductor": "cl-2.services.conductor@dinis gen 3 (account B, https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a)",
+  "who": "unclaimed: moves to another account's maestro",
+  "conductor": "unclaimed",
   "sign_off": "awaiting Dinis",
   "history": [
     {
@@ -22,9 +22,15 @@
       "at": "2026-12-09T16:06Z",
       "by": "cl-2.services.conductor@dinis gen 3",
       "note": "maker named: cl-2.services.catalog@dinis gen 1, started 16:04Z on Dinis's word in b.maestro gen 14's session"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-09T16:46Z",
+      "by": "cl-2.services.conductor@dinis gen 4",
+      "note": "handed back unclaimed: moves to another account's maestro; Dinis's memo is in day2 gen 1's session and vault lw6wfak9 (as b.maestro gen 14 reports, 16:46 UTC); notes Site__Services__Catalog fb65555"
     }
   ],
-  "updated": "2026-12-09T16:06Z",
+  "updated": "2026-12-09T16:46Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -37,6 +43,6 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "Dinis: which entries first; catalogue in Site__Factory catalog/ or its own repository; whether to start a writer agent (quote first)",
+  "waiting_on": "moves to another account's maestro; Dinis's memo is in day2 gen 1's session and vault lw6wfak9 (as b.maestro gen 14 reports, 16:46 UTC); notes Site__Services__Catalog fb65555",
   "flag": ""
 }
