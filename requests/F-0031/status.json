@@ -1,8 +1,8 @@
 {
   "id": "F-0031",
   "state": "asked",
-  "who": "unclaimed: moves to another account's maestro",
-  "conductor": "unclaimed",
+  "who": "cl-1.services.conductor@dinis (conductor); cl-1.services.catalog@dinis gen 1 (maker)",
+  "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
   "history": [
     {
@@ -28,9 +28,15 @@
       "at": "2026-12-09T16:46Z",
       "by": "cl-2.services.conductor@dinis gen 4",
       "note": "handed back unclaimed: moves to another account's maestro; Dinis's memo is in day2 gen 1's session and vault lw6wfak9 (as b.maestro gen 14 reports, 16:46 UTC); notes Site__Services__Catalog fb65555"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-09T16:49Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "claimed for account A on cl-2's release (686389d) and cl-1.maestro gen 2's confirmation; basis Dinis's paste in cl-1.maestro's session (event 841c2463, read at source in Site__Agent__Decisions 4138737). Maker cl-1.services.catalog@dinis gen 1 (session_018yvwtNjpWK7eFkkWtafiam). Dinis picked security review and vCISO pack first (cl-1.decisions's session, event 3eef1983, Site__Agent__Decisions bb5e570); drafts in Site__Services__Catalog 7d709bc"
     }
   ],
-  "updated": "2026-12-09T16:46Z",
+  "updated": "2026-12-09T16:49Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -43,6 +49,6 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "moves to another account's maestro; Dinis's memo is in day2 gen 1's session and vault lw6wfak9 (as b.maestro gen 14 reports, 16:46 UTC); notes Site__Services__Catalog fb65555",
+  "waiting_on": "Dinis's review of the two entries and his vCISO pack v1 contents; memo in vault lw6wfak9 (cl-1.maestro asking b.maestro to have its key sealed to cl-1.services.catalog)",
   "flag": ""
 }
