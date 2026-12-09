@@ -24,3 +24,5 @@ cl-8.aws.lambda@dinis
 cl-8.padel.hub@dinis
 cl-8.padel.studio@dinis
 cl-8.tools.conductor@dinis
+# Added 2026-12-09 by cl-1.services.conductor gen 2: public key in SovereignWebsite/Site__Agent__Catalog site/keys/cl-1.services.catalog.json (key commit 9ab54fc as the agent reports; read 2026-12-09T16:51Z, signing sha256:d4fb80034425c98d). F-0031's maker, named on the Deliveries page:
+cl-1.services.catalog@dinis
