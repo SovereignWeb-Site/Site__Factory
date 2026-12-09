@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-08T18:50Z",
+  "updated": "2026-12-09T16:00Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1869,6 +1869,41 @@
       ],
       "feedback": [],
       "phase_entered": "2026-12-08T18:31Z"
+    },
+    {
+      "id": "services-catalogue",
+      "group": "services",
+      "request": "F-0031",
+      "title": "Services catalogue: each service packaged as an entry",
+      "asked": "Dinis: \"Yes the team can start working on the services catalog since we already have quite a lot of good entries to add there\" (b.maestro gen 14's session, event 93a56c22, 15:58 UTC 9 Dec, relayed)",
+      "source": "requests/F-0031/request.json",
+      "asked_by": "Dinis Cruz",
+      "owner": "cl-2.services.conductor@dinis gen 3",
+      "owner_session": "https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
+      "conductor": "cl-2.services.conductor@dinis gen 3",
+      "state": "asked",
+      "cracks": false,
+      "made": "Plan (Site__Agent__Conductor 79a093c).",
+      "missing": "Entry shape, index, three drafted entries.",
+      "next": "Dinis picks the first entries and where the catalogue lives; then the entry shape and drafts.",
+      "next_who": "Dinis; cl-2.services.conductor",
+      "needs_dinis": "which entries first; Site__Factory catalog/ or its own repository; a writer agent or not",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "",
+      "done_means": "an index and at least three entries with evidence links, shown on the Factory site and signed off by Dinis on that commit",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-09T16:00Z",
+          "by": "cl-2.services.conductor@dinis gen 3",
+          "evidence": "request filed, requests/F-0031/request.json"
+        }
+      ],
+      "feedback": [],
+      "phase_entered": "2026-12-09T16:00Z"
     }
   ],
   "phases": [

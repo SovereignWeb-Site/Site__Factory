@@ -1,0 +1,19 @@
+{
+  "id": "F-0031",
+  "service": "services catalogue",
+  "title": "Services catalogue: each service packaged as an entry (and later a home of its own)",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-09T15:58Z",
+  "asker_kind": "dinis",
+  "topic": "services catalogue",
+  "words": "\"Yes the team can start working on the services catalog since we already have quite a lot of good entries to add there\"",
+  "words_source": "typed by Dinis in b.maestro gen 14's session (event 93a56c22, 15:58 UTC 9 Dec), relayed verbatim by b.maestro gen 14; not read at source by the filer",
+  "context_words": "In blackhat-eu.day2's session (event f1a67e5d, 15:49:49 UTC), relayed by cl-2.crm.conductor gen 11 and b.maestro: \"there's this services catalog that we kind of need to do ... package it up, and then each of these becomes a home in itself ... each of these should be a profitable business\"; \"we can sell as a unit, we can sell as a repo\"; \"VCISO, VCTO ... package that up as these sort of deliverables ... give them all the templates and all the security policies\"; \"I really think that we need to write a whole series of articles around that\"; \"we probably need also have a backup plan for that, because Claude might stop this from working\".",
+  "public_words": true,
+  "input": "Site__Factory site/services/ (seven service pages), the board's deliveries, and F-0005 (examples catalogue, cl-8) as evidence",
+  "related": [
+    "F-0005"
+  ],
+  "plan": "SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-2/services/catalog-plan.md (79a093c)",
+  "status": "requested"
+}

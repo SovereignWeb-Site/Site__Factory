@@ -2,6 +2,9 @@
 
 Newest first. Times UTC. My main area: SovereignWebsite/Site__Agent__Conductor site/factory/dinis-cruz/cl-8/services/.
 
+## 2026-12-09 16:00Z (cl-2)
+- cl-2: filed and claimed F-0031 (services-catalogue): each service packaged as a catalogue entry, on Dinis's yes typed in b.maestro gen 14's session (event 93a56c22, 15:58 UTC, relayed). Conductor and owner: cl-2.services.conductor@dinis gen 3 (https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a). Plan: Site__Agent__Conductor 79a093c. Phase 1 Asked. Related, not overlapping: F-0005 (examples catalogue, cl-8), used as evidence. No other conductor has a services catalogue claimed.
+
 ## 2026-12-07 18:55Z (cl-2)
 - cl-2: filed F-0028 (marcelo-delivery) on Dinis's words in my session (~18:39Z): a delivery for Marcelo of the kind made for Richard, in its own session inside the padel cell. Started its maker cl-2.services.padel@dinis gen 1: https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB. Dinis gives the details there. I hold the owner fields until its key is in keys/.
 
