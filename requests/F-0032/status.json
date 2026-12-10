@@ -1,7 +1,7 @@
 {
   "id": "F-0032",
   "state": "asked",
-  "who": "conductor cl-1.services.conductor@dinis; maker not yet named",
+  "who": "conductor cl-1.services.conductor@dinis; maker cl-1.services.refund-desk@dinis gen 1 (https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD)",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -22,9 +22,15 @@
       "at": "2026-12-10T20:18Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "brief read at source (Newsroom f3c2589); scope.md from it; quote for a maker and the delivery repository sent to cl-1.decisions"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-10T20:21Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "cl-1.decisions decided a) (Site__Agent__Decisions 11e8bc4): maker started, cl-1.services.refund-desk@dinis gen 1; delivery repository Site__Delivery__F-0032__Refund-Desk asked of cl-1.infra gen 2"
     }
   ],
-  "updated": "2026-12-10T20:18Z",
+  "updated": "2026-12-10T20:21Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -37,6 +43,6 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "Dinis's yes (via cl-1.decisions) to the quote: maker session and delivery repository; no outreach to Summit Cognitive without his yes",
+  "waiting_on": "delivery repository from cl-1.infra; no outreach to Summit Cognitive without Dinis's yes; voice or video runs quoted per piece",
   "flag": ""
 }
