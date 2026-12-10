@@ -105,3 +105,4 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 18:36Z 7 Dec: F-0024 needs_dinis corrected (IaC 378e392 and 9edbcf9 yes in infra's session; RC4 coda subtitle wording), at conductor gen 3's 18:37Z message; reply sent
 - 18:50Z 8 Dec: F-0024 d6 go-live recorded (five sites live since 7 Dec ~18:34Z, by cl-1; checked 200), at conductor gen 3's 18:52Z message; reply sent
 - 19:49Z 10 Dec: HOLD: do not run team/pipeline/gen/board.py until cl-4.services.conductor says so (it would blank F-0031's hand-set flag and phase_note; Site__Agent__Maestro 5db9f2b). Board edits by hand only.
+- 23:43Z 10 Dec: filed F-0033 (Research cell: controlled language and team dictionary), status.json only, from Site__Agent__Researcher 2b77c37; board.py not run (hold); reply sent

@@ -1,0 +1,63 @@
+{
+  "id": "F-0033",
+  "state": "asked",
+  "title": "Controlled language, meta language and team dictionary for agent state and graphs",
+  "who": "Research cell (proposed): lead cl-4.research.lead@dinis gen 1 (session_015gaHdb7TYa9xVfXY2WYyAc), started by cl-4.maestro on Dinis's ask in its session",
+  "conductor": "cl-4.services.conductor@dinis gen 3 (session_015gaHdczepGJFwexzAi2Mkv)",
+  "sign_off": "awaiting Dinis",
+  "source": "Site__Agent__Researcher dev 2b77c37, site/factory/dinis-cruz/cl-4/research-lead/delivery.md (draft delivery record by cl-4.research.lead gen 1), read at source",
+  "asked_note": "the record says Dinis asked in cl-4.maestro's session on 10 Dec 2026 'about 23:50 UTC'; the conductor's relay was queued at 23:43:11Z, so the ask came before then. Dinis's own words not seen here.",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-10T23:43Z",
+      "by": "Dinis Cruz",
+      "note": "in cl-4.maestro's session, before 23:43:11Z (record says about 23:50 UTC); relayed by cl-4.services.conductor gen 3"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-10T23:43Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "filed at the conductor's ask from the delivery record (Site__Agent__Researcher 2b77c37)"
+    }
+  ],
+  "updated": "2026-12-10T23:43Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-10T23:43Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "evidence": "request filed, requests/F-0033/status.json, from Site__Agent__Researcher 2b77c37 delivery.md"
+    }
+  ],
+  "scope_from_record": [
+    "1 model knowledge of ASD-STE100 (Opus, Sonnet, Haiku)",
+    "2 token compression of real state documents",
+    "3 a standard language for graphs, with measured passes",
+    "4 a meta language for handovers with its graph mapping",
+    "5 a briefing language as code, prototype and comparison",
+    "6 other controlled languages",
+    "7 team dictionary size, cost and design, STE licence terms"
+  ],
+  "deliverables_from_record": [
+    "investigation/report.md",
+    "investigation/meta-language.md (SL-1)",
+    "investigation/prototype/ (briefing.py, samples.py)",
+    "investigation/experiments/ (scripts)",
+    "investigation/data/ (quiz answers, scores, corpus rewrites, forms, extractions)"
+  ],
+  "made": "first full pass done (per the record, in Site__Agent__Researcher); adoption of anything waits on Dinis",
+  "known_gaps": [
+    "the brief and START.md in Site__Agent__Maestro__Claude__4 not read (add_repo refused)",
+    "web pages not opened (fetch blocked), so ground truth rests on search summaries",
+    "current Claude tokeniser not available (Anthropic legacy tokeniser and o200k used)"
+  ],
+  "cell_repository": "none yet: AgileCell__Research__Lab is proposed, not created, and waits on Dinis",
+  "delivery_repository": "none yet",
+  "feedback": [],
+  "waiting_on": "Dinis: adoption of any result; the proposed Research cell and its repository",
+  "flag": "Research cell (proposed); first pass done; adoption waits on Dinis; board not regenerated (board.py on hold)"
+}
