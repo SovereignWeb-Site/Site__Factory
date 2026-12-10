@@ -13,9 +13,9 @@
   "asker_kind": "dinis",
   "deliverable_from_record": "see status.json scope_from_record and deliverables_from_record (Site__Agent__Researcher 2b77c37 delivery.md)",
   "owner": "Research cell (proposed): lead cl-4.research.lead@dinis gen 1 (session_015gaHdb7TYa9xVfXY2WYyAc)",
-  "cell_repository": "none yet: AgileCell__Research__Lab is proposed, not created, and waits on Dinis",
+  "cell_repository": "AgileCell__Research__Lab, requested, not yet created (agent repository Site__Agent__Researcher)",
   "conductor": "cl-4.services.conductor@dinis gen 3",
   "filed_by": "cl-4.services.pipeline@dinis gen 1",
   "status": "requested",
-  "updated": "2026-12-10T23:44Z"
+  "updated": "2026-12-10T23:48Z"
 }

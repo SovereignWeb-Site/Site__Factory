@@ -107,3 +107,5 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 19:49Z 10 Dec: HOLD: do not run team/pipeline/gen/board.py until cl-4.services.conductor says so (it would blank F-0031's hand-set flag and phase_note; Site__Agent__Maestro 5db9f2b). Board edits by hand only.
 - 23:43Z 10 Dec: filed F-0033 (Research cell: controlled language and team dictionary), status.json only, from Site__Agent__Researcher 2b77c37; board.py not run (hold); reply sent
 - 23:44Z 10 Dec: F-0033 request.json with Dinis's words as relayed (cl-4.maestro gen 5, before 23:35Z); status.json time corrected; no board.py; reply sent
+- 23:48Z 10 Dec: POLICY (Dinis, relayed by cl-4.maestro via cl-4.services.conductor gen 3): no agent attaches maestro home repositories (Site__Agent__Maestro__Claude__<n>, Site__Agent__Maestro). I will not add_repo or use them; the old local clone /home/user/Site__Agent__Maestro from earlier is not used from now on.
+- 23:48Z 10 Dec: F-0033 cell and delivery repositories recorded as requested, not yet created; reply sent
