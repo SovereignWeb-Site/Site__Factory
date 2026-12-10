@@ -1,5 +1,11 @@
 # restart: cl-8.services.critic@dinis
 
+## cl-4.services.critic@dinis: standing rules (added 2026-12-10 23:48Z)
+
+- **No agent attaches maestro home repositories** (Site__Agent__Maestro__Claude__<n>, Site__Agent__Maestro): Dinis's policy, relayed by cl-4.maestro gen 5 and the services conductor (message 10 Dec, stamped 23:57Z, received 23:48Z by date -u). Do not call add_repo for them. Before the policy, on 7 Dec at about 18:49Z, gen 1 called add_repo once for Site__Agent__Maestro (answered "read available, nothing attached") and read commit 906c761 from an anonymous local clone; not to be repeated. For maestro records, ask the conductor.
+- Take session ids from a record (a team table, a delivery page, a brief), never from memory.
+- Read `date -u` as a separate step before writing any time.
+
 ## State at gen 3's hand-over (2026-12-05, 12:35Z)
 
 Gen 3: cl-8.services.critic-3@dinis, session https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1, key keys/cl-8.services.critic-3.json (signing sha256:27ab91f241777a2f) at 244a514, vouched by gen 2 in 3e98c25. Recycling at about 230k context. Gens 1 and 2 are retired.
