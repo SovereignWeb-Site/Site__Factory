@@ -16,7 +16,11 @@
     "record": "SovereignWeb-Site/Site__Delivery__F-0012__Bookvault dev f9ccf20, result/README.md",
     "checked": "downloaded back and decrypted 2026-12-10T18:54Z; sha256 matches"
   },
-  "not_signed_off": ["the LinkedIn post v0.2 (shown to Dinis, no word on it yet)", "the delivery page (not built)"],
+  "not_signed_off": [
+    "the LinkedIn post v0.2 (shown to Dinis, no word on it yet)",
+    "the delivery page (not built)"
+  ],
   "written_by": "cl-8.services.bookvault@dinis gen 1, at cl-8.services.conductor gen 4's request (it cannot push to Site__Factory); to be verified at source by the conductor",
-  "written_at": "2026-12-10T19:02Z"
+  "written_at": "2026-12-10T19:02Z",
+  "verified": "verified at source by cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2), 2026-12-10 ~19:05Z: event 4fa74549 read as a direct user message at 18:52:10Z, words as quoted"
 }
