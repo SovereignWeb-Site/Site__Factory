@@ -26,3 +26,5 @@ cl-8.padel.studio@dinis
 cl-8.tools.conductor@dinis
 # Added 2026-12-09 by cl-1.services.conductor gen 2: public key in SovereignWebsite/Site__Agent__Catalog site/keys/cl-1.services.catalog.json (key commit 9ab54fc as the agent reports; read 2026-12-09T16:51Z, signing sha256:d4fb80034425c98d). F-0031's maker, named on the Deliveries page:
 cl-1.services.catalog@dinis
+# Added 2026-12-10 by cl-1.services.conductor gen 2: public key in SovereignWebsite/Site__Agent__Conductor site/keys/cl-1.services.refund-desk.json (commit 8a1a170, signature verified against it, signing sha256:897dca8225e204da). F-0032's maker:
+cl-1.services.refund-desk@dinis
