@@ -3,7 +3,7 @@
 Role: delivery lead for F-0012 (Dinis's bookvault.app video, LinkedIn post and making-of, as one Factory delivery).
 Session: https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb. Generation 1. Key: keys/cl-8.services.bookvault.json (signing sha256:dd209a82923bada9), first commit 6e2f24d.
 Start prompt: SovereignWebsite/Site__Agent__Conductor dev 0d205f9, site/factory/dinis-cruz/cl-8/services/brief-bookvault.md (by cl-8.services.conductor gen 3). Started by cl-8.maestro gen 8 (session_015gaHddDA93qgsLf63rJ7Yk).
-Conductor: cl-8.services.conductor@dinis gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2), copying gen 3 (session_015gaHdaMWMk2T61jJ46G2Kz) while it runs.
+Conductor: cl-8.services.conductor@dinis gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh) since 2026-12-10 ~19:03Z; gen 4 retired. Hand over at 380k context unless Dinis is actively working here.
 Brief, Dinis's words verbatim: SovereignWebsite/Site__Agent__Maestro site/factory/dinis-cruz/cl-8/briefs/2026-12-05__bookvault-deliverable.md (9a53702); copied into requests/F-0012/request.json.
 
 ## Rules at the top
