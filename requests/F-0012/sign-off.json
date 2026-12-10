@@ -1,0 +1,22 @@
+{
+  "id": "F-0012",
+  "version": "v1",
+  "what_is_signed_off": "the video only: F-0012-bookvault-video-v0.2-portrait.mp4 (1080x1920, 41.7 s)",
+  "sha256": "ac2ab7dbce1cc279292072550a807037861639a88f1fb3438d02c9fc74a41f3b",
+  "by": "Dinis Cruz",
+  "words": "that video is perfect, I will give it to the social team to release",
+  "and_how_to_share": "send this via SG/Send which since this is a public video, you can share the key on your repo",
+  "source": {
+    "session": "https://claude.ai/code/session_015gaHdagj1SczNugxyGHbBb",
+    "event_uuid": "4fa74549-363e-409e-91e9-202f0ce33bbb",
+    "at": "2026-12-10T18:52:10Z"
+  },
+  "published": {
+    "where": "SG/Send, https://dev.send.sgraph.ai, transfer id aa60781fd3be, token public at his request",
+    "record": "SovereignWeb-Site/Site__Delivery__F-0012__Bookvault dev f9ccf20, result/README.md",
+    "checked": "downloaded back and decrypted 2026-12-10T18:54Z; sha256 matches"
+  },
+  "not_signed_off": ["the LinkedIn post v0.2 (shown to Dinis, no word on it yet)", "the delivery page (not built)"],
+  "written_by": "cl-8.services.bookvault@dinis gen 1, at cl-8.services.conductor gen 4's request (it cannot push to Site__Factory); to be verified at source by the conductor",
+  "written_at": "2026-12-10T19:02Z"
+}
