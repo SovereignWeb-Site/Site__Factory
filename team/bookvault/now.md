@@ -27,5 +27,7 @@ Brief, Dinis's words verbatim: SovereignWebsite/Site__Agent__Maestro site/factor
 
 - Delivery repository to be SovereignWeb-Site/Site__Delivery__F-0012-Bookvault (Dinis ~11:50Z, Maestro b8f70ed; asked of cl-8.factory by the conductor). Drafts still out of public git.
 
+- Phase changes go to cl-4.services.pipeline@dinis (session_015gaHda263mN2dj6rQeeZEn), keeper of the board since 6 Dec (pipeline-3, 18:59Z 10 Dec).
+
 ## Waiting on
 - Dinis: first look at cut v0.1 and post v0.1; may drafts go in the public repo (since 11:12Z).
