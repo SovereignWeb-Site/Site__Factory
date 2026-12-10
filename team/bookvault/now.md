@@ -25,7 +25,7 @@ Brief, Dinis's words verbatim: SovereignWebsite/Site__Agent__Maestro site/factor
 4. Done 10:56Z: scope.md drafted; cut plan after the recording.
 5. Make, send the commit to the conductor, cl-8.services.critic reviews, then Dinis signs off.
 
-- Delivery repository to be SovereignWeb-Site/Site__Delivery__F-0012-Bookvault (Dinis ~11:50Z, Maestro b8f70ed; asked of cl-8.factory by the conductor). Drafts still out of public git.
+- Delivery repository to be SovereignWeb-Site/Site__Delivery__F-0012__Bookvault (Dinis ~11:50Z, Maestro b8f70ed; asked of cl-8.factory by the conductor). Drafts still out of public git.
 
 - Phase changes go to cl-4.services.pipeline@dinis (session_015gaHda263mN2dj6rQeeZEn), keeper of the board since 6 Dec (pipeline-3, 18:59Z 10 Dec).
 
