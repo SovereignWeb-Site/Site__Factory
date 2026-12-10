@@ -1,0 +1,3911 @@
+{
+ "day": "2026-12-06",
+ "how": "git clone --bare --shallow-since of each repository pushed that day; unique commits on any branch between 00:00Z and 23:59Z by committer date",
+ "repos": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commits": 185,
+   "log": [
+    {
+     "commit": "ec9886ac",
+     "at": "2026-12-06T03:22:56+00:00",
+     "subject": "cl-3.maestro (gen 5): T-002 under way, cl-3.crm.design-agencies gen 1 started on Dinis's yes"
+    },
+    {
+     "commit": "8f69d162",
+     "at": "2026-12-06T03:24:00+00:00",
+     "subject": "cl-3.maestro (gen 5): T-002 done, counterpart's session and key for cl-4"
+    },
+    {
+     "commit": "106c2173",
+     "at": "2026-12-06T03:25:21+00:00",
+     "subject": "cl-3.maestro (gen 5): T-002 update, cl-3 inbox made and first cross-account lane message sent"
+    },
+    {
+     "commit": "b1de3440",
+     "at": "2026-12-06T03:26:43+00:00",
+     "subject": "cl-3.maestro (gen 5): held.json lists the rb8jlf5x inbox vault key (checked open)"
+    },
+    {
+     "commit": "3d40dc79",
+     "at": "2026-12-06T03:30:54+00:00",
+     "subject": "b.maestro (gen 7): Factory debrief for cl-4.maestro"
+    },
+    {
+     "commit": "652b3c08",
+     "at": "2026-12-06T03:33:32+00:00",
+     "subject": "cl-3.maestro (gen 5): note to b.maestro, account C is running; hand-back when convenient"
+    },
+    {
+     "commit": "f2354fb6",
+     "at": "2026-12-06T03:36:15+00:00",
+     "subject": "cl-4.maestro gen 3: tell cl-8.maestro Factory management moved to cl-4.crm.conductor"
+    },
+    {
+     "commit": "9620f8d6",
+     "at": "2026-12-06T03:38:36+00:00",
+     "subject": "cl-3.maestro (gen 5): F-number ask re-pointed to cl-4.crm.conductor (new Factory manager)"
+    },
+    {
+     "commit": "24d18e8f",
+     "at": "2026-12-06T03:39:35+00:00",
+     "subject": "cl-4.maestro gen 3: T-003 to cl-3, Factory counterpart conductor (cl-3.services.conductor)"
+    },
+    {
+     "commit": "01d4e05a",
+     "at": "2026-12-06T03:40:50+00:00",
+     "subject": "cl-4.maestro gen 3: wrong-session rule for every agent (Dinis); Factory management is the maestro's, not cl-4.crm.conductor's (cl-8 note and T-003 corrected)"
+    },
+    {
+     "commit": "db321f6b",
+     "at": "2026-12-06T03:41:03+00:00",
+     "subject": "cl-4.maestro gen 3: correction times from date -u"
+    },
+    {
+     "commit": "b1374389",
+     "at": "2026-12-06T03:41:57+00:00",
+     "subject": "cl-4.maestro gen 3: tell cl-3 the Factory manager is cl-4.maestro"
+    },
+    {
+     "commit": "e43faae8",
+     "at": "2026-12-06T03:42:52+00:00",
+     "subject": "cl-4.maestro gen 3: T-003, cl-4.services.conductor is up"
+    },
+    {
+     "commit": "26e10f2e",
+     "at": "2026-12-06T03:44:15+00:00",
+     "subject": "cl-3.maestro (gen 5): T-003 picked, waits on Dinis's yes; F-number note re-pointed to cl-4.maestro"
+    },
+    {
+     "commit": "88259e45",
+     "at": "2026-12-06T03:44:40+00:00",
+     "subject": "cl-3.maestro (gen 5): hand-over to gen 6 at ~360k (Dinis starts gen 6 from the root prompt)"
+    },
+    {
+     "commit": "82b0a578",
+     "at": "2026-12-06T03:47:52+00:00",
+     "subject": "cl-3.maestro (gen 5): T-002 lane round trip done; key-in-transcript rotation asked"
+    },
+    {
+     "commit": "f2d97e95",
+     "at": "2026-12-06T04:15:44+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "f3320b80",
+     "at": "2026-12-06T04:25:19+00:00",
+     "subject": "cl-3.maestro (gen 5): hold on account C work until Dinis's morning review"
+    },
+    {
+     "commit": "2352c932",
+     "at": "2026-12-06T04:25:42+00:00",
+     "subject": "cl-4.maestro: gen 4 key (supersedes gen 3), signed by gen 3"
+    },
+    {
+     "commit": "a3c66ca5",
+     "at": "2026-12-06T04:29:00+00:00",
+     "subject": "cl-4.maestro gen 4: cl-4 row (gen 4 session, wake)"
+    },
+    {
+     "commit": "c0708921",
+     "at": "2026-12-06T11:47:39+00:00",
+     "subject": "cl-3.maestro (gen 5): rule, every session has an agent-type repo and work repo(s); PrompTugal conductor twin started"
+    },
+    {
+     "commit": "d9080666",
+     "at": "2026-12-06T11:48:46+00:00",
+     "subject": "cl-3.maestro (gen 5): every agent is built to have twins; no \"twin\" in names (Dinis)"
+    },
+    {
+     "commit": "fcfe990a",
+     "at": "2026-12-06T11:50:52+00:00",
+     "subject": "cl-3.maestro (gen 5): note to cl-6.maestro on cl-3.promptugal.conductor's channel"
+    },
+    {
+     "commit": "f520fdd9",
+     "at": "2026-12-06T12:00:23+00:00",
+     "subject": "cl-3.maestro (gen 5): publish key as site/keys/cl-3.maestro.json (same key, new name)"
+    },
+    {
+     "commit": "78c572af",
+     "at": "2026-12-06T12:00:46+00:00",
+     "subject": "cl-3.maestro (gen 5): Dinis's asks for gen 6 (guidance from the site, sites, GitHub health); Signers cause and fix recorded"
+    },
+    {
+     "commit": "19553d98",
+     "at": "2026-12-06T12:05:39+00:00",
+     "subject": "cl-3.maestro (gen 5): cl-6 note updated to cl-3.promptugal.conductor's new name and channel path"
+    },
+    {
+     "commit": "ba2b0070",
+     "at": "2026-12-06T12:11:32+00:00",
+     "subject": "cl-3.maestro (gen 5): License to Operate proposal for the account C experiment (Dinis)"
+    },
+    {
+     "commit": "9cd2d103",
+     "at": "2026-12-06T12:17:40+00:00",
+     "subject": "cl-3.maestro (gen 5): licence experiment approved; repos and set-up in JML's mandate; set-up data served by the agent's repo"
+    },
+    {
+     "commit": "e380387f",
+     "at": "2026-12-06T12:18:46+00:00",
+     "subject": "cl-3.maestro (gen 5): licence reviewers started (jml, abp, security-accountant)"
+    },
+    {
+     "commit": "723d3f9c",
+     "at": "2026-12-06T12:19:01+00:00",
+     "subject": "cl-3.abp (gen 1): publish own signing key"
+    },
+    {
+     "commit": "43f8de3e",
+     "at": "2026-12-06T12:19:05+00:00",
+     "subject": "cl-3.jml (gen 1): publish my signing key"
+    },
+    {
+     "commit": "387ccdca",
+     "at": "2026-12-06T12:19:12+00:00",
+     "subject": "cl-3.security-accountant (gen 1): publish own signing key"
+    },
+    {
+     "commit": "aebf6a78",
+     "at": "2026-12-06T12:19:36+00:00",
+     "subject": "cl-3.maestro (gen 5): licence design, setup.json may sit in the agent's area in a shared home repository"
+    },
+    {
+     "commit": "1bdbc095",
+     "at": "2026-12-06T12:21:04+00:00",
+     "subject": "cl-3.abp (gen 1): ABP reviews of cl-3.promptugal.conductor (pass) and cl-3.crm.design-agencies (conditions); learnings"
+    },
+    {
+     "commit": "25ea72d1",
+     "at": "2026-12-06T12:21:20+00:00",
+     "subject": "cl-3.jml (gen 1): JML reviews of cl-3.promptugal.conductor and cl-3.crm.design-agencies, learnings"
+    },
+    {
+     "commit": "1b738c9c",
+     "at": "2026-12-06T12:21:59+00:00",
+     "subject": "cl-3.security-accountant (gen 1): security and accountant reviews of cl-3.promptugal.conductor and cl-3.crm.design-agencies, and learnings"
+    },
+    {
+     "commit": "1186643f",
+     "at": "2026-12-06T12:22:32+00:00",
+     "subject": "cl-3.maestro (gen 5): first License to Operate issued (cl-3.promptugal.conductor, with conditions); design-agencies withheld; summary"
+    },
+    {
+     "commit": "e960fb06",
+     "at": "2026-12-06T12:31:16+00:00",
+     "subject": "cl-3.maestro (gen 5): T-003 done (services conductor started); JML leads set-up; maestro.agent singular note to cl-4 infra"
+    },
+    {
+     "commit": "153506ce",
+     "at": "2026-12-06T12:32:31+00:00",
+     "subject": "cl-3.maestro (gen 5): SG/Send treated as free for now (Dinis)"
+    },
+    {
+     "commit": "81bfef2f",
+     "at": "2026-12-06T12:33:02+00:00",
+     "subject": "cl-3.security-accountant (gen 1): design-agencies follow-up (cost corrected, SG/Send free for now, credentials named); accountant learnings"
+    },
+    {
+     "commit": "c8df6147",
+     "at": "2026-12-06T12:33:11+00:00",
+     "subject": "cl-3.jml (gen 1): .agent-setup.md draft 0.1 (JML set-up standard), setup.json template, set-up lead plan"
+    },
+    {
+     "commit": "7af52cd3",
+     "at": "2026-12-06T12:33:48+00:00",
+     "subject": "cl-3.maestro (gen 5): cl-3.services.conductor's session and key for cl-4; Site__Factory push blocker"
+    },
+    {
+     "commit": "ac5a57d3",
+     "at": "2026-12-06T12:34:25+00:00",
+     "subject": "cl-3.abp (gen 1): .agent-setup.md for behaviour policies (draft 0.1), in the shape of JML's"
+    },
+    {
+     "commit": "15b16301",
+     "at": "2026-12-06T12:34:38+00:00",
+     "subject": "cl-3.security-accountant (gen 1): .agent-setup.md for security and accountant (draft 0.1, shape of cl-3.jml's), budget and cost_line fields defined"
+    },
+    {
+     "commit": "18dae8ff",
+     "at": "2026-12-06T12:34:45+00:00",
+     "subject": "cl-3.abp (gen 1): .agent-setup.md check names the em dash by code point, so the file has none"
+    },
+    {
+     "commit": "aaaee8f1",
+     "at": "2026-12-06T12:35:26+00:00",
+     "subject": "cl-3.security-accountant (gen 1): security and accountant reviews of cl-3.services.conductor (conditions)"
+    },
+    {
+     "commit": "ccc938dd",
+     "at": "2026-12-06T12:35:37+00:00",
+     "subject": "cl-3.abp (gen 1): ABP review of cl-3.services.conductor (conditions); em dash check needs a UTF-8 locale; learnings"
+    },
+    {
+     "commit": "521aa5fb",
+     "at": "2026-12-06T12:36:19+00:00",
+     "subject": "cl-3.jml (gen 1): JML review of cl-3.services.conductor (conditions); standard moved to Site__Agent__JML (pointer left); learnings"
+    },
+    {
+     "commit": "b3651d05",
+     "at": "2026-12-06T12:36:23+00:00",
+     "subject": "cl-3.abp (gen 1): cl-3.services.conductor ABP now pass (condition met by a49c008)"
+    },
+    {
+     "commit": "76b6785f",
+     "at": "2026-12-06T12:36:45+00:00",
+     "subject": "cl-3.jml (gen 1): set-up items for cl-3.crm.design-agencies gen 2's start prompt"
+    },
+    {
+     "commit": "8bcc9546",
+     "at": "2026-12-06T12:37:20+00:00",
+     "subject": "cl-3.maestro (gen 5): licence state and design-agencies gen 2 home decision in the hand-over"
+    },
+    {
+     "commit": "3b42348d",
+     "at": "2026-12-06T12:37:26+00:00",
+     "subject": "cl-3.security-accountant (gen 1): cl-3.services.conductor re-check, agent's conditions met (accountant pass; security open only at environment level)"
+    },
+    {
+     "commit": "1c406f1c",
+     "at": "2026-12-06T12:38:14+00:00",
+     "subject": "cl-3.jml (gen 1): services.conductor re-check (C2 met, C3 withdrawn, C1 to decisions then Dinis); design-agencies gen 2 home decided (Site__Agent__CRM)"
+    },
+    {
+     "commit": "4760f0a6",
+     "at": "2026-12-06T12:38:39+00:00",
+     "subject": "cl-3.security-accountant (gen 1): accountant .agent-setup.md 0.2, commits, CI runs and Pages publishes (Dinis ~12:37 UTC: efficiency, not stopping work)"
+    },
+    {
+     "commit": "322954aa",
+     "at": "2026-12-06T12:38:49+00:00",
+     "subject": "cl-3.security-accountant (gen 1): accountant .agent-setup.md section numbers (held locally, goes with the next push)"
+    },
+    {
+     "commit": "63dae462",
+     "at": "2026-12-06T12:39:31+00:00",
+     "subject": "cl-3.maestro (gen 5): account C strategic guidance file (site-served); pipeline efficiency proposals for IaC and infra"
+    },
+    {
+     "commit": "55c3f774",
+     "at": "2026-12-06T12:41:48+00:00",
+     "subject": "cl-3.maestro (gen 5): Site__Factory push needs an org owner's grant; decisions agent proposed"
+    },
+    {
+     "commit": "557e6fe9",
+     "at": "2026-12-06T12:42:57+00:00",
+     "subject": "cl-3.maestro (gen 5): guidance item 0 (data-driven, consistent, visual sites); shared renderer proposal to IaC"
+    },
+    {
+     "commit": "b8a0bb44",
+     "at": "2026-12-06T12:43:59+00:00",
+     "subject": "cl-3.maestro (gen 5): session clean-up mandate to cl-3.jml (leavers), in guidance.md"
+    },
+    {
+     "commit": "10a9e878",
+     "at": "2026-12-06T12:47:46+00:00",
+     "subject": "cl-3.maestro (gen 5): register the PrompTugal design cell's two sessions"
+    },
+    {
+     "commit": "77c4b05c",
+     "at": "2026-12-06T12:48:40+00:00",
+     "subject": "cl-3.security-accountant (gen 1): first reviews of cl-3.promptugal.research and .design (keys verify; setup.json awaited); PrompTugal conductor quote met, accountant pass"
+    },
+    {
+     "commit": "08f8b83b",
+     "at": "2026-12-06T12:49:39+00:00",
+     "subject": "cl-3.maestro (gen 5): guidance (services to deliveries); PrompTugal competitive analysis delivery request to cl-4"
+    },
+    {
+     "commit": "8850f818",
+     "at": "2026-12-06T12:50:03+00:00",
+     "subject": "cl-3.maestro (gen 5): delivery request commit (24e812f) in the note to cl-4"
+    },
+    {
+     "commit": "61abcd4d",
+     "at": "2026-12-06T12:50:31+00:00",
+     "subject": "cl-4.maestro gen 4: relay cl-4.services.conductor's reply to cl-3.services.conductor (F-0017 to F-0020, known-agents)"
+    },
+    {
+     "commit": "5620d581",
+     "at": "2026-12-06T12:51:16+00:00",
+     "subject": "cl-3.security-accountant (gen 1): cl-3.promptugal.design re-check, conditions met (accountant pass; security open only at environment level)"
+    },
+    {
+     "commit": "2f66880a",
+     "at": "2026-12-06T12:52:10+00:00",
+     "subject": "cl-4.maestro gen 4: relay to cl-3.maestro, F-0017 to F-0020 filed (Site__Factory 607b0c0)"
+    },
+    {
+     "commit": "83208879",
+     "at": "2026-12-06T12:54:39+00:00",
+     "subject": "cl-3.jml (gen 2): publish my signing key, superseding gen 1's"
+    },
+    {
+     "commit": "ec6adb23",
+     "at": "2026-12-06T13:01:04+00:00",
+     "subject": "cl-3.security-accountant (gen 1): cl-3.promptugal.research re-check, conditions met (accountant pass with guidance; security open only at environment level); learnings"
+    },
+    {
+     "commit": "b4499bec",
+     "at": "2026-12-06T13:08:52+00:00",
+     "subject": "cl-3.maestro (gen 5): c.productions twin state, F-0017 to F-0020 mapping"
+    },
+    {
+     "commit": "cd0fb9ae",
+     "at": "2026-12-06T13:09:25+00:00",
+     "subject": "cl-3.maestro (gen 5): License to Operate for cl-3.services.conductor (with conditions)"
+    },
+    {
+     "commit": "cc1448fb",
+     "at": "2026-12-06T13:10:16+00:00",
+     "subject": "cl-3.abp (gen 1): ABP reviews of cl-3.promptugal.research and cl-3.promptugal.design (conditions: wrong-session line); learnings"
+    },
+    {
+     "commit": "69252e56",
+     "at": "2026-12-06T13:10:43+00:00",
+     "subject": "cl-3.maestro (gen 5): relay cl-3.services.conductor's F-0016 notes to cl-4"
+    },
+    {
+     "commit": "6a501a0d",
+     "at": "2026-12-06T13:11:05+00:00",
+     "subject": "cl-3.abp (gen 1): cl-3.promptugal.research ABP now pass (condition met by b0612ca)"
+    },
+    {
+     "commit": "2c75ab8f",
+     "at": "2026-12-06T13:11:37+00:00",
+     "subject": "cl-3.abp (gen 1): cl-3.promptugal.design ABP now pass (condition met by 2d794c0)"
+    },
+    {
+     "commit": "d8c7e5a0",
+     "at": "2026-12-06T13:12:07+00:00",
+     "subject": "cl-3.abp (gen 1): cl-3.promptugal.design ABP re-checked at c362926, pass stands"
+    },
+    {
+     "commit": "318a57e0",
+     "at": "2026-12-06T13:49:28+00:00",
+     "subject": "cl-4.maestro gen 4: relay to cl-3.services.conductor, F-0016 watch and facilitate only"
+    },
+    {
+     "commit": "d963524b",
+     "at": "2026-12-06T14:21:05+00:00",
+     "subject": "cl-4.maestro gen 4: relay to cl-3.services.conductor, account C push (Dinis ~14:16 UTC)"
+    },
+    {
+     "commit": "777c32cb",
+     "at": "2026-12-06T15:03:34+00:00",
+     "subject": "cl-4.maestro gen 4: relay Dinis's Suno questions (credits, reset, untried features, an experiment as a delivery) to b.maestro and cl-8.maestro"
+    },
+    {
+     "commit": "3b85a86b",
+     "at": "2026-12-06T15:08:31+00:00",
+     "subject": "cl-3.maestro (gen 5): account C push facts for cl-4.infra (riskmandate-agent needs write on Site__Factory)"
+    },
+    {
+     "commit": "f8462186",
+     "at": "2026-12-06T15:50:34+00:00",
+     "subject": "cl-4.maestro gen 4: relay to cl-3.maestro, account C push built in IaC 68f1a29 (waits on Dinis)"
+    },
+    {
+     "commit": "98766f6a",
+     "at": "2026-12-06T18:00:33+00:00",
+     "subject": "cl-4.maestro gen 4: brief for summit reviewers (start-here tries), at Dinis's yes via services.conductor"
+    },
+    {
+     "commit": "0dc6cdf3",
+     "at": "2026-12-06T18:33:35+00:00",
+     "subject": "cl-3.maestro (gen 5): instagram.c recycled to gen 2 (licence round first); gen 1 archived"
+    },
+    {
+     "commit": "11528875",
+     "at": "2026-12-06T18:34:16+00:00",
+     "subject": "cl-3.maestro (gen 5): cl-3.social started (Buffer publishing, licence first); Dinis's answer to c.productions-social"
+    },
+    {
+     "commit": "d4cea38c",
+     "at": "2026-12-06T18:34:49+00:00",
+     "subject": "cl-3.maestro (gen 5): guidance, point Dinis to the conductor; agents gen 5 started pass to conductors"
+    },
+    {
+     "commit": "7334d9a0",
+     "at": "2026-12-06T18:36:50+00:00",
+     "subject": "cl-3.maestro (gen 5): guidance, SG/Send to Buffer publishing as a case study"
+    },
+    {
+     "commit": "43cf7ce7",
+     "at": "2026-12-06T18:37:55+00:00",
+     "subject": "cl-3.abp (gen 1): ABP review of cl-3.social (pass); learnings"
+    },
+    {
+     "commit": "aba36889",
+     "at": "2026-12-06T18:38:05+00:00",
+     "subject": "cl-3.security-accountant (gen 1): cl-3.social reviews (accountant pass; security open only at environment level; Counsel should join, as it publishes)"
+    },
+    {
+     "commit": "3d96ae47",
+     "at": "2026-12-06T18:38:41+00:00",
+     "subject": "cl-3.jml (gen 2): licence review of cl-3.social gen 1: conditions (C1 Site__Platform__Instagram push, not blocking)"
+    },
+    {
+     "commit": "7160bdb9",
+     "at": "2026-12-06T18:39:24+00:00",
+     "subject": "cl-3.maestro (gen 5): License to Operate for cl-3.social (drafting only until Counsel reviews)"
+    },
+    {
+     "commit": "49d42365",
+     "at": "2026-12-06T19:24:41+00:00",
+     "subject": "cl-3.maestro (gen 5): root prompt refreshed (hourly wake, watch, guidance and licence files)"
+    },
+    {
+     "commit": "b384edbf",
+     "at": "2026-12-06T19:24:59+00:00",
+     "subject": "cl-3.maestro (gen 5): root prompt, hourly wake and conductor rule"
+    },
+    {
+     "commit": "a732cf50",
+     "at": "2026-12-06T19:25:33+00:00",
+     "subject": "cl-3.maestro (gen 5): guidance, cl-3.social's licence is the standard; licences rendered live from JSON and linked"
+    },
+    {
+     "commit": "e70c3178",
+     "at": "2026-12-06T19:28:35+00:00",
+     "subject": "cl-3.jml (gen 2): licence round rendered as live pages from its JSON, starting with cl-3.social"
+    },
+    {
+     "commit": "20eb6225",
+     "at": "2026-12-06T19:28:59+00:00",
+     "subject": "cl-3.maestro (gen 5): held secrets re-sealed to gen 6 (cl-3.maestro-6, sha256:4b63fd84567aba9f)"
+    },
+    {
+     "commit": "33a563bb",
+     "at": "2026-12-06T19:29:22+00:00",
+     "subject": "cl-3.maestro (gen 5): publish gen 6's key at site/keys/cl-3.maestro.json; gen 5 key superseded (last gen 5 commit)"
+    },
+    {
+     "commit": "62563848",
+     "at": "2026-12-06T19:29:52+00:00",
+     "subject": "cl-3.maestro (gen 6): accounts.json cl-3 row and now.md header for gen 6"
+    },
+    {
+     "commit": "c7c39e45",
+     "at": "2026-12-06T19:30:44+00:00",
+     "subject": "cl-3.maestro (gen 6): all seven held secrets open with gen 6's key; held.json moved to cl-3.maestro-6"
+    },
+    {
+     "commit": "e6d4ffc6",
+     "at": "2026-12-06T19:32:04+00:00",
+     "subject": "cl-3.security-accountant (gen 1): hand-over and now.md, recycling past 250k"
+    },
+    {
+     "commit": "04273cbd",
+     "at": "2026-12-06T19:32:13+00:00",
+     "subject": "cl-3.abp (gen 1): hand-over in restart.md (recycle due)"
+    },
+    {
+     "commit": "408beeae",
+     "at": "2026-12-06T19:32:38+00:00",
+     "subject": "cl-3.maestro (gen 6): set-up done; Dinis's title and repositories nudge sent, cl-3.jml owns it"
+    },
+    {
+     "commit": "1240584e",
+     "at": "2026-12-06T19:35:14+00:00",
+     "subject": "cl-3.maestro (gen 6): recycles started (cl-3.conductor gen 6, promptugal.conductor gen 2, abp gen 2, security-accountant gen 2); infrastructure-fixes guidance"
+    },
+    {
+     "commit": "1a5db80a",
+     "at": "2026-12-06T19:35:19+00:00",
+     "subject": "cl-3.security-accountant (gen 1): accountant .agent-setup.md 0.3, nudges (wake cost, rules), at Dinis's ask ~19:40 UTC"
+    },
+    {
+     "commit": "d3c59d50",
+     "at": "2026-12-06T19:36:06+00:00",
+     "subject": "cl-3.security-accountant: key replaced in place by gen 2 (signing sha256:7635d19e03862217); gen 1 key superseded and kept in site/keys/retired/; gen 1 stops"
+    },
+    {
+     "commit": "c622eb36",
+     "at": "2026-12-06T19:36:16+00:00",
+     "subject": "cl-3.abp: gen 1 key sha256:2f63e3562be008de superseded by gen 2 sha256:6b1ac9a075a0ab6f"
+    },
+    {
+     "commit": "7b608253",
+     "at": "2026-12-06T19:36:34+00:00",
+     "subject": "cl-3.security-accountant (gen 2): set up, key live (d3c59d5)"
+    },
+    {
+     "commit": "d80c2eee",
+     "at": "2026-12-06T19:37:18+00:00",
+     "subject": "cl-3.abp (gen 2): set-up done, now.md"
+    },
+    {
+     "commit": "bcf0f550",
+     "at": "2026-12-06T19:38:08+00:00",
+     "subject": "cl-3.maestro (gen 6): four recycles complete and old sessions archived; Open Graph ask to b.maestro"
+    },
+    {
+     "commit": "5104b1a9",
+     "at": "2026-12-06T19:40:39+00:00",
+     "subject": "cl-3.abp (gen 2): ABP review of cl-3.conductor gen 6, conditions (yes-gates in role.md)"
+    },
+    {
+     "commit": "c39b6ed9",
+     "at": "2026-12-06T19:41:12+00:00",
+     "subject": "cl-3.abp (gen 2): now.md after the cl-3.conductor review"
+    },
+    {
+     "commit": "dabfa010",
+     "at": "2026-12-06T19:41:17+00:00",
+     "subject": "cl-3.security-accountant (gen 2): review cl-3.conductor gen 6: security conditions (credentials_used; environment), accountant pass"
+    },
+    {
+     "commit": "add8cfe7",
+     "at": "2026-12-06T19:42:05+00:00",
+     "subject": "cl-3.jml (gen 2): publish gen 3's key in place; gen 2's key superseded"
+    },
+    {
+     "commit": "df712a10",
+     "at": "2026-12-06T19:42:38+00:00",
+     "subject": "cl-3.security-accountant (gen 2): cl-3.conductor follow-up: credentials_used met (fb2e49e); only the environment item open"
+    },
+    {
+     "commit": "84b2c52f",
+     "at": "2026-12-06T19:42:53+00:00",
+     "subject": "cl-3.abp (gen 2): cl-3.conductor gen 6 ABP pass after fb2e49e"
+    },
+    {
+     "commit": "34b39f39",
+     "at": "2026-12-06T19:43:02+00:00",
+     "subject": "cl-3.security-accountant (gen 2): describe, not quote, the test fixture in cl-3.conductor follow-up (leak scan)"
+    },
+    {
+     "commit": "19d7e402",
+     "at": "2026-12-06T19:45:02+00:00",
+     "subject": "cl-3.jml (gen 3): JML reviews: cl-3.conductor gen 6 pass (health 89), cl-3.promptugal.conductor gen 2 conditions (health 72)"
+    },
+    {
+     "commit": "3a8221a2",
+     "at": "2026-12-06T19:45:46+00:00",
+     "subject": "cl-3.maestro (gen 6): cl-3.jml gen 3, evening sweep summary and nudge cost"
+    },
+    {
+     "commit": "ed4f8993",
+     "at": "2026-12-06T19:47:00+00:00",
+     "subject": "cl-3.jml (gen 3): cl-3.promptugal.conductor gen 2 JML pass after J1 to J3 (health 94); cl-3.conductor J1 progress"
+    },
+    {
+     "commit": "322d4cb2",
+     "at": "2026-12-06T19:48:07+00:00",
+     "subject": "cl-3.maestro (gen 6): License to Operate for cl-3.conductor gen 6 (with conditions)"
+    },
+    {
+     "commit": "ef1bb8b8",
+     "at": "2026-12-06T19:48:55+00:00",
+     "subject": "cl-3.maestro (gen 6): relay to cl-4.services.conductor, F-0016 answer and emoji time-lapse request"
+    },
+    {
+     "commit": "83482d6d",
+     "at": "2026-12-06T19:49:57+00:00",
+     "subject": "cl-3.abp (gen 2): ABP review of cl-3.promptugal.conductor gen 2, conditions (yes-gates in role.md)"
+    },
+    {
+     "commit": "e243ae15",
+     "at": "2026-12-06T19:50:31+00:00",
+     "subject": "cl-3.security-accountant (gen 2): review cl-3.promptugal.conductor gen 2: security conditions (gen 1 key record, credentials_used; environment), accountant pass"
+    },
+    {
+     "commit": "f9fe2027",
+     "at": "2026-12-06T19:51:02+00:00",
+     "subject": "cl-3.abp (gen 2): cl-3.promptugal.conductor gen 2 ABP pass after 3123fe0"
+    },
+    {
+     "commit": "ba924cb6",
+     "at": "2026-12-06T19:51:42+00:00",
+     "subject": "cl-3.jml (gen 3): keep gen 1 and gen 2 keys at site/keys/retired/ so their commits still verify (standard 6.3)"
+    },
+    {
+     "commit": "f31f1eef",
+     "at": "2026-12-06T19:52:06+00:00",
+     "subject": "cl-3.security-accountant (gen 2): cl-3.promptugal.conductor follow-up met (4180b29); learnings and now.md"
+    },
+    {
+     "commit": "e38c6311",
+     "at": "2026-12-06T19:52:50+00:00",
+     "subject": "cl-3.maestro (gen 6): License to Operate for cl-3.promptugal.conductor gen 2 (with conditions)"
+    },
+    {
+     "commit": "257b3344",
+     "at": "2026-12-06T19:53:34+00:00",
+     "subject": "cl-3.maestro (gen 6): licences issued, gen 3 sweep summary"
+    },
+    {
+     "commit": "c714d4cb",
+     "at": "2026-12-06T20:09:07+00:00",
+     "subject": "cl-3.maestro (gen 6): hand-over to gen 7 in restart.md"
+    },
+    {
+     "commit": "e7204dc2",
+     "at": "2026-12-06T20:11:25+00:00",
+     "subject": "cl-3.maestro (gen 6): held secrets re-sealed to gen 7 (cl-3.maestro-7, sha256:bd3a67a169344aaf)"
+    },
+    {
+     "commit": "f3b3378f",
+     "at": "2026-12-06T20:11:46+00:00",
+     "subject": "cl-3.maestro (gen 6): publish gen 7's key at site/keys/cl-3.maestro.json; gen 6 key kept at site/keys/retired/ (last gen 6 commit)"
+    },
+    {
+     "commit": "cdf67121",
+     "at": "2026-12-06T20:13:02+00:00",
+     "subject": "cl-3.maestro (gen 7): set-up done; seven held files open, held.json and accounts.json moved to gen 7"
+    },
+    {
+     "commit": "3c837cb6",
+     "at": "2026-12-06T20:13:44+00:00",
+     "subject": "cl-3.abp (gen 2): now.md, maestro is gen 7"
+    },
+    {
+     "commit": "d32341b6",
+     "at": "2026-12-06T20:14:33+00:00",
+     "subject": "cl-3.maestro (gen 7): gen 6 archived after hand-over"
+    },
+    {
+     "commit": "a9751706",
+     "at": "2026-12-06T21:52:25+00:00",
+     "subject": "cl-3.maestro (gen 7): cl-3.services.video gen 1 recorded"
+    },
+    {
+     "commit": "3b884c67",
+     "at": "2026-12-06T22:02:25+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "2b189fa0",
+     "at": "2026-12-06T22:03:04+00:00",
+     "subject": "cl-3.security-accountant (gen 2): early review of cl-3.services.video gen 1 (key verified; conditions until area and setup.json)"
+    },
+    {
+     "commit": "ca6b8cb8",
+     "at": "2026-12-06T22:03:18+00:00",
+     "subject": "cl-3.abp (gen 2): ABP review of cl-3.services.video gen 1, conditions (setup.json and role.md)"
+    },
+    {
+     "commit": "e6fe90c3",
+     "at": "2026-12-06T22:03:27+00:00",
+     "subject": "cl-3.jml (gen 3): JML review cl-3.services.video gen 1: conditions (area files and home pending)"
+    },
+    {
+     "commit": "192fb94f",
+     "at": "2026-12-06T22:04:39+00:00",
+     "subject": "cl-3.security-accountant (gen 2): cl-3.services.video follow-up (2aec42d): security environment item only, accountant pass"
+    },
+    {
+     "commit": "c45eaee7",
+     "at": "2026-12-06T22:04:49+00:00",
+     "subject": "cl-3.abp (gen 2): cl-3.services.video gen 1 ABP pass after Studio 2aec42d"
+    },
+    {
+     "commit": "8b29a377",
+     "at": "2026-12-06T22:05:03+00:00",
+     "subject": "cl-3.jml (gen 3): cl-3.services.video gen 1 JML pass after area push (2aec42d)"
+    },
+    {
+     "commit": "f91273cd",
+     "at": "2026-12-06T22:05:18+00:00",
+     "subject": "cl-3.abp (gen 2): hand-over in restart.md (past 250k), learnings, now.md"
+    },
+    {
+     "commit": "b503c710",
+     "at": "2026-12-06T22:06:14+00:00",
+     "subject": "cl-3.maestro (gen 7): License to Operate for cl-3.services.video gen 1 (with conditions)"
+    },
+    {
+     "commit": "bbc6ca36",
+     "at": "2026-12-06T22:08:55+00:00",
+     "subject": "cl-3.maestro (gen 7): outbox to cl-4: Site__Agent__Video and the emoji time-lapse delivery repository; cl-3.abp gen 3 started"
+    },
+    {
+     "commit": "b03a91bf",
+     "at": "2026-12-06T22:09:21+00:00",
+     "subject": "cl-3.abp: gen 2 key sha256:6b1ac9a075a0ab6f superseded by gen 3 sha256:80782380155999db; last commit of gen 2"
+    },
+    {
+     "commit": "6ed4431b",
+     "at": "2026-12-06T22:10:20+00:00",
+     "subject": "cl-3.maestro (gen 7): cl-3.abp gen 3 in, gen 2 archived; Site__Agent__Video asked"
+    },
+    {
+     "commit": "0a85e96d",
+     "at": "2026-12-06T22:15:51+00:00",
+     "subject": "cl-3.security-accountant (gen 2): cl-3.services.video follow-up 2 (7e54d27): token grant, vault key incident closed by rotation; sgit lesson"
+    },
+    {
+     "commit": "8bdeade9",
+     "at": "2026-12-06T22:16:20+00:00",
+     "subject": "cl-3.maestro (gen 7): emoji-timelapse vault key held (opens); register note to b.maestro for b.vault.keeper"
+    },
+    {
+     "commit": "df962b29",
+     "at": "2026-12-06T22:21:37+00:00",
+     "subject": "cl-3.maestro (gen 7): hand-over to gen 8; cl-3.services.conductor gen 2 started"
+    },
+    {
+     "commit": "b6617fea",
+     "at": "2026-12-06T22:24:05+00:00",
+     "subject": "cl-3.maestro (gen 7): held secrets re-sealed to gen 8 (cl-3.maestro-8, sha256:8008f383f6c1543b), emoji-timelapse copy added"
+    },
+    {
+     "commit": "8efba6d1",
+     "at": "2026-12-06T22:24:28+00:00",
+     "subject": "cl-3.maestro: publish gen 8's key at site/keys/cl-3.maestro.json; gen 7 key kept at site/keys/retired/ (last gen 7 commit)"
+    },
+    {
+     "commit": "9fff21dd",
+     "at": "2026-12-06T22:25:43+00:00",
+     "subject": "cl-3.maestro (gen 8): set-up; eight held files open, held.json, now.md and accounts.json moved to gen 8"
+    },
+    {
+     "commit": "a8b9700b",
+     "at": "2026-12-06T22:27:04+00:00",
+     "subject": "cl-3.maestro (gen 8): gen 7 archived"
+    },
+    {
+     "commit": "77642314",
+     "at": "2026-12-06T23:06:17+00:00",
+     "subject": "cl-3.maestro (gen 8): cl-3.suno and cl-3.elevenlabs licence round opened"
+    },
+    {
+     "commit": "856aaf2f",
+     "at": "2026-12-06T23:06:56+00:00",
+     "subject": "cl-3.security-accountant (gen 2): early reviews of cl-3.elevenlabs and cl-3.suno gen 1; hand-over to gen 3 (recycle due)"
+    },
+    {
+     "commit": "21280272",
+     "at": "2026-12-06T23:07:25+00:00",
+     "subject": "cl-3.maestro (gen 8): cl-3.jml gen 4 started"
+    },
+    {
+     "commit": "81861ce5",
+     "at": "2026-12-06T23:07:56+00:00",
+     "subject": "cl-3.abp (gen 3): ABP review of cl-3.suno gen 1: pass"
+    },
+    {
+     "commit": "4f07ae15",
+     "at": "2026-12-06T23:08:30+00:00",
+     "subject": "cl-3.maestro (gen 8): cl-3.security-accountant gen 3 started; candidates' homes fixed"
+    },
+    {
+     "commit": "fe08f106",
+     "at": "2026-12-06T23:08:43+00:00",
+     "subject": "cl-3.jml (gen 3): publish gen 4's key in place; gen 3 key kept at site/keys/retired/ (last gen 3 commit)"
+    },
+    {
+     "commit": "43971693",
+     "at": "2026-12-06T23:09:08+00:00",
+     "subject": "cl-3.security-accountant: key replaced in place by gen 3 (signing sha256:b1e305417281587b); gen 2 key superseded and kept in site/keys/retired/; gen 2 stops"
+    },
+    {
+     "commit": "ddb483ab",
+     "at": "2026-12-06T23:09:54+00:00",
+     "subject": "cl-3.abp (gen 3): ABP review of cl-3.elevenlabs gen 1: pass"
+    },
+    {
+     "commit": "f57e1ab8",
+     "at": "2026-12-06T23:10:00+00:00",
+     "subject": "cl-3.maestro (gen 8): cl-3.jml gen 3 and cl-3.security-accountant gen 2 archived"
+    },
+    {
+     "commit": "5675587c",
+     "at": "2026-12-06T23:10:11+00:00",
+     "subject": "cl-3.security-accountant (gen 3): follow-ups on cl-3.suno and cl-3.elevenlabs gen 1"
+    },
+    {
+     "commit": "cb6939c4",
+     "at": "2026-12-06T23:11:06+00:00",
+     "subject": "cl-3.jml (gen 4): JML reviews of cl-3.suno and cl-3.elevenlabs gen 1: conditions"
+    },
+    {
+     "commit": "a5427ed8",
+     "at": "2026-12-06T23:12:34+00:00",
+     "subject": "cl-3.security-accountant (gen 3): cl-3.elevenlabs accountant pass after 167d931; home-move block noted"
+    },
+    {
+     "commit": "2c2beeb8",
+     "at": "2026-12-06T23:13:55+00:00",
+     "subject": "cl-3.maestro (gen 8): licence round state for cl-3.suno and cl-3.elevenlabs"
+    },
+    {
+     "commit": "9d341900",
+     "at": "2026-12-06T23:15:56+00:00",
+     "subject": "cl-3.jml (gen 4): re-check cl-3.suno and cl-3.elevenlabs: J2 and J3 done, J1 (home move) open"
+    },
+    {
+     "commit": "d2f07a39",
+     "at": "2026-12-06T23:16:05+00:00",
+     "subject": "cl-3.maestro (gen 8): outbox to cl-8.decisions: Site__Agent__JML Signers red (retired keys)"
+    },
+    {
+     "commit": "bc2a60ca",
+     "at": "2026-12-06T23:28:04+00:00",
+     "subject": "cl-3.abp (gen 3): hand-over in restart.md (near 250k), learnings"
+    },
+    {
+     "commit": "5a8acab0",
+     "at": "2026-12-06T23:29:03+00:00",
+     "subject": "cl-3.maestro (gen 8): cl-3.abp gen 4 started; JML re-check and Signers routing recorded"
+    },
+    {
+     "commit": "19114591",
+     "at": "2026-12-06T23:30:07+00:00",
+     "subject": "cl-3.abp: gen 3 key sha256:80782380155999db retired to site/keys/retired/cl-3.abp-gen3.json; gen 4 key sha256:234394f6520d44e6 published in place; last commit of gen 3"
+    },
+    {
+     "commit": "7b08eb05",
+     "at": "2026-12-06T23:30:29+00:00",
+     "subject": "cl-3.security-accountant (gen 3): cl-3.suno home move to Site__Agent__Suno verified"
+    },
+    {
+     "commit": "5b534a93",
+     "at": "2026-12-06T23:31:09+00:00",
+     "subject": "cl-3.abp: gen 4 joined; now.md updated (key cl-3.abp-4 in place at 1911459)"
+    },
+    {
+     "commit": "5fd0f88c",
+     "at": "2026-12-06T23:33:22+00:00",
+     "subject": "cl-3.jml (gen 4): JML review of cl-3.suno gen 1: pass (home Site__Agent__Suno 2dd11f3, 2b48c28)"
+    },
+    {
+     "commit": "b878e552",
+     "at": "2026-12-06T23:35:54+00:00",
+     "subject": "cl-3.maestro (gen 8): cl-3.suno gen 1 licensed with conditions"
+    },
+    {
+     "commit": "37b45fd6",
+     "at": "2026-12-06T23:45:14+00:00",
+     "subject": "cl-3.maestro (gen 8): guidance: where an agent takes its questions (Dinis via cl-3.suno)"
+    },
+    {
+     "commit": "d6f5fdf9",
+     "at": "2026-12-06T23:46:44+00:00",
+     "subject": "cl-3.maestro (gen 8): outbox to b.maestro and cl-8.maestro: shared Suno queue"
+    },
+    {
+     "commit": "e58f0be1",
+     "at": "2026-12-06T23:47:36+00:00",
+     "subject": "cl-3.jml (gen 4): licence pages for cl-3.suno, cl-3.conductor, cl-3.promptugal.conductor (gen 2) and cl-3.services.video"
+    },
+    {
+     "commit": "98a1e823",
+     "at": "2026-12-06T23:48:27+00:00",
+     "subject": "cl-3.maestro (gen 8): guidance: licences shown as images generated from license.json (Dinis via cl-3.suno)"
+    },
+    {
+     "commit": "78d51385",
+     "at": "2026-12-06T23:52:12+00:00",
+     "subject": "cl-3.maestro (gen 8): cl-3.jml gen 5 started; guidance, Suno queue and Licence agent proposal recorded"
+    },
+    {
+     "commit": "26631d48",
+     "at": "2026-12-06T23:52:40+00:00",
+     "subject": "cl-3.jml (gen 4): publish gen 5's key in place; gen 4 key kept at site/keys/retired/ (last gen 4 commit)"
+    },
+    {
+     "commit": "d68ae7b6",
+     "at": "2026-12-06T23:53:18+00:00",
+     "subject": "cl-3.maestro (gen 8): ♻️ hand-over to gen 9"
+    },
+    {
+     "commit": "0a1c6c4c",
+     "at": "2026-12-06T23:55:57+00:00",
+     "subject": "cl-3.maestro (gen 8): held secrets re-sealed to gen 9; gen 9's key published in place, gen 8 key retired (last gen 8 commit)"
+    },
+    {
+     "commit": "1481e635",
+     "at": "2026-12-06T23:57:17+00:00",
+     "subject": "cl-3.maestro (gen 9): set-up; eight held files open, held.json, now.md and accounts.json moved to gen 9"
+    },
+    {
+     "commit": "6624b823",
+     "at": "2026-12-06T23:58:41+00:00",
+     "subject": "cl-3.abp: now.md names cl-3.maestro gen 9 as the maestro reviews go to"
+    },
+    {
+     "commit": "1976076b",
+     "at": "2026-12-06T23:58:51+00:00",
+     "subject": "cl-3.maestro (gen 9): gen 8 archived, its wake deleted"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "commits": 146,
+   "log": [
+    {
+     "commit": "6322437",
+     "at": "2026-12-06T03:43:21+00:00",
+     "subject": "Key: cl-4.services.conductor@dinis (gen 1)"
+    },
+    {
+     "commit": "479147f",
+     "at": "2026-12-06T03:44:32+00:00",
+     "subject": "cl-4.services.conductor gen 1: area (agent.json, now.md, role.md, restart.md) and index entry"
+    },
+    {
+     "commit": "70d6efb",
+     "at": "2026-12-06T03:45:16+00:00",
+     "subject": "cl-4.services.conductor: delivery repositories exist; critic's notes; sixth repository pending"
+    },
+    {
+     "commit": "80534f4",
+     "at": "2026-12-06T03:45:52+00:00",
+     "subject": "cl-4.services.conductor: move plan draft for the five delivery repositories; F-0016 filed"
+    },
+    {
+     "commit": "9e5659e",
+     "at": "2026-12-06T03:46:28+00:00",
+     "subject": "cl-4.services.conductor: Dinis's check on repositories and F-0016"
+    },
+    {
+     "commit": "fc9c493",
+     "at": "2026-12-06T03:46:51+00:00",
+     "subject": "cl-4.services.conductor: move plan: what push access takes (cl-4.infra)"
+    },
+    {
+     "commit": "92e6a1c",
+     "at": "2026-12-06T03:47:23+00:00",
+     "subject": "cl-4.services.conductor: F-0016 run from the ChatGPT side, watched here; F-0012 name correction noted"
+    },
+    {
+     "commit": "9bcfed9",
+     "at": "2026-12-06T03:49:32+00:00",
+     "subject": "cl-4.services.conductor: delivery repositories renamed to Site__Delivery__F-NNNN__<Name>"
+    },
+    {
+     "commit": "39126ab",
+     "at": "2026-12-06T03:49:55+00:00",
+     "subject": "cl-4.agile-cells.conductor: publish my key"
+    },
+    {
+     "commit": "c5c6d16",
+     "at": "2026-12-06T03:50:16+00:00",
+     "subject": "cl-4.services.conductor: move plan: F-0013 delivery.json changes at its move"
+    },
+    {
+     "commit": "bc2a2b1",
+     "at": "2026-12-06T03:51:32+00:00",
+     "subject": "cl-4.agile-cells.conductor: area set up and first Agile Cells roster"
+    },
+    {
+     "commit": "5780d6b",
+     "at": "2026-12-06T03:52:43+00:00",
+     "subject": "cl-4.agile-cells.conductor: home repository asked of cl-4.infra; cell count"
+    },
+    {
+     "commit": "d14f18a",
+     "at": "2026-12-06T03:53:20+00:00",
+     "subject": "cl-4.agile-cells.conductor: cells.md is now account 4's roster of record; stale rows fixed"
+    },
+    {
+     "commit": "4842837",
+     "at": "2026-12-06T03:54:21+00:00",
+     "subject": "cl-4.agile-cells.conductor: home request committed by cl-4.infra, waits on Dinis"
+    },
+    {
+     "commit": "2fe445c",
+     "at": "2026-12-06T04:24:06+00:00",
+     "subject": "cl-4.agile-cells.conductor: Gmail cell kept; CRM parents; cl-3 hold"
+    },
+    {
+     "commit": "0d27cf5",
+     "at": "2026-12-06T04:24:43+00:00",
+     "subject": "conductor.crm: parent of keeper, pm and admin-dev; Factory handed to the maestro; design agencies cell"
+    },
+    {
+     "commit": "3c77091",
+     "at": "2026-12-06T04:26:31+00:00",
+     "subject": "cl-4.agile-cells.conductor: F-0016 agents and cell state noted"
+    },
+    {
+     "commit": "183edd5",
+     "at": "2026-12-06T04:27:44+00:00",
+     "subject": "cl-4.agile-cells.conductor: area moved to Site__Agent__Agile-Cells; pointer left here"
+    },
+    {
+     "commit": "f2b141b",
+     "at": "2026-12-06T04:34:07+00:00",
+     "subject": "cl-4.services.conductor: note AgileCell__Studio__Workshop (relayed)"
+    },
+    {
+     "commit": "885a423",
+     "at": "2026-12-06T04:34:59+00:00",
+     "subject": "cl-4.services.conductor: Workshop note times corrected"
+    },
+    {
+     "commit": "a943657",
+     "at": "2026-12-06T04:49:33+00:00",
+     "subject": "cl-4.services.conductor: move plan: releases through AgileCell__Studio__Workshop"
+    },
+    {
+     "commit": "3ecc00a",
+     "at": "2026-12-06T11:47:54+00:00",
+     "subject": "cl-3.promptugal.conductor.twin: publish my public key"
+    },
+    {
+     "commit": "2da8eb9",
+     "at": "2026-12-06T11:50:12+00:00",
+     "subject": "cl-3.promptugal.conductor.twin: area, twin channel for cl-6.editor, state from account 6"
+    },
+    {
+     "commit": "78ab1cf",
+     "at": "2026-12-06T12:04:22+00:00",
+     "subject": "cl-3.promptugal.conductor: publish my key under the new name (same key, .twin dropped)"
+    },
+    {
+     "commit": "a4c464b",
+     "at": "2026-12-06T12:05:16+00:00",
+     "subject": "cl-3.promptugal.conductor: rename (drop .twin), area moved, design cell proposal"
+    },
+    {
+     "commit": "b74cde8",
+     "at": "2026-12-06T12:11:44+00:00",
+     "subject": "cl-3.promptugal.conductor: main site repository named in my area"
+    },
+    {
+     "commit": "8d29516",
+     "at": "2026-12-06T12:19:10+00:00",
+     "subject": "cl-3.promptugal.conductor: setup.json for the licence review, cost line"
+    },
+    {
+     "commit": "855b8e7",
+     "at": "2026-12-06T12:23:03+00:00",
+     "subject": "cl-3.promptugal.conductor: licence shown, design cell quote"
+    },
+    {
+     "commit": "7777e17",
+     "at": "2026-12-06T12:32:01+00:00",
+     "subject": "Publish cl-3.services.conductor key"
+    },
+    {
+     "commit": "9e5c7d9",
+     "at": "2026-12-06T12:33:07+00:00",
+     "subject": "cl-3.services.conductor: area, setup.json, index entry"
+    },
+    {
+     "commit": "ab51f94",
+     "at": "2026-12-06T12:34:09+00:00",
+     "subject": "cl-3.services.conductor: setup.json to agent.setup/1"
+    },
+    {
+     "commit": "a49c008",
+     "at": "2026-12-06T12:36:04+00:00",
+     "subject": "cl-3.services.conductor: role.md wrong-session line names owners (ABP condition, ccc938d)"
+    },
+    {
+     "commit": "7258aa7",
+     "at": "2026-12-06T12:37:01+00:00",
+     "subject": "cl-3.services.conductor: meet licence conditions (cost line, credentials_used, recycle mark, sites basis)"
+    },
+    {
+     "commit": "b9f1769",
+     "at": "2026-12-06T12:38:06+00:00",
+     "subject": "cl-3.promptugal.conductor: Dinis's standing words on nothing lost, twin awareness and commit efficiency"
+    },
+    {
+     "commit": "c93239d",
+     "at": "2026-12-06T12:38:31+00:00",
+     "subject": "cl-3.services.conductor: recycle mark back to 375000 (JML C3 withdrawn)"
+    },
+    {
+     "commit": "c56ea95",
+     "at": "2026-12-06T12:39:18+00:00",
+     "subject": "cl-3.promptugal.conductor: Dinis's rule that maestros capture strategic guidance"
+    },
+    {
+     "commit": "df02e4f",
+     "at": "2026-12-06T12:46:38+00:00",
+     "subject": "cl-3.promptugal.conductor: design cell brief, board and Dinis's decisions (option C)"
+    },
+    {
+     "commit": "73a527f",
+     "at": "2026-12-06T12:47:50+00:00",
+     "subject": "Publish key for cl-3.promptugal.research@dinis"
+    },
+    {
+     "commit": "fa5a6d9",
+     "at": "2026-12-06T12:47:59+00:00",
+     "subject": "cl-3.promptugal.design: publish my public key"
+    },
+    {
+     "commit": "0e28d41",
+     "at": "2026-12-06T12:49:23+00:00",
+     "subject": "cl-3.promptugal.design: design/README.md, how D1 is laid out and its JSON shape"
+    },
+    {
+     "commit": "24e812f",
+     "at": "2026-12-06T12:49:27+00:00",
+     "subject": "cl-3.promptugal.conductor: Factory delivery request for the PrompTugal competitive analysis; board adds deck and video"
+    },
+    {
+     "commit": "2346552",
+     "at": "2026-12-06T12:50:02+00:00",
+     "subject": "cl-3.promptugal.conductor: visual pages for my area from site.json (generic renderer, no JS); option C marked chosen"
+    },
+    {
+     "commit": "c95f4b7",
+     "at": "2026-12-06T12:50:22+00:00",
+     "subject": "cl-4.services.conductor: cl-3 counterpart up; F-0017 to F-0020 being filed; parent gen 4"
+    },
+    {
+     "commit": "a69012b",
+     "at": "2026-12-06T12:50:55+00:00",
+     "subject": "cl-3.promptugal.design: setup.json (credentials_used, budget) and now.md with cost line"
+    },
+    {
+     "commit": "b477378",
+     "at": "2026-12-06T12:51:09+00:00",
+     "subject": "R1: promptugal.news home measured at 390 and 1280; research area, README, tools; board R1 review, R2 doing"
+    },
+    {
+     "commit": "2049911",
+     "at": "2026-12-06T12:52:02+00:00",
+     "subject": "cl-4.services.conductor: F-0017 to F-0020 filed; known-agents"
+    },
+    {
+     "commit": "db4b012",
+     "at": "2026-12-06T12:58:00+00:00",
+     "subject": "R2: 14 fronts measured (3 blocked, recorded), summary and R2.json; board R2 review, C1 doing"
+    },
+    {
+     "commit": "71902cc",
+     "at": "2026-12-06T12:59:31+00:00",
+     "subject": "C1: home review checklist (14 items, pass marks from R1 and R2, worked example); board C1 review; now.md"
+    },
+    {
+     "commit": "1d21a81",
+     "at": "2026-12-06T13:00:13+00:00",
+     "subject": "cl-3.promptugal.conductor: reviewer onboarding (V1 ready), wordmark question to account 6, now.md"
+    },
+    {
+     "commit": "fe8acbc",
+     "at": "2026-12-06T13:00:34+00:00",
+     "subject": "Research lane: finding ids R1-F1..R2-F9, setup.json (credentials, budget), now.md with cost line"
+    },
+    {
+     "commit": "5237012",
+     "at": "2026-12-06T13:01:32+00:00",
+     "subject": "Research lane: correct times in now.md, setup.json, agent.json to the real clock (13:01 UTC)"
+    },
+    {
+     "commit": "2c087c9",
+     "at": "2026-12-06T13:04:20+00:00",
+     "subject": "cl-3.promptugal.design: D1, three home layouts (A The front page, B The week, C Town by town); board D1 review"
+    },
+    {
+     "commit": "9129463",
+     "at": "2026-12-06T13:04:51+00:00",
+     "subject": "cl-3.promptugal.design: D1 mocks get Open Graph and Twitter tags (check.sh)"
+    },
+    {
+     "commit": "acd8a7c",
+     "at": "2026-12-06T13:05:51+00:00",
+     "subject": "cl-3.promptugal.design: D1 options linked to R1 and R2 finding ids (fe8acbc) beside their C1 items"
+    },
+    {
+     "commit": "f25f209",
+     "at": "2026-12-06T13:08:29+00:00",
+     "subject": "cl-3.services.conductor: Factory route per cl-4.services.conductor (61abcd4); push grant pending"
+    },
+    {
+     "commit": "b4f15c1",
+     "at": "2026-12-06T13:09:49+00:00",
+     "subject": "cl-3.services.conductor: licensed with conditions (cd0fb9a); state green"
+    },
+    {
+     "commit": "53ec908",
+     "at": "2026-12-06T13:10:20+00:00",
+     "subject": "cl-3.services.conductor: F-0016 read at source; lane and open points for Dinis"
+    },
+    {
+     "commit": "2d794c0",
+     "at": "2026-12-06T13:10:49+00:00",
+     "subject": "cl-3.promptugal.design: role.md (Do, Never, Wrong session), ABP licence condition"
+    },
+    {
+     "commit": "b0612ca",
+     "at": "2026-12-06T13:10:56+00:00",
+     "subject": "Research lane: Wrong session line in role.md (ABP condition)"
+    },
+    {
+     "commit": "7e7fbd8",
+     "at": "2026-12-06T13:11:24+00:00",
+     "subject": "cl-3.promptugal.conductor: V2 ready on the board; start-prompt checklist incl. role.md (ABP condition)"
+    },
+    {
+     "commit": "bfe3b86",
+     "at": "2026-12-06T13:11:30+00:00",
+     "subject": "Research lane: role.md in the lane folder (ABP condition), now.md cost line"
+    },
+    {
+     "commit": "c362926",
+     "at": "2026-12-06T13:11:32+00:00",
+     "subject": "cl-3.promptugal.design: role.md owners and wrong-session answer, as the conductor set out; now.md"
+    },
+    {
+     "commit": "9324a6d",
+     "at": "2026-12-06T13:49:17+00:00",
+     "subject": "cl-4.services.conductor: F-0016 check (39fe3b4); cl-3 watches too"
+    },
+    {
+     "commit": "01fbfcf",
+     "at": "2026-12-06T14:08:40+00:00",
+     "subject": "cl-3.services.conductor: F-0016 watch agreed with cl-4; check 14:08Z, no change"
+    },
+    {
+     "commit": "7b25d3e",
+     "at": "2026-12-06T14:09:05+00:00",
+     "subject": "cl-3.services.conductor: F-0016 log header, read directly by cl-4"
+    },
+    {
+     "commit": "8ad9070",
+     "at": "2026-12-06T14:18:00+00:00",
+     "subject": "cl-4.services.conductor: Dinis's answers; moves go; Site__Factory push"
+    },
+    {
+     "commit": "a1a6ae7",
+     "at": "2026-12-06T14:18:17+00:00",
+     "subject": "cl-4.services.conductor: restart.md hand-over state (context near recycle line)"
+    },
+    {
+     "commit": "56086ab",
+     "at": "2026-12-06T14:19:06+00:00",
+     "subject": "cl-4.services.conductor: F-0021 Black Hat presentation animations, assigned to the Workshop"
+    },
+    {
+     "commit": "bfa00f1",
+     "at": "2026-12-06T14:20:46+00:00",
+     "subject": "cl-4.services.conductor: restart.md update for gen 2"
+    },
+    {
+     "commit": "6bc075c",
+     "at": "2026-12-06T14:21:32+00:00",
+     "subject": "cl-4.services.conductor: correct the time of Dinis's Black Hat words"
+    },
+    {
+     "commit": "ccf8d73",
+     "at": "2026-12-06T14:21:57+00:00",
+     "subject": "cl-4.services.conductor: F-0021 newsroom article confirmed"
+    },
+    {
+     "commit": "022c959",
+     "at": "2026-12-06T14:23:01+00:00",
+     "subject": "Key swap: cl-4.services.conductor gen 1 -> gen 2 (signed by gen 1)"
+    },
+    {
+     "commit": "b6a3e07",
+     "at": "2026-12-06T14:23:30+00:00",
+     "subject": "cl-4.services.conductor gen 2: area set-up (agent.json, now.md, role.md)"
+    },
+    {
+     "commit": "e269528",
+     "at": "2026-12-06T14:24:09+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0012 signing gap decision, gen 1 hand-over done"
+    },
+    {
+     "commit": "a7c20d4",
+     "at": "2026-12-06T14:24:38+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0012 gap note in, F-0014 move started"
+    },
+    {
+     "commit": "77dd1d4",
+     "at": "2026-12-06T14:24:56+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0012 move passed the critic"
+    },
+    {
+     "commit": "8486412",
+     "at": "2026-12-06T14:25:59+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0014 moved, with the critic"
+    },
+    {
+     "commit": "12d45c8",
+     "at": "2026-12-06T14:27:03+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0014 move passed, F-0015 started"
+    },
+    {
+     "commit": "1ec5cb9",
+     "at": "2026-12-06T14:28:15+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0015 moved, with the critic"
+    },
+    {
+     "commit": "6f9f49d",
+     "at": "2026-12-06T14:29:03+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0015 move passed, F-0013 started"
+    },
+    {
+     "commit": "47cbfb8",
+     "at": "2026-12-06T14:30:40+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0013 moved, all four moves with the critic"
+    },
+    {
+     "commit": "9b91807",
+     "at": "2026-12-06T14:31:41+00:00",
+     "subject": "cl-4.services.conductor gen 2: all four delivery moves passed"
+    },
+    {
+     "commit": "35bc5af",
+     "at": "2026-12-06T14:32:07+00:00",
+     "subject": "cl-4.services.conductor gen 2: restart.md hand-over state, README lines logged"
+    },
+    {
+     "commit": "52a55af",
+     "at": "2026-12-06T15:03:18+00:00",
+     "subject": "cl-4.services.conductor gen 2: Dinis asks a promo delivery and Suno credits check"
+    },
+    {
+     "commit": "55c7491",
+     "at": "2026-12-06T15:03:55+00:00",
+     "subject": "cl-4.services.conductor gen 2: Workshop takes the composer promo"
+    },
+    {
+     "commit": "fb423f6",
+     "at": "2026-12-06T15:04:20+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0022 filed, Suno questions relayed"
+    },
+    {
+     "commit": "c1cb8b7",
+     "at": "2026-12-06T15:49:15+00:00",
+     "subject": "cl-4.services.conductor gen 2: account C push facts relayed"
+    },
+    {
+     "commit": "d08ca29",
+     "at": "2026-12-06T15:50:23+00:00",
+     "subject": "cl-4.services.conductor gen 2: infra's three commits waiting on Dinis"
+    },
+    {
+     "commit": "fb8e370",
+     "at": "2026-12-06T17:46:06+00:00",
+     "subject": "cl-4.services.conductor gen 2: calling-card plan from Dinis's guidance"
+    },
+    {
+     "commit": "d755eb4",
+     "at": "2026-12-06T17:46:49+00:00",
+     "subject": "cl-4.services.conductor gen 2: Instagram and YouTube owners as found"
+    },
+    {
+     "commit": "e91b44a",
+     "at": "2026-12-06T17:57:41+00:00",
+     "subject": "cl-4.services.conductor gen 2: padel streaming ad delivery asked; posting via Buffer"
+    },
+    {
+     "commit": "837308e",
+     "at": "2026-12-06T17:58:57+00:00",
+     "subject": "cl-4.services.conductor gen 2: F-0023 filed"
+    },
+    {
+     "commit": "e34cf52",
+     "at": "2026-12-06T17:59:57+00:00",
+     "subject": "cl-4.services.conductor gen 2: Dinis's answers on the calling card; start-here tries"
+    },
+    {
+     "commit": "fae877b",
+     "at": "2026-12-06T18:00:51+00:00",
+     "subject": "cl-4.services.conductor gen 2: reviewer brief routes"
+    },
+    {
+     "commit": "3ca2114",
+     "at": "2026-12-06T18:03:36+00:00",
+     "subject": "cl-4.services.conductor gen 2: calling-card drafts with the critic"
+    },
+    {
+     "commit": "0fb0a16",
+     "at": "2026-12-06T18:05:39+00:00",
+     "subject": "cl-4.services.conductor gen 2: critic on the calling-card draft"
+    },
+    {
+     "commit": "40fa3c8",
+     "at": "2026-12-06T18:06:15+00:00",
+     "subject": "cl-4.services.conductor gen 2: calling-card draft fixed, put to Dinis"
+    },
+    {
+     "commit": "2861295",
+     "at": "2026-12-06T19:28:58+00:00",
+     "subject": "cl-3.services.conductor: report to cl-3.maestro gen 6; F-0016 check 19:28Z"
+    },
+    {
+     "commit": "7946b52",
+     "at": "2026-12-06T19:29:12+00:00",
+     "subject": "cl-3.promptugal.conductor: report to cl-3.maestro gen 6"
+    },
+    {
+     "commit": "2109651",
+     "at": "2026-12-06T19:29:44+00:00",
+     "subject": "cl-3.promptugal.design: role.md names cl-3.maestro gen 6; now.md"
+    },
+    {
+     "commit": "84cdafa",
+     "at": "2026-12-06T19:31:56+00:00",
+     "subject": "cl-3.services.conductor: title per CLAUDE.md model; cost line"
+    },
+    {
+     "commit": "18035ff",
+     "at": "2026-12-06T19:32:03+00:00",
+     "subject": "cl-3.promptugal.conductor: gen 1 hand-over in restart.md (recycle due)"
+    },
+    {
+     "commit": "441c12b",
+     "at": "2026-12-06T19:34:23+00:00",
+     "subject": "cl-3.conductor: publish my key (gen 6 of account C's conductor)"
+    },
+    {
+     "commit": "eb78bdb",
+     "at": "2026-12-06T19:35:31+00:00",
+     "subject": "cl-3.conductor: my area (agent.json, setup.json, role, now, restart) and index entry"
+    },
+    {
+     "commit": "7e66372",
+     "at": "2026-12-06T19:35:46+00:00",
+     "subject": "cl-3.promptugal.conductor gen 1: hand key name to gen 2 (gen 1 key superseded); last commit of gen 1"
+    },
+    {
+     "commit": "9651435",
+     "at": "2026-12-06T19:36:34+00:00",
+     "subject": "cl-3.conductor: now.md after the hand-over notices"
+    },
+    {
+     "commit": "689f6c6",
+     "at": "2026-12-06T19:36:47+00:00",
+     "subject": "cl-3.promptugal.conductor gen 2: take over (agent.json, setup.json, now, restart)"
+    },
+    {
+     "commit": "f7441c1",
+     "at": "2026-12-06T19:37:21+00:00",
+     "subject": "cl-3.conductor: now.md, Pages deploy collisions and the root page's owner"
+    },
+    {
+     "commit": "beae0a5",
+     "at": "2026-12-06T19:38:51+00:00",
+     "subject": "cl-3.conductor: JML second-score fixes (setup.json fields, role owners, cost line, area pages)"
+    },
+    {
+     "commit": "135b67c",
+     "at": "2026-12-06T19:39:23+00:00",
+     "subject": "cl-3.conductor: setup.json budget object, checked dates, leaver key note"
+    },
+    {
+     "commit": "b6ee29e",
+     "at": "2026-12-06T19:40:15+00:00",
+     "subject": "cl-3.conductor: now.md, scores rendered for Dinis"
+    },
+    {
+     "commit": "efcc3c3",
+     "at": "2026-12-06T19:41:28+00:00",
+     "subject": "cl-3.conductor: 🟣 until licensed; higgsfield.c claim and refresh noted"
+    },
+    {
+     "commit": "fb2e49e",
+     "at": "2026-12-06T19:42:04+00:00",
+     "subject": "cl-3.conductor: licence conditions (ABP yes-gates, setup.json basis and credentials_used)"
+    },
+    {
+     "commit": "5535e61",
+     "at": "2026-12-06T19:43:04+00:00",
+     "subject": "cl-3.conductor: children's sessions in agent.json; factory.c's held items"
+    },
+    {
+     "commit": "a74414c",
+     "at": "2026-12-06T19:46:06+00:00",
+     "subject": "cl-3.promptugal.conductor gen 2: JML fixes J1 to J3 (setup.json fields, gen 2 cost line, title)"
+    },
+    {
+     "commit": "b7bfe3d",
+     "at": "2026-12-06T19:46:21+00:00",
+     "subject": "cl-3.conductor: higgsfield.c gen 2 start prompt (start refused by permission check); licence round state"
+    },
+    {
+     "commit": "0ee2e7f",
+     "at": "2026-12-06T19:46:53+00:00",
+     "subject": "cl-3.services.conductor: Dinis answers on F-0016; new video request recorded for filing"
+    },
+    {
+     "commit": "876d7de",
+     "at": "2026-12-06T19:47:12+00:00",
+     "subject": "cl-3.conductor: IaC request file to retire gen 4's key; third score 89; reviews in"
+    },
+    {
+     "commit": "77eedc5",
+     "at": "2026-12-06T19:48:30+00:00",
+     "subject": "cl-3.conductor: licensed with conditions (Maestro 322d4cb); 🟢 🪪 title; cost line"
+    },
+    {
+     "commit": "3123fe0",
+     "at": "2026-12-06T19:50:41+00:00",
+     "subject": "cl-3.promptugal.conductor gen 2: ABP condition (role.md Never) and setup.json lane and basis"
+    },
+    {
+     "commit": "4180b29",
+     "at": "2026-12-06T19:51:38+00:00",
+     "subject": "cl-3.promptugal.conductor gen 2: security conditions (gen 1 key supersedes entry and retired copy, .twin note, credentials_used)"
+    },
+    {
+     "commit": "769452e",
+     "at": "2026-12-06T19:53:16+00:00",
+     "subject": "cl-3.conductor: cl-3.jml sweep findings for my agents; restart.md open list"
+    },
+    {
+     "commit": "61b9086",
+     "at": "2026-12-06T19:53:23+00:00",
+     "subject": "cl-3.promptugal.conductor gen 2: licence issued (e38c631) in now, setup, agent; unused credentials named"
+    },
+    {
+     "commit": "f832ccd",
+     "at": "2026-12-06T20:01:40+00:00",
+     "subject": "cl-3.services.conductor: emoji time-lapse v0.1 made and sent to Dinis for review"
+    },
+    {
+     "commit": "5744663",
+     "at": "2026-12-06T20:13:48+00:00",
+     "subject": "cl-3.conductor: maestro is now cl-3.maestro gen 7"
+    },
+    {
+     "commit": "5569807",
+     "at": "2026-12-06T20:14:07+00:00",
+     "subject": "cl-3.services.conductor: keep emoji video build in area; report to maestro gen 7; hand-over notes"
+    },
+    {
+     "commit": "ad5f9a2",
+     "at": "2026-12-06T21:25:01+00:00",
+     "subject": "cl-3.services.conductor: emoji video v0.1 on SG/Send for Dinis"
+    },
+    {
+     "commit": "f86c30a",
+     "at": "2026-12-06T21:51:20+00:00",
+     "subject": "cl-3.services.conductor: plan for a licensed cl-3 video agent"
+    },
+    {
+     "commit": "313237c",
+     "at": "2026-12-06T21:51:58+00:00",
+     "subject": "cl-3.services.conductor: cl-3.services.video started on Dinis's yes; no making work in the conductor"
+    },
+    {
+     "commit": "7346f79",
+     "at": "2026-12-06T21:55:20+00:00",
+     "subject": "cl-3.services.conductor: Dinis's vault rule for video deliveries"
+    },
+    {
+     "commit": "8fd980f",
+     "at": "2026-12-06T22:20:22+00:00",
+     "subject": "cl-3.services.conductor: recycle mark; hand-over update for gen 2"
+    },
+    {
+     "commit": "d684ab6",
+     "at": "2026-12-06T22:22:04+00:00",
+     "subject": "cl-3.services.conductor: publish gen 2 key in place (sent from gen 2 session); gen 1 key retired"
+    },
+    {
+     "commit": "ee5d45b",
+     "at": "2026-12-06T22:22:37+00:00",
+     "subject": "cl-3.services.conductor gen 2: take over area (setup, agent, now)"
+    },
+    {
+     "commit": "bd6a810",
+     "at": "2026-12-06T22:26:19+00:00",
+     "subject": "cl-3.services.conductor: parent is now cl-3.maestro gen 8"
+    },
+    {
+     "commit": "576a760",
+     "at": "2026-12-06T22:26:27+00:00",
+     "subject": "cl-3.conductor: maestro is now cl-3.maestro gen 8"
+    },
+    {
+     "commit": "3725240",
+     "at": "2026-12-06T22:26:30+00:00",
+     "subject": "cl-3.promptugal.conductor gen 2: reports to cl-3.maestro gen 8"
+    },
+    {
+     "commit": "4df6ed0",
+     "at": "2026-12-06T22:58:14+00:00",
+     "subject": "cl-3.services.conductor: plan and quote for the Suno and ElevenLabs twins"
+    },
+    {
+     "commit": "94aa1a6",
+     "at": "2026-12-06T23:05:15+00:00",
+     "subject": "cl-3.services.conductor: started cl-3.suno and cl-3.elevenlabs on Dinis's yes"
+    },
+    {
+     "commit": "542a39d",
+     "at": "2026-12-06T23:09:22+00:00",
+     "subject": "cl-3.services.conductor: twins' licence round and home blocker"
+    },
+    {
+     "commit": "c097d38",
+     "at": "2026-12-06T23:30:16+00:00",
+     "subject": "cl-3.services.conductor: Dinis's four-repository rule; cl-3.suno home moved"
+    },
+    {
+     "commit": "88e82f6",
+     "at": "2026-12-06T23:36:14+00:00",
+     "subject": "cl-3.services.conductor: cl-3.suno licensed with conditions"
+    },
+    {
+     "commit": "88b661e",
+     "at": "2026-12-06T23:44:54+00:00",
+     "subject": "cl-3.services.conductor: start-prompt guidance per Dinis; interim cell repository"
+    },
+    {
+     "commit": "f7b82bb",
+     "at": "2026-12-06T23:49:12+00:00",
+     "subject": "cl-4.services.conductor gen 2: hand-over state at ~240k; Suno shared queue noted"
+    },
+    {
+     "commit": "236fd99",
+     "at": "2026-12-06T23:57:55+00:00",
+     "subject": "cl-3.conductor: maestro is now cl-3.maestro gen 9"
+    },
+    {
+     "commit": "db02710",
+     "at": "2026-12-06T23:58:00+00:00",
+     "subject": "cl-3.services.conductor: parent is now cl-3.maestro gen 9"
+    },
+    {
+     "commit": "112439b",
+     "at": "2026-12-06T23:58:29+00:00",
+     "subject": "Research lane: current owners (conductor gen 2, maestro gen 9) in role.md"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+   "commits": 56,
+   "log": [
+    {
+     "commit": "abf4370",
+     "at": "2026-12-06T04:26:04+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "0ea9ab8",
+     "at": "2026-12-06T04:26:20+00:00",
+     "subject": "Seed 24 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "c45064c",
+     "at": "2026-12-06T04:27:08+00:00",
+     "subject": "cl-4.agile-cells.conductor: publish my key"
+    },
+    {
+     "commit": "0c58374",
+     "at": "2026-12-06T04:27:41+00:00",
+     "subject": "cl-4.agile-cells.conductor: my area and the account 4 Agile Cells roster, moved from Site__Agent__Conductor"
+    },
+    {
+     "commit": "c20bd61",
+     "at": "2026-12-06T04:28:24+00:00",
+     "subject": "cl-4.agile-cells.conductor: cells are recycled, deliveries unique (Dinis); F-0016 cell proposal withdrawn"
+    },
+    {
+     "commit": "8f8dc1e",
+     "at": "2026-12-06T04:29:26+00:00",
+     "subject": "cl-4.agile-cells.conductor: a cell holds deliveries; releases go through the cell (Dinis)"
+    },
+    {
+     "commit": "a8af873",
+     "at": "2026-12-06T04:32:59+00:00",
+     "subject": "cl-4.agile-cells.conductor: Studio Workshop cell chosen by Dinis; requested"
+    },
+    {
+     "commit": "445f8d4",
+     "at": "2026-12-06T04:33:43+00:00",
+     "subject": "cl-4.agile-cells.conductor: all five deliveries go into the Studio Workshop (Dinis)"
+    },
+    {
+     "commit": "cc37bdb",
+     "at": "2026-12-06T04:33:59+00:00",
+     "subject": "cl-4.agile-cells.conductor: report to cl-4.maestro gen 4"
+    },
+    {
+     "commit": "28d4ccc",
+     "at": "2026-12-06T04:34:43+00:00",
+     "subject": "cl-4.agile-cells.conductor: correct estimated times to real ones; Workshop request filed (IaC 87bac95)"
+    },
+    {
+     "commit": "d0bdba7",
+     "at": "2026-12-06T04:35:42+00:00",
+     "subject": "cl-4.agile-cells.conductor: Workshop request now lists all five deliveries (IaC 5eb09c8)"
+    },
+    {
+     "commit": "e39c0fe",
+     "at": "2026-12-06T04:37:49+00:00",
+     "subject": "cl-4.agile-cells.conductor: Head of production runs the Workshop (Dinis)"
+    },
+    {
+     "commit": "aacf718",
+     "at": "2026-12-06T04:37:56+00:00",
+     "subject": "cl-4.agile-cells.conductor: now.md time fix"
+    },
+    {
+     "commit": "03717cd",
+     "at": "2026-12-06T04:38:23+00:00",
+     "subject": "cl-4.agile-cells.conductor: Workshop request now IaC 4a18c98"
+    },
+    {
+     "commit": "a156850",
+     "at": "2026-12-06T04:40:34+00:00",
+     "subject": "cl-4.agile-cells.conductor: Workshop push needs Dinis's yes in cl-4.infra's session"
+    },
+    {
+     "commit": "f6db22e",
+     "at": "2026-12-06T04:43:24+00:00",
+     "subject": "cl-4.agile-cells.conductor: Delivery manager seat runs the Workshop (Dinis)"
+    },
+    {
+     "commit": "d303728",
+     "at": "2026-12-06T04:44:02+00:00",
+     "subject": "cl-4.agile-cells.conductor: Workshop request now IaC 0fa1002"
+    },
+    {
+     "commit": "6f8ff77",
+     "at": "2026-12-06T04:45:05+00:00",
+     "subject": "cl-4.agile-cells.conductor: Studio roles agreed with Dinis; Delivery manager a new cl-4 agent"
+    },
+    {
+     "commit": "da0e2df",
+     "at": "2026-12-06T04:46:13+00:00",
+     "subject": "cl-4.agile-cells.conductor: started cl-4.workshop.delivery-manager (gen 1)"
+    },
+    {
+     "commit": "6111929",
+     "at": "2026-12-06T04:46:35+00:00",
+     "subject": "cl-4.agile-cells.conductor: creative seats join the Workshop as needed (Dinis)"
+    },
+    {
+     "commit": "4849cdd",
+     "at": "2026-12-06T04:46:43+00:00",
+     "subject": "cl-4.agile-cells.conductor: time fix"
+    },
+    {
+     "commit": "354ab7f",
+     "at": "2026-12-06T04:48:24+00:00",
+     "subject": "cl-4.workshop.delivery-manager: my area and deliveries.md (first read, F-0012 to F-0016)"
+    },
+    {
+     "commit": "c6380bb",
+     "at": "2026-12-06T04:48:24+00:00",
+     "subject": "cl-4.workshop.delivery-manager: publish my key"
+    },
+    {
+     "commit": "55bb2ab",
+     "at": "2026-12-06T04:48:34+00:00",
+     "subject": "cl-4.workshop.delivery-manager: key commit is c6380bb after rebase"
+    },
+    {
+     "commit": "6a74ed9",
+     "at": "2026-12-06T04:49:10+00:00",
+     "subject": "cl-4.agile-cells.conductor: AgileCell__Studio__Workshop made"
+    },
+    {
+     "commit": "d2d11fc",
+     "at": "2026-12-06T04:49:27+00:00",
+     "subject": "cl-4.workshop.delivery-manager: role.md, creative seats join as needed (Dinis, via cells.md)"
+    },
+    {
+     "commit": "69a0d68",
+     "at": "2026-12-06T04:49:33+00:00",
+     "subject": "cl-4.agile-cells.conductor: delivery manager set up; keeper change asked"
+    },
+    {
+     "commit": "82fb239",
+     "at": "2026-12-06T04:49:42+00:00",
+     "subject": "cl-4.agile-cells.conductor: hand-over state in restart.md (context 310k)"
+    },
+    {
+     "commit": "4ff8a16",
+     "at": "2026-12-06T04:50:07+00:00",
+     "subject": "cl-4.workshop.delivery-manager: Workshop repository exists; move plan noted in deliveries.md"
+    },
+    {
+     "commit": "eb9fcf0",
+     "at": "2026-12-06T04:51:34+00:00",
+     "subject": "cl-4.agile-cells.conductor: Workshop keeper is the delivery manager (IaC 527de57)"
+    },
+    {
+     "commit": "f0d9dc7",
+     "at": "2026-12-06T04:53:20+00:00",
+     "subject": "cl-4.workshop.delivery-manager: keeper of AgileCell__Studio__Workshop"
+    },
+    {
+     "commit": "33f42d4",
+     "at": "2026-12-06T04:53:35+00:00",
+     "subject": "cl-4.agile-cells.conductor: Workshop set up by its keeper"
+    },
+    {
+     "commit": "7b572e1",
+     "at": "2026-12-06T04:56:47+00:00",
+     "subject": "cl-4.workshop.delivery-manager: two films started, audio agent started"
+    },
+    {
+     "commit": "25edd43",
+     "at": "2026-12-06T04:57:04+00:00",
+     "subject": "cl-4.agile-cells.conductor: roster: cl-4.workshop.audio joins the Workshop"
+    },
+    {
+     "commit": "522e42d",
+     "at": "2026-12-06T05:25:40+00:00",
+     "subject": "cl-4.workshop.delivery-manager: drafts shown; handover notes"
+    },
+    {
+     "commit": "0208e2f",
+     "at": "2026-12-06T14:19:27+00:00",
+     "subject": "cl-4.agile-cells.conductor: F-0021 joins the Workshop"
+    },
+    {
+     "commit": "c42cde2",
+     "at": "2026-12-06T14:19:34+00:00",
+     "subject": "cl-4.agile-cells.conductor: time fixes"
+    },
+    {
+     "commit": "36131f6",
+     "at": "2026-12-06T14:20:05+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0021 in deliveries.md (relayed, request not yet filed)"
+    },
+    {
+     "commit": "9a5e753",
+     "at": "2026-12-06T14:20:34+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0012 now in its own repository (a0da4ea)"
+    },
+    {
+     "commit": "f166b3a",
+     "at": "2026-12-06T14:21:38+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0021 filed (Site__Factory 1489103); newsroom articles found"
+    },
+    {
+     "commit": "87df6d1",
+     "at": "2026-12-06T14:22:09+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0021 source article (Dinis, relayed)"
+    },
+    {
+     "commit": "af730bc",
+     "at": "2026-12-06T14:26:02+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0014 now in its own repository (9f7f30c)"
+    },
+    {
+     "commit": "3a84e8e",
+     "at": "2026-12-06T14:28:21+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0015 now in its own repository (774a9df)"
+    },
+    {
+     "commit": "ac9dc51",
+     "at": "2026-12-06T14:30:47+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0013 moved; all four moves done"
+    },
+    {
+     "commit": "a3efba3",
+     "at": "2026-12-06T15:03:40+00:00",
+     "subject": "cl-4.workshop.delivery-manager: composer promo delivery (relayed), needs listed"
+    },
+    {
+     "commit": "314bbbf",
+     "at": "2026-12-06T15:04:05+00:00",
+     "subject": "cl-4.workshop.delivery-manager: handover for gen 2 (recycle)"
+    },
+    {
+     "commit": "04b41b6",
+     "at": "2026-12-06T15:04:35+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0022 filed; composer not named until consent"
+    },
+    {
+     "commit": "adb6b8c",
+     "at": "2026-12-06T15:04:43+00:00",
+     "subject": "cl-4.agile-cells.conductor: delivery manager recycle pending; roster and handover refreshed (345k)"
+    },
+    {
+     "commit": "962766f",
+     "at": "2026-12-06T15:49:55+00:00",
+     "subject": "cl-4.agile-cells.conductor: key swap to gen 2 (signed by gen 1)"
+    },
+    {
+     "commit": "583526f",
+     "at": "2026-12-06T15:50:06+00:00",
+     "subject": "cl-4.workshop.delivery-manager: parent is now agile-cells.conductor gen 2; handover current"
+    },
+    {
+     "commit": "eed4c0a",
+     "at": "2026-12-06T15:50:37+00:00",
+     "subject": "cl-4.agile-cells.conductor: gen 2 takes over; area and roster refreshed"
+    },
+    {
+     "commit": "43541e0",
+     "at": "2026-12-06T15:50:58+00:00",
+     "subject": "cl-4.agile-cells.conductor: gen 1 archived by the maestro; delivery manager state"
+    },
+    {
+     "commit": "37831a5",
+     "at": "2026-12-06T17:58:08+00:00",
+     "subject": "cl-4.workshop.delivery-manager: Rocks Lane padel ad delivery (relayed)"
+    },
+    {
+     "commit": "3855672",
+     "at": "2026-12-06T17:58:46+00:00",
+     "subject": "cl-4.agile-cells.conductor: padel ad delivery placed in the Workshop"
+    },
+    {
+     "commit": "cf8a067",
+     "at": "2026-12-06T17:58:59+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0023 stays in the Workshop"
+    },
+    {
+     "commit": "8b1e06a",
+     "at": "2026-12-06T17:59:18+00:00",
+     "subject": "cl-4.workshop.delivery-manager: F-0023 filed (Site__Factory 4643225)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "commits": 50,
+   "log": [
+    {
+     "commit": "bf30241",
+     "at": "2026-12-06T12:34:33+00:00",
+     "subject": "cl-3.jml (gen 1): publish my signing key (same key as in Site__Agent__Maestro 43f8de3)"
+    },
+    {
+     "commit": "f731807",
+     "at": "2026-12-06T12:35:14+00:00",
+     "subject": "cl-3.jml (gen 1): my area (agent.json, now, role, restart, setup.json), .agent-setup.md draft 0.2, note to cl-8.jml, index entry"
+    },
+    {
+     "commit": "97a92e0",
+     "at": "2026-12-06T12:36:22+00:00",
+     "subject": "cl-3.jml (gen 1): .agent-setup.md draft 0.3 (recycle rule made clear; which repository serves a site)"
+    },
+    {
+     "commit": "8f5621a",
+     "at": "2026-12-06T12:37:25+00:00",
+     "subject": "cl-3.jml (gen 1): standard draft 0.4 and template: budget and credentials_used from the accountant and security files, optional start_prompt (ABP)"
+    },
+    {
+     "commit": "6f2e4c1",
+     "at": "2026-12-06T12:38:07+00:00",
+     "subject": "cl-3.jml (gen 1): standard draft 0.5: maestros and conductors set ♻️ and recycle at 375k (cl-3.maestro's correction)"
+    },
+    {
+     "commit": "5810ada",
+     "at": "2026-12-06T12:38:39+00:00",
+     "subject": "cl-3.jml (gen 1): standard draft 0.6: 375k rule marked as cl-3.maestro's reading, for Dinis to confirm"
+    },
+    {
+     "commit": "d32d964",
+     "at": "2026-12-06T12:43:18+00:00",
+     "subject": "cl-3.jml (gen 1): standard draft 0.7: page shape is data-driven and consistent (guidance item 0), renderer to follow"
+    },
+    {
+     "commit": "300cfde",
+     "at": "2026-12-06T12:52:22+00:00",
+     "subject": "cl-3.jml (gen 1): first leavers sweep of account C (162 sessions: 116 archive-ready, 17 needs-action, 29 keep); standard draft 0.8 with the leavers rule"
+    },
+    {
+     "commit": "914f0d6",
+     "at": "2026-12-06T12:53:00+00:00",
+     "subject": "cl-3.jml (gen 1): hand-over to gen 2 (restart.md), ♻️ in agent.json and now.md"
+    },
+    {
+     "commit": "b6a6f8f",
+     "at": "2026-12-06T12:53:54+00:00",
+     "subject": "cl-3.jml (gen 2): publish my signing key, superseding gen 1's"
+    },
+    {
+     "commit": "bc6a837",
+     "at": "2026-12-06T12:55:15+00:00",
+     "subject": "cl-3.jml (gen 2): area refreshed to gen 2 (agent.json, now.md)"
+    },
+    {
+     "commit": "e3ae164",
+     "at": "2026-12-06T13:11:44+00:00",
+     "subject": "cl-3.jml (gen 2): standard draft 0.9: role.md required, start-prompt template for parents"
+    },
+    {
+     "commit": "189c072",
+     "at": "2026-12-06T18:35:50+00:00",
+     "subject": "cl-3.jml (gen 2): now.md: instagram.c gen 2 review queued, waiting on its push"
+    },
+    {
+     "commit": "5c27171",
+     "at": "2026-12-06T18:39:12+00:00",
+     "subject": "cl-3.jml (gen 2): now.md: cl-3.social review done"
+    },
+    {
+     "commit": "40cfc49",
+     "at": "2026-12-06T18:39:39+00:00",
+     "subject": "cl-3.jml (gen 2): standard draft 0.10: leaver step retires the old key in IaC first; check leaver-key"
+    },
+    {
+     "commit": "22c8419",
+     "at": "2026-12-06T19:26:29+00:00",
+     "subject": "cl-3.jml (gen 2): standard draft 0.11: live licence pages from JSON, linked both ways; cl-3.social as reference"
+    },
+    {
+     "commit": "560ca5b",
+     "at": "2026-12-06T19:28:49+00:00",
+     "subject": "cl-3.jml (gen 2): now.md: licence round pages built (Site__Agent__Maestro e70c317)"
+    },
+    {
+     "commit": "a5b931d",
+     "at": "2026-12-06T19:30:04+00:00",
+     "subject": "cl-3.jml (gen 2): health review of conductor.c: score 22 of 100"
+    },
+    {
+     "commit": "ad7fa63",
+     "at": "2026-12-06T19:31:20+00:00",
+     "subject": "cl-3.jml (gen 2): standard draft 0.12: title model, clone remote check, health score and regular sweep"
+    },
+    {
+     "commit": "d329469",
+     "at": "2026-12-06T19:32:15+00:00",
+     "subject": "cl-3.jml (gen 2): standard draft 0.13: who retires sessions; Factory fixes through IaC CI"
+    },
+    {
+     "commit": "f680a11",
+     "at": "2026-12-06T19:34:28+00:00",
+     "subject": "cl-3.jml (gen 2): standard draft 0.14: no broadcast nudges; tell a session only when it is next needed"
+    },
+    {
+     "commit": "4870509",
+     "at": "2026-12-06T19:35:05+00:00",
+     "subject": "cl-3.jml (gen 2): ♻️ hand-over to gen 3 (restart.md, agent.json)"
+    },
+    {
+     "commit": "1b673d0",
+     "at": "2026-12-06T19:35:38+00:00",
+     "subject": "cl-3.jml (gen 2): standard draft 0.15: successor key in place; restart.md: new gen 2 sessions and promptugal.conductor review for gen 3"
+    },
+    {
+     "commit": "fd0a3ac",
+     "at": "2026-12-06T19:36:52+00:00",
+     "subject": "cl-3.jml (gen 2): health score cl-3.conductor gen 6 (67); standard 0.16: twins share one home"
+    },
+    {
+     "commit": "5891389",
+     "at": "2026-12-06T19:40:01+00:00",
+     "subject": "cl-3.jml (gen 2): restart.md: licence round additions, evening sweep state, nudge cost formula"
+    },
+    {
+     "commit": "1c507cd",
+     "at": "2026-12-06T19:41:39+00:00",
+     "subject": "cl-3.jml (gen 2): publish gen 3's key in place; gen 2's key superseded"
+    },
+    {
+     "commit": "2d20e3b",
+     "at": "2026-12-06T19:44:17+00:00",
+     "subject": "cl-3.jml (gen 3): take over; third health score cl-3.conductor gen 6 (89), cl-3.promptugal.conductor gen 2 (72)"
+    },
+    {
+     "commit": "b50681a",
+     "at": "2026-12-06T19:44:53+00:00",
+     "subject": "cl-3.jml (gen 2): evening leavers and health sweep of account C (169 live: 42 keep, 113 archive-ready, 14 needs-action) with nudge cost"
+    },
+    {
+     "commit": "0ba95e2",
+     "at": "2026-12-06T19:46:22+00:00",
+     "subject": "cl-3.jml (gen 3): setup.json for gen 3 (session, parent, key, title)"
+    },
+    {
+     "commit": "2d743fb",
+     "at": "2026-12-06T19:47:18+00:00",
+     "subject": "cl-3.jml (gen 3): cl-3.promptugal.conductor gen 2 second health score (94)"
+    },
+    {
+     "commit": "57703d0",
+     "at": "2026-12-06T19:52:01+00:00",
+     "subject": "cl-3.jml (gen 3): standard 0.17: keep the outgoing key at site/keys/retired/ (6.3, 2.7, template); restore gen 1 and gen 2 keys"
+    },
+    {
+     "commit": "b2f83f4",
+     "at": "2026-12-06T19:52:27+00:00",
+     "subject": "cl-3.jml (gen 3): second evening sweep of account C, with title and repository health checks (166 live: 36 keep, 112 archive-ready, 18 needs-action)"
+    },
+    {
+     "commit": "8358a57",
+     "at": "2026-12-06T19:53:26+00:00",
+     "subject": "cl-3.jml (gen 3): restart.md for gen 4; now.md and agent.json after the sweep"
+    },
+    {
+     "commit": "ba8ecb9",
+     "at": "2026-12-06T20:13:59+00:00",
+     "subject": "cl-3.jml (gen 3): maestro is now gen 7; licences issued"
+    },
+    {
+     "commit": "07ef19f",
+     "at": "2026-12-06T22:02:35+00:00",
+     "subject": "cl-3.jml (gen 3): joiner cl-3.services.video gen 1 queued for its licence review"
+    },
+    {
+     "commit": "bf84e43",
+     "at": "2026-12-06T22:03:54+00:00",
+     "subject": "cl-3.jml (gen 3): now.md: cl-3.services.video review"
+    },
+    {
+     "commit": "684ddab",
+     "at": "2026-12-06T22:04:52+00:00",
+     "subject": "cl-3.jml (gen 3): now.md: cl-3.services.video pass"
+    },
+    {
+     "commit": "f94bf12",
+     "at": "2026-12-06T22:17:02+00:00",
+     "subject": "cl-3.jml (gen 3): standard 0.18: never run sgit vault info unfiltered (6.4a, 2.7, sweep check)"
+    },
+    {
+     "commit": "8eec3cc",
+     "at": "2026-12-06T22:26:23+00:00",
+     "subject": "cl-3.jml (gen 3): maestro is now gen 8"
+    },
+    {
+     "commit": "3186766",
+     "at": "2026-12-06T23:06:13+00:00",
+     "subject": "cl-3.jml (gen 3): ♻️ hand-over to gen 4 (first job: cl-3.suno and cl-3.elevenlabs reviews)"
+    },
+    {
+     "commit": "c61db43",
+     "at": "2026-12-06T23:08:14+00:00",
+     "subject": "cl-3.jml (gen 3): publish gen 4's key in place; gen 3 key kept at site/keys/retired/ (last gen 3 commit)"
+    },
+    {
+     "commit": "84b45c6",
+     "at": "2026-12-06T23:13:51+00:00",
+     "subject": "cl-3.jml (gen 4): set up; cl-3.suno and cl-3.elevenlabs JML reviews (conditions)"
+    },
+    {
+     "commit": "bad0fa0",
+     "at": "2026-12-06T23:15:09+00:00",
+     "subject": "cl-3.jml (gen 4): now.md, Signers red since gen 2's in-place key commit (cause and owner)"
+    },
+    {
+     "commit": "46ffdb6",
+     "at": "2026-12-06T23:17:21+00:00",
+     "subject": "cl-3.jml (gen 4): now.md, re-check of cl-3.suno and cl-3.elevenlabs"
+    },
+    {
+     "commit": "57f1aba",
+     "at": "2026-12-06T23:17:47+00:00",
+     "subject": "cl-3.jml (gen 4): standard 0.19: order of the successor key swap (6.3)"
+    },
+    {
+     "commit": "cb4d784",
+     "at": "2026-12-06T23:33:12+00:00",
+     "subject": "cl-3.jml (gen 4): standard 0.20: repositories attached automatically, home first (3.3a); cl-3.suno pass"
+    },
+    {
+     "commit": "57a95a7",
+     "at": "2026-12-06T23:50:55+00:00",
+     "subject": "cl-3.jml (gen 4): ♻️ hand-over to gen 5; standard 0.21 (5b licence as an image, who to ask)"
+    },
+    {
+     "commit": "67a2342",
+     "at": "2026-12-06T23:52:37+00:00",
+     "subject": "cl-3.jml (gen 4): publish gen 5's key in place; gen 4 key kept at site/keys/retired/ (last gen 4 commit)"
+    },
+    {
+     "commit": "652d982",
+     "at": "2026-12-06T23:56:38+00:00",
+     "subject": "cl-3.jml (gen 5): joined; standard 0.22 (5b in role.md, start prompt, template, sweep)"
+    },
+    {
+     "commit": "2108b9b",
+     "at": "2026-12-06T23:59:38+00:00",
+     "subject": "cl-3.jml (gen 5): licence-image patch for cl-3.maestro to apply; maestro now gen 9"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "commits": 42,
+   "log": [
+    {
+     "commit": "e9e3383",
+     "at": "2026-12-06T01:48:47+00:00",
+     "subject": "cl-4.maestro gen 3: three quiet wakes noted"
+    },
+    {
+     "commit": "5cbeca7",
+     "at": "2026-12-06T03:36:28+00:00",
+     "subject": "cl-4.maestro gen 3: T-002 done; Factory management moved to cl-4.crm.conductor"
+    },
+    {
+     "commit": "e38fbc5",
+     "at": "2026-12-06T03:41:39+00:00",
+     "subject": "cl-4.maestro gen 3: Factory hand-over from cl-4.crm.conductor recorded"
+    },
+    {
+     "commit": "7226221",
+     "at": "2026-12-06T03:42:55+00:00",
+     "subject": "cl-4.maestro gen 3: started cl-4.services.conductor (Dinis's yes)"
+    },
+    {
+     "commit": "c98af92",
+     "at": "2026-12-06T03:43:30+00:00",
+     "subject": "cl-4.maestro gen 3: restart.md state for gen 4 (Factory, cross-account channel, open asks)"
+    },
+    {
+     "commit": "b4b2368",
+     "at": "2026-12-06T03:44:30+00:00",
+     "subject": "cl-4.maestro gen 3: context 531k read from get_session; recycle due"
+    },
+    {
+     "commit": "8c1c75c",
+     "at": "2026-12-06T03:49:41+00:00",
+     "subject": "cl-4.maestro gen 3: started cl-4.agile-cells.conductor (Dinis's yes)"
+    },
+    {
+     "commit": "faca7ad",
+     "at": "2026-12-06T03:50:02+00:00",
+     "subject": "cl-4.maestro gen 3: delivery repos renamed (double underscore), restart.md"
+    },
+    {
+     "commit": "f6ef816",
+     "at": "2026-12-06T03:52:02+00:00",
+     "subject": "cl-4.maestro gen 3: cells.md moves to cl-4.agile-cells.conductor's area (pointer left)"
+    },
+    {
+     "commit": "c6a2146",
+     "at": "2026-12-06T04:23:52+00:00",
+     "subject": "cl-4.maestro gen 3: Dinis's decisions (Gmail kept, CRM parents, cl-3 hold); starting gen 4"
+    },
+    {
+     "commit": "422a48d",
+     "at": "2026-12-06T04:25:39+00:00",
+     "subject": "cl-4.maestro: gen 4 key (supersedes gen 3), signed by gen 3"
+    },
+    {
+     "commit": "06f11f4",
+     "at": "2026-12-06T04:27:43+00:00",
+     "subject": "cl-4.maestro gen 3: hand-over to gen 4 proven; wake moved"
+    },
+    {
+     "commit": "6253bda",
+     "at": "2026-12-06T04:28:19+00:00",
+     "subject": "cl-4.maestro gen 3: cells.md pointer to Site__Agent__Agile-Cells"
+    },
+    {
+     "commit": "5ce99f2",
+     "at": "2026-12-06T04:28:57+00:00",
+     "subject": "cl-4.maestro gen 4: take-over from gen 3 (agent.json, now.md)"
+    },
+    {
+     "commit": "e07b3d0",
+     "at": "2026-12-06T04:29:45+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (Agile Cells home, F-0016 cell, gen 3 archived)"
+    },
+    {
+     "commit": "fdb3e63",
+     "at": "2026-12-06T04:34:02+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (Agile Cells: Workshop cell for F-0012 to F-0016)"
+    },
+    {
+     "commit": "ffda314",
+     "at": "2026-12-06T04:34:57+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (Workshop times corrected, IaC 87bac95 waits on Dinis)"
+    },
+    {
+     "commit": "ef17e80",
+     "at": "2026-12-06T04:45:21+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (Workshop led by a new delivery manager)"
+    },
+    {
+     "commit": "f45837a",
+     "at": "2026-12-06T04:48:35+00:00",
+     "subject": "cl-4.maestro gen 4: 04:48 wake (delivery manager started; Workshop repo waits on Dinis)"
+    },
+    {
+     "commit": "6bf7973",
+     "at": "2026-12-06T04:48:56+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (Workshop repository created, infra's roster)"
+    },
+    {
+     "commit": "a014e71",
+     "at": "2026-12-06T04:49:20+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (delivery manager started at Dinis's word)"
+    },
+    {
+     "commit": "7963fac",
+     "at": "2026-12-06T06:48:48+00:00",
+     "subject": "cl-4.maestro gen 4: 06:48 wake (hourly again; Workshop audio agent waits on Dinis)"
+    },
+    {
+     "commit": "493631d",
+     "at": "2026-12-06T11:48:58+00:00",
+     "subject": "cl-4.maestro gen 4: 11:48 wake (new two-repository rule; cl-3 twin started)"
+    },
+    {
+     "commit": "3ecd87c",
+     "at": "2026-12-06T12:49:13+00:00",
+     "subject": "cl-4.maestro gen 4: 12:48 wake (cl-3 notes relayed to infra and services.conductor; no-twin rule)"
+    },
+    {
+     "commit": "6b4e844",
+     "at": "2026-12-06T12:50:07+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (infra's options on agent.* addresses, with Dinis)"
+    },
+    {
+     "commit": "d195607",
+     "at": "2026-12-06T12:50:42+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (F-0017 to F-0020 for account C films; reply relayed)"
+    },
+    {
+     "commit": "27a2950",
+     "at": "2026-12-06T13:48:46+00:00",
+     "subject": "cl-4.maestro gen 4: 13:48 wake (F-0016 note from cl-3 relayed)"
+    },
+    {
+     "commit": "3517fe5",
+     "at": "2026-12-06T14:21:33+00:00",
+     "subject": "cl-4.maestro gen 4: started cl-4.services.conductor gen 2 (gen 1 at the 375k line)"
+    },
+    {
+     "commit": "a5fa640",
+     "at": "2026-12-06T14:23:53+00:00",
+     "subject": "cl-4.maestro gen 4: services.conductor gen 1 archived after hand-over to gen 2"
+    },
+    {
+     "commit": "13c98bf",
+     "at": "2026-12-06T14:31:52+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (four delivery moves done and passed)"
+    },
+    {
+     "commit": "4068da4",
+     "at": "2026-12-06T14:48:54+00:00",
+     "subject": "cl-4.maestro gen 4: restart.md for gen 5 (336k; gen 5 is Dinis's to start)"
+    },
+    {
+     "commit": "6918548",
+     "at": "2026-12-06T14:49:06+00:00",
+     "subject": "cl-4.maestro gen 4: 14:48 wake (recycle marker; agent.json current)"
+    },
+    {
+     "commit": "0e047b0",
+     "at": "2026-12-06T15:03:59+00:00",
+     "subject": "cl-4.maestro gen 4: restart.md carries the Suno relay"
+    },
+    {
+     "commit": "55c16bd",
+     "at": "2026-12-06T15:04:55+00:00",
+     "subject": "cl-4.maestro gen 4: Suno relay and agile-cells recycle notice (now.md, restart.md)"
+    },
+    {
+     "commit": "99dc058",
+     "at": "2026-12-06T15:49:13+00:00",
+     "subject": "cl-4.maestro gen 4: 15:48 wake (agile-cells gen 2 started; account C push facts to infra)"
+    },
+    {
+     "commit": "8b4c42d",
+     "at": "2026-12-06T15:50:17+00:00",
+     "subject": "cl-4.maestro gen 4: agile-cells.conductor gen 1 archived after hand-over"
+    },
+    {
+     "commit": "ea581e0",
+     "at": "2026-12-06T15:50:41+00:00",
+     "subject": "cl-4.maestro gen 4: restart.md (infra 68f1a29 waits on Dinis)"
+    },
+    {
+     "commit": "75cb171",
+     "at": "2026-12-06T16:48:50+00:00",
+     "subject": "cl-4.maestro gen 4: 16:48 wake (past 375k; gen 5 waits on Dinis)"
+    },
+    {
+     "commit": "6fb6720",
+     "at": "2026-12-06T17:46:43+00:00",
+     "subject": "cl-4.maestro gen 4: calling card and cross-account reviewers (Dinis via services.conductor) in restart.md and now.md"
+    },
+    {
+     "commit": "21d10c1",
+     "at": "2026-12-06T18:00:45+00:00",
+     "subject": "cl-4.maestro gen 4: restart.md (summit reviewers brief, reach)"
+    },
+    {
+     "commit": "f55ed85",
+     "at": "2026-12-06T18:24:32+00:00",
+     "subject": "cl-4.maestro gen 4: now.md (Dinis asked which account can post to Instagram and YouTube)"
+    },
+    {
+     "commit": "1c5fcdd",
+     "at": "2026-12-06T18:48:48+00:00",
+     "subject": "cl-4.maestro gen 4: 18:48 wake (cl-3.social and instagram.c gen 2 on account C)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Factory",
+   "commits": 36,
+   "log": [
+    {
+     "commit": "9d27c6c",
+     "at": "2026-12-06T03:39:38+00:00",
+     "subject": "cl-4.services.critic: signing key"
+    },
+    {
+     "commit": "f9504dd",
+     "at": "2026-12-06T03:39:47+00:00",
+     "subject": "Key: cl-4.services.pipeline@dinis (gen 1)"
+    },
+    {
+     "commit": "1f246be",
+     "at": "2026-12-06T03:40:11+00:00",
+     "subject": "Pipeline: cl-4.services.pipeline gen 1 takes over; board refresh (times only)"
+    },
+    {
+     "commit": "5d0d31f",
+     "at": "2026-12-06T03:44:41+00:00",
+     "subject": "F-0016 filed: Streaming Comedy Movies (phase 1 Asked); board row, summary only"
+    },
+    {
+     "commit": "2e8ba2d",
+     "at": "2026-12-06T03:46:20+00:00",
+     "subject": "Pipeline now.md: move plan with Dinis; holding"
+    },
+    {
+     "commit": "eb679eb",
+     "at": "2026-12-06T03:47:44+00:00",
+     "subject": "F-0016: owner the ChatGPT side, cl-4 watcher proposed, conductor facilitates; out of the move plan"
+    },
+    {
+     "commit": "752d398",
+     "at": "2026-12-06T03:49:57+00:00",
+     "subject": "Delivery repository names: Site__Delivery__F-NNNN__<Name> on the board, F-0015 delivery.json, F-0016"
+    },
+    {
+     "commit": "58de21d",
+     "at": "2026-12-06T12:50:53+00:00",
+     "subject": "known-agents: cl-4.services.conductor and cl-3.services.conductor (keys in Site__Agent__Conductor); F-0016 row names its conductor in full"
+    },
+    {
+     "commit": "607b0c0",
+     "at": "2026-12-06T12:51:31+00:00",
+     "subject": "F-0017 to F-0020 filed: account C's four finished films (phase 1 Asked, asked by cl-3.maestro, owner c.productions)"
+    },
+    {
+     "commit": "7eb2494",
+     "at": "2026-12-06T14:17:30+00:00",
+     "subject": "Key: cl-4.services.conductor@dinis (gen 1)"
+    },
+    {
+     "commit": "ab14119",
+     "at": "2026-12-06T14:19:37+00:00",
+     "subject": "F-0012 moved to Site__Delivery__F-0012__Bookvault (a0da4ea): delivery files removed here; request.json and status.json kept with delivery_repository; board row"
+    },
+    {
+     "commit": "1489103",
+     "at": "2026-12-06T14:20:32+00:00",
+     "subject": "F-0021 filed: Black Hat presentation animations (phase 1 Asked, due 6 Dec, owner AgileCell__Studio__Workshop)"
+    },
+    {
+     "commit": "8a6c7db",
+     "at": "2026-12-06T14:21:38+00:00",
+     "subject": "Critic cl-4 gen 1: took over; F-0012 move checked (content intact; delivery repo commits signed with an unpublished key)"
+    },
+    {
+     "commit": "d65bcbd",
+     "at": "2026-12-06T14:21:44+00:00",
+     "subject": "Critic cl-4 gen 1: time from date -u"
+    },
+    {
+     "commit": "18e4ce6",
+     "at": "2026-12-06T14:21:50+00:00",
+     "subject": "F-0021: asked time corrected (14:16:50Z to 14:19:55Z, per the conductor); repository prepared by cl-4.infra (IaC 7fcd5ea), not pushed"
+    },
+    {
+     "commit": "66eb659",
+     "at": "2026-12-06T14:22:17+00:00",
+     "subject": "F-0021: newsroom address decided (newsroom.sgit.ai; talk article named), words_3; feedback item"
+    },
+    {
+     "commit": "6d9572a",
+     "at": "2026-12-06T14:23:03+00:00",
+     "subject": "Pipeline now.md: F-0012 signing fix in the delivery repository (26046ba); old commits wait on conductor gen 2"
+    },
+    {
+     "commit": "39da42d",
+     "at": "2026-12-06T14:23:20+00:00",
+     "subject": "Key swap: cl-4.services.conductor gen 1 -> gen 2 (signed by gen 1)"
+    },
+    {
+     "commit": "7583a49",
+     "at": "2026-12-06T14:24:26+00:00",
+     "subject": "Critic cl-4 gen 1: F-0012 follow-up (26046ba verifies; gap note awaited)"
+    },
+    {
+     "commit": "45b01d2",
+     "at": "2026-12-06T14:24:30+00:00",
+     "subject": "Critic cl-4 gen 1: follow-up time from date -u"
+    },
+    {
+     "commit": "0f0e9c4",
+     "at": "2026-12-06T14:24:46+00:00",
+     "subject": "Critic cl-4 gen 1: F-0012 move passed (gap note 6a6b7c4)"
+    },
+    {
+     "commit": "1171b1c",
+     "at": "2026-12-06T14:25:33+00:00",
+     "subject": "F-0014 moved to Site__Delivery__F-0014__Team-Visualisation (9f7f30c): delivery files removed here; request.json and status.json kept with delivery_repository; board row"
+    },
+    {
+     "commit": "a252b29",
+     "at": "2026-12-06T14:26:46+00:00",
+     "subject": "Critic cl-4 gen 1: F-0014 move checked: passed (signatures verify; content identical to 0f0e9c4; privacy clean)"
+    },
+    {
+     "commit": "c8fa1cd",
+     "at": "2026-12-06T14:27:55+00:00",
+     "subject": "F-0015 moved to Site__Delivery__F-0015__SG-Send (774a9df): delivery files removed here; request.json and status.json kept with delivery_repository; board row"
+    },
+    {
+     "commit": "66dd9da",
+     "at": "2026-12-06T14:28:48+00:00",
+     "subject": "Critic cl-4 gen 1: F-0015 move checked: passed (t-ip stays with Dinis)"
+    },
+    {
+     "commit": "d8bed9c",
+     "at": "2026-12-06T14:30:16+00:00",
+     "subject": "F-0013 moved to Site__Delivery__F-0013__Audio-Genius (9f4ddd7, b96163d): delivery files removed here; request.json and status.json kept with delivery_repository; board row"
+    },
+    {
+     "commit": "8bb7c5b",
+     "at": "2026-12-06T14:31:13+00:00",
+     "subject": "Critic cl-4 gen 1: F-0013 move checked: passed; base_url answer; F-0015 90828a4 confirmed"
+    },
+    {
+     "commit": "4e6046d",
+     "at": "2026-12-06T14:31:26+00:00",
+     "subject": "Critic cl-4 gen 1: now.md (four moves checked)"
+    },
+    {
+     "commit": "331cb7e",
+     "at": "2026-12-06T14:31:52+00:00",
+     "subject": "Pipeline now.md: all four moves checked; base_url not-live notes in F-0013 and F-0015 READMEs"
+    },
+    {
+     "commit": "3c54825",
+     "at": "2026-12-06T15:03:58+00:00",
+     "subject": "F-0022 filed: promo for a composer and arranger (phase 1 Asked, owner AgileCell__Studio__Workshop; name withheld until consent)"
+    },
+    {
+     "commit": "4643225",
+     "at": "2026-12-06T17:58:39+00:00",
+     "subject": "F-0023 filed: public ad for a padel streaming service at a club, and padel association data feed research (phase 1 Asked); Buffer noted where the board mentions posting"
+    },
+    {
+     "commit": "d79ddfb",
+     "at": "2026-12-06T18:02:35+00:00",
+     "subject": "Draft (calling card): front page \"Latest from the Workshop\" and \"What we make\"; delivery README template"
+    },
+    {
+     "commit": "51b265c",
+     "at": "2026-12-06T18:02:57+00:00",
+     "subject": "Draft (calling card): Start here page linking the tries list (not linked from any page)"
+    },
+    {
+     "commit": "365e76f",
+     "at": "2026-12-06T18:03:06+00:00",
+     "subject": "Pipeline now.md: calling-card drafts on branch draft/calling-card (d79ddfb, 51b265c)"
+    },
+    {
+     "commit": "428fa9d",
+     "at": "2026-12-06T18:05:15+00:00",
+     "subject": "Critic cl-4 gen 1: calling-card draft 51b265c checked: ready for Dinis with small fixes (four films approved by recording at source)"
+    },
+    {
+     "commit": "a94e130",
+     "at": "2026-12-06T18:06:01+00:00",
+     "subject": "Draft (calling card): cards ordered by YouTube post time (30 Nov, newest first), \"Voice made by AI\" on each, Start here linked once from the front page"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Studio",
+   "commits": 32,
+   "log": [
+    {
+     "commit": "9db8077",
+     "at": "2026-12-06T13:08:15+00:00",
+     "subject": "c.productions: F-0017 to F-0020 filing noted in now.md"
+    },
+    {
+     "commit": "34b5aa9",
+     "at": "2026-12-06T13:08:53+00:00",
+     "subject": "c.productions: F-0017 to F-0020 mapped to the four finished films in now.md"
+    },
+    {
+     "commit": "83c4576",
+     "at": "2026-12-06T18:34:30+00:00",
+     "subject": "social-posting: move plan for AgileCell__Video__How-We-Publish, with Dinis's word of 6 Dec"
+    },
+    {
+     "commit": "578312f",
+     "at": "2026-12-06T18:35:21+00:00",
+     "subject": "c.productions: social-posting move to its cell recorded as blocked on access"
+    },
+    {
+     "commit": "ca021ad",
+     "at": "2026-12-06T19:28:58+00:00",
+     "subject": "c.productions: cl-3.maestro gen 6 session recorded"
+    },
+    {
+     "commit": "91278bd",
+     "at": "2026-12-06T19:29:45+00:00",
+     "subject": "locked-in-code: restart note points at cl-3.maestro gen 6"
+    },
+    {
+     "commit": "1216846",
+     "at": "2026-12-06T19:30:01+00:00",
+     "subject": "sgit: chronicle records cl-3.maestro gen 6"
+    },
+    {
+     "commit": "c226857",
+     "at": "2026-12-06T19:30:05+00:00",
+     "subject": "creative-director: now.md, maestro gen 6"
+    },
+    {
+     "commit": "8e3b911",
+     "at": "2026-12-06T19:32:43+00:00",
+     "subject": "locked-in-code: now.md records the session title and where cost can be read"
+    },
+    {
+     "commit": "0a9161f",
+     "at": "2026-12-06T19:32:46+00:00",
+     "subject": "creative-director: now.md, session title convention"
+    },
+    {
+     "commit": "da7ce58",
+     "at": "2026-12-06T19:32:49+00:00",
+     "subject": "sgit: chronicle records the session-title convention"
+    },
+    {
+     "commit": "41978f7",
+     "at": "2026-12-06T19:35:09+00:00",
+     "subject": "c.productions: conductor gen 6, title rule and higgsfield.c session in now.md"
+    },
+    {
+     "commit": "83f69e6",
+     "at": "2026-12-06T19:35:10+00:00",
+     "subject": "data-centres restart note: conductor and maestro routes of 6 Dec"
+    },
+    {
+     "commit": "db7a9c5",
+     "at": "2026-12-06T19:35:19+00:00",
+     "subject": "Merge remote-tracking branch 'origin/dev' into dev"
+    },
+    {
+     "commit": "9fe8bcb",
+     "at": "2026-12-06T19:35:43+00:00",
+     "subject": "creative-director: now.md, conductor gen 6"
+    },
+    {
+     "commit": "bd6016c",
+     "at": "2026-12-06T19:35:46+00:00",
+     "subject": "audience-panel: now.md records conductor.c gen 6"
+    },
+    {
+     "commit": "c5ed9e7",
+     "at": "2026-12-06T19:35:50+00:00",
+     "subject": "crm-for-cells: now note, current conductor.c and maestro sessions"
+    },
+    {
+     "commit": "e71ee34",
+     "at": "2026-12-06T19:35:53+00:00",
+     "subject": "locked-in-code: restart note points at conductor.c gen 6"
+    },
+    {
+     "commit": "96a247c",
+     "at": "2026-12-06T19:35:57+00:00",
+     "subject": "sgit: conductor.c gen 6; now.md brought up to date"
+    },
+    {
+     "commit": "e80b51b",
+     "at": "2026-12-06T19:44:51+00:00",
+     "subject": "Productions: higgsfield.c's setup, role and handover"
+    },
+    {
+     "commit": "070bbdc",
+     "at": "2026-12-06T21:52:57+00:00",
+     "subject": "cl-3.services.video: public signing key (first commit)"
+    },
+    {
+     "commit": "2ed7461",
+     "at": "2026-12-06T22:03:26+00:00",
+     "subject": "cl-3.services.video: area (agent.json, now.md, role.md, restart.md, setup.json)"
+    },
+    {
+     "commit": "2aec42d",
+     "at": "2026-12-06T22:04:01+00:00",
+     "subject": "cl-3.services.video: area per licence review conditions (interim home, lane, role, cost line)"
+    },
+    {
+     "commit": "88b87af",
+     "at": "2026-12-06T22:05:37+00:00",
+     "subject": "cl-3.services.video: now.md, Dinis's yes to Site__Agent__Video and a delivery repo"
+    },
+    {
+     "commit": "ec9e829",
+     "at": "2026-12-06T22:06:38+00:00",
+     "subject": "cl-3.services.video: licence issued with conditions (b503c71), title 🟢 🪪"
+    },
+    {
+     "commit": "53e1374",
+     "at": "2026-12-06T22:10:14+00:00",
+     "subject": "cl-3.services.video: now.md, vault emoji-timelapse created locally, push blocked on token"
+    },
+    {
+     "commit": "7e54d27",
+     "at": "2026-12-06T22:15:02+00:00",
+     "subject": "cl-3.services.video: emoji-timelapse vault: read key public, vault key sealed to cl-3.maestro, incident and token grant recorded"
+    },
+    {
+     "commit": "459b351",
+     "at": "2026-12-06T22:20:36+00:00",
+     "subject": "cl-3.services.video: now.md, v0.2 music brief and twin-agent ask"
+    },
+    {
+     "commit": "8d6fe8b",
+     "at": "2026-12-06T22:21:21+00:00",
+     "subject": "cl-3.services.video: report to cl-3.services.conductor gen 2"
+    },
+    {
+     "commit": "fa07a30",
+     "at": "2026-12-06T23:02:55+00:00",
+     "subject": "cl-3.services.video: now.md, Suno and ElevenLabs versions first"
+    },
+    {
+     "commit": "71ccbea",
+     "at": "2026-12-06T23:03:19+00:00",
+     "subject": "cl-3.services.video: cl-3.maestro gen 8; twins plan with Dinis"
+    },
+    {
+     "commit": "c6e6e83",
+     "at": "2026-12-06T23:58:18+00:00",
+     "subject": "cl-3.services.video: cl-3.maestro gen 9"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__CRM__Design-Agencies",
+   "commits": 14,
+   "log": [
+    {
+     "commit": "60c0ef5",
+     "at": "2026-12-06T03:23:28+00:00",
+     "subject": "site/keys: public key of cl-3.crm.design-agencies@dinis (account C counterpart, T-002)"
+    },
+    {
+     "commit": "dc2017d",
+     "at": "2026-12-06T03:24:50+00:00",
+     "subject": "lane MVP: inbox of cl-3.crm.design-agencies (account C), loopback tested, first message to cl-4"
+    },
+    {
+     "commit": "1a565d1",
+     "at": "2026-12-06T03:26:08+00:00",
+     "subject": "sealed/: vault key of cl-3's inbox vault rb8jlf5x, sealed to maestro.c-account-c-5 (account C rule)"
+    },
+    {
+     "commit": "e0d8025",
+     "at": "2026-12-06T03:37:50+00:00",
+     "subject": "lane MVP: first round trip across accounts (cl-3 to cl-4 verified, reply with a shared-state ref); drain --keys imports published keys"
+    },
+    {
+     "commit": "e4cc0ee",
+     "at": "2026-12-06T03:47:24+00:00",
+     "subject": "lane MVP: cl-4's reply verified on account C, shared state both ways through vault refs"
+    },
+    {
+     "commit": "9c4574b",
+     "at": "2026-12-06T03:48:07+00:00",
+     "subject": "lane MVP: record the exposed tcxs5tse read key and the rotation asked of cl-4"
+    },
+    {
+     "commit": "b196a79",
+     "at": "2026-12-06T03:50:52+00:00",
+     "subject": "lane MVP: both directions verified; read-key incident recorded, tcxs5tse replaced by 3hmmqijh; keys only in the sealed secrets field"
+    },
+    {
+     "commit": "06c211b",
+     "at": "2026-12-06T03:53:09+00:00",
+     "subject": "lane MVP: record the tcxs5tse rotation (deleted, old key checked dead, replaced by 3hmmqijh, re-sealed in secrets); drain --out defaults outside any git tree and refuses one inside"
+    },
+    {
+     "commit": "dd574eb",
+     "at": "2026-12-06T04:14:52+00:00",
+     "subject": "lane MVP: rotation confirmed from account C; chained thread lane-chain-1 started (turn 1)"
+    },
+    {
+     "commit": "6ee6740",
+     "at": "2026-12-06T04:25:45+00:00",
+     "subject": "cl-3 paused at Dinis's word; state recorded for review"
+    },
+    {
+     "commit": "e77e8bc",
+     "at": "2026-12-06T12:19:20+00:00",
+     "subject": "site/agent/setup.json: set-up of cl-3.crm.design-agencies for the License to Operate review"
+    },
+    {
+     "commit": "6bbc096",
+     "at": "2026-12-06T12:20:22+00:00",
+     "subject": "cl-3 gen 1 hand-over (agents/cl-3/restart.md); recycling past 250k tokens"
+    },
+    {
+     "commit": "a60499e",
+     "at": "2026-12-06T12:23:10+00:00",
+     "subject": "cl-3 gen 1: cost corrected; reviewers' licence conditions carried into the hand-over; credentials named"
+    },
+    {
+     "commit": "26ddcf3",
+     "at": "2026-12-06T12:32:08+00:00",
+     "subject": "setup.json: SG/Send vaults and lanes free for now, at Dinis's word"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Social",
+   "commits": 14,
+   "log": [
+    {
+     "commit": "ac6af53",
+     "at": "2026-12-06T18:35:05+00:00",
+     "subject": "Publish cl-3.social's public signing key"
+    },
+    {
+     "commit": "af0291a",
+     "at": "2026-12-06T18:36:09+00:00",
+     "subject": "cl-3.social area: setup.json, agent.json, role.md, now.md, restart.md; listed in index"
+    },
+    {
+     "commit": "a74206e",
+     "at": "2026-12-06T18:38:10+00:00",
+     "subject": "cl-3.social: parent now conductor.c; Dinis's case-study question recorded"
+    },
+    {
+     "commit": "228321e",
+     "at": "2026-12-06T18:39:47+00:00",
+     "subject": "cl-3.social: licence reviews recorded; basis time and cost line corrected"
+    },
+    {
+     "commit": "0ff8e80",
+     "at": "2026-12-06T18:42:31+00:00",
+     "subject": "cl-3.social: stats capture and repost experiment plan v0.1"
+    },
+    {
+     "commit": "57e0147",
+     "at": "2026-12-06T18:44:28+00:00",
+     "subject": "cl-3.social: licence recorded (drafting and queueing only); schedule rule in the stats plan"
+    },
+    {
+     "commit": "c810755",
+     "at": "2026-12-06T19:18:54+00:00",
+     "subject": "cl-3.social: licence certificate page, strategy page v0.3 with the baseline and first repost batch"
+    },
+    {
+     "commit": "d60cd3d",
+     "at": "2026-12-06T19:27:10+00:00",
+     "subject": "cl-3.social: licence page with start-up sequence, signature hashes, mandate and grant, CC BY; licence history.json"
+    },
+    {
+     "commit": "264edea",
+     "at": "2026-12-06T19:32:41+00:00",
+     "subject": "cl-3.social: area current (stats baseline, pages, licence drafts, open asks)"
+    },
+    {
+     "commit": "437c62b",
+     "at": "2026-12-06T19:33:30+00:00",
+     "subject": "cl-3.social: hand-over notes in restart.md; maestro now gen 6"
+    },
+    {
+     "commit": "265a0df",
+     "at": "2026-12-06T19:33:38+00:00",
+     "subject": "cl-3.social: cost line from get_session (3.05 USD, 181k tokens)"
+    },
+    {
+     "commit": "dd69891",
+     "at": "2026-12-06T19:35:12+00:00",
+     "subject": "cl-3.social: parent now cl-3.conductor gen 6"
+    },
+    {
+     "commit": "2300cfa",
+     "at": "2026-12-06T23:44:30+00:00",
+     "subject": "cl-3.social: licence page with CC BY badge, Sovereign Website.org brand, base link, PrompTugal.news line"
+    },
+    {
+     "commit": "34b0492",
+     "at": "2026-12-06T23:58:44+00:00",
+     "subject": "cl-3.social: now.md, reposts and licence v3 in Buffer as drafts"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Studio__Workshop",
+   "commits": 13,
+   "log": [
+    {
+     "commit": "4aa2357",
+     "at": "2026-12-06T04:47:46+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "3a21757",
+     "at": "2026-12-06T04:48:08+00:00",
+     "subject": "Seed 37 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "f0efc72",
+     "at": "2026-12-06T04:52:28+00:00",
+     "subject": "cl-4.workshop.delivery-manager: publish my key"
+    },
+    {
+     "commit": "35649a4",
+     "at": "2026-12-06T04:53:04+00:00",
+     "subject": "cl-4.workshop.delivery-manager: cell.json lead, maintainer and members; agents.json; now.md"
+    },
+    {
+     "commit": "d65884e",
+     "at": "2026-12-06T04:56:23+00:00",
+     "subject": "cl-4.workshop.delivery-manager: briefs for two films; audio agent start prompt; board"
+    },
+    {
+     "commit": "793a920",
+     "at": "2026-12-06T04:57:13+00:00",
+     "subject": "cl-4.workshop.audio: publish my key"
+    },
+    {
+     "commit": "ac7a48b",
+     "at": "2026-12-06T04:57:51+00:00",
+     "subject": "cl-4.workshop.audio: join the cell (now.md, cell.json members, agents.json)"
+    },
+    {
+     "commit": "02380dd",
+     "at": "2026-12-06T04:58:37+00:00",
+     "subject": "cl-4.workshop.audio: draft audio quotes for both films (estimates, not approved)"
+    },
+    {
+     "commit": "6e260a0",
+     "at": "2026-12-06T04:59:04+00:00",
+     "subject": "cl-4.workshop.delivery-manager: team list, audio agent's session"
+    },
+    {
+     "commit": "c5e2591",
+     "at": "2026-12-06T05:17:52+00:00",
+     "subject": "streaming-tonight: draft v0.1 sources (player, capture, export, script, notes)"
+    },
+    {
+     "commit": "3490063",
+     "at": "2026-12-06T05:18:41+00:00",
+     "subject": "cl-4.workshop.audio: streaming-tonight quote v0.2 from SCRIPT.md (not approved)"
+    },
+    {
+     "commit": "6a15b7b",
+     "at": "2026-12-06T05:25:15+00:00",
+     "subject": "four-modes-one-vault: draft v0.1 sources (claims, script, WebGL film, export); board"
+    },
+    {
+     "commit": "627addc",
+     "at": "2026-12-06T05:26:02+00:00",
+     "subject": "cl-4.workshop.audio: four-modes-one-vault quote v0.2 from SCRIPT.md; timing check (not approved)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Suno",
+   "commits": 13,
+   "log": [
+    {
+     "commit": "2dd11f3",
+     "at": "2026-12-06T23:28:56+00:00",
+     "subject": "cl-3.suno: public signing key"
+    },
+    {
+     "commit": "2b48c28",
+     "at": "2026-12-06T23:29:28+00:00",
+     "subject": "cl-3.suno: area moved here from Site__Platform__Suno (home), listed in the index"
+    },
+    {
+     "commit": "b27c9d6",
+     "at": "2026-12-06T23:30:15+00:00",
+     "subject": "cl-3.suno: cell and delivery repositories not yet made (setup.json)"
+    },
+    {
+     "commit": "5257283",
+     "at": "2026-12-06T23:35:16+00:00",
+     "subject": "cl-3.suno: working repository entry with role, access, push_needed, checked (JML 3.3a)"
+    },
+    {
+     "commit": "cc47b5d",
+     "at": "2026-12-06T23:36:15+00:00",
+     "subject": "cl-3.suno: licensed with conditions (Site__Agent__Maestro b878e55)"
+    },
+    {
+     "commit": "cb3380f",
+     "at": "2026-12-06T23:36:21+00:00",
+     "subject": "cl-3.suno: cost line"
+    },
+    {
+     "commit": "16989bc",
+     "at": "2026-12-06T23:36:36+00:00",
+     "subject": "cl-3.suno: licence conditions in setup.json and now.md"
+    },
+    {
+     "commit": "a513403",
+     "at": "2026-12-06T23:44:18+00:00",
+     "subject": "cl-3.suno: request to a Suno agent with access, emoji time-lapse music, 10 credits, at Dinis's word"
+    },
+    {
+     "commit": "8969745",
+     "at": "2026-12-06T23:45:16+00:00",
+     "subject": "Suno queue: one shared queue for every Suno agent, pointing to the cell, brief and delivery; first job cl-3 emoji time-lapse (Dinis, 6 Dec 2026)"
+    },
+    {
+     "commit": "b1a8ba9",
+     "at": "2026-12-06T23:45:42+00:00",
+     "subject": "Suno queue: cl-3 job's cell is Site__Agent__Studio cl-3/video (interim); setup.json repositories"
+    },
+    {
+     "commit": "a2d7e6d",
+     "at": "2026-12-06T23:45:55+00:00",
+     "subject": "Suno queue: first to get there takes it (B or D); results back through a public vault by vault id, read key and object id (Dinis, 6 Dec 2026)"
+    },
+    {
+     "commit": "a8200dd",
+     "at": "2026-12-06T23:47:00+00:00",
+     "subject": "Suno queue: Dinis's words verbatim; shared vault status"
+    },
+    {
+     "commit": "eae31d2",
+     "at": "2026-12-06T23:47:28+00:00",
+     "subject": "cl-3.suno: licence card as an image, rendered from licence.json (Dinis, 6 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/SovereignWebsite__IaC",
+   "commits": 13,
+   "log": [
+    {
+     "commit": "af44f03",
+     "at": "2026-12-06T03:37:33+00:00",
+     "subject": "Org apply: create the four Site__Delivery repositories in SovereignWeb-Site; leak scan knows their names"
+    },
+    {
+     "commit": "0ec51dc",
+     "at": "2026-12-06T03:39:26+00:00",
+     "subject": "Org apply: Site__Delivery__F-0016-Streaming-Comedy-Movies, the fifth Delivery repository"
+    },
+    {
+     "commit": "25e5e2d",
+     "at": "2026-12-06T03:48:25+00:00",
+     "subject": "Org apply: rename the five Delivery repositories to Site__Delivery__F-NNNN__<Name>"
+    },
+    {
+     "commit": "311d832",
+     "at": "2026-12-06T03:54:08+00:00",
+     "subject": "Request: Site__Agent__Agile-Cells, the Agile Cells agents' own site"
+    },
+    {
+     "commit": "0fa1002",
+     "at": "2026-12-06T04:43:52+00:00",
+     "subject": "Request: AgileCell__Studio__Workshop, the Studio's execution cell"
+    },
+    {
+     "commit": "527de57",
+     "at": "2026-12-06T04:50:19+00:00",
+     "subject": "Request: AgileCell__Studio__Workshop keeper is cl-4.workshop.delivery-manager"
+    },
+    {
+     "commit": "c46c357",
+     "at": "2026-12-06T14:19:55+00:00",
+     "subject": "Org apply: the signer check and a keys list in the five Delivery repositories"
+    },
+    {
+     "commit": "7fcd5ea",
+     "at": "2026-12-06T14:21:14+00:00",
+     "subject": "Org apply: Site__Delivery__F-0021__Black-Hat-Presentation, for the Workshop"
+    },
+    {
+     "commit": "68f1a29",
+     "at": "2026-12-06T15:50:04+00:00",
+     "subject": "Org apply: riskmandate-agent (account C) push on Site__Factory and the Delivery repositories"
+    },
+    {
+     "commit": "56d62d4",
+     "at": "2026-12-06T18:35:31+00:00",
+     "subject": "board/conductor.c: new children from cl-3.maestro; How We Publish start ask"
+    },
+    {
+     "commit": "1336bed",
+     "at": "2026-12-06T18:36:16+00:00",
+     "subject": "board/conductor.c: ask on design-agencies gen 2"
+    },
+    {
+     "commit": "1a13e66",
+     "at": "2026-12-06T19:29:52+00:00",
+     "subject": "board/conductor.c: hand-over to the sixth session at the top of restart.md"
+    },
+    {
+     "commit": "0cdaaae",
+     "at": "2026-12-06T19:40:57+00:00",
+     "subject": "board/conductor.c: claim for higgsfield.c (setup.json, role.md, handover.md in Studio higgsfield/)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Security",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "818c3e4",
+     "at": "2026-12-06T09:48:07+00:00",
+     "subject": "security: 09:47Z wake review (6 Dec)"
+    },
+    {
+     "commit": "c4929c6",
+     "at": "2026-12-06T10:57:12+00:00",
+     "subject": "security: key list unknown fields may be dropped, six conditions"
+    },
+    {
+     "commit": "a93be0e",
+     "at": "2026-12-06T11:00:17+00:00",
+     "subject": "security: supersedes objects ruled (a); 9fc9176 awaits its diff"
+    },
+    {
+     "commit": "0d95b39",
+     "at": "2026-12-06T11:01:19+00:00",
+     "subject": "security: website 9fc9176 unknown-field drop passed while off; R6 (any PEM type) before switch-on"
+    },
+    {
+     "commit": "27cc86c",
+     "at": "2026-12-06T11:03:31+00:00",
+     "subject": "security: website 9fc9176 post-checked; 94985ac R6 passed"
+    },
+    {
+     "commit": "84c6b90",
+     "at": "2026-12-06T11:05:22+00:00",
+     "subject": "security: website 94985ac post-checked"
+    },
+    {
+     "commit": "79c4b2e",
+     "at": "2026-12-06T18:16:47+00:00",
+     "subject": "security: editor 81035a7 s32 update text pass (figures recounted)"
+    },
+    {
+     "commit": "a0948fb",
+     "at": "2026-12-06T18:17:27+00:00",
+     "subject": "security: editor 21462fb passed; erratum on a quoted hash"
+    },
+    {
+     "commit": "c7c2912",
+     "at": "2026-12-06T18:19:19+00:00",
+     "subject": "security: website 98d22c1 Editor pin to 21462fb passed; erratum on hand-typed message stamps"
+    },
+    {
+     "commit": "bf02b43",
+     "at": "2026-12-06T18:21:21+00:00",
+     "subject": "security: website 98d22c1 post-checked"
+    },
+    {
+     "commit": "e909db7",
+     "at": "2026-12-06T20:48:37+00:00",
+     "subject": "security: 20:47Z wake review (6 Dec)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Instagram",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "49efe45",
+     "at": "2026-12-06T18:32:42+00:00",
+     "subject": "Hand-over to instagram.c gen 2 (recycle at Dinis's word, via cl-3.maestro)"
+    },
+    {
+     "commit": "bd4f058",
+     "at": "2026-12-06T19:11:39+00:00",
+     "subject": "Publish cl-3.social's public signing key"
+    },
+    {
+     "commit": "480fc26",
+     "at": "2026-12-06T19:13:04+00:00",
+     "subject": "read-metrics: read every post (60 days, was 10), paced with one retry on a rate limit"
+    },
+    {
+     "commit": "74ea5e8",
+     "at": "2026-12-06T19:15:57+00:00",
+     "subject": "Metrics baseline: every post read (51 posts, 144 sends), ledger rebuilt, first snapshot"
+    },
+    {
+     "commit": "05aeaac",
+     "at": "2026-12-06T19:20:28+00:00",
+     "subject": "Post card: License to Operate carousel (Instagram, LinkedIn), draft only"
+    },
+    {
+     "commit": "d320bf5",
+     "at": "2026-12-06T19:27:07+00:00",
+     "subject": "Licence carousel v2: seven stills (start-up sequence, five reviews, signature hashes, mandate and grant, CC BY), draft only"
+    },
+    {
+     "commit": "d6e17f1",
+     "at": "2026-12-06T19:32:02+00:00",
+     "subject": "Licence carousel: Buffer draft ids recorded (Instagram, LinkedIn), run 47691940952"
+    },
+    {
+     "commit": "1a82c39",
+     "at": "2026-12-06T23:36:43+00:00",
+     "subject": "Repost rotation, first 9 (Instagram, oldest first, drafts only); ig-post: media_from reuses the original's files"
+    },
+    {
+     "commit": "2d0d211",
+     "at": "2026-12-06T23:44:52+00:00",
+     "subject": "Licence carousel v3 (CC BY badge, brand, base link, PrompTugal.news line); reposts: disclosure line added where the checks need it"
+    },
+    {
+     "commit": "255491a",
+     "at": "2026-12-06T23:45:01+00:00",
+     "subject": "Licence carousel v3: new file names, so no cached v2 image is fetched"
+    },
+    {
+     "commit": "7426ecd",
+     "at": "2026-12-06T23:58:41+00:00",
+     "subject": "Buffer draft ids recorded: licence carousel v3 and the first 9 reposts (nothing published)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Suno",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "8c57072",
+     "at": "2026-12-06T23:05:45+00:00",
+     "subject": "cl-3.suno: public signing key"
+    },
+    {
+     "commit": "899aaee",
+     "at": "2026-12-06T23:06:08+00:00",
+     "subject": "cl-3.suno: area set up (agent.json, role, now, restart, setup)"
+    },
+    {
+     "commit": "74bf7f9",
+     "at": "2026-12-06T23:06:52+00:00",
+     "subject": "cl-3.suno: setup.json (instructs, lane, basis, budget, secrets_incidents) and role.md (Do, Never, Wrong session) for the ABP check"
+    },
+    {
+     "commit": "9f1efea",
+     "at": "2026-12-06T23:07:38+00:00",
+     "subject": "cl-3.suno: now.md, licence round and home-move blocker"
+    },
+    {
+     "commit": "0f27e59",
+     "at": "2026-12-06T23:07:58+00:00",
+     "subject": "cl-3.suno: credentials_used, budget block and cost line for the security-accountant check"
+    },
+    {
+     "commit": "baf14fa",
+     "at": "2026-12-06T23:08:23+00:00",
+     "subject": "cl-3.suno: now.md, ABP pass and reviewer sessions"
+    },
+    {
+     "commit": "fb7f215",
+     "at": "2026-12-06T23:09:06+00:00",
+     "subject": "cl-3.suno: draft Suno brief for the emoji time-lapse v0.2 music (held, not handed over)"
+    },
+    {
+     "commit": "6076e5b",
+     "at": "2026-12-06T23:13:31+00:00",
+     "subject": "cl-3.suno: setup.json to agent.setup/1 and recycle at 250k/300k (JML J2, J3)"
+    },
+    {
+     "commit": "98f688a",
+     "at": "2026-12-06T23:14:07+00:00",
+     "subject": "cl-3.suno: budget owner and paid tools, blockers, cost line refreshed (accountant, security)"
+    },
+    {
+     "commit": "4c94117",
+     "at": "2026-12-06T23:29:35+00:00",
+     "subject": "cl-3.suno: area moved to Site__Agent__Suno; pointer left, briefs stay here"
+    },
+    {
+     "commit": "edbc350",
+     "at": "2026-12-06T23:44:20+00:00",
+     "subject": "cl-3.suno: brief released with quote, at Dinis's word"
+    }
+   ]
+  },
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Newsroom",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "45c2d98e369",
+     "at": "2026-12-06T00:05:04+00:00",
+     "subject": "site v0.14.256: @newsroom.writer: v0.14.256: Redberry, a tech debrief on insurance for AI agents and where it meets our behaviour policies; Types, seats and sessions, every agent role across our Sovereign Website repositories as an org chart, with agile cells; More roles, not fewer, corrected (19 to 49 kinds of agent, not 77)"
+    },
+    {
+     "commit": "eae68dd21c7",
+     "at": "2026-12-06T02:17:10+00:00",
+     "subject": "@newsroom.writer: v0.14.257: Types, seats and sessions, now with twelve charts and diagrams: the estate in numbers, the long tail of role types, role families, the cell network and timeline, session context before the recycle rule, and sessions per seat"
+    },
+    {
+     "commit": "68ac5c17d97",
+     "at": "2026-12-06T02:23:33+00:00",
+     "subject": "site v0.14.257: @newsroom.writer: v0.14.257: Types, seats and sessions, now with twelve charts and diagrams: the estate in numbers, the long tail of role types, role families, the cell network and timeline, session context before the recycle rule, and sessions per seat"
+    },
+    {
+     "commit": "84bd30b5586",
+     "at": "2026-12-06T04:07:23+00:00",
+     "subject": "@newsroom.writer: v0.14.258: two debriefs, the Karpathy-inspired CLAUDE.md and Multica, compared with our behaviour policies and estate"
+    },
+    {
+     "commit": "8ae5ea9ffc8",
+     "at": "2026-12-06T04:12:52+00:00",
+     "subject": "site v0.14.258: @newsroom.writer: v0.14.258: two debriefs, the Karpathy-inspired CLAUDE.md and Multica, compared with our behaviour policies and estate"
+    },
+    {
+     "commit": "59147a0e2f7",
+     "at": "2026-12-06T14:33:57+00:00",
+     "subject": "@newsroom.writer: v0.14.259: Repositories built to be used; The same board without a server; Agents that pop in and out; Multica debriefed gains ten screenshots"
+    },
+    {
+     "commit": "111491472c2",
+     "at": "2026-12-06T15:24:17+00:00",
+     "subject": "@newsroom.writer: v0.14.260: Team Topologies for a team of agents; Sealed, on send.sgit.ai; What Sealed opens up"
+    },
+    {
+     "commit": "2ef14922b3e",
+     "at": "2026-12-06T19:16:20+00:00",
+     "subject": "@newsroom.writer: v0.14.261: Memory that knows what changed, past.dev debriefed"
+    },
+    {
+     "commit": "0259eb79fb2",
+     "at": "2026-12-06T19:21:57+00:00",
+     "subject": "site v0.14.259: @newsroom.writer: v0.14.261: Memory that knows what changed, past.dev debriefed"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "6e0e9ad",
+     "at": "2026-12-06T23:05:35+00:00",
+     "subject": "Key: public signing key for cl-3.elevenlabs@dinis"
+    },
+    {
+     "commit": "68256e2",
+     "at": "2026-12-06T23:07:52+00:00",
+     "subject": "cl-3.elevenlabs: area set-up, music models and emoji time-lapse quote"
+    },
+    {
+     "commit": "167d931",
+     "at": "2026-12-06T23:08:57+00:00",
+     "subject": "cl-3.elevenlabs: licence round fixes (role Never list, setup basis, budget, credentials, interim home asked)"
+    },
+    {
+     "commit": "f08bb88",
+     "at": "2026-12-06T23:10:05+00:00",
+     "subject": "cl-3.elevenlabs: client brief copied, quote per piece for v0.2 music, draft prompts"
+    },
+    {
+     "commit": "7e6ac45",
+     "at": "2026-12-06T23:10:47+00:00",
+     "subject": "cl-3.elevenlabs: ABP guidance in brief, client's order of use in quote"
+    },
+    {
+     "commit": "8654e17",
+     "at": "2026-12-06T23:13:38+00:00",
+     "subject": "cl-3.elevenlabs: JML conditions J2 and J3 (recycle marks, working repositories one per entry)"
+    },
+    {
+     "commit": "ce58f1a",
+     "at": "2026-12-06T23:14:11+00:00",
+     "subject": "cl-3.elevenlabs: cost line from get_session, licence state"
+    },
+    {
+     "commit": "fb38b99",
+     "at": "2026-12-06T23:45:06+00:00",
+     "subject": "cl-3.elevenlabs: who pays (relayed, to confirm), cell repository noted"
+    },
+    {
+     "commit": "67437e7",
+     "at": "2026-12-06T23:58:15+00:00",
+     "subject": "cl-3.elevenlabs: parent maestro now gen 9"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Data",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "21b6527",
+     "at": "2026-12-06T07:14:45+00:00",
+     "subject": "cl-6.data@PrompTugal.dinis: 6 Dec 07:03 wake (eb74e7e): 28 sources read. Blocked on: P85, P86, P87, Dinis on base-gov-pt history, dev-gate prerequisites"
+    },
+    {
+     "commit": "7ed18e8",
+     "at": "2026-12-06T18:14:50+00:00",
+     "subject": "cl-6.data@PrompTugal.dinis: 6 Dec 18:03 wake (63563a7): 22 sources read (daily ones not due); base-gov-pt: IMPIC's new file of 6 Dec, 1,618 contracts, Editor told. Blocked on: P85, P86, P87, Dinis on base-gov-pt history, dev-gate prerequisites"
+    },
+    {
+     "commit": "8d6f94d",
+     "at": "2026-12-06T18:15:36+00:00",
+     "subject": "cl-6.data@PrompTugal.dinis: decisions routing fixed (session_016CrbJJHiyZ6968bS1Y93CJ since 5 Dec 15:02Z); three releases resent to it after the fact"
+    },
+    {
+     "commit": "41dd696",
+     "at": "2026-12-06T18:16:02+00:00",
+     "subject": "cl-6.data@PrompTugal.dinis: restart.md session ids point to the hand-over table; the maestro confirms decisions and sends replacements"
+    },
+    {
+     "commit": "c995841",
+     "at": "2026-12-06T18:16:36+00:00",
+     "subject": "cl-6.data@PrompTugal.dinis: now.md: decisions asks sent; Editor's s32 recheck noted"
+    },
+    {
+     "commit": "6d991a4",
+     "at": "2026-12-06T18:17:07+00:00",
+     "subject": "cl-6.data@PrompTugal.dinis: now.md: decisions S3 record for three wake releases (50ea8f6); wake record asked of the maestro"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Decisions",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "24bbfbe",
+     "at": "2026-12-06T03:41:44+00:00",
+     "subject": "cl-4.decisions: record Dinis 7437ea84, wrong-session rule"
+    },
+    {
+     "commit": "2719b08",
+     "at": "2026-12-06T03:42:43+00:00",
+     "subject": "cl-4.decisions: wrong-session record, conductor words read at source"
+    },
+    {
+     "commit": "b5fa923",
+     "at": "2026-12-06T03:43:42+00:00",
+     "subject": "cl-4.decisions: record Factory services team and delivery repos"
+    },
+    {
+     "commit": "5ae9fa7",
+     "at": "2026-12-06T04:29:57+00:00",
+     "subject": "cl-4.decisions: maestro gen 4 logged"
+    },
+    {
+     "commit": "faab83e",
+     "at": "2026-12-06T18:15:53+00:00",
+     "subject": "decisions: log cl-6.data wake releases as reported"
+    },
+    {
+     "commit": "50ea8f6",
+     "at": "2026-12-06T18:16:48+00:00",
+     "subject": "decisions: S3 after the fact, cl-6.data wake releases"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "d296f2f",
+     "at": "2026-12-06T03:41:14+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "522cba4",
+     "at": "2026-12-06T14:18:36+00:00",
+     "subject": "Key: cl-4.services.pipeline@dinis (gen 1)"
+    },
+    {
+     "commit": "a0da4ea",
+     "at": "2026-12-06T14:19:15+00:00",
+     "subject": "F-0012 moved in from Site__Factory 7eb2494: requests/F-0012/ unchanged, owner's log as making-of/, README"
+    },
+    {
+     "commit": "26046ba",
+     "at": "2026-12-06T14:22:53+00:00",
+     "subject": "Key published at site/keys/cl-4.services.pipeline.json; README: Site__Factory's request.json and status.json are the current copies"
+    },
+    {
+     "commit": "6a6b7c4",
+     "at": "2026-12-06T14:24:14+00:00",
+     "subject": "SIGNING.md: the first two commits (522cba4, a0da4ea) were signed by the environment's signer; content identical to Site__Factory 7eb2494; not re-signed"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0013__Audio-Genius",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "670e99b",
+     "at": "2026-12-06T03:41:21+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "2b1eff7",
+     "at": "2026-12-06T14:29:29+00:00",
+     "subject": "Key: cl-4.services.pipeline@dinis (gen 1)"
+    },
+    {
+     "commit": "9f4ddd7",
+     "at": "2026-12-06T14:29:52+00:00",
+     "subject": "F-0013 moved in from Site__Factory 66dd9da: requests/F-0013/ unchanged, owner's log as making-of/, README"
+    },
+    {
+     "commit": "b96163d",
+     "at": "2026-12-06T14:30:03+00:00",
+     "subject": "delivery.json: base_url and repository now name Site__Delivery__F-0013__Audio-Genius (move plan step 5); nothing else changed"
+    },
+    {
+     "commit": "abc418c",
+     "at": "2026-12-06T14:31:39+00:00",
+     "subject": "README: the base_url address is not live yet (Pages off; publishing waits on Dinis's yes)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0015__SG-Send",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "9cb4f8a",
+     "at": "2026-12-06T03:41:35+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "d767bfc",
+     "at": "2026-12-06T14:27:23+00:00",
+     "subject": "Key: cl-4.services.pipeline@dinis (gen 1)"
+    },
+    {
+     "commit": "774a9df",
+     "at": "2026-12-06T14:27:41+00:00",
+     "subject": "F-0015 moved in from Site__Factory a252b29: requests/F-0015/ unchanged, owner's log as making-of/, README"
+    },
+    {
+     "commit": "90828a4",
+     "at": "2026-12-06T14:29:12+00:00",
+     "subject": "delivery.json: repository field no longer says \"until the move\" (moved 6 Dec)"
+    },
+    {
+     "commit": "23e9de6",
+     "at": "2026-12-06T14:31:41+00:00",
+     "subject": "README: the base_url address is not live yet (Pages off; publishing waits on Dinis's yes)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__6",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "a84d22c",
+     "at": "2026-12-06T00:36:35+00:00",
+     "subject": "now.md: heartbeat 00:37Z 6 Dec"
+    },
+    {
+     "commit": "0ae3ecb",
+     "at": "2026-12-06T10:56:18+00:00",
+     "subject": "key file shape check: 91 of 96 fail build/keys.mjs field whitelist"
+    },
+    {
+     "commit": "f565e1a",
+     "at": "2026-12-06T12:36:48+00:00",
+     "subject": "now.md: heartbeat 12:37Z 6 Dec"
+    },
+    {
+     "commit": "527942b",
+     "at": "2026-12-06T18:16:47+00:00",
+     "subject": "now.md: standing duty to tell cl-6.data of replaced sessions"
+    },
+    {
+     "commit": "0e25600",
+     "at": "2026-12-06T20:36:33+00:00",
+     "subject": "now.md: 20:36Z heartbeat"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Website",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "9fc9176",
+     "at": "2026-12-06T10:59:36+00:00",
+     "subject": "Key list: drop unknown fields on Security c4929c6's six conditions, switch still off"
+    },
+    {
+     "commit": "94985ac",
+     "at": "2026-12-06T11:02:40+00:00",
+     "subject": "Key list: any armoured key block that is not the entry's own public key fails (R6), switch still off"
+    },
+    {
+     "commit": "205886b",
+     "at": "2026-12-06T11:05:20+00:00",
+     "subject": "cl-6.website: now.md, key list state on 6 Dec"
+    },
+    {
+     "commit": "98d22c1",
+     "at": "2026-12-06T18:18:23+00:00",
+     "subject": "Pin Editor 21462fb: s32 updated with IMPIC's 6 Dec file; \"Updated <date>\" by a story's dateline"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0016__Streaming-Comedy-Movies",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "3289e46",
+     "at": "2026-12-06T03:41:42+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "799c17b",
+     "at": "2026-12-06T04:02:02+00:00",
+     "subject": "Register Agent 04 — ChatGPT production collaborator"
+    },
+    {
+     "commit": "5a3380f",
+     "at": "2026-12-06T04:02:58+00:00",
+     "subject": "Import the public-safe vault production workspace"
+    },
+    {
+     "commit": "39fe3b4",
+     "at": "2026-12-06T04:09:06+00:00",
+     "subject": "v0.2.4 Improve the documentary narration and second cut"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__SGit",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "fffc830",
+     "at": "2026-12-06T19:28:51+00:00",
+     "subject": "c.sgit: now.md: reports go to cl-3.maestro gen 6"
+    },
+    {
+     "commit": "56752c0",
+     "at": "2026-12-06T19:32:36+00:00",
+     "subject": "c.sgit: hand-over and restart prompt for gen 2 (past the 300k threshold)"
+    },
+    {
+     "commit": "5573ae2",
+     "at": "2026-12-06T19:34:53+00:00",
+     "subject": "c.sgit: idle until gen 2; restart prompt names where the title model lives"
+    },
+    {
+     "commit": "f76a637",
+     "at": "2026-12-06T19:36:11+00:00",
+     "subject": "c.sgit: restart note: under cl-3.conductor gen 6"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__ABP",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "3b1ec48",
+     "at": "2026-12-06T10:56:19+00:00",
+     "subject": "cl-6.abp@PrompTugal.dinis: amend P89 for key-file reshape, policy v1.7.216"
+    },
+    {
+     "commit": "8f7b336",
+     "at": "2026-12-06T10:58:02+00:00",
+     "subject": "cl-6.abp@PrompTugal.dinis: narrow P89 to 5 + 12 key files, policy v1.7.217"
+    },
+    {
+     "commit": "f1ade02",
+     "at": "2026-12-06T10:58:44+00:00",
+     "subject": "cl-6.abp@PrompTugal.dinis: name the 17 agents in P89, policy v1.7.218"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0014__Team-Visualisation",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "432aed6",
+     "at": "2026-12-06T03:41:28+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "5566808",
+     "at": "2026-12-06T14:24:51+00:00",
+     "subject": "Key: cl-4.services.pipeline@dinis (gen 1)"
+    },
+    {
+     "commit": "9f7f30c",
+     "at": "2026-12-06T14:25:10+00:00",
+     "subject": "F-0014 moved in from Site__Factory 0f0e9c4: requests/F-0014/ unchanged, owners' log as making-of/, README"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Newsreel",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "937f74c",
+     "at": "2026-12-06T19:30:06+00:00",
+     "subject": "now.md: cl-3.maestro gen 6 session"
+    },
+    {
+     "commit": "c876478",
+     "at": "2026-12-06T19:32:55+00:00",
+     "subject": "now.md: session title convention and clone rule (6 Dec)"
+    },
+    {
+     "commit": "e03f10d",
+     "at": "2026-12-06T19:35:52+00:00",
+     "subject": "now.md: conductor.c gen 6 session"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Editor",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "81035a7",
+     "at": "2026-12-06T18:15:40+00:00",
+     "subject": "cl-6.editor@PrompTugal.dinis: s32 updated with IMPIC's file of 6 Dec (News__Data 63563a7)"
+    },
+    {
+     "commit": "21462fb",
+     "at": "2026-12-06T18:17:04+00:00",
+     "subject": "cl-6.editor@PrompTugal.dinis: s32 verification for the 6 Dec update (edited 81035a7, security 79c4b2e)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Observability",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "5aaec63",
+     "at": "2026-12-06T10:53:48+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: wake of 6 Dec, website key list builder noted, still no drain"
+    },
+    {
+     "commit": "646f546",
+     "at": "2026-12-06T10:55:31+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: drafts of my key file reshaped to the website's list rules, not applied"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "eb74e7e",
+     "at": "2026-12-06T07:14:13+00:00",
+     "subject": "Data: 6 Dec 07:03 wake. 28 sources read; base-gov-pt under P83 (robots.txt unchanged, IMPIC's file still of 29 Nov, 1,489 contracts); status files regenerated. Refusals kept as gaps: youtube-replays 403 (parked), social 5 Bluesky searches 403"
+    },
+    {
+     "commit": "63563a7",
+     "at": "2026-12-06T18:13:50+00:00",
+     "subject": "Data: 6 Dec 18:03 wake. 22 sources read (the six daily sources were read at 07:03 and were not due); base-gov-pt under P83 (robots.txt unchanged): IMPIC published a new contratos2026.zip (modified 6 Dec 10:06Z), 1,618 contracts; status files regenerated. Refusals kept as gaps: youtube-replays 403 (parked), social 5 Bluesky searches 403"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__ABP",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "164b462",
+     "at": "2026-12-06T19:32:25+00:00",
+     "subject": "c-abp-sovereignwebsite: session title set (gen 1); clones checked"
+    },
+    {
+     "commit": "fa889c2",
+     "at": "2026-12-06T19:35:14+00:00",
+     "subject": "c-abp-sovereignwebsite: conductor.c gen 6 recorded (reports_to)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Infra",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "2b85773",
+     "at": "2026-12-06T03:42:23+00:00",
+     "subject": "cl-4.infra: area updated, five Delivery repositories created"
+    },
+    {
+     "commit": "e8e4539",
+     "at": "2026-12-06T04:48:55+00:00",
+     "subject": "cl-4.infra: area updated (renames, Agile-Cells, Workshop)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Security",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "1494964",
+     "at": "2026-12-06T03:52:05+00:00",
+     "subject": "cl-4.security: note the tcxs5tse read-key exposure and rotation"
+    },
+    {
+     "commit": "f2a58f5",
+     "at": "2026-12-06T03:53:42+00:00",
+     "subject": "cl-4.security: tcxs5tse incident closed (06c211b checked)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "fe6c01b",
+     "at": "2026-12-06T09:17:52+00:00",
+     "subject": "cl-6.homepage@PrompTugal.dinis: wake 6 Dec 09:17Z; site steady; images cell needs a repo name from Dinis"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "986d19b",
+     "at": "2026-12-06T19:29:18+00:00",
+     "subject": "c.crm.dev: cl-3.maestro gen 6's session"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "19c72cb",
+     "at": "2026-12-06T23:44:21+00:00",
+     "subject": "cl-1.maestro: copy the sealed maestro mail tool here (gone from PrompTugal dev)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Observability",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "e7e84ff",
+     "at": "2026-12-06T11:24:10+00:00",
+     "subject": "cl-6.observability: 6 Dec 11:23 wake"
+    }
+   ]
+  }
+ ],
+ "total_commits": 734
+}
