@@ -47,5 +47,14 @@
     "production speed upgrades (Express, Priority): the public page does not price them; on 1 Dec for one copy they added £4.86 (Express) and £8.41 (Priority), per the book team's record",
     "any account plan discount or VAT treatment",
     "The Delivery Group services offered on the 1 Dec order (not listed by the public page)"
-  ]
+  ],
+  "production_times": {
+    "source": "https://help.bookvault.app/how-long-does-it-take-to-print-my-book (fetched 2026-12-10T19:05Z)",
+    "quotes": [
+      "Standard Production\nEstimated 5–7 working days",
+      "Express Production\nAimed to dispatch within 3 working days",
+      "Priority Production\nAimed to dispatch same day or next working day",
+      "Production times may be longer during peak periods, such as Christmas"
+    ]
+  }
 }
