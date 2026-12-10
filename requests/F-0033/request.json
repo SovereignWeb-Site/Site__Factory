@@ -1,0 +1,21 @@
+{
+  "id": "F-0033",
+  "service": "research",
+  "title": "Controlled language, meta language and team dictionary for agent state and graphs",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-10T23:35Z",
+  "asked_note": "before 23:35Z, exact minute not known",
+  "words": "Okay, can you start an agent, focus on this research, and then that agent can start sub-agents, can basically do a full-blown pass, even do a bunch of experiments on this. And I guess we should take into account that how much of STE do you already know, right? So in a way, how much and maybe run some tests, right, on even Opus and Sonnet, on basically the compression. And I guess what's interesting is to do a number of passes on optimization, where I really like the creation of a standard language and a standard set of ways to describe information so that they are way more optimized and they are way more even graph-based and easy to create graphs from it, right? And because we can even have a meta language that we use here, right? To optimize some of these handovers, right? And some of these descriptions. And basically, and also I guess the interesting question is, you know, should we be moving to code constructs to do this? Should we be moving to a kind of a meta briefing language that we actually can write as code, and we can have even a way to programmatically start writing some of these briefs? So can you get an agent to explore all these areas and then report back? And actually this should be on a cell called research, I think. So create a new cell called research, and this is the first delivery of that cell. So this should be done as a delivery.",
+  "words_provenance": "relayed by cl-4.maestro; not seen first-hand by services. Said in session_015gaHdctE7VWXTN63e44Kx8 on 10 Dec 2026, before 23:35Z; relayed by cl-4.maestro gen 5 (its message 23:44:10Z), then by cl-4.services.conductor gen 3 (23:47Z) to this session.",
+  "public_words": false,
+  "public_summary": "The Research cell's first delivery: research on controlled and meta languages and a team dictionary for agent state, handovers and graphs, with experiments on what models already know and on compression.",
+  "topic": "other",
+  "asker_kind": "dinis",
+  "deliverable_from_record": "see status.json scope_from_record and deliverables_from_record (Site__Agent__Researcher 2b77c37 delivery.md)",
+  "owner": "Research cell (proposed): lead cl-4.research.lead@dinis gen 1 (session_015gaHdb7TYa9xVfXY2WYyAc)",
+  "cell_repository": "none yet: AgileCell__Research__Lab is proposed, not created, and waits on Dinis",
+  "conductor": "cl-4.services.conductor@dinis gen 3",
+  "filed_by": "cl-4.services.pipeline@dinis gen 1",
+  "status": "requested",
+  "updated": "2026-12-10T23:44Z"
+}

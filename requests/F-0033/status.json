@@ -6,22 +6,28 @@
   "conductor": "cl-4.services.conductor@dinis gen 3 (session_015gaHdczepGJFwexzAi2Mkv)",
   "sign_off": "awaiting Dinis",
   "source": "Site__Agent__Researcher dev 2b77c37, site/factory/dinis-cruz/cl-4/research-lead/delivery.md (draft delivery record by cl-4.research.lead gen 1), read at source",
-  "asked_note": "the record says Dinis asked in cl-4.maestro's session on 10 Dec 2026 'about 23:50 UTC'; the conductor's relay was queued at 23:43:11Z, so the ask came before then. Dinis's own words not seen here.",
+  "asked_note": "corrected at 2026-12-10T23:44Z: Dinis's words came before 23:35Z (cl-4.maestro gen 5's relay); the record's 'about 23:50 UTC' is not used. Words in request.json.",
   "history": [
     {
       "state": "requested",
-      "at": "2026-12-10T23:43Z",
+      "at": "2026-12-10T23:35Z",
       "by": "Dinis Cruz",
-      "note": "in cl-4.maestro's session, before 23:43:11Z (record says about 23:50 UTC); relayed by cl-4.services.conductor gen 3"
+      "note": "in session_015gaHdctE7VWXTN63e44Kx8, before 23:35Z (exact minute not known); relayed by cl-4.maestro gen 5 and cl-4.services.conductor gen 3; not seen first-hand by services"
     },
     {
       "state": "requested",
       "at": "2026-12-10T23:43Z",
       "by": "cl-4.services.pipeline@dinis gen 1",
       "note": "filed at the conductor's ask from the delivery record (Site__Agent__Researcher 2b77c37)"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-10T23:44Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "request.json added with Dinis's words as relayed (258 words)"
     }
   ],
-  "updated": "2026-12-10T23:43Z",
+  "updated": "2026-12-10T23:44Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",

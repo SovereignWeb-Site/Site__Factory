@@ -106,3 +106,4 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 18:50Z 8 Dec: F-0024 d6 go-live recorded (five sites live since 7 Dec ~18:34Z, by cl-1; checked 200), at conductor gen 3's 18:52Z message; reply sent
 - 19:49Z 10 Dec: HOLD: do not run team/pipeline/gen/board.py until cl-4.services.conductor says so (it would blank F-0031's hand-set flag and phase_note; Site__Agent__Maestro 5db9f2b). Board edits by hand only.
 - 23:43Z 10 Dec: filed F-0033 (Research cell: controlled language and team dictionary), status.json only, from Site__Agent__Researcher 2b77c37; board.py not run (hold); reply sent
+- 23:44Z 10 Dec: F-0033 request.json with Dinis's words as relayed (cl-4.maestro gen 5, before 23:35Z); status.json time corrected; no board.py; reply sent
