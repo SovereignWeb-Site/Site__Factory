@@ -1,0 +1,17 @@
+{
+  "id": "F-0032",
+  "service": "proof of concept (joint, synthetic)",
+  "title": "Refund desk decision-assurance PoC with Summit Cognitive",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-10T17:54Z",
+  "asker_kind": "dinis",
+  "topic": "decision assurance; licence to operate; partner proof of concept",
+  "words": "\"On the summit, no, don't name them yet. Oh, what do you mean? Sorry. Delivery. Of course, you can name the company. That's fine. That's the point, right? We are working together, right? We had a call, so please name them and send them traffic and do a good description of what they do, right? And and ask the factory to start the project for that. So the delivery for us to work on that, correct.\"",
+  "words_source": "typed (voice, iOS) by Dinis in writer-15's session (newsroom writer, account A, https://claude.ai/code/session_01Cgtti2EfE4ZFMxiERZYXXV), event b10eb229-940e-4e04-930c-96fe0cd17daa, 17:54:04Z 10 Dec; read at source by the filer; relayed by cl-1.maestro gen 2 at 17:57Z",
+  "public_words": true,
+  "summary_relayed": "As cl-1.maestro gen 2 relayed from writer-15 (not Dinis's words): a joint proof of concept on made-up data only: a customer-service refund workflow run end to end by synthetic agents, on two desks we build (one chat, one voice); joins our Licence to Operate (agent identity, licensed agent keys and signatures, zero-knowledge vaults for evidence) with Summit Cognitive's decision receipts (deny-by-default rules, signed hash-chained receipts, offline checker; demo.summitcognitive.ai/refund-desk/ and decrec.summitcognitive.ai); each side checks the other's records. Deliverables in one delivery repository: synthetic agents and their licences, both desks, the data, the records, videos, written descriptions, infographics, and a case study for publication.",
+  "named_company": "Summit Cognitive: Dinis says name them (words above)",
+  "input": "brief and open questions: SGit-AI/SGit-AI__Website__Newsroom dev, admin/notes/2026-12-10__summit-cognitive/ (debrief.md, draft__the-refund-desk-proof.md), as relayed; not yet on dev at e101316 when filed (checked 2026-12-10T17:58Z)",
+  "requested_by_agent": "writer-15 (newsroom writer, account A)",
+  "status": "requested"
+}

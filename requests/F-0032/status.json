@@ -1,0 +1,36 @@
+{
+  "id": "F-0032",
+  "state": "asked",
+  "who": "conductor cl-1.services.conductor@dinis; maker not yet named",
+  "conductor": "cl-1.services.conductor@dinis",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-10T17:54Z",
+      "by": "Dinis Cruz",
+      "note": "in writer-15's session, event b10eb229"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-10T17:58Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "filed at cl-1.maestro gen 2's relay; Dinis's words read at source"
+    }
+  ],
+  "updated": "2026-12-10T17:58Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-10T17:58Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "request filed, requests/F-0032/request.json"
+    }
+  ],
+  "feedback": [],
+  "waiting_on": "the brief in SGit-AI__Website__Newsroom admin/notes/2026-12-10__summit-cognitive/ (writer-15); scope; a quote and Dinis's yes before any maker session; no outreach to Summit Cognitive without Dinis's yes",
+  "flag": ""
+}

@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-09T16:06Z",
+  "updated": "2026-12-10T17:58Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1904,6 +1904,41 @@
       ],
       "feedback": [],
       "phase_entered": "2026-12-09T16:00Z"
+    },
+    {
+      "id": "refund-desk-poc",
+      "group": "services",
+      "request": "F-0032",
+      "title": "Refund desk decision-assurance PoC with Summit Cognitive",
+      "asked": "Dinis: \"please name them and send them traffic and do a good description of what they do ... And and ask the factory to start the project for that. So the delivery for us to work on that\" (writer-15's session, event b10eb229, 17:54 UTC 10 Dec, read at source)",
+      "source": "requests/F-0032/request.json",
+      "asked_by": "Dinis Cruz",
+      "owner": "",
+      "owner_session": "",
+      "conductor": "cl-1.services.conductor@dinis",
+      "state": "asked",
+      "cracks": false,
+      "made": "Nothing yet; brief drafted by writer-15 (Newsroom admin/notes/2026-12-10__summit-cognitive/).",
+      "missing": "Scope against the brief; maker; delivery repository; both desks; records; case study.",
+      "next": "scope from writer-15's brief; quote for a maker",
+      "next_who": "cl-1.services.conductor",
+      "needs_dinis": "yes to a quote for the maker; yes before any outreach to Summit Cognitive",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "",
+      "done_means": "the PoC on made-up data in one delivery repository (agents and licences, both desks, data, records, videos, descriptions, infographics, case study), each side's records checked by the other, signed off by Dinis on that commit",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-10T17:58Z",
+          "by": "cl-1.services.conductor@dinis gen 2",
+          "evidence": "request filed, requests/F-0032/request.json"
+        }
+      ],
+      "feedback": [],
+      "phase_entered": "2026-12-10T17:58Z"
     }
   ],
   "phases": [
