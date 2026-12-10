@@ -1,0 +1,4559 @@
+{
+ "day": "2026-12-10",
+ "how": "git clone --bare --shallow-since of each repository pushed that day; unique commits on any branch between 00:00Z and 23:59Z by committer date",
+ "repos": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "commits": 172,
+   "log": [
+    {
+     "commit": "87573ff",
+     "at": "2026-12-10T00:18:38+00:00",
+     "subject": "cl-4.services: 00:18 wake, no change"
+    },
+    {
+     "commit": "f4ea108",
+     "at": "2026-12-10T01:18:47+00:00",
+     "subject": "cl-4.services: 01:18 wake, no change"
+    },
+    {
+     "commit": "be3fd90",
+     "at": "2026-12-10T02:18:32+00:00",
+     "subject": "cl-4.services: 02:18 wake, no change"
+    },
+    {
+     "commit": "b7408bc",
+     "at": "2026-12-10T03:18:38+00:00",
+     "subject": "cl-4.services: 03:18 wake, no change"
+    },
+    {
+     "commit": "9ef4f66",
+     "at": "2026-12-10T04:18:45+00:00",
+     "subject": "cl-4.services: 04:18 wake, no change"
+    },
+    {
+     "commit": "858c3cd",
+     "at": "2026-12-10T05:18:45+00:00",
+     "subject": "cl-4.services: 05:18 wake, no change"
+    },
+    {
+     "commit": "e55189e",
+     "at": "2026-12-10T06:18:43+00:00",
+     "subject": "cl-4.services: 06:18 wake, no change"
+    },
+    {
+     "commit": "c538f31",
+     "at": "2026-12-10T07:18:38+00:00",
+     "subject": "cl-4.services: 07:18 wake, no change"
+    },
+    {
+     "commit": "ba8d5b1",
+     "at": "2026-12-10T08:18:32+00:00",
+     "subject": "cl-4.services: 08:18 wake, no change"
+    },
+    {
+     "commit": "bfd1123",
+     "at": "2026-12-10T09:18:34+00:00",
+     "subject": "cl-4.services: 09:18 wake, no change"
+    },
+    {
+     "commit": "97c8901",
+     "at": "2026-12-10T10:18:42+00:00",
+     "subject": "cl-4.services: 10:18 wake, no change"
+    },
+    {
+     "commit": "3d099b1",
+     "at": "2026-12-10T11:18:34+00:00",
+     "subject": "cl-4.services: 11:18 wake, no change"
+    },
+    {
+     "commit": "d5c8293",
+     "at": "2026-12-10T12:18:37+00:00",
+     "subject": "cl-4.services: 12:18 wake, no change"
+    },
+    {
+     "commit": "4dfb781",
+     "at": "2026-12-10T13:18:42+00:00",
+     "subject": "cl-4.services: 13:18 wake, no change"
+    },
+    {
+     "commit": "5eb3431",
+     "at": "2026-12-10T14:18:37+00:00",
+     "subject": "cl-4.services: 14:18 wake, no change"
+    },
+    {
+     "commit": "70cb790",
+     "at": "2026-12-10T14:22:00+00:00",
+     "subject": "cl-2.crm.conductor gen 12: plan, Black Hat analyses in the CRM (plan only; account stopped)"
+    },
+    {
+     "commit": "2eddf0a",
+     "at": "2026-12-10T14:47:09+00:00",
+     "subject": "cl-2.crm.conductor gen 12: map step started on Dinis's word; baselines"
+    },
+    {
+     "commit": "8466717",
+     "at": "2026-12-10T14:47:22+00:00",
+     "subject": "cl-2.crm.conductor gen 12: hand-over block (standing down after map step)"
+    },
+    {
+     "commit": "73e2c7b",
+     "at": "2026-12-10T14:47:39+00:00",
+     "subject": "cl-2.crm.conductor gen 12: Dinis's map words at ~14:46, not 14:24 (b.maestro correction)"
+    },
+    {
+     "commit": "2c19954",
+     "at": "2026-12-10T14:50:27+00:00",
+     "subject": "cl-2.crm.gmail gen 2: wrap-up of account B at the top of restart.md; plan.md line 3 current"
+    },
+    {
+     "commit": "1378b9e",
+     "at": "2026-12-10T14:50:40+00:00",
+     "subject": "cl-2.crm.conductor gen 12: hand-over to cl-8 (draft; agents table pending reports)"
+    },
+    {
+     "commit": "6a4d09b",
+     "at": "2026-12-10T14:54:06+00:00",
+     "subject": "cl-2.crm.conductor gen 12: hand-over to cl-8, agents table (qa pending)"
+    },
+    {
+     "commit": "28e30cf",
+     "at": "2026-12-10T15:02:58+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): my key"
+    },
+    {
+     "commit": "d13e11d",
+     "at": "2026-12-10T15:04:26+00:00",
+     "subject": "cl-8.crm.conductor (gen 6): vouch for gen 7's key 28e30cf; hand-over; leaving"
+    },
+    {
+     "commit": "79e6524",
+     "at": "2026-12-10T15:06:55+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): area moved to gen 7; start prompts for the six CRM children"
+    },
+    {
+     "commit": "216aefa",
+     "at": "2026-12-10T15:08:29+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): six children started; sessions.json"
+    },
+    {
+     "commit": "b742e17",
+     "at": "2026-12-10T15:09:08+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): vault keys resealed to me and open"
+    },
+    {
+     "commit": "55d494d",
+     "at": "2026-12-10T15:09:15+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): times from date -u (15:09, not 15:10)"
+    },
+    {
+     "commit": "a115d2b",
+     "at": "2026-12-10T15:10:50+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): start prompts for researcher, ontologist, librarian, designer, outreach and cell, on Dinis's word"
+    },
+    {
+     "commit": "0289357",
+     "at": "2026-12-10T15:12:07+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): Dinis's focus recorded; six more children started"
+    },
+    {
+     "commit": "400172c",
+     "at": "2026-12-10T15:12:14+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): time from date -u"
+    },
+    {
+     "commit": "44b9f6c",
+     "at": "2026-12-10T15:13:27+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): lw6wfak9 sealed to blackhat-eu, llm-dev and ontologist; iyrukqrv to blackhat-eu"
+    },
+    {
+     "commit": "b6e4bc5",
+     "at": "2026-12-10T15:13:33+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): seal times from date -u"
+    },
+    {
+     "commit": "25de64b",
+     "at": "2026-12-10T15:14:05+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): first reports, seals, R39-1 go"
+    },
+    {
+     "commit": "bc35ec4",
+     "at": "2026-12-10T15:14:57+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): lw6wfak9 read-only form sealed to five readers; full copies to llm-dev and ontologist withdrawn"
+    },
+    {
+     "commit": "0016a95",
+     "at": "2026-12-10T15:15:28+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): read-only seals, R39-0a and 0b go"
+    },
+    {
+     "commit": "c06b910",
+     "at": "2026-12-10T15:16:34+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): basis and reviewers in role.md; licence readiness asked of the cell"
+    },
+    {
+     "commit": "214f81c",
+     "at": "2026-12-10T15:17:02+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): research sized; licence-ready ux and ios"
+    },
+    {
+     "commit": "20a916d",
+     "at": "2026-12-10T15:17:14+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): hold lifted; maestro gen 14; reporter cd7560f reviewed and pushed"
+    },
+    {
+     "commit": "d199804",
+     "at": "2026-12-10T15:17:20+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): read-key review noted"
+    },
+    {
+     "commit": "54cc84e",
+     "at": "2026-12-10T15:17:45+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): single vault writer; day 3 sequences"
+    },
+    {
+     "commit": "85e8bbc",
+     "at": "2026-12-10T15:17:51+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): time from date -u"
+    },
+    {
+     "commit": "965c848",
+     "at": "2026-12-10T15:18:34+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): lw6wfak9 read form sealed to designer"
+    },
+    {
+     "commit": "f5c5a29",
+     "at": "2026-12-10T15:18:42+00:00",
+     "subject": "cl-4.services: 15:18 wake, no change"
+    },
+    {
+     "commit": "bf5a22f",
+     "at": "2026-12-10T15:18:56+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): catalogue and first research yield"
+    },
+    {
+     "commit": "db95816",
+     "at": "2026-12-10T15:19:01+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): time from date -u"
+    },
+    {
+     "commit": "2fb7b8a",
+     "at": "2026-12-10T15:19:11+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): started cl-8.reporter gen 3"
+    },
+    {
+     "commit": "5efdf94",
+     "at": "2026-12-10T15:19:24+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): cell org chart up"
+    },
+    {
+     "commit": "e179a6d",
+     "at": "2026-12-10T15:19:44+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): vault check recorded"
+    },
+    {
+     "commit": "b566836",
+     "at": "2026-12-10T15:19:52+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): recycle point 380k in role, restart and briefs"
+    },
+    {
+     "commit": "d7467f1",
+     "at": "2026-12-10T15:20:12+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): setup.json session and basis for the licence round"
+    },
+    {
+     "commit": "d7aed46",
+     "at": "2026-12-10T15:20:58+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): reporter gen 3 set up; gen 2 archived"
+    },
+    {
+     "commit": "fc70a57",
+     "at": "2026-12-10T15:22:23+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): R39-1 built"
+    },
+    {
+     "commit": "cda588f",
+     "at": "2026-12-10T15:25:22+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): reviews and licence readiness"
+    },
+    {
+     "commit": "beee86f",
+     "at": "2026-12-10T15:26:13+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): R39-1a; additions path decided"
+    },
+    {
+     "commit": "d1eb2a2",
+     "at": "2026-12-10T15:32:29+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): sweep and CI map routed"
+    },
+    {
+     "commit": "506ddbe",
+     "at": "2026-12-10T15:33:41+00:00",
+     "subject": "cl-8.aws.conductor (gen 8): ♻️ hand-over to gen 9, key superseded, gen 9 brief"
+    },
+    {
+     "commit": "1a8b867",
+     "at": "2026-12-10T15:34:18+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): stack state"
+    },
+    {
+     "commit": "bf3106e",
+     "at": "2026-12-10T15:39:02+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): start prompt for cl-8.crm.llm-dev gen 2"
+    },
+    {
+     "commit": "cfe3138",
+     "at": "2026-12-10T15:39:25+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): llm-dev gen 2 started"
+    },
+    {
+     "commit": "e2e74db",
+     "at": "2026-12-10T15:44:34+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): lw6wfak9 read form sealed to llm-dev gen 2"
+    },
+    {
+     "commit": "d609feb",
+     "at": "2026-12-10T15:46:52+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): llm-dev swap done"
+    },
+    {
+     "commit": "a9d04e3",
+     "at": "2026-12-10T15:46:58+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): time from date -u"
+    },
+    {
+     "commit": "54347a4",
+     "at": "2026-12-10T15:47:20+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): llm-dev gen 1 archived"
+    },
+    {
+     "commit": "20f2cbf",
+     "at": "2026-12-10T15:49:06+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): start prompt for cl-8.crm.ux gen 2"
+    },
+    {
+     "commit": "1bb1887",
+     "at": "2026-12-10T15:49:29+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): ux gen 2 started"
+    },
+    {
+     "commit": "70d17c2",
+     "at": "2026-12-10T15:49:48+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): recycle mark and reason noted"
+    },
+    {
+     "commit": "a76e09a",
+     "at": "2026-12-10T15:49:54+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): time from date -u"
+    },
+    {
+     "commit": "3907025",
+     "at": "2026-12-10T15:51:44+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): reporter run 3 reviewed and pushed"
+    },
+    {
+     "commit": "6461e07",
+     "at": "2026-12-10T15:52:22+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): ux gen 1 archived"
+    },
+    {
+     "commit": "0602b18",
+     "at": "2026-12-10T15:52:26+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): started cl-8.reporter gen 4"
+    },
+    {
+     "commit": "a6c7a73",
+     "at": "2026-12-10T15:54:24+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): reporter gen 4 set up; gen 3 archived"
+    },
+    {
+     "commit": "6d18ba0",
+     "at": "2026-12-10T15:57:47+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): R39-0c PASS; D3 rule for researchers"
+    },
+    {
+     "commit": "72579f6",
+     "at": "2026-12-10T16:01:16+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): security clear on the stack"
+    },
+    {
+     "commit": "0f1c102",
+     "at": "2026-12-10T16:07:50+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): debrief series security-clear"
+    },
+    {
+     "commit": "e03d864",
+     "at": "2026-12-10T16:12:50+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): llm-dev gen 2 idle at hand-over"
+    },
+    {
+     "commit": "e714227",
+     "at": "2026-12-10T16:13:30+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): start prompt for cl-8.crm.llm-dev gen 3"
+    },
+    {
+     "commit": "8a01bf8",
+     "at": "2026-12-10T16:13:49+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): llm-dev gen 3 started"
+    },
+    {
+     "commit": "1bd8641",
+     "at": "2026-12-10T16:15:36+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): lw6wfak9 read form sealed to llm-dev gen 3"
+    },
+    {
+     "commit": "0bf670f",
+     "at": "2026-12-10T16:17:49+00:00",
+     "subject": "cl-8.observability.conductor (gen 7): reporter run 4 reviewed and pushed"
+    },
+    {
+     "commit": "431d3c0",
+     "at": "2026-12-10T16:18:17+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): llm-dev cost per generation"
+    },
+    {
+     "commit": "e71533c",
+     "at": "2026-12-10T16:18:41+00:00",
+     "subject": "cl-4.services: 16:18 wake, no change"
+    },
+    {
+     "commit": "8e18a89",
+     "at": "2026-12-10T16:18:45+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): llm-dev gen 2 archived"
+    },
+    {
+     "commit": "14d7c56",
+     "at": "2026-12-10T16:22:39+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): debrief series ready, waiting on T1"
+    },
+    {
+     "commit": "7c6b4c1",
+     "at": "2026-12-10T16:31:41+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): series QA PASS for landing"
+    },
+    {
+     "commit": "37163ca",
+     "at": "2026-12-10T16:32:08+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): llm-dev gen 3 idle at hand-over"
+    },
+    {
+     "commit": "111901f",
+     "at": "2026-12-10T17:18:45+00:00",
+     "subject": "cl-4.services: 17:18 wake, no change"
+    },
+    {
+     "commit": "d53b38b",
+     "at": "2026-12-10T17:59:31+00:00",
+     "subject": "cl-1.services.conductor gen 2: F-0032 filed (Site__Factory 108e8ac)"
+    },
+    {
+     "commit": "95d77d9",
+     "at": "2026-12-10T18:17:16+00:00",
+     "subject": "cl-8.account.conductor (gen 9): start prompts for cl-8.soundcloud and cl-8.elevenlabs at Dinis's word"
+    },
+    {
+     "commit": "5ef5ea1",
+     "at": "2026-12-10T18:18:06+00:00",
+     "subject": "cl-8.account.conductor (gen 9): cl-8.soundcloud and cl-8.elevenlabs gen 1 started"
+    },
+    {
+     "commit": "1956c8d",
+     "at": "2026-12-10T18:18:47+00:00",
+     "subject": "cl-4.services: 18:18 wake, no change"
+    },
+    {
+     "commit": "582fad8",
+     "at": "2026-12-10T18:19:38+00:00",
+     "subject": "cl-8.account.conductor (gen 9): soundcloud and elevenlabs keys verified"
+    },
+    {
+     "commit": "10b4955",
+     "at": "2026-12-10T18:20:27+00:00",
+     "subject": "cl-8.account.conductor (gen 9): counsel gen 7 start prompt"
+    },
+    {
+     "commit": "e4d826d",
+     "at": "2026-12-10T18:21:19+00:00",
+     "subject": "cl-8.account.conductor (gen 9): recycle point 380k; counsel gen 7 started"
+    },
+    {
+     "commit": "49a7c2e",
+     "at": "2026-12-10T18:22:39+00:00",
+     "subject": "cl-8.account.conductor (gen 9): counsel gen 7 checked, gen 6 archived"
+    },
+    {
+     "commit": "c7da00d",
+     "at": "2026-12-10T18:23:52+00:00",
+     "subject": "cl-8.account.conductor (gen 9): JML licence conditions for soundcloud and elevenlabs routed"
+    },
+    {
+     "commit": "e724102",
+     "at": "2026-12-10T18:25:09+00:00",
+     "subject": "cl-8.account.conductor (gen 9): J4 registration done; media agents' licence fixes noted"
+    },
+    {
+     "commit": "db7637f",
+     "at": "2026-12-10T18:35:27+00:00",
+     "subject": "cl-8.account.conductor (gen 9): soundcloud gen 2 start prompt at Dinis's word"
+    },
+    {
+     "commit": "2aca156",
+     "at": "2026-12-10T18:36:00+00:00",
+     "subject": "cl-8.account.conductor (gen 9): soundcloud gen 2 started at Dinis's word"
+    },
+    {
+     "commit": "f7b21d0",
+     "at": "2026-12-10T18:38:06+00:00",
+     "subject": "cl-8.account.conductor (gen 9): soundcloud gen 2 checked, gen 1 archived"
+    },
+    {
+     "commit": "737a178",
+     "at": "2026-12-10T18:53:35+00:00",
+     "subject": "cl-8.account.conductor (gen 9): root files are infra's, relayed to media agents"
+    },
+    {
+     "commit": "d774e16",
+     "at": "2026-12-10T18:58:58+00:00",
+     "subject": "cl-8.services.conductor (gen 4): F-0012 video sign-off verified"
+    },
+    {
+     "commit": "5603c9e",
+     "at": "2026-12-10T19:00:12+00:00",
+     "subject": "cl-8.services.conductor (gen 4): hand-over note: cl-4 keeps the Site__Factory board; F-0012 signed"
+    },
+    {
+     "commit": "7645f83",
+     "at": "2026-12-10T19:00:44+00:00",
+     "subject": "cl-8.services.conductor (gen 5): publish my key"
+    },
+    {
+     "commit": "5bf4051",
+     "at": "2026-12-10T19:01:08+00:00",
+     "subject": "cl-8.services.conductor (gen 4): vouch gen 5's key 7645f83; retire gen 4"
+    },
+    {
+     "commit": "c39cb6e",
+     "at": "2026-12-10T19:03:18+00:00",
+     "subject": "cl-8.services.conductor (gen 5): area set up (agent, setup, role, JML joiner)"
+    },
+    {
+     "commit": "0b603e3",
+     "at": "2026-12-10T19:03:25+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): three repositories per agent for the CRM cell"
+    },
+    {
+     "commit": "3f7318c",
+     "at": "2026-12-10T19:03:30+00:00",
+     "subject": "cl-8.padel.conductor (gen 10): ♻️ hand-over; gen 11 start prompt"
+    },
+    {
+     "commit": "d98b09e",
+     "at": "2026-12-10T19:03:39+00:00",
+     "subject": "cl-8.send.conductor (gen 4): hand-over for gen 5"
+    },
+    {
+     "commit": "4f6df81",
+     "at": "2026-12-10T19:03:47+00:00",
+     "subject": "cl-8.services.conductor (gen 5): now.md: set up, messages sent"
+    },
+    {
+     "commit": "cf9e4db",
+     "at": "2026-12-10T19:03:58+00:00",
+     "subject": "cl-8.services.conductor (gen 5): correct my entry times to the clock (19:03Z)"
+    },
+    {
+     "commit": "a7a1c12",
+     "at": "2026-12-10T19:04:07+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): three repositories per agent asked of the cell"
+    },
+    {
+     "commit": "2b3b114",
+     "at": "2026-12-10T19:04:16+00:00",
+     "subject": "cl-8.padel.conductor (gen 11): publish signing key"
+    },
+    {
+     "commit": "7e38bbd",
+     "at": "2026-12-10T19:04:21+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Conductor into dev"
+    },
+    {
+     "commit": "52d43d7",
+     "at": "2026-12-10T19:04:30+00:00",
+     "subject": "cl-8.services.conductor (gen 5): maestro answers, licence asked"
+    },
+    {
+     "commit": "e895f63",
+     "at": "2026-12-10T19:04:48+00:00",
+     "subject": "cl-8.padel.conductor (gen 10): vouch for gen 11's key 2b3b114; gen 10 retires"
+    },
+    {
+     "commit": "6f782a0",
+     "at": "2026-12-10T19:05:08+00:00",
+     "subject": "cl-8.services.conductor (gen 5): licence pre-work (budget, repositories, cell map, scope, top block)"
+    },
+    {
+     "commit": "e27ac9e",
+     "at": "2026-12-10T19:05:24+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): licence round table for the CRM cell"
+    },
+    {
+     "commit": "0c92a37",
+     "at": "2026-12-10T19:05:40+00:00",
+     "subject": "cl-8.send.conductor (gen 5): publish my key"
+    },
+    {
+     "commit": "9290e27",
+     "at": "2026-12-10T19:06:40+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): licence fields in setup.json and restart.md"
+    },
+    {
+     "commit": "1be095b",
+     "at": "2026-12-10T19:07:03+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): hand-over for gen 8"
+    },
+    {
+     "commit": "7a5d3e8",
+     "at": "2026-12-10T19:07:39+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): setup.json: environment, vaults held and resealed, secrets_incidents"
+    },
+    {
+     "commit": "ca1c4de",
+     "at": "2026-12-10T19:07:56+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): time from date -u"
+    },
+    {
+     "commit": "b65d3bb",
+     "at": "2026-12-10T19:08:06+00:00",
+     "subject": "cl-8.send.dev-2: three repositories recorded; Site__Agent__Dev attach refused"
+    },
+    {
+     "commit": "ba6d5d6",
+     "at": "2026-12-10T19:08:12+00:00",
+     "subject": "cl-8.send.security (gen 1): report to gen 5; agent-type repository attach refused, recorded"
+    },
+    {
+     "commit": "3889cea",
+     "at": "2026-12-10T19:08:17+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): start prompt for cl-8.crm.security gen 2"
+    },
+    {
+     "commit": "ce55015",
+     "at": "2026-12-10T19:08:24+00:00",
+     "subject": "cl-8.send.qa (gen 2): repositories in agent.json; Site__Agent__QA attach refused"
+    },
+    {
+     "commit": "b7b9688",
+     "at": "2026-12-10T19:08:28+00:00",
+     "subject": "cl-8.send.synthetic (gen 1): repositories per cl-8.infra survey; agent-type attach refused, reported"
+    },
+    {
+     "commit": "09ee2e9",
+     "at": "2026-12-10T19:08:36+00:00",
+     "subject": "cl-8.send.designer (gen 1): repositories per agent; Site__Agent__Design attach refused, reported; report to conductor gen 5"
+    },
+    {
+     "commit": "99da26a",
+     "at": "2026-12-10T19:08:39+00:00",
+     "subject": "cl-8.padel.conductor (gen 11): take over; three repositories map; successor rule"
+    },
+    {
+     "commit": "199fcf5",
+     "at": "2026-12-10T19:08:40+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Conductor into dev"
+    },
+    {
+     "commit": "0e9d9aa",
+     "at": "2026-12-10T19:08:43+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): security gen 2 created (start refused for a limit); hand-over updated"
+    },
+    {
+     "commit": "6a4f686",
+     "at": "2026-12-10T19:09:10+00:00",
+     "subject": "cl-8.services.conductor (gen 5): licence conditions JML J1 J2 J4, security 1, accountant 1 to 3"
+    },
+    {
+     "commit": "e77fec3",
+     "at": "2026-12-10T19:09:13+00:00",
+     "subject": "cl-8.send.conductor (gen 5): area current; setup.json and role.md for Licence to Operate; members asked to attach agent-type repositories"
+    },
+    {
+     "commit": "2805ced",
+     "at": "2026-12-10T19:09:19+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): hand-over: licence results, qa recycle, vault facts closed"
+    },
+    {
+     "commit": "1896352",
+     "at": "2026-12-10T19:09:23+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): publish my key"
+    },
+    {
+     "commit": "bb53797",
+     "at": "2026-12-10T19:09:30+00:00",
+     "subject": "cl-8.padel.conductor (gen 11): licence round: setup.json and role.md for gen 11, credentials and environment stated"
+    },
+    {
+     "commit": "9e5a607",
+     "at": "2026-12-10T19:09:31+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Conductor into dev"
+    },
+    {
+     "commit": "50272c7",
+     "at": "2026-12-10T19:09:54+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): vault-share and email retired; keeper kept"
+    },
+    {
+     "commit": "5c7c55e",
+     "at": "2026-12-10T19:09:56+00:00",
+     "subject": "cl-8.padel.conductor (gen 11): now.md: maestro answers on cl-1 key and padel cell"
+    },
+    {
+     "commit": "051321d",
+     "at": "2026-12-10T19:09:57+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Conductor into dev"
+    },
+    {
+     "commit": "20cb037",
+     "at": "2026-12-10T19:10:02+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): times from date -u"
+    },
+    {
+     "commit": "dfc4e0e",
+     "at": "2026-12-10T19:10:05+00:00",
+     "subject": "cl-8.services.conductor (gen 5): mark gen 4's key retired on cl-8.maestro's word"
+    },
+    {
+     "commit": "9526feb",
+     "at": "2026-12-10T19:10:12+00:00",
+     "subject": "cl-8.send.conductor (gen 5): licence conditions (setup.json cell_map, environment, credentials; compaction rule); gen 4 key retired"
+    },
+    {
+     "commit": "3697f26",
+     "at": "2026-12-10T19:10:21+00:00",
+     "subject": "cl-8.account.conductor (gen 9): licence conditions: setup.json gen 9, restart block, cost line"
+    },
+    {
+     "commit": "e3c9199",
+     "at": "2026-12-10T19:10:35+00:00",
+     "subject": "cl-8.crm.conductor (gen 7): vouch for gen 8's key 1896352; vault keys resealed to gen 8"
+    },
+    {
+     "commit": "5538c95",
+     "at": "2026-12-10T19:10:48+00:00",
+     "subject": "cl-8.services.conductor (gen 5): lane is F-0001 to F-0005 and F-0011 to F-0015; F-0006 to F-0010 leads named"
+    },
+    {
+     "commit": "027bc12",
+     "at": "2026-12-10T19:11:20+00:00",
+     "subject": "cl-8.padel.conductor (gen 11): licence round: budget block, cost line, live padel sessions"
+    },
+    {
+     "commit": "5c98895",
+     "at": "2026-12-10T19:11:25+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): area to gen 8; security condition reported"
+    },
+    {
+     "commit": "49405a2",
+     "at": "2026-12-10T19:11:32+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): times from date -u"
+    },
+    {
+     "commit": "c7159cb",
+     "at": "2026-12-10T19:12:01+00:00",
+     "subject": "cl-8.account.conductor (gen 9): JML J5: times from the clock, updated fields"
+    },
+    {
+     "commit": "ddd9f47",
+     "at": "2026-12-10T19:12:25+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Conductor into dev"
+    },
+    {
+     "commit": "9f71e62",
+     "at": "2026-12-10T19:12:25+00:00",
+     "subject": "cl-8.padel.conductor (gen 11): licence round: setup.json to agent.setup/1, restart.md gen 11 top block, jml.json joiner for gen 11, clock-true times"
+    },
+    {
+     "commit": "48d996f",
+     "at": "2026-12-10T19:12:42+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): revised quote for the CRM cell"
+    },
+    {
+     "commit": "4d500d8",
+     "at": "2026-12-10T19:12:50+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Conductor into dev"
+    },
+    {
+     "commit": "271166b",
+     "at": "2026-12-10T19:12:50+00:00",
+     "subject": "cl-8.padel.conductor (gen 11): now.md: accountant pass, model id out, [withheld].padel's three"
+    },
+    {
+     "commit": "854ab20",
+     "at": "2026-12-10T19:13:03+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: freeze, quote, vault answers"
+    },
+    {
+     "commit": "158967f",
+     "at": "2026-12-10T19:13:03+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): quote times from date -u"
+    },
+    {
+     "commit": "63b179b",
+     "at": "2026-12-10T19:13:07+00:00",
+     "subject": "cl-8.padel.conductor (gen 11): setup.json started_by and parent per maestro (J5); JML pass"
+    },
+    {
+     "commit": "46959d0",
+     "at": "2026-12-10T19:13:08+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Conductor into dev"
+    },
+    {
+     "commit": "6397ad2",
+     "at": "2026-12-10T19:13:49+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: licence conditions, rulings"
+    },
+    {
+     "commit": "1c77b81",
+     "at": "2026-12-10T19:13:54+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): time from date -u"
+    },
+    {
+     "commit": "f51ce71",
+     "at": "2026-12-10T19:14:31+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: key policy rule 8, answers in"
+    },
+    {
+     "commit": "404354b",
+     "at": "2026-12-10T19:14:53+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: licence fixes in"
+    },
+    {
+     "commit": "0e57874",
+     "at": "2026-12-10T19:15:12+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): quote: outreach's own estimate; rule 8 cleanups"
+    },
+    {
+     "commit": "dd73504",
+     "at": "2026-12-10T19:15:30+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: researcher rule 8 done"
+    },
+    {
+     "commit": "122e4a5",
+     "at": "2026-12-10T19:16:04+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: rule 8 done by all five"
+    },
+    {
+     "commit": "4154fd0",
+     "at": "2026-12-10T19:16:41+00:00",
+     "subject": "cl-8.padel.conductor (gen 11): now.md: keeper's three; no recycle before 380k"
+    },
+    {
+     "commit": "d7247c8",
+     "at": "2026-12-10T19:16:42+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Conductor into dev"
+    },
+    {
+     "commit": "ae7b7aa",
+     "at": "2026-12-10T19:16:48+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): licence set-up: setup.json, cost line, compaction rule"
+    },
+    {
+     "commit": "2d798f8",
+     "at": "2026-12-10T19:17:18+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: all licence fixes in"
+    },
+    {
+     "commit": "43a4a4b",
+     "at": "2026-12-10T19:17:39+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): setup.json lane, recycle, title; agent.json updated (JML J1, J2)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commits": 87,
+   "log": [
+    {
+     "commit": "ef2ca9fd",
+     "at": "2026-12-10T00:41:33+00:00",
+     "subject": "cl-3.maestro gen 13: model name removed from now.md and restart.md (as account B, 84bf7ce)"
+    },
+    {
+     "commit": "25318f7b",
+     "at": "2026-12-10T00:42:10+00:00",
+     "subject": "cl-3.maestro gen 13: last model name removed from now.md"
+    },
+    {
+     "commit": "6e84f8f1",
+     "at": "2026-12-10T00:42:36+00:00",
+     "subject": "cl-3.security-accountant gen 5: model names removed from two promptugal accountant records (as 010918b)"
+    },
+    {
+     "commit": "41b4add5",
+     "at": "2026-12-10T00:43:15+00:00",
+     "subject": "cl-3.abp (gen 7): name no model in my files (restart.md, cl-3.promptugal.conductor abp.json and page), as CLAUDE.md now does"
+    },
+    {
+     "commit": "f4849ade",
+     "at": "2026-12-10T04:08:47+00:00",
+     "subject": "cl-3.maestro gen 13: second compaction recorded in now.md"
+    },
+    {
+     "commit": "f1285a9f",
+     "at": "2026-12-10T07:06:23+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "5ca1ab7a",
+     "at": "2026-12-10T09:41:07+00:00",
+     "subject": "account-b: services-strategy saved to vault (day2 gen 2)"
+    },
+    {
+     "commit": "26498c69",
+     "at": "2026-12-10T09:46:08+00:00",
+     "subject": "account-b: infra pushed CRM gen 4 key and Researcher hook; T1 revert still held"
+    },
+    {
+     "commit": "26b10877",
+     "at": "2026-12-10T09:50:04+00:00",
+     "subject": "account-b: saving check of stopped sessions"
+    },
+    {
+     "commit": "75f3ce40",
+     "at": "2026-12-10T09:51:25+00:00",
+     "subject": "account-b: saving check replies (abp, security, archive.b)"
+    },
+    {
+     "commit": "fc455d42",
+     "at": "2026-12-10T09:55:43+00:00",
+     "subject": "account-b: save design.b.rounds check scripts (part 1)"
+    },
+    {
+     "commit": "2c5070a6",
+     "at": "2026-12-10T09:57:13+00:00",
+     "subject": "account-b: save design.b.rounds check scripts part 2 (11 files), set complete"
+    },
+    {
+     "commit": "df25a9e1",
+     "at": "2026-12-10T09:57:33+00:00",
+     "subject": "account-b: saving check complete, last three replies recorded"
+    },
+    {
+     "commit": "287eeb35",
+     "at": "2026-12-10T09:57:40+00:00",
+     "subject": "account-b: correct times in saving-check records to the clock"
+    },
+    {
+     "commit": "08f3a68e",
+     "at": "2026-12-10T14:21:15+00:00",
+     "subject": "account-b: record Dinis's day 3 guidance (analyses readable in CRM web and app), routed to crm.conductor"
+    },
+    {
+     "commit": "d3b2192e",
+     "at": "2026-12-10T14:22:13+00:00",
+     "subject": "account-b: record crm.conductor's plan for Black Hat analyses in the CRM"
+    },
+    {
+     "commit": "dab9d842",
+     "at": "2026-12-10T14:46:22+00:00",
+     "subject": "account-b: Dinis lifts the stop a little for the Black Hat map step; no app here"
+    },
+    {
+     "commit": "885303ce",
+     "at": "2026-12-10T14:46:32+00:00",
+     "subject": "account-b: correct the time of Dinis's 'lift a little' to the clock (14:46)"
+    },
+    {
+     "commit": "c633741b",
+     "at": "2026-12-10T14:48:47+00:00",
+     "subject": "cl-8.maestro (gen 14): start prompt for cl-8.licence-to-operate gen 1"
+    },
+    {
+     "commit": "19748e3b",
+     "at": "2026-12-10T14:49:08+00:00",
+     "subject": "account-b: prompt for cl-8 maestro to take over the CRM and Black Hat follow-up; wrap-up asked here"
+    },
+    {
+     "commit": "f2b0d036",
+     "at": "2026-12-10T14:49:11+00:00",
+     "subject": "cl-8.maestro (gen 14): review after the hold, licence round started"
+    },
+    {
+     "commit": "e3a43111",
+     "at": "2026-12-10T14:50:06+00:00",
+     "subject": "account-b: seal Black Hat and CRM vault keys to cl-8.maestro gen 14; prompt updated"
+    },
+    {
+     "commit": "66d22e3a",
+     "at": "2026-12-10T15:01:25+00:00",
+     "subject": "cl-8.maestro (gen 14): start prompt for cl-8.crm.conductor gen 7 (CRM and Black Hat follow-up move)"
+    },
+    {
+     "commit": "33078d40",
+     "at": "2026-12-10T15:01:50+00:00",
+     "subject": "cl-8.maestro (gen 14): CRM and Black Hat move recorded, crm.conductor gen 7 started"
+    },
+    {
+     "commit": "6aa26c52",
+     "at": "2026-12-10T15:03:47+00:00",
+     "subject": "cl-8.maestro (gen 14): Black Hat and CRM vault keys sealed to cl-8.crm.conductor gen 7"
+    },
+    {
+     "commit": "d5c91dc5",
+     "at": "2026-12-10T15:08:07+00:00",
+     "subject": "cl-8.maestro (gen 14): CRM cells started, crm.conductor gen 6 archived"
+    },
+    {
+     "commit": "3a7ac6fb",
+     "at": "2026-12-10T15:12:33+00:00",
+     "subject": "cl-8.maestro (gen 14): start prompts for cl-8 licence reviewers (jml, abp, security, accountant)"
+    },
+    {
+     "commit": "c2c7beac",
+     "at": "2026-12-10T15:13:12+00:00",
+     "subject": "cl-8.maestro (gen 14): licence reviewers started, CRM cells recorded"
+    },
+    {
+     "commit": "dd208636",
+     "at": "2026-12-10T15:16:35+00:00",
+     "subject": "cl-8.maestro (gen 14): setup.json and role.md ready for the licence review"
+    },
+    {
+     "commit": "f29e4db6",
+     "at": "2026-12-10T15:17:59+00:00",
+     "subject": "cl-8.maestro (gen 14): budget block and cost line for the accountant review"
+    },
+    {
+     "commit": "46e47083",
+     "at": "2026-12-10T15:18:17+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro, own reviews for cl-8's licence reviewers"
+    },
+    {
+     "commit": "00d73cd3",
+     "at": "2026-12-10T15:19:15+00:00",
+     "subject": "cl-8.maestro (gen 14): JML review conditions J1 to J4 (sessions.json, agent.json, restart.md, now.md heading)"
+    },
+    {
+     "commit": "2e672923",
+     "at": "2026-12-10T15:19:42+00:00",
+     "subject": "cl-8.maestro (gen 14): security review conditions 1 to 4 (environment, vault recipients, identity, decrypted copies)"
+    },
+    {
+     "commit": "7c7d437d",
+     "at": "2026-12-10T15:20:08+00:00",
+     "subject": "cl-8.maestro (gen 14): agent.json names one live key; old keys marked history"
+    },
+    {
+     "commit": "a5a20739",
+     "at": "2026-12-10T15:21:03+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: cl-3.abp to review cl-8 candidates while cl-8.abp is blocked"
+    },
+    {
+     "commit": "cda45783",
+     "at": "2026-12-10T15:25:07+00:00",
+     "subject": "cl-8.maestro (gen 14): start prompt for cl-8.decisions gen 12"
+    },
+    {
+     "commit": "9cdc3295",
+     "at": "2026-12-10T15:31:38+00:00",
+     "subject": "cl-8.maestro (gen 14): Dinis approves the Licence trailer and CI check"
+    },
+    {
+     "commit": "15136b4a",
+     "at": "2026-12-10T15:32:36+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to all maestros: Licence: trailer and CI check"
+    },
+    {
+     "commit": "7e938a32",
+     "at": "2026-12-10T15:34:00+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to b.maestro: AgileCell__Platform__AWS HTTPS certificate"
+    },
+    {
+     "commit": "61c4ef71",
+     "at": "2026-12-10T15:45:48+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox to all maestros: Licence to Push and a Semgrep agent per account"
+    },
+    {
+     "commit": "7dd965b1",
+     "at": "2026-12-10T16:09:45+00:00",
+     "subject": "cl-3.maestro gen 13: T-011 and T-012 routed (cl-8 licence reviews, Licence trailer), outbox to cl-8.maestro"
+    },
+    {
+     "commit": "5a171b5c",
+     "at": "2026-12-10T16:11:31+00:00",
+     "subject": "cl-3.security-accountant gen 5: T-011 reviews of cl-8.accountant gen 3 and cl-8.security gen 6 (conditions)"
+    },
+    {
+     "commit": "1b88645e",
+     "at": "2026-12-10T16:12:17+00:00",
+     "subject": "cl-3.abp (gen 7): T-011 ABP reviews of four cl-8 agents (maestro, jml, accountant, security): conditions"
+    },
+    {
+     "commit": "64315c57",
+     "at": "2026-12-10T16:13:00+00:00",
+     "subject": "cl-3.maestro gen 13: T-011 JML and security-accountant results in the outbox to cl-8.maestro; times corrected to the clock"
+    },
+    {
+     "commit": "b362ab5e",
+     "at": "2026-12-10T16:13:48+00:00",
+     "subject": "cl-3.maestro gen 13: T-011 ABP results in the outbox to cl-8.maestro"
+    },
+    {
+     "commit": "455dfa4d",
+     "at": "2026-12-10T18:21:50+00:00",
+     "subject": "cl-8.vault (gen 1): role.md: contact address and 380k recycle rule (read at source in CLAUDE.md)"
+    },
+    {
+     "commit": "dde52cc0",
+     "at": "2026-12-10T18:21:57+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: ABP for cl-8.soundcloud and cl-8.elevenlabs"
+    },
+    {
+     "commit": "fdb3de95",
+     "at": "2026-12-10T18:23:38+00:00",
+     "subject": "cl-8.maestro (gen 14): sessions.json adds soundcloud, elevenlabs, counsel gen 7; cl-3.jml re-check asked"
+    },
+    {
+     "commit": "8156c191",
+     "at": "2026-12-10T18:30:11+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to b.maestro and cl-3.maestro: root files in shared platform repositories"
+    },
+    {
+     "commit": "eb4aefd1",
+     "at": "2026-12-10T18:36:03+00:00",
+     "subject": "cl-8.maestro (gen 14): sessions.json: cl-8.soundcloud gen 2 replaces gen 1"
+    },
+    {
+     "commit": "3ad651af",
+     "at": "2026-12-10T18:38:39+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox to cl-8.maestro: [withheld] padel site hand-over to account A"
+    },
+    {
+     "commit": "d33be131",
+     "at": "2026-12-10T18:42:56+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox to cl-8: [withheld] site keeper started"
+    },
+    {
+     "commit": "852121af",
+     "at": "2026-12-10T18:46:13+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox to cl-8: [withheld] keeper's published keys"
+    },
+    {
+     "commit": "35e6309b",
+     "at": "2026-12-10T18:53:29+00:00",
+     "subject": "cl-8.maestro (gen 14): Dinis: infra keeps root files; infra to set up agents' repositories"
+    },
+    {
+     "commit": "82c5d6e8",
+     "at": "2026-12-10T18:54:02+00:00",
+     "subject": "cl-8.maestro (gen 14): start prompt for cl-8 infra gen 7"
+    },
+    {
+     "commit": "699f0b82",
+     "at": "2026-12-10T18:58:25+00:00",
+     "subject": "cl-8.maestro (gen 14): ABP conditions MA1 to MA3 (wrong-session line, lane limits and owners, quote rule)"
+    },
+    {
+     "commit": "541ad137",
+     "at": "2026-12-10T18:58:49+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: results received, MA fixes, issuer ready for ABP"
+    },
+    {
+     "commit": "3b2d1b07",
+     "at": "2026-12-10T18:59:23+00:00",
+     "subject": "cl-8.maestro (gen 14): start prompt for cl-8.services.conductor gen 5"
+    },
+    {
+     "commit": "3b429d89",
+     "at": "2026-12-10T19:00:00+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox: cl-8.jml re-checks to cl-3; Site__Factory board owner to cl-4"
+    },
+    {
+     "commit": "2699eb7d",
+     "at": "2026-12-10T19:00:19+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox: accountant re-check to cl-3; F-0031 detail to cl-4 and cl-1"
+    },
+    {
+     "commit": "4189938e",
+     "at": "2026-12-10T19:00:36+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: security re-check, issuer ready for ABP"
+    },
+    {
+     "commit": "75a5be25",
+     "at": "2026-12-10T19:02:38+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: accountant re-check commits corrected"
+    },
+    {
+     "commit": "e15a22c8",
+     "at": "2026-12-10T19:03:52+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-4.maestro: proposed services split"
+    },
+    {
+     "commit": "9ffe5a48",
+     "at": "2026-12-10T19:04:21+00:00",
+     "subject": "cl-8.maestro (gen 14): start prompt for cl-8.send.conductor gen 5"
+    },
+    {
+     "commit": "41e9c8b9",
+     "at": "2026-12-10T19:05:37+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: ABP for cl-8's eight conductors"
+    },
+    {
+     "commit": "21b31881",
+     "at": "2026-12-10T19:06:14+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: ABP for the twelve CRM cells"
+    },
+    {
+     "commit": "37f736cc",
+     "at": "2026-12-10T19:06:46+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-4.maestro and b.maestro: cl-8 CRM members for their AgileCells"
+    },
+    {
+     "commit": "df32ae7f",
+     "at": "2026-12-10T19:07:28+00:00",
+     "subject": "cl-8.maestro (gen 14): start prompt for cl-8.crm.conductor gen 8"
+    },
+    {
+     "commit": "2d7640ee",
+     "at": "2026-12-10T19:08:02+00:00",
+     "subject": "cl-8.maestro (gen 14): sessions.json: register conductor successors and peers (JML condition)"
+    },
+    {
+     "commit": "1d15f7ff",
+     "at": "2026-12-10T19:08:30+00:00",
+     "subject": "cl-8.maestro (gen 14): key register: vaults lw6wfak9 and iyrukqrv with their holders"
+    },
+    {
+     "commit": "3b98dc07",
+     "at": "2026-12-10T19:09:09+00:00",
+     "subject": "cl-8.maestro (gen 14): sessions.json CRM cells; outbox to cl-1.maestro on cl-1.site.padel-[withheld]"
+    },
+    {
+     "commit": "93544f47",
+     "at": "2026-12-10T19:09:34+00:00",
+     "subject": "cl-3.maestro gen 13: T-011 re-checks, T-013 (23 ABP reviews for cl-8) and T-014 (root files) routed"
+    },
+    {
+     "commit": "8b1850e6",
+     "at": "2026-12-10T19:09:40+00:00",
+     "subject": "cl-3.security-accountant gen 5: T-011 re-checks of cl-8.accountant gen 3 (met, pass) and cl-8.security gen 6 (met but S2, pass)"
+    },
+    {
+     "commit": "d3fd0378",
+     "at": "2026-12-10T19:10:13+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: current conductor generations for ABP"
+    },
+    {
+     "commit": "688e2335",
+     "at": "2026-12-10T19:10:47+00:00",
+     "subject": "cl-3.maestro gen 13: T-011 JML and security-accountant re-check results in the outbox to cl-8.maestro"
+    },
+    {
+     "commit": "5db9f2b4",
+     "at": "2026-12-10T19:11:07+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-4.maestro: services lane wording corrected"
+    },
+    {
+     "commit": "66bd4313",
+     "at": "2026-12-10T19:11:14+00:00",
+     "subject": "cl-3.abp (gen 7): T-013 ABP reviews cl-8.soundcloud gen 2 (SC1 to SC4), cl-8.elevenlabs gen 1 (EL1, EL2): conditions"
+    },
+    {
+     "commit": "7679e016",
+     "at": "2026-12-10T19:11:49+00:00",
+     "subject": "cl-8.maestro (gen 14): lw6wfak9 rotation ruling (none) and CRM spend pause recorded"
+    },
+    {
+     "commit": "a8611888",
+     "at": "2026-12-10T19:11:56+00:00",
+     "subject": "cl-3.abp (gen 7): T-011 re-checks (cl-8.maestro pass, cl-8.jml pass, cl-8.accountant AC1 open, cl-8.security SE1 open); T-013 cl-8.licence-to-operate gen 1 conditions LT1 to LT3"
+    },
+    {
+     "commit": "3624fee3",
+     "at": "2026-12-10T19:12:43+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: padel gen 11 set-up commit updated"
+    },
+    {
+     "commit": "8d1646f8",
+     "at": "2026-12-10T19:12:49+00:00",
+     "subject": "cl-3.maestro gen 13: T-011 and T-013 ABP batches 1 and 2 in the outbox to cl-8.maestro"
+    },
+    {
+     "commit": "dbb2b5d2",
+     "at": "2026-12-10T19:13:42+00:00",
+     "subject": "cl-8.maestro (gen 14): key policy rule 8: clean up after every vault task"
+    },
+    {
+     "commit": "306f85ab",
+     "at": "2026-12-10T19:14:00+00:00",
+     "subject": "cl-8.maestro (gen 14): outbox to cl-3.maestro: ABP priority for four conductors"
+    },
+    {
+     "commit": "dd2390fb",
+     "at": "2026-12-10T19:14:32+00:00",
+     "subject": "cl-3.abp (gen 7): T-013 ABP reviews of cl-8's twelve CRM cells: all conditions (relayed lane basis, licence questions to cl-8.maestro)"
+    },
+    {
+     "commit": "18cc60e9",
+     "at": "2026-12-10T19:15:19+00:00",
+     "subject": "cl-3.maestro gen 13: T-013 ABP batch 3 (twelve CRM cells) in the outbox to cl-8.maestro"
+    },
+    {
+     "commit": "bff070fb",
+     "at": "2026-12-10T19:15:37+00:00",
+     "subject": "cl-3.abp (gen 7): T-013 ABP reviews of cl-8's eight conductors: all conditions"
+    },
+    {
+     "commit": "f6f7f630",
+     "at": "2026-12-10T19:16:39+00:00",
+     "subject": "cl-3.maestro gen 13: T-013 batch 4 (eight conductors) to cl-8.maestro; T-011 and T-013 done"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "commits": 74,
+   "log": [
+    {
+     "commit": "d1ef342",
+     "at": "2026-12-10T16:09:32+00:00",
+     "subject": "cl-3.licence-to-operate (gen 2): ledger fields for the Licence trailer and CI check (account, valid_until, scope; scope null until the issuer signs one)"
+    },
+    {
+     "commit": "eeebef2",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): cl-8.soundcloud JML pass kept after hook removal"
+    },
+    {
+     "commit": "33d4af4",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: cl-8.soundcloud root files removed"
+    },
+    {
+     "commit": "9191939",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security re-check of cl-8.soundcloud recorded (root files need Dinis)"
+    },
+    {
+     "commit": "9b88e93",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant pass for cl-8.soundcloud gen 1 recorded (with gates)"
+    },
+    {
+     "commit": "5019906",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant pass for cl-8.elevenlabs gen 1 recorded (with gates)"
+    },
+    {
+     "commit": "6936dd1",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security pass for cl-8.elevenlabs gen 1 recorded"
+    },
+    {
+     "commit": "7b55a42",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML pass for cl-8.elevenlabs gen 1 recorded"
+    },
+    {
+     "commit": "9f15125",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML pass for cl-8.soundcloud gen 1 recorded"
+    },
+    {
+     "commit": "bb3d3dd",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: cl-8.soundcloud fixes"
+    },
+    {
+     "commit": "29e9a62",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: cl-8.elevenlabs fixes sent to reviewers"
+    },
+    {
+     "commit": "d9d7d33",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML updates for cl-8.soundcloud and cl-8.elevenlabs (J4 met)"
+    },
+    {
+     "commit": "c542f78",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML reviews of cl-8.soundcloud and cl-8.elevenlabs recorded (conditions)"
+    },
+    {
+     "commit": "fb5d4be",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security reviews of cl-8.soundcloud and cl-8.elevenlabs recorded (conditions)"
+    },
+    {
+     "commit": "30e12f2",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant reviews of cl-8.soundcloud and cl-8.elevenlabs recorded (conditions)"
+    },
+    {
+     "commit": "9c6e78e",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): cl-8.soundcloud and cl-8.elevenlabs added to the round"
+    },
+    {
+     "commit": "3b666b5",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): ledger.json: scope required on every entry (CI check e5689d6)"
+    },
+    {
+     "commit": "098fe3a",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): ledger.json: basis of the Licence trailer and CI check"
+    },
+    {
+     "commit": "2e019b8",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): ledger entry shape for the Licence CI check"
+    },
+    {
+     "commit": "2fc974e",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): ABP from cl-8.abp or cl-3.abp (fallback while cl-8.abp is blocked)"
+    },
+    {
+     "commit": "28ac9a1",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: ABP blocked, told its parent"
+    },
+    {
+     "commit": "5b82e3a",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security pass for cl-8.maestro gen 14 recorded"
+    },
+    {
+     "commit": "6a4827f",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML pass for cl-8.maestro gen 14 recorded"
+    },
+    {
+     "commit": "6ffe74b",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: cl-8.maestro fixes sent for re-check"
+    },
+    {
+     "commit": "b121e51",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security pass for cl-8.jml gen 4 recorded"
+    },
+    {
+     "commit": "1af28a2",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): cl-8.maestro gen 14: accountant pass, JML conditions recorded"
+    },
+    {
+     "commit": "38eb689",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security review of cl-8.maestro (conditions); accountant pass for cl-8.jml"
+    },
+    {
+     "commit": "e012c60",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant review of cl-8.maestro gen 14 recorded (conditions)"
+    },
+    {
+     "commit": "c318b12",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): cost line in the accountant rule's form"
+    },
+    {
+     "commit": "1791ee8",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant review of cl-8.jml gen 4 recorded (conditions)"
+    },
+    {
+     "commit": "cb43ac2",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant review of me recorded (conditions); conditions 2-4 met locally; cl-8.maestro in the round"
+    },
+    {
+     "commit": "ac30845",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): cost line current; no recycle until push in setup.json (cl-8.jml pre-check)"
+    },
+    {
+     "commit": "5690369",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): round table: security waits for push, accountant has the list"
+    },
+    {
+     "commit": "fbddce1",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): cl-8's own reviewers, round table, my four reviews asked"
+    },
+    {
+     "commit": "a92db3c",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): local state, no recycle until push (Dinis, 10 Dec ~15:15 UTC)"
+    },
+    {
+     "commit": "781dff8",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): never push to Site__Agent__Maestro (Dinis, 10 Dec ~15:10 UTC)"
+    },
+    {
+     "commit": "016538f",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: push blocked, route held"
+    },
+    {
+     "commit": "9e55d95",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): area, setup.json, role, empty cl-8 ledger"
+    },
+    {
+     "commit": "37f04dd",
+     "at": "2026-12-10T18:57:10+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): publish key"
+    },
+    {
+     "commit": "e02c54e",
+     "at": "2026-12-10T18:57:11+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security pass for cl-8.soundcloud gen 1 recorded"
+    },
+    {
+     "commit": "3976870",
+     "at": "2026-12-10T18:57:11+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): cl-8.soundcloud accountant pass kept"
+    },
+    {
+     "commit": "3e738b2",
+     "at": "2026-12-10T18:57:31+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): pushed; key 37f04dd; set-up done"
+    },
+    {
+     "commit": "431a76a",
+     "at": "2026-12-10T18:58:47+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): my accountant review now pass; hand-over block at ~380k"
+    },
+    {
+     "commit": "fc04cdc",
+     "at": "2026-12-10T18:59:34+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): my JML pass; cl-3 ABP, JML and security-accountant results recorded; cl-8.accountant and cl-8.security added"
+    },
+    {
+     "commit": "cc88605",
+     "at": "2026-12-10T19:00:13+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security peer review recorded; conditions 1-3 fixed (environment, round order, key events)"
+    },
+    {
+     "commit": "deb21ce",
+     "at": "2026-12-10T19:00:37+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: accountant and security fixes routed for cl-3 re-check"
+    },
+    {
+     "commit": "b9c37e3",
+     "at": "2026-12-10T19:01:01+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML reviews of cl-8.accountant and cl-8.security recorded (conditions)"
+    },
+    {
+     "commit": "4939e9c",
+     "at": "2026-12-10T19:01:24+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security pass for me recorded"
+    },
+    {
+     "commit": "79603ec",
+     "at": "2026-12-10T19:02:12+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML pass for cl-8.security gen 6 recorded (correction)"
+    },
+    {
+     "commit": "bf8818a",
+     "at": "2026-12-10T19:02:27+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: cl-8.accountant Signers fix routed"
+    },
+    {
+     "commit": "b6e91dc",
+     "at": "2026-12-10T19:02:42+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML pass for cl-8.accountant gen 3 recorded"
+    },
+    {
+     "commit": "5e02755",
+     "at": "2026-12-10T19:04:42+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: services.conductor waits for maestro's list"
+    },
+    {
+     "commit": "b0b1e86",
+     "at": "2026-12-10T19:05:06+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): eight conductors added to the round (cl-8.maestro's list)"
+    },
+    {
+     "commit": "31df1e2",
+     "at": "2026-12-10T19:05:55+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): twelve CRM cells added to the round (crm.conductor's table e27ac9e)"
+    },
+    {
+     "commit": "2418387",
+     "at": "2026-12-10T19:06:51+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security review of cl-8.crm.conductor gen 7 recorded (conditions)"
+    },
+    {
+     "commit": "ae3a5ab",
+     "at": "2026-12-10T19:07:24+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant reviews of the eight conductors recorded (conditions)"
+    },
+    {
+     "commit": "b8b27e6",
+     "at": "2026-12-10T19:07:57+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML reviews of six conductors and security review of services.conductor recorded (conditions)"
+    },
+    {
+     "commit": "ef11ec7",
+     "at": "2026-12-10T19:08:45+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security review of padel.conductor recorded; crm.conductor hands over to gen 8"
+    },
+    {
+     "commit": "b6a96cc",
+     "at": "2026-12-10T19:09:15+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML reviews of twelve CRM cells and security reviews of three conductors recorded"
+    },
+    {
+     "commit": "5612ae5",
+     "at": "2026-12-10T19:10:06+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant reviews of twelve CRM cells, security of decisions, JML pass of services.conductor recorded"
+    },
+    {
+     "commit": "29cd08a",
+     "at": "2026-12-10T19:10:53+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant pass for services.conductor recorded"
+    },
+    {
+     "commit": "c5e33e6",
+     "at": "2026-12-10T19:11:17+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): accountant re-checks recorded (infra, send pass; padel conditions)"
+    },
+    {
+     "commit": "6bd1963",
+     "at": "2026-12-10T19:11:40+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML re-checks recorded (infra, send pass; padel conditions)"
+    },
+    {
+     "commit": "c4a9416",
+     "at": "2026-12-10T19:12:09+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security reviews of CRM cells; JML and accountant passes recorded"
+    },
+    {
+     "commit": "4fdccac",
+     "at": "2026-12-10T19:12:50+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): padel accountant pass; maestro rulings recorded"
+    },
+    {
+     "commit": "ac3cf81",
+     "at": "2026-12-10T19:13:07+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML pass for padel.conductor recorded"
+    },
+    {
+     "commit": "43cb9f1",
+     "at": "2026-12-10T19:13:33+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security re-checks recorded; four conductors pass all cl-8 reviews"
+    },
+    {
+     "commit": "c075743",
+     "at": "2026-12-10T19:14:43+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security pass for infra recorded"
+    },
+    {
+     "commit": "66b5a63",
+     "at": "2026-12-10T19:14:55+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): now.md: CRM fixes routed; revised quote table with Dinis"
+    },
+    {
+     "commit": "9d76a95",
+     "at": "2026-12-10T19:15:19+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security passes for four CRM cells recorded"
+    },
+    {
+     "commit": "9b05163",
+     "at": "2026-12-10T19:15:53+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): security passes for crm.cell and crm.ontologist recorded"
+    },
+    {
+     "commit": "ba06318",
+     "at": "2026-12-10T19:16:27+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML pass for crm.librarian; crm.conductor gen 8 in the round"
+    },
+    {
+     "commit": "ee0b17d",
+     "at": "2026-12-10T19:16:48+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): librarian security pass; researcher, outreach, ux accountant passes with gate"
+    },
+    {
+     "commit": "ae4bd2b",
+     "at": "2026-12-10T19:17:43+00:00",
+     "subject": "cl-8.licence-to-operate (gen 1): JML review of crm.conductor gen 8 recorded"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Security",
+   "commits": 70,
+   "log": [
+    {
+     "commit": "b2cf338",
+     "at": "2026-12-10T14:50:33+00:00",
+     "subject": "cl-2.crm.security (gen 5): wrap-up hand-over (account B to cl-8); T1 still open after a88ddfc"
+    },
+    {
+     "commit": "5b55a1f",
+     "at": "2026-12-10T14:50:41+00:00",
+     "subject": "cl-2.crm.security (gen 5): wrap-up time to the clock (14:50)"
+    },
+    {
+     "commit": "1382cf8",
+     "at": "2026-12-10T15:08:32+00:00",
+     "subject": "cl-8.crm.security (gen 1): my key"
+    },
+    {
+     "commit": "4418b33",
+     "at": "2026-12-10T15:09:44+00:00",
+     "subject": "cl-8.crm.security (gen 1): my area and index entry"
+    },
+    {
+     "commit": "017661b",
+     "at": "2026-12-10T15:11:53+00:00",
+     "subject": "cl-8.crm.security (gen 1): T1 re-checked on Site__Tool__CRM a88ddfc; revert patch"
+    },
+    {
+     "commit": "8907924",
+     "at": "2026-12-10T15:12:27+00:00",
+     "subject": "cl-8.crm.security (gen 1): now.md records the team's sessions"
+    },
+    {
+     "commit": "b46d931",
+     "at": "2026-12-10T15:13:10+00:00",
+     "subject": "cl-8.crm.security (gen 1): rules before code for the debrief page's two write paths (R39-0c, R39-0d)"
+    },
+    {
+     "commit": "3bb5e10",
+     "at": "2026-12-10T15:14:07+00:00",
+     "subject": "cl-8.security (gen 6): publish my key, site/keys/cl-8.security-6.json"
+    },
+    {
+     "commit": "53874a3",
+     "at": "2026-12-10T15:14:27+00:00",
+     "subject": "cl-8.crm.security (gen 1): now.md, T1 to Dinis via the conductor; read-key route for vaults"
+    },
+    {
+     "commit": "5c51215",
+     "at": "2026-12-10T15:15:00+00:00",
+     "subject": "cl-8.security (gen 6): my area (agent, setup, role, restart, now) and index entry"
+    },
+    {
+     "commit": "eac546e",
+     "at": "2026-12-10T15:15:03+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-0 plan agreed with conditions P1 to P6 (record signatures, researcher list from Git)"
+    },
+    {
+     "commit": "65f6ba6",
+     "at": "2026-12-10T15:15:17+00:00",
+     "subject": "cl-8.crm.security (gen 1): addendum time to the clock (15:15); now.md"
+    },
+    {
+     "commit": "e1e5b8e",
+     "at": "2026-12-10T15:15:40+00:00",
+     "subject": "cl-8.security gen 5: vouch for gen 6's key; contact rule; key rules noted"
+    },
+    {
+     "commit": "7d6fe0f",
+     "at": "2026-12-10T15:16:24+00:00",
+     "subject": "cl-8.crm.security (gen 1): vault read key cannot derive the write key; server check unproved"
+    },
+    {
+     "commit": "17ef3d1",
+     "at": "2026-12-10T15:16:36+00:00",
+     "subject": "cl-8.crm.security (gen 1): read-key note time to the clock (15:16)"
+    },
+    {
+     "commit": "f9872ec",
+     "at": "2026-12-10T15:17:04+00:00",
+     "subject": "cl-8.crm.security (gen 1): role.md basis quoting Dinis; licence readiness"
+    },
+    {
+     "commit": "7cf7484",
+     "at": "2026-12-10T15:17:50+00:00",
+     "subject": "cl-8.security gen 5: agree to cl-8.reporter role.md 4cde91c"
+    },
+    {
+     "commit": "9d085e9",
+     "at": "2026-12-10T15:17:55+00:00",
+     "subject": "cl-8.security (gen 6): review of cl-8.maestro gen 14 (conditions)"
+    },
+    {
+     "commit": "04bd766",
+     "at": "2026-12-10T15:19:10+00:00",
+     "subject": "cl-8.security (gen 6): review of cl-8.jml gen 4 (pass)"
+    },
+    {
+     "commit": "0bbfd75",
+     "at": "2026-12-10T15:20:06+00:00",
+     "subject": "cl-8.security (gen 6): re-check of cl-8.maestro gen 14 at 2e67292 (pass)"
+    },
+    {
+     "commit": "e02356c",
+     "at": "2026-12-10T15:24:02+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-1 mini debriefs PASS (two notes)"
+    },
+    {
+     "commit": "de538d3",
+     "at": "2026-12-10T15:24:18+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-1 review time to the clock (15:23)"
+    },
+    {
+     "commit": "c2ce4a6",
+     "at": "2026-12-10T15:26:30+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-1a PASS (one note)"
+    },
+    {
+     "commit": "70fac25",
+     "at": "2026-12-10T15:29:53+00:00",
+     "subject": "cl-8.crm.security (gen 1): R38-7 PASS"
+    },
+    {
+     "commit": "006f907",
+     "at": "2026-12-10T15:33:56+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-0b PASS with one low finding (unchecked signer shown)"
+    },
+    {
+     "commit": "a05c486",
+     "at": "2026-12-10T15:34:44+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-0c signing proposal agreed with C1 to C6"
+    },
+    {
+     "commit": "02c3823",
+     "at": "2026-12-10T15:39:14+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-2 PASS (one note)"
+    },
+    {
+     "commit": "c388bf7",
+     "at": "2026-12-10T15:43:42+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-3 PASS; R39-0b-1 closed"
+    },
+    {
+     "commit": "044118f",
+     "at": "2026-12-10T15:44:07+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): first signed Semgrep attestation, design, MCP evaluation, triage"
+    },
+    {
+     "commit": "1bffd09",
+     "at": "2026-12-10T15:44:07+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Licence to Push proof of concept, gate, rules and baseline"
+    },
+    {
+     "commit": "93a2d88",
+     "at": "2026-12-10T15:44:49+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): re-attest the pushed commit 1bffd09 after the rebase"
+    },
+    {
+     "commit": "aab7eb4",
+     "at": "2026-12-10T15:46:12+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md notes maestro's outbox 61c4ef7"
+    },
+    {
+     "commit": "8e16d14",
+     "at": "2026-12-10T15:47:49+00:00",
+     "subject": "cl-8.crm.security (gen 1): qa Q33, Q34 ruled (R39-3-2 low)"
+    },
+    {
+     "commit": "0772dc7",
+     "at": "2026-12-10T15:48:22+00:00",
+     "subject": "cl-8.crm.security (gen 1): now.md, llm-dev is gen 2"
+    },
+    {
+     "commit": "f3924c3",
+     "at": "2026-12-10T15:50:24+00:00",
+     "subject": "cl-8.security gen 5: opinion on cl-8.reporter run 3"
+    },
+    {
+     "commit": "a1370a1",
+     "at": "2026-12-10T15:56:35+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-3a and R39-0c Add a detail PASS"
+    },
+    {
+     "commit": "97a2661",
+     "at": "2026-12-10T15:57:18+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-0d plan agreed with D1 to D5"
+    },
+    {
+     "commit": "3781768",
+     "at": "2026-12-10T16:00:54+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-3b PASS, R39-3-2 closed; R39-0c replay unchanged"
+    },
+    {
+     "commit": "91c2513",
+     "at": "2026-12-10T16:03:12+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-3c PASS; R39-0c replay unchanged"
+    },
+    {
+     "commit": "53c373e",
+     "at": "2026-12-10T16:07:26+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-0d Ask the researcher PASS (one note)"
+    },
+    {
+     "commit": "71a97ce",
+     "at": "2026-12-10T16:09:53+00:00",
+     "subject": "cl-8.crm.security (gen 1): qa Q39 agreed as R39-0c-2 (medium)"
+    },
+    {
+     "commit": "abecdb5",
+     "at": "2026-12-10T16:13:08+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-0d1, 0d2 PASS; R39-0c-2 closed; R39-0d2-1 low open"
+    },
+    {
+     "commit": "bf94300",
+     "at": "2026-12-10T16:13:38+00:00",
+     "subject": "cl-8.crm.security (gen 1): now.md, R39-0d3 queued with llm-dev gen 3"
+    },
+    {
+     "commit": "b0fbcde",
+     "at": "2026-12-10T16:15:49+00:00",
+     "subject": "cl-8.security gen 5: opinion on cl-8.reporter run 4"
+    },
+    {
+     "commit": "1c2e1d5",
+     "at": "2026-12-10T16:17:58+00:00",
+     "subject": "cl-8.security gen 5: run 4 checked by clone"
+    },
+    {
+     "commit": "bcfaae5",
+     "at": "2026-12-10T16:18:42+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-0d3 PASS; debrief series has no open finding"
+    },
+    {
+     "commit": "2cdc7d1",
+     "at": "2026-12-10T16:20:06+00:00",
+     "subject": "cl-8.crm.security (gen 1): R39-0d3a PASS (words only)"
+    },
+    {
+     "commit": "48a2654",
+     "at": "2026-12-10T18:22:30+00:00",
+     "subject": "cl-8.security (gen 6): reviews of cl-8.soundcloud gen 1 and cl-8.elevenlabs gen 1 (conditions)"
+    },
+    {
+     "commit": "ba1a7b1",
+     "at": "2026-12-10T18:27:01+00:00",
+     "subject": "cl-8.security (gen 6): re-check of cl-8.elevenlabs gen 1 at f5beb5d (pass)"
+    },
+    {
+     "commit": "ac1ee74",
+     "at": "2026-12-10T18:27:46+00:00",
+     "subject": "cl-8.security (gen 6): re-check of cl-8.soundcloud gen 1 at ba1a3ff (one condition)"
+    },
+    {
+     "commit": "a8cca48",
+     "at": "2026-12-10T18:31:18+00:00",
+     "subject": "cl-8.security (gen 6): second re-check of cl-8.soundcloud gen 1 at 22021c8 (pass)"
+    },
+    {
+     "commit": "a4cd7ea",
+     "at": "2026-12-10T18:58:47+00:00",
+     "subject": "cl-8.security (gen 6): review of cl-8.licence-to-operate gen 1 (conditions)"
+    },
+    {
+     "commit": "918dd6e",
+     "at": "2026-12-10T18:59:58+00:00",
+     "subject": "cl-8.security (gen 6): fixes for my own reviews (S1, A1 to A3, SE1 to SE5), now and restart current"
+    },
+    {
+     "commit": "075c634",
+     "at": "2026-12-10T18:59:58+00:00",
+     "subject": "cl-8.security (gen 6): key file gains id, generation and supersedes (own reviews S3)"
+    },
+    {
+     "commit": "04b7778",
+     "at": "2026-12-10T19:00:44+00:00",
+     "subject": "cl-8.security (gen 6): re-check of cl-8.licence-to-operate gen 1 at cc88605 (pass)"
+    },
+    {
+     "commit": "b59cd4e",
+     "at": "2026-12-10T19:01:29+00:00",
+     "subject": "cl-8.security (gen 6): setup.json gains recycle, compact hook, repositories by kind, cell map (JML J1)"
+    },
+    {
+     "commit": "f7f4fee",
+     "at": "2026-12-10T19:04:20+00:00",
+     "subject": "cl-8.crm.security (gen 1): three repositories recorded (agent type, cell, project)"
+    },
+    {
+     "commit": "f093f11",
+     "at": "2026-12-10T19:06:28+00:00",
+     "subject": "cl-8.security (gen 6): review of cl-8.crm.conductor gen 7 (conditions)"
+    },
+    {
+     "commit": "1ffc3a7",
+     "at": "2026-12-10T19:06:53+00:00",
+     "subject": "cl-8.crm.security (gen 1): licence items; recycle hand-over at 402,138 tokens"
+    },
+    {
+     "commit": "427d203",
+     "at": "2026-12-10T19:07:09+00:00",
+     "subject": "cl-8.security (gen 6): review of cl-8.services.conductor gen 5 (conditions)"
+    },
+    {
+     "commit": "a37f2e2",
+     "at": "2026-12-10T19:07:33+00:00",
+     "subject": "cl-8.security (gen 6): review of cl-8.padel.conductor gen 11 (conditions)"
+    },
+    {
+     "commit": "950175f",
+     "at": "2026-12-10T19:08:41+00:00",
+     "subject": "cl-8.security (gen 6): reviews of cl-8.account, observability and send conductors (conditions)"
+    },
+    {
+     "commit": "f2e8d8f",
+     "at": "2026-12-10T19:09:31+00:00",
+     "subject": "cl-8.security (gen 6): review of cl-8.decisions gen 12 (conditions)"
+    },
+    {
+     "commit": "2cac435",
+     "at": "2026-12-10T19:11:25+00:00",
+     "subject": "cl-8.security (gen 6): reviews of cl-8.crm.blackhat-eu and the ten other CRM cells"
+    },
+    {
+     "commit": "d8face9",
+     "at": "2026-12-10T19:12:56+00:00",
+     "subject": "cl-8.security (gen 6): re-checks of five conductors, review of cl-8.infra gen 7"
+    },
+    {
+     "commit": "aaa4128",
+     "at": "2026-12-10T19:14:14+00:00",
+     "subject": "cl-8.security (gen 6): re-check of cl-8.infra gen 7 at 7fd15b8 (pass)"
+    },
+    {
+     "commit": "56b3dba",
+     "at": "2026-12-10T19:14:55+00:00",
+     "subject": "cl-8.security (gen 6): re-checks of crm ux, researcher, llm-dev and outreach (pass)"
+    },
+    {
+     "commit": "93d51cf",
+     "at": "2026-12-10T19:15:36+00:00",
+     "subject": "cl-8.security (gen 6): re-checks of crm cell and ontologist (pass)"
+    },
+    {
+     "commit": "f3a30a8",
+     "at": "2026-12-10T19:16:12+00:00",
+     "subject": "cl-8.security (gen 6): re-check of cl-8.crm.librarian gen 1 (pass)"
+    },
+    {
+     "commit": "a9a17f9",
+     "at": "2026-12-10T19:17:31+00:00",
+     "subject": "cl-8.security (gen 6): re-check of cl-8.decisions gen 12, review of cl-8.crm.conductor gen 8"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "commits": 47,
+   "log": [
+    {
+     "commit": "80283fd",
+     "at": "2026-12-10T15:13:49+00:00",
+     "subject": "cl-8.jml-4: publish key"
+    },
+    {
+     "commit": "b688b89",
+     "at": "2026-12-10T15:14:26+00:00",
+     "subject": "cl-8.jml gen 4: area set up for the Licence to Operate round"
+    },
+    {
+     "commit": "8d4bf58",
+     "at": "2026-12-10T15:15:12+00:00",
+     "subject": "cl-8.jml gen 3: leaver: retire my key; gen 4 holds its own (cl-8.jml-4, 80283fd)"
+    },
+    {
+     "commit": "0150780",
+     "at": "2026-12-10T15:15:42+00:00",
+     "subject": "cl-8.jml gen 4: record gen 3's vouch and handover items"
+    },
+    {
+     "commit": "562f8c8",
+     "at": "2026-12-10T15:17:30+00:00",
+     "subject": "cl-8.jml gen 4: accountant conditions: budget block, cost line, history moved out of now.md"
+    },
+    {
+     "commit": "778e641",
+     "at": "2026-12-10T15:17:45+00:00",
+     "subject": "cl-8.jml gen 4: keep the gen 3 handover items in now.md"
+    },
+    {
+     "commit": "098a713",
+     "at": "2026-12-10T15:18:42+00:00",
+     "subject": "cl-8.jml gen 4: JML review of cl-8.maestro gen 14: conditions"
+    },
+    {
+     "commit": "d1976e3",
+     "at": "2026-12-10T15:18:54+00:00",
+     "subject": "cl-8.jml gen 4: correct checked_at in the maestro gen 14 review"
+    },
+    {
+     "commit": "797c474",
+     "at": "2026-12-10T15:19:23+00:00",
+     "subject": "cl-8.jml gen 4: budget block wording, as noted by the accountant"
+    },
+    {
+     "commit": "189227f",
+     "at": "2026-12-10T15:19:48+00:00",
+     "subject": "cl-8.jml gen 4: JML review of cl-8.maestro gen 14 now pass after re-check"
+    },
+    {
+     "commit": "9387ae2",
+     "at": "2026-12-10T15:19:58+00:00",
+     "subject": "cl-8.jml gen 4: correct the re-check time"
+    },
+    {
+     "commit": "4749ac0",
+     "at": "2026-12-10T15:21:39+00:00",
+     "subject": "cl-8.jml gen 4: per-agent cell map, draft 0.1 and first block"
+    },
+    {
+     "commit": "8f2a5ac",
+     "at": "2026-12-10T15:22:07+00:00",
+     "subject": "cl-8.jml gen 4: cell map draft, maestro's view recorded"
+    },
+    {
+     "commit": "c833c85",
+     "at": "2026-12-10T15:22:42+00:00",
+     "subject": "cl-8.jml gen 4: cell map draft 0.2, shape agreed with cl-8.crm.cell"
+    },
+    {
+     "commit": "a7ef8b3",
+     "at": "2026-12-10T15:25:29+00:00",
+     "subject": "cl-8.jml gen 4: Dinis's words on agile cell set-up and the three repositories"
+    },
+    {
+     "commit": "c235667",
+     "at": "2026-12-10T15:30:27+00:00",
+     "subject": "cl-8.jml gen 4: three repositories, licence scope and commit signatures (Dinis, 15:30Z); signature scan"
+    },
+    {
+     "commit": "22da8b2",
+     "at": "2026-12-10T15:32:11+00:00",
+     "subject": "cl-8.jml gen 4: Licence trailer and CI check (Dinis, 15:31:20Z): proposal and draft licence-check.mjs with tests"
+    },
+    {
+     "commit": "e5689d6",
+     "at": "2026-12-10T15:33:04+00:00",
+     "subject": "cl-8.jml gen 4: licence check aligned to licence-ledger/0.1 (halt, state issued, scope)"
+    },
+    {
+     "commit": "ea9f905",
+     "at": "2026-12-10T16:10:11+00:00",
+     "subject": "cl-3.jml (gen 7): JML review of cl-8.jml gen 4 (conditions); standard 0.31, Licence: trailer"
+    },
+    {
+     "commit": "c56016a",
+     "at": "2026-12-10T16:10:48+00:00",
+     "subject": "cl-3.jml (gen 7): cl-8.jml review routed through cl-3.maestro (cl-8 sessions not reachable); restart top block"
+    },
+    {
+     "commit": "f81d05c",
+     "at": "2026-12-10T18:22:53+00:00",
+     "subject": "cl-8.jml gen 4: JML reviews of cl-8.soundcloud gen 1 and cl-8.elevenlabs gen 1: conditions"
+    },
+    {
+     "commit": "c7d542c",
+     "at": "2026-12-10T18:23:24+00:00",
+     "subject": "cl-8.jml gen 4: setup.json fields from cl-3.jml's review (J1, J2)"
+    },
+    {
+     "commit": "1b1fc61",
+     "at": "2026-12-10T18:23:31+00:00",
+     "subject": "cl-8.jml gen 4: now.md, review status at 18:23Z"
+    },
+    {
+     "commit": "4650ec5",
+     "at": "2026-12-10T18:23:53+00:00",
+     "subject": "cl-8.jml gen 4: J4 met for cl-8.soundcloud and cl-8.elevenlabs (sessions.json fdb3de9)"
+    },
+    {
+     "commit": "faf090e",
+     "at": "2026-12-10T18:24:02+00:00",
+     "subject": "cl-8.jml gen 4: correct the J4 time"
+    },
+    {
+     "commit": "b888bb6",
+     "at": "2026-12-10T18:25:12+00:00",
+     "subject": "cl-8.jml gen 4: JML review of cl-8.soundcloud gen 1 now pass (ba1a3ff)"
+    },
+    {
+     "commit": "3b9ecdb",
+     "at": "2026-12-10T18:25:49+00:00",
+     "subject": "cl-8.jml gen 4: JML review of cl-8.elevenlabs gen 1 now pass (f5beb5d); hook split to J3b"
+    },
+    {
+     "commit": "94df92b",
+     "at": "2026-12-10T18:31:08+00:00",
+     "subject": "cl-8.jml gen 4: cl-8.soundcloud hook removed (22021c8): J3b, review stays pass"
+    },
+    {
+     "commit": "dddd275",
+     "at": "2026-12-10T18:58:41+00:00",
+     "subject": "cl-8.jml gen 4: JML review of cl-8.licence-to-operate gen 1: pass"
+    },
+    {
+     "commit": "40644d3",
+     "at": "2026-12-10T18:58:48+00:00",
+     "subject": "cl-8.jml gen 4: now.md, reviews at 18:58Z"
+    },
+    {
+     "commit": "1abfdd5",
+     "at": "2026-12-10T18:59:20+00:00",
+     "subject": "cl-8.jml gen 4: ABP conditions JM1 to JM5 (basis quoted, lane, wrong session, never list, secrets_incidents)"
+    },
+    {
+     "commit": "0bf7e5b",
+     "at": "2026-12-10T19:00:41+00:00",
+     "subject": "cl-8.jml gen 4: JML reviews of cl-8.accountant gen 3 and cl-8.security gen 6: conditions"
+    },
+    {
+     "commit": "ee5575c",
+     "at": "2026-12-10T19:02:01+00:00",
+     "subject": "cl-8.jml gen 4: JML review of cl-8.security gen 6 corrected to pass (I had read gen 5's folder)"
+    },
+    {
+     "commit": "5dfd578",
+     "at": "2026-12-10T19:02:29+00:00",
+     "subject": "cl-8.jml gen 4: JML review of cl-8.accountant gen 3 now pass (2fcad15); my Signers claim corrected"
+    },
+    {
+     "commit": "9b1f0ff",
+     "at": "2026-12-10T19:02:38+00:00",
+     "subject": "cl-8.jml gen 4: now.md, two review lessons"
+    },
+    {
+     "commit": "aa04c2d",
+     "at": "2026-12-10T19:07:01+00:00",
+     "subject": "cl-8.jml gen 4: JML reviews of six cl-8 conductors and peers: conditions"
+    },
+    {
+     "commit": "1b88a06",
+     "at": "2026-12-10T19:08:27+00:00",
+     "subject": "cl-8.jml gen 4: JML reviews of the twelve cl-8 CRM cells (7 pass, 5 conditions)"
+    },
+    {
+     "commit": "12e5296",
+     "at": "2026-12-10T19:08:50+00:00",
+     "subject": "cl-8.jml gen 4: now.md and restart top block at 19:09Z"
+    },
+    {
+     "commit": "3f5ba54",
+     "at": "2026-12-10T19:09:09+00:00",
+     "subject": "cl-8.jml gen 4: registration conditions met for four conductors and peers"
+    },
+    {
+     "commit": "ce16b08",
+     "at": "2026-12-10T19:09:18+00:00",
+     "subject": "cl-3.jml (gen 7): cl-8.jml gen 4 JML review pass after c7d542c (J1, J2 done)"
+    },
+    {
+     "commit": "e71cd3a",
+     "at": "2026-12-10T19:09:37+00:00",
+     "subject": "cl-8.jml gen 4: JML review of cl-8.services.conductor gen 5 now pass (6a4f686)"
+    },
+    {
+     "commit": "a2a7443",
+     "at": "2026-12-10T19:10:54+00:00",
+     "subject": "cl-8.jml gen 4: infra gen 7 now pass; send.conductor gen 5 pass; padel.conductor gen 11 conditions"
+    },
+    {
+     "commit": "157f195",
+     "at": "2026-12-10T19:11:10+00:00",
+     "subject": "cl-8.jml gen 4: padel.conductor gen 11 review: parent note (J5)"
+    },
+    {
+     "commit": "24343bd",
+     "at": "2026-12-10T19:11:47+00:00",
+     "subject": "cl-8.jml gen 4: account.conductor 9, crm.llm-dev 3, crm.ux 2 now pass; padel J5 answered"
+    },
+    {
+     "commit": "f0d2f10",
+     "at": "2026-12-10T19:12:49+00:00",
+     "subject": "cl-8.jml gen 4: padel.conductor gen 11 now pass (9f71e62)"
+    },
+    {
+     "commit": "8da4f9f",
+     "at": "2026-12-10T19:16:11+00:00",
+     "subject": "cl-8.jml gen 4: crm.librarian gen 1 now pass (dea4908)"
+    },
+    {
+     "commit": "582dc17",
+     "at": "2026-12-10T19:17:28+00:00",
+     "subject": "cl-8.jml gen 4: crm.conductor gen 8 review (conditions); gen 7 review superseded"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__UX",
+   "commits": 40,
+   "log": [
+    {
+     "commit": "8925bc2",
+     "at": "2026-12-10T14:50:28+00:00",
+     "subject": "cl-2.crm.ux gen 6: account B wrap-up hand-over (work moves to cl-8)"
+    },
+    {
+     "commit": "55caf2e",
+     "at": "2026-12-10T15:08:33+00:00",
+     "subject": "cl-8.crm.ux (gen 1): my key"
+    },
+    {
+     "commit": "9b70eb9",
+     "at": "2026-12-10T15:09:42+00:00",
+     "subject": "cl-8.crm.ux (gen 1): area (agent.json, setup.json, role.md, now.md, restart.md) and index entry"
+    },
+    {
+     "commit": "7e1b397",
+     "at": "2026-12-10T15:10:41+00:00",
+     "subject": "cl-8.crm.ux (gen 1): page shape for the Black Hat analyses (event, day, person)"
+    },
+    {
+     "commit": "0e8ff88",
+     "at": "2026-12-10T15:10:50+00:00",
+     "subject": "cl-8.crm.ux (gen 1): now.md time from date -u"
+    },
+    {
+     "commit": "208af8e",
+     "at": "2026-12-10T15:11:28+00:00",
+     "subject": "cl-8.crm.ux (gen 1): team sessions; M1 and M2 asked"
+    },
+    {
+     "commit": "d42ad98",
+     "at": "2026-12-10T15:11:47+00:00",
+     "subject": "cl-8.crm.ux (gen 1): M1 answer noted; shape reads well with no mappings yet"
+    },
+    {
+     "commit": "1afac63",
+     "at": "2026-12-10T15:12:20+00:00",
+     "subject": "cl-8.crm.ux (gen 1): mini debrief page shape first (section 7)"
+    },
+    {
+     "commit": "aaac47a",
+     "at": "2026-12-10T15:13:03+00:00",
+     "subject": "cl-8.crm.ux (gen 1): llm-dev read path agreed; no read marker yet"
+    },
+    {
+     "commit": "a2b64c8",
+     "at": "2026-12-10T15:13:38+00:00",
+     "subject": "cl-8.crm.ux (gen 1): security's write-path rules folded into the debrief page"
+    },
+    {
+     "commit": "a1410b1",
+     "at": "2026-12-10T15:14:04+00:00",
+     "subject": "cl-8.crm.ux (gen 1): researcher's finding and ask shape folded in, with three points"
+    },
+    {
+     "commit": "0bebee4",
+     "at": "2026-12-10T15:14:45+00:00",
+     "subject": "cl-8.crm.ux (gen 1): llm-dev's R39-0 plan agreed with five points"
+    },
+    {
+     "commit": "a34f30b",
+     "at": "2026-12-10T15:15:33+00:00",
+     "subject": "cl-8.crm.ux (gen 1): conductor's decision on research paths; 0a and 0b building"
+    },
+    {
+     "commit": "0d0fd90",
+     "at": "2026-12-10T15:15:41+00:00",
+     "subject": "cl-8.crm.ux (gen 1): cost line from get_session"
+    },
+    {
+     "commit": "1ab7123",
+     "at": "2026-12-10T15:16:29+00:00",
+     "subject": "cl-8.crm.ux (gen 1): role.md basis quoting Dinis, for licence readiness"
+    },
+    {
+     "commit": "30c5a49",
+     "at": "2026-12-10T15:16:53+00:00",
+     "subject": "cl-8.crm.ux (gen 1): ontologist's names; O1, O2"
+    },
+    {
+     "commit": "fed9de6",
+     "at": "2026-12-10T15:18:52+00:00",
+     "subject": "cl-8.crm.ux (gen 1): debrief and memo sources settled with the ontologist"
+    },
+    {
+     "commit": "5c3abfe",
+     "at": "2026-12-10T15:19:51+00:00",
+     "subject": "cl-8.crm.ux (gen 1): blackhat-eu's vault shape folded into the debrief page"
+    },
+    {
+     "commit": "d1c3e61",
+     "at": "2026-12-10T15:22:26+00:00",
+     "subject": "cl-8.crm.ux (gen 1): R39-1 words agreed; walk after qa"
+    },
+    {
+     "commit": "fc299cc",
+     "at": "2026-12-10T15:26:14+00:00",
+     "subject": "cl-8.crm.ux (gen 1): R39-1a noted"
+    },
+    {
+     "commit": "2b1f473",
+     "at": "2026-12-10T15:33:31+00:00",
+     "subject": "cl-8.crm.ux (gen 1): R39-0b words agreed with four changes"
+    },
+    {
+     "commit": "3697cde",
+     "at": "2026-12-10T15:39:00+00:00",
+     "subject": "cl-8.crm.ux (gen 1): R39-2 words agreed"
+    },
+    {
+     "commit": "9238c46",
+     "at": "2026-12-10T15:39:25+00:00",
+     "subject": "cl-8.crm.ux (gen 1): day 1 and day 3 maps reshaped (local, awaiting Dinis's yes)"
+    },
+    {
+     "commit": "60ffa9a",
+     "at": "2026-12-10T15:43:16+00:00",
+     "subject": "cl-8.crm.ux (gen 1): R39-3 noted"
+    },
+    {
+     "commit": "ed078eb",
+     "at": "2026-12-10T15:48:04+00:00",
+     "subject": "cl-8.crm.ux (gen 1): R39-1 walk (W1 to W3, low)"
+    },
+    {
+     "commit": "52aa111",
+     "at": "2026-12-10T15:48:12+00:00",
+     "subject": "cl-8.crm.ux (gen 1): walk time from date -u"
+    },
+    {
+     "commit": "a517fb7",
+     "at": "2026-12-10T15:48:40+00:00",
+     "subject": "cl-8.crm.ux (gen 1): hand-over for gen 2"
+    },
+    {
+     "commit": "0907686",
+     "at": "2026-12-10T15:50:55+00:00",
+     "subject": "cl-8.crm.ux: key swap, gen 1 retired, gen 2's public key in place"
+    },
+    {
+     "commit": "6c1f210",
+     "at": "2026-12-10T15:51:53+00:00",
+     "subject": "cl-8.crm.ux (gen 2): area moved to gen 2"
+    },
+    {
+     "commit": "b32a433",
+     "at": "2026-12-10T16:01:20+00:00",
+     "subject": "cl-8.crm.ux (gen 2): now: W1, W2 checked; R39-0c words"
+    },
+    {
+     "commit": "3b8b40a",
+     "at": "2026-12-10T16:07:26+00:00",
+     "subject": "cl-8.crm.ux (gen 2): now: R39-0d words"
+    },
+    {
+     "commit": "58515da",
+     "at": "2026-12-10T16:12:52+00:00",
+     "subject": "cl-8.crm.ux (gen 2): now: 0c and 0d words landed in patches"
+    },
+    {
+     "commit": "b752639",
+     "at": "2026-12-10T16:18:44+00:00",
+     "subject": "cl-8.crm.ux (gen 2): now: R39-0d3 words; llm-dev gen 3"
+    },
+    {
+     "commit": "69f273e",
+     "at": "2026-12-10T16:19:58+00:00",
+     "subject": "cl-8.crm.ux (gen 2): now: R39-0d3a"
+    },
+    {
+     "commit": "6561d69",
+     "at": "2026-12-10T19:04:29+00:00",
+     "subject": "cl-8.crm.ux (gen 2): three repositories in agent.json and setup.json"
+    },
+    {
+     "commit": "addd03f",
+     "at": "2026-12-10T19:06:39+00:00",
+     "subject": "cl-8.crm.ux (gen 2): licence round: setup.json blocks, compaction rule, cost line"
+    },
+    {
+     "commit": "2bef6b5",
+     "at": "2026-12-10T19:10:48+00:00",
+     "subject": "cl-8.crm.ux (gen 2): parent is cl-8.crm.conductor gen 8"
+    },
+    {
+     "commit": "ca38cf1",
+     "at": "2026-12-10T19:13:53+00:00",
+     "subject": "cl-8.crm.ux (gen 2): setup.json credentials_used (names only)"
+    },
+    {
+     "commit": "9a0b5c4",
+     "at": "2026-12-10T19:14:41+00:00",
+     "subject": "cl-8.crm.ux (gen 2): now: licence round sent; over quote, holding"
+    },
+    {
+     "commit": "13f08fc",
+     "at": "2026-12-10T19:15:52+00:00",
+     "subject": "cl-8.crm.ux (gen 2): setup.json budget: gen 1 cost reconciled, cumulative, hold and quote request"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__LLM",
+   "commits": 38,
+   "log": [
+    {
+     "commit": "149a869",
+     "at": "2026-12-10T14:50:38+00:00",
+     "subject": "cl-2.crm.llm-dev gen 10: full wrap-up of account B (hand-over in restart.md; R38 stack to R38-6d with reviews; S5 plan)"
+    },
+    {
+     "commit": "82410b5",
+     "at": "2026-12-10T15:08:13+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: my key"
+    },
+    {
+     "commit": "ad352e8",
+     "at": "2026-12-10T15:09:39+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: my area (agent.json, setup.json, role, now, restart); listed in index.json"
+    },
+    {
+     "commit": "13ccec4",
+     "at": "2026-12-10T15:10:55+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R39 plan (read-only data link), sent to my parent"
+    },
+    {
+     "commit": "433a115",
+     "at": "2026-12-10T15:11:02+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: correct times in plan, now and agent.json (15:20 was not read from date -u)"
+    },
+    {
+     "commit": "e1e12ab",
+     "at": "2026-12-10T15:11:48+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R39 plan addendum (ux shape, vault app first); team sessions"
+    },
+    {
+     "commit": "f685813",
+     "at": "2026-12-10T15:12:21+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: plan, debriefs first (notes.md, record.json), write path as R40 apart"
+    },
+    {
+     "commit": "b89c49e",
+     "at": "2026-12-10T15:13:05+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R38 stack rebuilt on Site__Tool__CRM a88ddfc, 511/511; landing order to the keeper"
+    },
+    {
+     "commit": "2735d0c",
+     "at": "2026-12-10T15:14:04+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R39-0 plan (debrief page; 0c, 0d write paths against crm.security's A1 to B6)"
+    },
+    {
+     "commit": "5e45b28",
+     "at": "2026-12-10T15:21:47+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R39-1 patch (mini debriefs, read only), tests and checks; area current"
+    },
+    {
+     "commit": "f76f6ae",
+     "at": "2026-12-10T15:22:23+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: restart.md state block (rebuild, vault, reviews, next)"
+    },
+    {
+     "commit": "81dd951",
+     "at": "2026-12-10T15:25:48+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R39-1a patch (ux words and blocks); role basis; plan notes on security, ontology and the key"
+    },
+    {
+     "commit": "35851f3",
+     "at": "2026-12-10T15:29:05+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R38-7 patch (qa Q27, Q28); now.md"
+    },
+    {
+     "commit": "5a615c1",
+     "at": "2026-12-10T15:32:51+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R39-0b patch (Added since, read only); now and restart current"
+    },
+    {
+     "commit": "ca9e736",
+     "at": "2026-12-10T15:34:01+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: how the tool site signs a write today (for crm.security, before any 0c plan)"
+    },
+    {
+     "commit": "3758174",
+     "at": "2026-12-10T15:38:23+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R39-2 patch (day page, map section, company debriefs); now and restart current"
+    },
+    {
+     "commit": "0eaccc8",
+     "at": "2026-12-10T15:42:47+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: R39-3 patch (reader move, qa Q29 to Q32, security and ux fixes); now and restart current"
+    },
+    {
+     "commit": "0afa364",
+     "at": "2026-12-10T15:43:56+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: hand-over to gen 2 at the top of restart.md"
+    },
+    {
+     "commit": "e46c404",
+     "at": "2026-12-10T15:44:04+00:00",
+     "subject": "cl-8.crm.llm-dev: gen 2's key replaces gen 1's (gen 1's retired to site/keys/retired/cl-8.crm.llm-dev-gen1.json)"
+    },
+    {
+     "commit": "8e0b914",
+     "at": "2026-12-10T15:44:35+00:00",
+     "subject": "cl-8.crm.llm-dev gen 1: hand-over notes crm.security PASS on R39-3 and its note R39-3-1"
+    },
+    {
+     "commit": "d8ab668",
+     "at": "2026-12-10T15:46:24+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: area moved to gen 2 (key e46c404, session, state)"
+    },
+    {
+     "commit": "4f37ec9",
+     "at": "2026-12-10T15:55:10+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: R39-3a and R39-0c patches (Add a detail, signed, create only); now and restart current"
+    },
+    {
+     "commit": "d11c745",
+     "at": "2026-12-10T15:56:12+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: R39-0d \"Ask the researcher\" plan only, for crm.security"
+    },
+    {
+     "commit": "08fe2be",
+     "at": "2026-12-10T15:59:53+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: R39-3b patch (ux W1, W2; qa Q33, Q35, Q36); R39-0c replayed on it; now and restart current"
+    },
+    {
+     "commit": "3b9893a",
+     "at": "2026-12-10T16:00:10+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: now and restart current (R39-3b, R39-0c e3cbf8d)"
+    },
+    {
+     "commit": "5b208a8",
+     "at": "2026-12-10T16:02:31+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: R39-3c patch (qa Q37, Q38); R39-0c replayed on it (ae3ac1b); now and restart current"
+    },
+    {
+     "commit": "0cbf1e2",
+     "at": "2026-12-10T16:06:37+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: R39-0d patch (Ask the researcher, signed, create only); now and restart current (16:05 corrected to 16:02 from date -u)"
+    },
+    {
+     "commit": "6bdf18d",
+     "at": "2026-12-10T16:09:25+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: R39-0d1 patch (ux words for Add a detail); restart top block current (full order, reviews); holding"
+    },
+    {
+     "commit": "41e6592",
+     "at": "2026-12-10T16:12:17+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: R39-0d2 patch (ux ask words, security R39-0d-1, qa Q39 to Q41); hand-over to gen 3 at the top of restart.md"
+    },
+    {
+     "commit": "0c30d65",
+     "at": "2026-12-10T16:13:00+00:00",
+     "subject": "cl-8.crm.llm-dev gen 2: restart.md notes crm.security R39-0c-2's remaining parts for gen 3"
+    },
+    {
+     "commit": "141b05d",
+     "at": "2026-12-10T16:15:11+00:00",
+     "subject": "cl-8.crm.llm-dev: gen 3's key replaces gen 2's (gen 2's retired to site/keys/retired/cl-8.crm.llm-dev-gen2.json)"
+    },
+    {
+     "commit": "1baa649",
+     "at": "2026-12-10T16:17:55+00:00",
+     "subject": "cl-8.crm.llm-dev gen 3: area moved to gen 3 (key 141b05d); R39-0d3 patch (crm.security R39-0c-2 remaining parts, R39-0d2-1)"
+    },
+    {
+     "commit": "9245a4e",
+     "at": "2026-12-10T16:19:36+00:00",
+     "subject": "cl-8.crm.llm-dev gen 3: R39-0d3a patch (ux gen 2's words for the claimed name line); vault seal noted"
+    },
+    {
+     "commit": "5c810df",
+     "at": "2026-12-10T16:22:23+00:00",
+     "subject": "cl-8.crm.llm-dev gen 3: R39-0d3b patch (qa Q9, outbox test shot); reviews noted"
+    },
+    {
+     "commit": "f972d10",
+     "at": "2026-12-10T16:31:53+00:00",
+     "subject": "cl-8.crm.llm-dev gen 3: reviews clear; hand-over to gen 4 at the top of restart.md"
+    },
+    {
+     "commit": "0ca8d6c",
+     "at": "2026-12-10T19:06:48+00:00",
+     "subject": "cl-8.crm.llm-dev gen 3: Licence to Operate round: setup.json budget, repositories by kind, cell_map; compaction rule; lane confirmation asked"
+    },
+    {
+     "commit": "93f6431",
+     "at": "2026-12-10T19:10:42+00:00",
+     "subject": "cl-8.crm.llm-dev gen 3: parent now conductor gen 8; vault answer for cl-8.security in now.md"
+    },
+    {
+     "commit": "5ce0dae",
+     "at": "2026-12-10T19:13:55+00:00",
+     "subject": "cl-8.crm.llm-dev gen 3: licence conditions: gen 1 and gen 2 keys marked retired; setup.json signing fingerprint fixed; vaults_held"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Accountant",
+   "commits": 27,
+   "log": [
+    {
+     "commit": "3509f53",
+     "at": "2026-12-10T15:14:11+00:00",
+     "subject": "cl-8.accountant gen 3: publish key"
+    },
+    {
+     "commit": "6cf8567",
+     "at": "2026-12-10T15:15:12+00:00",
+     "subject": "cl-8.accountant gen 3: area set up for the Licence to Operate round"
+    },
+    {
+     "commit": "718e552",
+     "at": "2026-12-10T15:15:22+00:00",
+     "subject": "cl-8.accountant (gen 2): key swap to gen 3 and hand-over"
+    },
+    {
+     "commit": "dfddd84",
+     "at": "2026-12-10T15:15:43+00:00",
+     "subject": "cl-8.accountant (gen 2): restart.md top block for gen 3"
+    },
+    {
+     "commit": "674b70f",
+     "at": "2026-12-10T15:16:26+00:00",
+     "subject": "cl-8.accountant gen 3: review of cl-8.licence-to-operate (conditions)"
+    },
+    {
+     "commit": "c7ba7f7",
+     "at": "2026-12-10T15:17:05+00:00",
+     "subject": "cl-8.accountant gen 3: review of cl-8.jml (conditions)"
+    },
+    {
+     "commit": "6d9e846",
+     "at": "2026-12-10T15:17:40+00:00",
+     "subject": "cl-8.accountant gen 3: review of cl-8.maestro gen 14 (conditions)"
+    },
+    {
+     "commit": "62bf854",
+     "at": "2026-12-10T15:18:13+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.jml review follow-up, pass"
+    },
+    {
+     "commit": "5b02f0a",
+     "at": "2026-12-10T15:18:43+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.maestro review follow-up, pass"
+    },
+    {
+     "commit": "dfa4e90",
+     "at": "2026-12-10T18:22:08+00:00",
+     "subject": "cl-8.accountant gen 3: reviews and cost estimates for cl-8.soundcloud and cl-8.elevenlabs (conditions)"
+    },
+    {
+     "commit": "d20cf8b",
+     "at": "2026-12-10T18:27:05+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.elevenlabs follow-up, pass with spend gates"
+    },
+    {
+     "commit": "9ffb67a",
+     "at": "2026-12-10T18:27:43+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.soundcloud follow-up, pass with upload gates"
+    },
+    {
+     "commit": "fa282cc",
+     "at": "2026-12-10T18:31:23+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.soundcloud second check, gates met"
+    },
+    {
+     "commit": "140c06e",
+     "at": "2026-12-10T18:58:31+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.licence-to-operate follow-up, pass"
+    },
+    {
+     "commit": "380156b",
+     "at": "2026-12-10T18:59:38+00:00",
+     "subject": "cl-8.accountant gen 3: fixes for the cl-3 reviews of this agent"
+    },
+    {
+     "commit": "452e4ce",
+     "at": "2026-12-10T19:01:07+00:00",
+     "subject": "cl-8.accountant gen 3: setup.json generation, parent, recycle, repositories, cell_map; mark key files (JML J1, J2)"
+    },
+    {
+     "commit": "2fcad15",
+     "at": "2026-12-10T19:01:47+00:00",
+     "subject": "cl-8.accountant gen 3: record why trailers use cl-8.accountant-3@dinis (Signers refused 380156b)"
+    },
+    {
+     "commit": "4d53725",
+     "at": "2026-12-10T19:07:02+00:00",
+     "subject": "cl-8.accountant gen 3: reviews of eight cl-8 conductors (conditions)"
+    },
+    {
+     "commit": "a91dd4a",
+     "at": "2026-12-10T19:08:53+00:00",
+     "subject": "cl-8.accountant gen 3: reviews of the twelve CRM cells (3 pass, 9 conditions)"
+    },
+    {
+     "commit": "0562b53",
+     "at": "2026-12-10T19:09:50+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.services.conductor follow-up, pass"
+    },
+    {
+     "commit": "bc63da6",
+     "at": "2026-12-10T19:11:02+00:00",
+     "subject": "cl-8.accountant gen 3: follow-ups for infra, send.conductor, padel.conductor"
+    },
+    {
+     "commit": "dbeeb33",
+     "at": "2026-12-10T19:11:33+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.account.conductor follow-up, pass"
+    },
+    {
+     "commit": "1a95378",
+     "at": "2026-12-10T19:12:03+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.padel.conductor follow-up, pass"
+    },
+    {
+     "commit": "165603a",
+     "at": "2026-12-10T19:15:28+00:00",
+     "subject": "cl-8.accountant gen 3: outreach and ux follow-ups (conditions, partly met)"
+    },
+    {
+     "commit": "7d76ffc",
+     "at": "2026-12-10T19:16:00+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.crm.researcher follow-up, pass with gate"
+    },
+    {
+     "commit": "a6e0b80",
+     "at": "2026-12-10T19:16:31+00:00",
+     "subject": "cl-8.accountant gen 3: outreach and ux follow-ups, pass with hold gate"
+    },
+    {
+     "commit": "54a5e64",
+     "at": "2026-12-10T19:17:29+00:00",
+     "subject": "cl-8.accountant gen 3: cl-8.crm.conductor gen 8 follow-up, pass with budget gate"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "commits": 24,
+   "log": [
+    {
+     "commit": "08590a0",
+     "at": "2026-12-10T09:40:40+00:00",
+     "subject": "cl-2.crm.blackhat-eu.day2 gen 2: Dinis's yes to push recorded; services file in the vault"
+    },
+    {
+     "commit": "c36d606",
+     "at": "2026-12-10T10:17:32+00:00",
+     "subject": "cl-2.crm.blackhat-eu.day3 gen 1: now.md and agent.json (vault in use, counts only)"
+    },
+    {
+     "commit": "a2a1a44",
+     "at": "2026-12-10T14:21:05+00:00",
+     "subject": "cl-2.crm.blackhat-eu.day3 gen 1: now.md and agent.json after Dinis closed day 3 (counts only)"
+    },
+    {
+     "commit": "028addf",
+     "at": "2026-12-10T14:21:41+00:00",
+     "subject": "cl-2.crm.blackhat-eu gen 4: note Dinis's day 1 analyses ask (via day3)"
+    },
+    {
+     "commit": "0cc80ff",
+     "at": "2026-12-10T14:48:37+00:00",
+     "subject": "cl-2.crm.blackhat-eu.day3 gen 1: now.md, map step done (counts and vault commit, no names)"
+    },
+    {
+     "commit": "d259eef",
+     "at": "2026-12-10T14:49:17+00:00",
+     "subject": "cl-2.crm.blackhat-eu.day2 gen 2: now.md line for the day 2 map step"
+    },
+    {
+     "commit": "2ecd57b",
+     "at": "2026-12-10T14:49:29+00:00",
+     "subject": "cl-2.crm.blackhat-eu gen 4: day 1 map written locally (counts only)"
+    },
+    {
+     "commit": "1ce9fa4",
+     "at": "2026-12-10T14:50:28+00:00",
+     "subject": "cl-2.crm.blackhat-eu.day2 gen 2: wrap-up hand-over for the move to the cl-8 account"
+    },
+    {
+     "commit": "be3de48",
+     "at": "2026-12-10T14:50:32+00:00",
+     "subject": "cl-2.crm.blackhat-eu.day3 gen 1: final hand-over in restart.md (no names)"
+    },
+    {
+     "commit": "02d24cf",
+     "at": "2026-12-10T14:50:37+00:00",
+     "subject": "cl-2.crm.blackhat-eu gen 4: wrap-up hand-over (vault push of day 1 map denied, noted)"
+    },
+    {
+     "commit": "5e6f078",
+     "at": "2026-12-10T14:50:58+00:00",
+     "subject": "cl-2.crm.design-agencies: account B wrap-up block at the top of restart.md"
+    },
+    {
+     "commit": "0d9c312",
+     "at": "2026-12-10T14:51:14+00:00",
+     "subject": "cl-2.crm.blackhat-eu.journalist: wrap-up hand-over (counts and status only)"
+    },
+    {
+     "commit": "639f17d",
+     "at": "2026-12-10T15:09:08+00:00",
+     "subject": "cl-8.crm.blackhat-eu (gen 1): publish key"
+    },
+    {
+     "commit": "d540eaa",
+     "at": "2026-12-10T15:10:16+00:00",
+     "subject": "cl-8.crm.blackhat-eu (gen 1): area made and listed"
+    },
+    {
+     "commit": "6d4622d",
+     "at": "2026-12-10T15:13:29+00:00",
+     "subject": "cl-8.crm.keeper-4: now.md, R38 landing order noted (not landed)"
+    },
+    {
+     "commit": "858f9db",
+     "at": "2026-12-10T15:19:04+00:00",
+     "subject": "cl-8.crm.blackhat-eu (gen 1): vaults opened read only, day 1 map built locally"
+    },
+    {
+     "commit": "1f66ab5",
+     "at": "2026-12-10T15:20:07+00:00",
+     "subject": "cl-8.crm.blackhat-eu (gen 1): now.md, day 1 map counts corrected"
+    },
+    {
+     "commit": "364ddfd",
+     "at": "2026-12-10T16:31:35+00:00",
+     "subject": "cl-8.crm.keeper-4: now.md, R38/R39 QA pass noted (not landed)"
+    },
+    {
+     "commit": "5ad190e",
+     "at": "2026-12-10T16:32:28+00:00",
+     "subject": "cl-8.crm.keeper-4: now.md, R39-0d3b added to the order (60 over a88ddfc)"
+    },
+    {
+     "commit": "6cbfb4b",
+     "at": "2026-12-10T19:04:24+00:00",
+     "subject": "cl-8.crm.blackhat-eu (gen 1): three repositories recorded"
+    },
+    {
+     "commit": "def840a",
+     "at": "2026-12-10T19:06:34+00:00",
+     "subject": "cl-8.crm.blackhat-eu (gen 1): licence readiness fields"
+    },
+    {
+     "commit": "9f916c7",
+     "at": "2026-12-10T19:09:25+00:00",
+     "subject": "cl-8.crm.blackhat-eu (gen 1): iyrukqrv plaintext deleted, recorded"
+    },
+    {
+     "commit": "e0928c6",
+     "at": "2026-12-10T19:10:56+00:00",
+     "subject": "cl-8.crm.blackhat-eu (gen 1): secrets answer recorded"
+    },
+    {
+     "commit": "80d35a6",
+     "at": "2026-12-10T19:14:32+00:00",
+     "subject": "cl-8.crm.blackhat-eu (gen 1): vault clone and key deleted per rule 8"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+   "commits": 22,
+   "log": [
+    {
+     "commit": "e8f5a72",
+     "at": "2026-12-10T18:18:27+00:00",
+     "subject": "cl-8.elevenlabs: own signing key (public half)"
+    },
+    {
+     "commit": "7fe9df2",
+     "at": "2026-12-10T18:19:24+00:00",
+     "subject": "cl-8.elevenlabs: area files (role, agent, now, restart)"
+    },
+    {
+     "commit": "0191acd",
+     "at": "2026-12-10T18:19:51+00:00",
+     "subject": "cl-8.elevenlabs: role.md never list names R14 and R16"
+    },
+    {
+     "commit": "a6fc866",
+     "at": "2026-12-10T18:20:15+00:00",
+     "subject": "cl-8.elevenlabs: counsel's conditions in role.md"
+    },
+    {
+     "commit": "9eb91b8",
+     "at": "2026-12-10T18:20:43+00:00",
+     "subject": "cl-8.elevenlabs: R14 moved to Never at all (holds even with Dinis's yes)"
+    },
+    {
+     "commit": "eb13733",
+     "at": "2026-12-10T18:21:09+00:00",
+     "subject": "cl-8.elevenlabs: now.md, one-writer proposal to cl-8.soundcloud"
+    },
+    {
+     "commit": "1594245",
+     "at": "2026-12-10T18:21:27+00:00",
+     "subject": "cl-8.elevenlabs: one-writer agreement with cl-8.soundcloud recorded"
+    },
+    {
+     "commit": "c4490d5",
+     "at": "2026-12-10T18:21:51+00:00",
+     "subject": "cl-8.elevenlabs: now.md, licence round and soundcloud record"
+    },
+    {
+     "commit": "8e41101",
+     "at": "2026-12-10T18:22:44+00:00",
+     "subject": "cl-8.elevenlabs: counsel gen 7 restorations (client work, cover art or video)"
+    },
+    {
+     "commit": "13d60cd",
+     "at": "2026-12-10T18:24:11+00:00",
+     "subject": "cl-8.elevenlabs: licence conditions (setup.json, cost line, scan, compaction rule)"
+    },
+    {
+     "commit": "f5beb5d",
+     "at": "2026-12-10T18:24:39+00:00",
+     "subject": "cl-8.elevenlabs: setup.json J5 home note, J3 hook blocker"
+    },
+    {
+     "commit": "71ae06b",
+     "at": "2026-12-10T18:25:57+00:00",
+     "subject": "cl-8.elevenlabs: agent.json updated time from date -u"
+    },
+    {
+     "commit": "8efcd02",
+     "at": "2026-12-10T18:27:22+00:00",
+     "subject": "cl-8.elevenlabs: setup.json model without identifier, budget owner named"
+    },
+    {
+     "commit": "fcc4f75",
+     "at": "2026-12-10T18:28:44+00:00",
+     "subject": "cl-8.elevenlabs: hand-off 1 of 5 recorded (padel lessons)"
+    },
+    {
+     "commit": "15086f0",
+     "at": "2026-12-10T18:29:08+00:00",
+     "subject": "cl-8.elevenlabs: now.md, how song files reach this agent (open)"
+    },
+    {
+     "commit": "a00cc9e",
+     "at": "2026-12-10T18:36:18+00:00",
+     "subject": "cl-8.elevenlabs: Dinis's words: ElevenLabs only, songs via public SoundCloud"
+    },
+    {
+     "commit": "dcbae55",
+     "at": "2026-12-10T18:37:19+00:00",
+     "subject": "cl-8.elevenlabs: now.md, cl-8.soundcloud gen 2"
+    },
+    {
+     "commit": "8b694f2",
+     "at": "2026-12-10T18:37:50+00:00",
+     "subject": "cl-8.elevenlabs: readiness, ElevenLabs balance read, Dinis's words on credits"
+    },
+    {
+     "commit": "69f7d87",
+     "at": "2026-12-10T18:53:38+00:00",
+     "subject": "cl-8.elevenlabs: compact hook kept by infra (Dinis via maestro)"
+    },
+    {
+     "commit": "895dfad",
+     "at": "2026-12-10T18:57:44+00:00",
+     "subject": "site/keys: cl-8.factory (cl-8's infra) gen 7 publishes its own key"
+    },
+    {
+     "commit": "591515e",
+     "at": "2026-12-10T18:58:45+00:00",
+     "subject": "Root files: compact hook (.claude/settings.json, tools/after-compact.sh), kept by infra"
+    },
+    {
+     "commit": "0c25506",
+     "at": "2026-12-10T19:09:08+00:00",
+     "subject": "cl-3.elevenlabs: root files kept by infra; maestro now gen 13"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Researcher",
+   "commits": 21,
+   "log": [
+    {
+     "commit": "2e7854e",
+     "at": "2026-12-10T09:45:29+00:00",
+     "subject": "Root SessionStart compact hook (reload state after compaction)"
+    },
+    {
+     "commit": "40ccb19",
+     "at": "2026-12-10T15:12:22+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): my public signing key"
+    },
+    {
+     "commit": "957d17e",
+     "at": "2026-12-10T15:13:17+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): area (agent.json, setup.json, role.md, now.md, restart.md)"
+    },
+    {
+     "commit": "f7d1c4b",
+     "at": "2026-12-10T15:13:51+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md, messages to ux and conductor"
+    },
+    {
+     "commit": "929c874",
+     "at": "2026-12-10T15:14:23+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md, shape agreed with ux"
+    },
+    {
+     "commit": "9688f68",
+     "at": "2026-12-10T15:16:26+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md, vault read, split proposed (counts only)"
+    },
+    {
+     "commit": "607dd13",
+     "at": "2026-12-10T15:16:40+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md cost line from get_session"
+    },
+    {
+     "commit": "8ef5579",
+     "at": "2026-12-10T15:17:02+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): role.md basis quoting Dinis; day 3 research started in session"
+    },
+    {
+     "commit": "72ca90e",
+     "at": "2026-12-10T15:18:07+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md, day 3 first pass (counts only)"
+    },
+    {
+     "commit": "d11f1c4",
+     "at": "2026-12-10T15:18:18+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md, time corrected from date -u"
+    },
+    {
+     "commit": "8c7a020",
+     "at": "2026-12-10T15:58:00+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): role.md Never gains crm.security D3 (asks are data; nothing verbatim outside)"
+    },
+    {
+     "commit": "bbc7d71",
+     "at": "2026-12-10T19:04:16+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): three repositories in agent.json and setup.json"
+    },
+    {
+     "commit": "688ad9c",
+     "at": "2026-12-10T19:06:46+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): licence fields (budget, repositories by kind, cell_map, secrets_incidents, compaction rule)"
+    },
+    {
+     "commit": "c25d5d1",
+     "at": "2026-12-10T19:07:02+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md cost line and licence status"
+    },
+    {
+     "commit": "1c455b7",
+     "at": "2026-12-10T19:07:14+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md quote line tidied"
+    },
+    {
+     "commit": "4d0a1a2",
+     "at": "2026-12-10T19:10:41+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): parent now crm.conductor gen 8; seal answers for cl-8.security (no values)"
+    },
+    {
+     "commit": "2f3b8a0",
+     "at": "2026-12-10T19:13:50+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): setup.json credentials_used, secrets_incidents, vaults_held (licence condition, Security 2cac435)"
+    },
+    {
+     "commit": "e1452be",
+     "at": "2026-12-10T19:14:16+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md, licence fix sent; holding until Dinis's budget"
+    },
+    {
+     "commit": "bac0fd8",
+     "at": "2026-12-10T19:14:48+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md, key policy rule 8 clean-up of the lw6wfak9 read clone"
+    },
+    {
+     "commit": "0ee38e4",
+     "at": "2026-12-10T19:15:00+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): now.md times from date -u"
+    },
+    {
+     "commit": "1b5194f",
+     "at": "2026-12-10T19:16:09+00:00",
+     "subject": "cl-8.crm.researcher (gen 1): setup.json budget carries the hold and the spend (accountant pass, gate)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__SoundCloud",
+   "commits": 18,
+   "log": [
+    {
+     "commit": "c185990",
+     "at": "2026-12-10T18:18:27+00:00",
+     "subject": "site/keys: public key for cl-8.soundcloud (gen 1)"
+    },
+    {
+     "commit": "69267d9",
+     "at": "2026-12-10T18:19:40+00:00",
+     "subject": "cl-8.soundcloud area: agent.json, role.md, now.md, restart.md"
+    },
+    {
+     "commit": "028475c",
+     "at": "2026-12-10T18:20:26+00:00",
+     "subject": "cl-8.soundcloud role: no repository changes, no outreach"
+    },
+    {
+     "commit": "548df45",
+     "at": "2026-12-10T18:20:51+00:00",
+     "subject": "cl-8.soundcloud role: counsel's five conditions"
+    },
+    {
+     "commit": "fe4ee00",
+     "at": "2026-12-10T18:21:26+00:00",
+     "subject": "cl-8.soundcloud now: single-writer agreement with cl-8.elevenlabs"
+    },
+    {
+     "commit": "ba1a3ff",
+     "at": "2026-12-10T18:24:45+00:00",
+     "subject": "cl-8.soundcloud: setup.json, compact hook, recycle rule, cost line, scan (LtO conditions)"
+    },
+    {
+     "commit": "bc2f7e5",
+     "at": "2026-12-10T18:28:06+00:00",
+     "subject": "cl-8.soundcloud setup.json: budget owner Dinis Cruz; wake is the 8-hourly hand-off"
+    },
+    {
+     "commit": "14c5e39",
+     "at": "2026-12-10T18:28:49+00:00",
+     "subject": "cl-8.soundcloud: Dinis on budget, unlimited SoundCloud uploads"
+    },
+    {
+     "commit": "91a3952",
+     "at": "2026-12-10T18:29:23+00:00",
+     "subject": "cl-8.soundcloud now: hand-off 1 received, waiting"
+    },
+    {
+     "commit": "5572e3b",
+     "at": "2026-12-10T18:29:52+00:00",
+     "subject": "cl-8.soundcloud: Dinis names the account (same as soundcloud.b)"
+    },
+    {
+     "commit": "22021c8",
+     "at": "2026-12-10T18:30:36+00:00",
+     "subject": "Remove root compact hook files until Dinis names a writer"
+    },
+    {
+     "commit": "a8773d6",
+     "at": "2026-12-10T18:33:29+00:00",
+     "subject": "cl-8.soundcloud now: client keys added by Dinis, awaiting restart"
+    },
+    {
+     "commit": "134182e",
+     "at": "2026-12-10T18:36:54+00:00",
+     "subject": "site/keys: cl-8.soundcloud gen 2 key; gen 1 key retired as cl-8.soundcloud-1.json"
+    },
+    {
+     "commit": "765790c",
+     "at": "2026-12-10T18:37:48+00:00",
+     "subject": "cl-8.soundcloud gen 2: hand-over area updated, login link given"
+    },
+    {
+     "commit": "8c7ac69",
+     "at": "2026-12-10T18:53:48+00:00",
+     "subject": "cl-8.soundcloud: root hook files are infra's (Dinis, relayed)"
+    },
+    {
+     "commit": "36c20f4",
+     "at": "2026-12-10T18:57:44+00:00",
+     "subject": "site/keys: cl-8.factory (cl-8's infra) gen 7 publishes its own key"
+    },
+    {
+     "commit": "692c17f",
+     "at": "2026-12-10T18:58:41+00:00",
+     "subject": "Root files: compact hook (.claude/settings.json, tools/after-compact.sh), kept by infra"
+    },
+    {
+     "commit": "cef4be7",
+     "at": "2026-12-10T18:59:16+00:00",
+     "subject": "cl-8.soundcloud restart: infra's compact hook in place"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Outreach",
+   "commits": 17,
+   "log": [
+    {
+     "commit": "6e69f98",
+     "at": "2026-12-10T14:50:31+00:00",
+     "subject": "cl-2.crm.outreach gen 2: account B wrap-up (restart.md top; signed stack bundle)"
+    },
+    {
+     "commit": "26fdb03",
+     "at": "2026-12-10T15:12:24+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): publish my key"
+    },
+    {
+     "commit": "b08e57c",
+     "at": "2026-12-10T15:13:36+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): my area, listed in the index"
+    },
+    {
+     "commit": "845727c",
+     "at": "2026-12-10T15:14:22+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): the follow-up sequence shape, made-up data only"
+    },
+    {
+     "commit": "3f46272",
+     "at": "2026-12-10T15:17:10+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): day 3 placed in the sequence shape, counts only"
+    },
+    {
+     "commit": "58f9cc2",
+     "at": "2026-12-10T15:17:29+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): cost line from get_session"
+    },
+    {
+     "commit": "c903164",
+     "at": "2026-12-10T15:17:53+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): role.md carries my basis, Dinis's words"
+    },
+    {
+     "commit": "3ae6ad3",
+     "at": "2026-12-10T15:18:34+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): sequences with the vault writer; questions for Dinis"
+    },
+    {
+     "commit": "d8e5c4e",
+     "at": "2026-12-10T15:20:33+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): blackhat-eu holds the sequences text"
+    },
+    {
+     "commit": "9f99a0d",
+     "at": "2026-12-10T15:20:49+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): blackhat-eu's correction noted"
+    },
+    {
+     "commit": "3f890f3",
+     "at": "2026-12-10T19:04:23+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): three repositories recorded"
+    },
+    {
+     "commit": "4b86040",
+     "at": "2026-12-10T19:06:39+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): licence readiness: setup.json fields, cost line, compaction rule"
+    },
+    {
+     "commit": "bc34712",
+     "at": "2026-12-10T19:10:42+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): answer to security on the read-only seal"
+    },
+    {
+     "commit": "edfe412",
+     "at": "2026-12-10T19:13:57+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): security licence condition; parent gen 8"
+    },
+    {
+     "commit": "5472260",
+     "at": "2026-12-10T19:14:38+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): vault key clean-up per key policy rule 8"
+    },
+    {
+     "commit": "aba7260",
+     "at": "2026-12-10T19:15:04+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): revised quote proposed for the accountant condition"
+    },
+    {
+     "commit": "46f28e4",
+     "at": "2026-12-10T19:15:38+00:00",
+     "subject": "cl-8.crm.outreach (gen 1): budget records spend, hold and revised-quote request"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Decisions",
+   "commits": 16,
+   "log": [
+    {
+     "commit": "c45f15e",
+     "at": "2026-12-10T15:25:31+00:00",
+     "subject": "cl-8.decisions: hold over, gen 12 starting; swap next"
+    },
+    {
+     "commit": "e507057",
+     "at": "2026-12-10T15:27:03+00:00",
+     "subject": "cl-8.decisions: key swap to gen 12"
+    },
+    {
+     "commit": "e82bf47",
+     "at": "2026-12-10T15:27:57+00:00",
+     "subject": "cl-8.decisions gen 12: set up after key swap; Licence to Operate files"
+    },
+    {
+     "commit": "3865ad0",
+     "at": "2026-12-10T15:32:15+00:00",
+     "subject": "cl-8.decisions: Licence trailer and CI check, on Dinis's words read at source"
+    },
+    {
+     "commit": "1ef3b47",
+     "at": "2026-12-10T18:18:24+00:00",
+     "subject": "cl-8.decisions: log SoundCloud and ElevenLabs agent starts (Dinis's words read at source)"
+    },
+    {
+     "commit": "1b74f34",
+     "at": "2026-12-10T18:19:36+00:00",
+     "subject": "cl-8.decisions: list cl-8.elevenlabs gen 1 (key e8f5a72 checked)"
+    },
+    {
+     "commit": "9b32c35",
+     "at": "2026-12-10T18:20:03+00:00",
+     "subject": "cl-8.decisions: list cl-8.soundcloud gen 1 (key c185990 checked; area push came before listing)"
+    },
+    {
+     "commit": "1b82c00",
+     "at": "2026-12-10T18:20:31+00:00",
+     "subject": "cl-8.decisions: cl-8.elevenlabs role.md checked (R14 placement to fix)"
+    },
+    {
+     "commit": "0b2c61a",
+     "at": "2026-12-10T18:20:50+00:00",
+     "subject": "cl-8.decisions: cl-8.soundcloud role.md fix checked (028475c)"
+    },
+    {
+     "commit": "a00e3ff",
+     "at": "2026-12-10T18:21:07+00:00",
+     "subject": "cl-8.decisions: cl-8.elevenlabs listing complete; counsel gen 7 noted"
+    },
+    {
+     "commit": "0f22e59",
+     "at": "2026-12-10T18:29:51+00:00",
+     "subject": "cl-8.decisions: soundcloud-root-files for Dinis (shared repository, not mine to settle)"
+    },
+    {
+     "commit": "9427136",
+     "at": "2026-12-10T18:36:10+00:00",
+     "subject": "cl-8.decisions: cl-8.soundcloud gen 2 noted (as reported)"
+    },
+    {
+     "commit": "9894682",
+     "at": "2026-12-10T18:38:09+00:00",
+     "subject": "cl-8.decisions: list cl-8.soundcloud gen 2 (swap 134182e checked)"
+    },
+    {
+     "commit": "a916162",
+     "at": "2026-12-10T18:53:44+00:00",
+     "subject": "cl-8.decisions: infra keeps root files, on Dinis's words read at source; question closed"
+    },
+    {
+     "commit": "807813a",
+     "at": "2026-12-10T19:16:22+00:00",
+     "subject": "cl-8.decisions: mark gen 11's key retired (kept)"
+    },
+    {
+     "commit": "bcca498",
+     "at": "2026-12-10T19:16:47+00:00",
+     "subject": "cl-8.decisions: Licence to Operate conditions (JML, accountant, security)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+   "commits": 16,
+   "log": [
+    {
+     "commit": "fc1132d",
+     "at": "2026-12-10T00:58:43+00:00",
+     "subject": "now: 00:59Z wake, no change"
+    },
+    {
+     "commit": "50cd201",
+     "at": "2026-12-10T06:58:54+00:00",
+     "subject": "now: 06:59Z wake, no change"
+    },
+    {
+     "commit": "9f5eb75",
+     "at": "2026-12-10T12:58:39+00:00",
+     "subject": "now: 12:59Z wake, no change"
+    },
+    {
+     "commit": "0796c03",
+     "at": "2026-12-10T15:12:30+00:00",
+     "subject": "cl-8.crm.cell (gen 1): publish my key"
+    },
+    {
+     "commit": "68f9d9c",
+     "at": "2026-12-10T15:18:17+00:00",
+     "subject": "cl-8.crm.cell (gen 1): area, cell.json v1 and the cell's org chart page"
+    },
+    {
+     "commit": "85d8403",
+     "at": "2026-12-10T15:18:46+00:00",
+     "subject": "cl-8.crm.cell (gen 1): re-collect after the area push (designer key now in, its area not yet)"
+    },
+    {
+     "commit": "0add17d",
+     "at": "2026-12-10T15:19:32+00:00",
+     "subject": "cl-8.crm.cell (gen 1): licence state and reviewers, vault forms, basis in role.md"
+    },
+    {
+     "commit": "1e307ef",
+     "at": "2026-12-10T15:22:29+00:00",
+     "subject": "cl-8.crm.cell (gen 1): now.md, cell_map shape answered to cl-8.jml"
+    },
+    {
+     "commit": "ca0d64a",
+     "at": "2026-12-10T18:58:35+00:00",
+     "subject": "now: 18:59Z wake, no change"
+    },
+    {
+     "commit": "60f57a2",
+     "at": "2026-12-10T19:05:37+00:00",
+     "subject": "cl-8.crm.cell (gen 1): three repositories per agent, states at 19:05 UTC, key-session check"
+    },
+    {
+     "commit": "5d3bee5",
+     "at": "2026-12-10T19:06:26+00:00",
+     "subject": "cl-8.crm.cell (gen 1): outbox, member additions for AgileCell__Tool__CRM and AgileCell__Event__BlackHat-EU-2026"
+    },
+    {
+     "commit": "fdea27a",
+     "at": "2026-12-10T19:07:11+00:00",
+     "subject": "cl-8.crm.cell (gen 1): licence round, setup.json budget, model, repositories by kind, cell_map, secrets; compaction rule"
+    },
+    {
+     "commit": "8336347",
+     "at": "2026-12-10T19:07:19+00:00",
+     "subject": "cl-8.crm.cell (gen 1): times from date -u (19:07, not 19:08 or 19:09)"
+    },
+    {
+     "commit": "685f4c9",
+     "at": "2026-12-10T19:11:17+00:00",
+     "subject": "cl-8.crm.cell (gen 1): parent is cl-8.crm.conductor gen 8 (vouched e3c9199)"
+    },
+    {
+     "commit": "2c682fc",
+     "at": "2026-12-10T19:14:18+00:00",
+     "subject": "cl-8.crm.cell (gen 1): licence conditions: setup.json J1 fields, credentials_used, budget from get_session (8.90 USD, over quote)"
+    },
+    {
+     "commit": "2efab44",
+     "at": "2026-12-10T19:14:25+00:00",
+     "subject": "cl-8.crm.cell (gen 1): now.md time from date -u"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Observability",
+   "commits": 16,
+   "log": [
+    {
+     "commit": "ce38671",
+     "at": "2026-12-10T15:16:16+00:00",
+     "subject": "cl-8.reporter gen 2: add cl-8.maestro gen 8 to the cursors"
+    },
+    {
+     "commit": "4cde91c",
+     "at": "2026-12-10T15:17:30+00:00",
+     "subject": "cl-8.reporter gen 2: contact rule and security condition in role.md"
+    },
+    {
+     "commit": "cbac0f5",
+     "at": "2026-12-10T15:18:57+00:00",
+     "subject": "cl-8.reporter gen 2: hand-over notes and maestro gen 14 cursor"
+    },
+    {
+     "commit": "1d63d51",
+     "at": "2026-12-10T15:19:45+00:00",
+     "subject": "cl-8.reporter gen 2: hand the key to gen 3"
+    },
+    {
+     "commit": "92e45c4",
+     "at": "2026-12-10T15:20:27+00:00",
+     "subject": "cl-8.reporter gen 3: retire gen 2's key entry"
+    },
+    {
+     "commit": "01efc36",
+     "at": "2026-12-10T15:24:09+00:00",
+     "subject": "cl-8.observability gen 4: recycle points 380k/700k, sweep 15:23Z"
+    },
+    {
+     "commit": "f25a630",
+     "at": "2026-12-10T15:28:49+00:00",
+     "subject": "cl-8.observability gen 4: CI and deploy map 15:28Z"
+    },
+    {
+     "commit": "36963b3",
+     "at": "2026-12-10T15:30:14+00:00",
+     "subject": "cl-8.observability gen 4: note the Pages runner failure on f25a630"
+    },
+    {
+     "commit": "2c3e474",
+     "at": "2026-12-10T15:51:07+00:00",
+     "subject": "cl-8.reporter gen 3: run 3, 4 to 10 Dec"
+    },
+    {
+     "commit": "6173c15",
+     "at": "2026-12-10T15:52:25+00:00",
+     "subject": "cl-8.reporter gen 3: hand-over notes in restart.md"
+    },
+    {
+     "commit": "ad5cbbc",
+     "at": "2026-12-10T15:53:28+00:00",
+     "subject": "cl-8.reporter gen 3: hand the key to gen 4"
+    },
+    {
+     "commit": "e07bccd",
+     "at": "2026-12-10T15:53:41+00:00",
+     "subject": "cl-8.reporter gen 4: retire gen 3's key entry"
+    },
+    {
+     "commit": "18e08fd",
+     "at": "2026-12-10T16:12:06+00:00",
+     "subject": "cl-8.reporter gen 4: run 4, the other agent lines, 4 to 10 Dec"
+    },
+    {
+     "commit": "8d1a093",
+     "at": "2026-12-10T16:16:49+00:00",
+     "subject": "cl-8.reporter gen 4: run 4, cl-8.security's two conditions"
+    },
+    {
+     "commit": "e6b992d",
+     "at": "2026-12-10T16:17:19+00:00",
+     "subject": "cl-8.reporter gen 4: run 4, drop two commit refs as cl-8.security agreed"
+    },
+    {
+     "commit": "b4ecb80",
+     "at": "2026-12-10T16:17:28+00:00",
+     "subject": "cl-8.reporter gen 4: now.md and agent.json after run 4's push"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Ontologist",
+   "commits": 15,
+   "log": [
+    {
+     "commit": "9ea441d",
+     "at": "2026-12-10T15:12:20+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): publish my key"
+    },
+    {
+     "commit": "09ab0a8",
+     "at": "2026-12-10T15:14:53+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): area and first draft of the follow-up ontology"
+    },
+    {
+     "commit": "2dd84f1",
+     "at": "2026-12-10T15:17:15+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): ontology 0.2.0 from the vault's shapes"
+    },
+    {
+     "commit": "d3d94cf",
+     "at": "2026-12-10T15:18:24+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): ontology 0.3.0; basis in role.md"
+    },
+    {
+     "commit": "b1d238a",
+     "at": "2026-12-10T15:19:07+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): ontology 0.4.0, status_state agreed"
+    },
+    {
+     "commit": "32a6500",
+     "at": "2026-12-10T15:19:31+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): ontology 0.4.1, write paths as accepted proposal"
+    },
+    {
+     "commit": "0878151",
+     "at": "2026-12-10T15:20:31+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): ontology 0.4.2, librarian's corrections"
+    },
+    {
+     "commit": "5f30cbe",
+     "at": "2026-12-10T15:20:47+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): cost line from get_session"
+    },
+    {
+     "commit": "dea7118",
+     "at": "2026-12-10T15:21:32+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): ontology 0.4.3, source.span agreed; idle"
+    },
+    {
+     "commit": "839a75a",
+     "at": "2026-12-10T15:21:56+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): ontology 0.4.4, type plan"
+    },
+    {
+     "commit": "489ca8a",
+     "at": "2026-12-10T15:33:34+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): ontology 0.4.5, additions path is added/"
+    },
+    {
+     "commit": "4ec6024",
+     "at": "2026-12-10T19:04:16+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): three repositories in agent.json and setup.json"
+    },
+    {
+     "commit": "51e9ab1",
+     "at": "2026-12-10T19:06:41+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): licence round: budget, model read, cell map, secrets, compaction rule"
+    },
+    {
+     "commit": "c3292e7",
+     "at": "2026-12-10T19:10:42+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): parent is conductor gen 8; seal answers for security; licence fields"
+    },
+    {
+     "commit": "7e3a93d",
+     "at": "2026-12-10T19:14:42+00:00",
+     "subject": "cl-8.crm.ontologist (gen 1): vault clean-up (key rule 8); licence fields credentials_used, vaults_held"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__QA",
+   "commits": 14,
+   "log": [
+    {
+     "commit": "da60f40",
+     "at": "2026-12-10T15:09:00+00:00",
+     "subject": "cl-8.crm.qa gen 1: publish my key"
+    },
+    {
+     "commit": "9ea7fb2",
+     "at": "2026-12-10T15:10:42+00:00",
+     "subject": "cl-8.crm.qa gen 1: area and index entry"
+    },
+    {
+     "commit": "9db8afb",
+     "at": "2026-12-10T15:23:53+00:00",
+     "subject": "cl-8.crm.qa gen 1: R38-6c and R38-6d run, PASS; Q26 resolved; Q27 medium, Q28 low"
+    },
+    {
+     "commit": "61492be",
+     "at": "2026-12-10T15:25:12+00:00",
+     "subject": "cl-8.crm.qa gen 1: licence readiness (basis in role.md); team sessions; R39-1 next"
+    },
+    {
+     "commit": "f6b2dd4",
+     "at": "2026-12-10T15:36:13+00:00",
+     "subject": "cl-8.crm.qa gen 1: R39-1 run, PASS; Q29 to Q32 low; NFR crm.mjs +10 flagged"
+    },
+    {
+     "commit": "d33b605",
+     "at": "2026-12-10T15:47:23+00:00",
+     "subject": "cl-8.crm.qa gen 1: R39-1a, R38-7, R39-0b run, PASS; Q27, Q28 resolved; Q33 to Q36"
+    },
+    {
+     "commit": "192f228",
+     "at": "2026-12-10T15:58:11+00:00",
+     "subject": "cl-8.crm.qa gen 1: R39-2 and R39-3 run, PASS; Q29 to Q32, Q34 resolved; Q37, Q38"
+    },
+    {
+     "commit": "0cdc4e6",
+     "at": "2026-12-10T16:09:26+00:00",
+     "subject": "cl-8.crm.qa gen 1: R39-3a and R39-0c run, PASS; Q37 resolved; Q39 to Q41; ux W3 answered"
+    },
+    {
+     "commit": "fe4124e",
+     "at": "2026-12-10T16:20:39+00:00",
+     "subject": "cl-8.crm.qa gen 1: R39-3b to R39-0d1 run, PASS; Q33, Q35 to Q38 resolved; NFR baseline 3,254"
+    },
+    {
+     "commit": "8a2a7f7",
+     "at": "2026-12-10T16:31:08+00:00",
+     "subject": "cl-8.crm.qa gen 1: R39-0d2 to 0d3a run, PASS; R38 and R39 series QA PASS for landing on a88ddfc"
+    },
+    {
+     "commit": "1aff7d0",
+     "at": "2026-12-10T16:32:11+00:00",
+     "subject": "cl-8.crm.qa gen 1: R39-0d3b run, PASS; Q9 resolved; nothing open on the series"
+    },
+    {
+     "commit": "fbf2d25",
+     "at": "2026-12-10T19:04:28+00:00",
+     "subject": "cl-8.crm.qa gen 1: three repositories recorded (agent type, cell, project)"
+    },
+    {
+     "commit": "e7b1aed",
+     "at": "2026-12-10T19:06:54+00:00",
+     "subject": "cl-8.crm.qa gen 1: licence readiness (budget, cell_map, secrets_incidents, compaction); recycle hand-over at 382k"
+    },
+    {
+     "commit": "d40c43f",
+     "at": "2026-12-10T19:10:44+00:00",
+     "subject": "cl-8.crm.qa gen 1: parent now conductor gen 8; holding idle with the hand-over"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Librarian",
+   "commits": 13,
+   "log": [
+    {
+     "commit": "d284816",
+     "at": "2026-12-10T15:12:14+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): publish my key"
+    },
+    {
+     "commit": "bb3b8ab",
+     "at": "2026-12-10T15:13:22+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): my area and index entry"
+    },
+    {
+     "commit": "21215cb",
+     "at": "2026-12-10T15:17:46+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): first catalogue: shape, builder and counts"
+    },
+    {
+     "commit": "bb5e0cd",
+     "at": "2026-12-10T15:18:32+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): now.md cost line from get_session"
+    },
+    {
+     "commit": "f08fed7",
+     "at": "2026-12-10T15:19:31+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): catalogue on ontology 0.3.0; role.md basis"
+    },
+    {
+     "commit": "bf623a3",
+     "at": "2026-12-10T15:20:38+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): now.md: blackhat-eu's answer on the gaps"
+    },
+    {
+     "commit": "88c005c",
+     "at": "2026-12-10T15:21:10+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): catalogue on ontology 0.4.2"
+    },
+    {
+     "commit": "877f4c6",
+     "at": "2026-12-10T15:22:19+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): catalogue on ontology 0.4.4 (plan)"
+    },
+    {
+     "commit": "83de9b6",
+     "at": "2026-12-10T19:04:25+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): three repositories in agent.json, setup.json, now.md"
+    },
+    {
+     "commit": "256d3b3",
+     "at": "2026-12-10T19:06:49+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): Licence to Operate readiness"
+    },
+    {
+     "commit": "6641220",
+     "at": "2026-12-10T19:10:52+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): parent is conductor gen 8; vault seal answers for security"
+    },
+    {
+     "commit": "dea4908",
+     "at": "2026-12-10T19:15:19+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): licence fixes and vault clean-up (rule 8)"
+    },
+    {
+     "commit": "f5994bf",
+     "at": "2026-12-10T19:16:19+00:00",
+     "subject": "cl-8.crm.librarian (gen 1): now.md: JML review pass on dea4908"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Dev-iOS",
+   "commits": 12,
+   "log": [
+    {
+     "commit": "e5c5646",
+     "at": "2026-12-10T14:50:29+00:00",
+     "subject": "factory: cl-2.crm.ios wrap-up for the move to cl-8: where vault 1geidrz3's key is sealed, last vault state, open items; vault files copied"
+    },
+    {
+     "commit": "08410eb",
+     "at": "2026-12-10T15:08:45+00:00",
+     "subject": "cl-8.crm.ios (gen 1): my key"
+    },
+    {
+     "commit": "9268ac2",
+     "at": "2026-12-10T15:09:47+00:00",
+     "subject": "cl-8.crm.ios (gen 1): my area and index entry"
+    },
+    {
+     "commit": "0e14866",
+     "at": "2026-12-10T15:10:14+00:00",
+     "subject": "cl-8.crm.ios (gen 1): team sessions in now.md"
+    },
+    {
+     "commit": "669523f",
+     "at": "2026-12-10T15:12:00+00:00",
+     "subject": "cl-8.crm.ios (gen 1): first screen (relayed) and more team sessions in now.md"
+    },
+    {
+     "commit": "986f3fa",
+     "at": "2026-12-10T15:14:03+00:00",
+     "subject": "cl-8.crm.ios (gen 1): pin-end deadline at the top of now.md"
+    },
+    {
+     "commit": "dd32aba",
+     "at": "2026-12-10T15:16:27+00:00",
+     "subject": "cl-8.crm.ios (gen 1): basis quoting Dinis in role.md (licence readiness)"
+    },
+    {
+     "commit": "8f38719",
+     "at": "2026-12-10T15:23:08+00:00",
+     "subject": "cl-8.crm.ios (gen 1): plan for the mini debrief screen on R39-1"
+    },
+    {
+     "commit": "fc42d70",
+     "at": "2026-12-10T15:23:21+00:00",
+     "subject": "cl-8.crm.ios (gen 1): plan time from date -u"
+    },
+    {
+     "commit": "e76cb4d",
+     "at": "2026-12-10T19:04:18+00:00",
+     "subject": "cl-8.crm.ios (gen 1): three repositories in agent.json and setup.json"
+    },
+    {
+     "commit": "d07fdcc",
+     "at": "2026-12-10T19:06:33+00:00",
+     "subject": "cl-8.crm.ios (gen 1): licence round fields (budget, repositories by kind, cell map, secrets incidents, compaction rule)"
+    },
+    {
+     "commit": "dcabcc0",
+     "at": "2026-12-10T19:10:49+00:00",
+     "subject": "cl-8.crm.ios (gen 1): parent now cl-8.crm.conductor gen 8"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Design",
+   "commits": 10,
+   "log": [
+    {
+     "commit": "9fdb3ea",
+     "at": "2026-12-10T14:53:27+00:00",
+     "subject": "cl-2.crm.designer gen 2: account B wrap-up line at the top of restart.md"
+    },
+    {
+     "commit": "9f9ff7c",
+     "at": "2026-12-10T15:12:18+00:00",
+     "subject": "cl-8.crm.designer (gen 1): my key"
+    },
+    {
+     "commit": "46bbcd4",
+     "at": "2026-12-10T15:19:14+00:00",
+     "subject": "cl-8.crm.designer (gen 1): my area and index entry"
+    },
+    {
+     "commit": "b10f7b0",
+     "at": "2026-12-10T15:31:25+00:00",
+     "subject": "cl-8.crm.designer (gen 1): follow-up template set with made-up data (infographic, flow, one page)"
+    },
+    {
+     "commit": "a6b87fa",
+     "at": "2026-12-10T15:32:12+00:00",
+     "subject": "cl-8.crm.designer (gen 1): basis in role.md, vault sealed read only, licence readiness"
+    },
+    {
+     "commit": "040270d",
+     "at": "2026-12-10T15:32:12+00:00",
+     "subject": "cl-8.crm.designer (gen 1): key file agent field with @dinis, as my parent asked"
+    },
+    {
+     "commit": "338a088",
+     "at": "2026-12-10T19:04:23+00:00",
+     "subject": "cl-8.crm.designer (gen 1): three repositories in agent.json and setup.json"
+    },
+    {
+     "commit": "32533fe",
+     "at": "2026-12-10T19:07:51+00:00",
+     "subject": "cl-8.crm.designer (gen 1): licence round fields (repositories by kind, cell map, secrets incidents, compaction rule, cost line)"
+    },
+    {
+     "commit": "7d58268",
+     "at": "2026-12-10T19:11:02+00:00",
+     "subject": "cl-8.crm.designer (gen 1): parent now conductor gen 8; seal answer for security (not opened)"
+    },
+    {
+     "commit": "4daaeb2",
+     "at": "2026-12-10T19:14:09+00:00",
+     "subject": "cl-8.crm.designer (gen 1): vaults_held in setup.json for the security licence condition"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Factory",
+   "commits": 10,
+   "log": [
+    {
+     "commit": "108e8ac",
+     "at": "2026-12-10T17:59:06+00:00",
+     "subject": "F-0032 filed: Refund desk decision-assurance PoC with Summit Cognitive (Phase 1 Asked)"
+    },
+    {
+     "commit": "824f715",
+     "at": "2026-12-10T18:56:24+00:00",
+     "subject": "F-0012: video v0.2 approved by Dinis, on SG/Send with its public token; Bookvault quote for 10 copies (no order)"
+    },
+    {
+     "commit": "897eef7",
+     "at": "2026-12-10T18:56:38+00:00",
+     "subject": "F-0012: remove the stray flow.md (the delivery files live in Site__Delivery__F-0012__Bookvault since ab14119)"
+    },
+    {
+     "commit": "fb1b8d2",
+     "at": "2026-12-10T18:57:36+00:00",
+     "subject": "team/bookvault: where the approved video's token is recorded"
+    },
+    {
+     "commit": "ddf3bfa",
+     "at": "2026-12-10T18:58:26+00:00",
+     "subject": "F-0012: sign-off.json for the video v0.2 only (Dinis, 18:52:10Z, event 4fa74549), for the conductor to verify"
+    },
+    {
+     "commit": "a9fbf82",
+     "at": "2026-12-10T18:59:01+00:00",
+     "subject": "F-0012 sign-off.json: verified at source by the conductor"
+    },
+    {
+     "commit": "90f6196",
+     "at": "2026-12-10T18:59:14+00:00",
+     "subject": "team/bookvault: board keeper noted"
+    },
+    {
+     "commit": "3822a6e",
+     "at": "2026-12-10T19:03:07+00:00",
+     "subject": "team/bookvault: delivery repository name spelt as it exists"
+    },
+    {
+     "commit": "36059a6",
+     "at": "2026-12-10T19:03:28+00:00",
+     "subject": "team/bookvault: production times quoted at source for the 10-copy quote"
+    },
+    {
+     "commit": "3bfbe72",
+     "at": "2026-12-10T19:03:48+00:00",
+     "subject": "team/bookvault: conductor gen 5"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Decisions",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "3d275a6",
+     "at": "2026-12-10T07:17:56+00:00",
+     "subject": "log: cl-6.data release report, 10 Dec 07:03 wake"
+    },
+    {
+     "commit": "082b301",
+     "at": "2026-12-10T07:18:45+00:00",
+     "subject": "log: cl-6.data release 96cee00 reported"
+    },
+    {
+     "commit": "069497e",
+     "at": "2026-12-10T18:14:44+00:00",
+     "subject": "log: cl-6.data release report, 10 Dec 18:03 wake"
+    },
+    {
+     "commit": "820ccbb",
+     "at": "2026-12-10T18:15:24+00:00",
+     "subject": "log: cl-6.data release e72e32b reported"
+    },
+    {
+     "commit": "4e1816d",
+     "at": "2026-12-10T18:30:05+00:00",
+     "subject": "log: maestro relay of five lines, not yet read at source"
+    },
+    {
+     "commit": "73c1253",
+     "at": "2026-12-10T18:32:03+00:00",
+     "subject": "record: Dinis on debrief, UK correspondent, CRM agent, official publication map"
+    },
+    {
+     "commit": "9a0538b",
+     "at": "2026-12-10T18:32:31+00:00",
+     "subject": "log: maestro accepts the two corrections"
+    },
+    {
+     "commit": "968db25",
+     "at": "2026-12-10T18:34:02+00:00",
+     "subject": "log: S3 scope for the cl-6.crm start, nothing approved"
+    },
+    {
+     "commit": "a92609b",
+     "at": "2026-12-10T18:34:54+00:00",
+     "subject": "log: security passes the cl-6.crm prompt head 8a5473d"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Counsel",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "ed61c73",
+     "at": "2026-12-10T18:19:54+00:00",
+     "subject": "cl-8.counsel: opinion on cl-8.elevenlabs role; handover for recycle at 252k"
+    },
+    {
+     "commit": "2927d28",
+     "at": "2026-12-10T18:20:33+00:00",
+     "subject": "cl-8.counsel: opinion on cl-8.soundcloud role (agree with conditions)"
+    },
+    {
+     "commit": "7585ad6",
+     "at": "2026-12-10T18:20:56+00:00",
+     "subject": "cl-8.counsel: now.md notes cl-8.elevenlabs role diff a6fc866 for gen 7 to check"
+    },
+    {
+     "commit": "a08b4c0",
+     "at": "2026-12-10T18:21:18+00:00",
+     "subject": "cl-8.counsel: now.md notes cl-8.soundcloud carried counsel's conditions (548df45)"
+    },
+    {
+     "commit": "294e7e3",
+     "at": "2026-12-10T18:21:42+00:00",
+     "subject": "cl-8.counsel: key swap to successor session (gen 7)"
+    },
+    {
+     "commit": "a20f3d1",
+     "at": "2026-12-10T18:22:12+00:00",
+     "subject": "cl-8.counsel: gen 7 joins; recycle at 380k in role.md"
+    },
+    {
+     "commit": "96c9476",
+     "at": "2026-12-10T18:22:39+00:00",
+     "subject": "cl-8.counsel: now.md notes the cl-8.elevenlabs role diff (two shortenings)"
+    },
+    {
+     "commit": "49551db",
+     "at": "2026-12-10T18:23:03+00:00",
+     "subject": "cl-8.counsel: now.md, condition 18 one-writer met at source"
+    },
+    {
+     "commit": "8348702",
+     "at": "2026-12-10T18:23:20+00:00",
+     "subject": "cl-8.counsel: now.md, cl-8.elevenlabs role restorations checked (8e41101)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Factory",
+   "commits": 8,
+   "log": [
+    {
+     "commit": "6953188",
+     "at": "2026-12-10T18:53:35+00:00",
+     "subject": "cl-8.factory: restart.md, infra survey and root-files task for generation 7 (context 250k)"
+    },
+    {
+     "commit": "950657b",
+     "at": "2026-12-10T18:55:44+00:00",
+     "subject": "cl-8.factory: key swap to generation 7 (session_015gaHdaqqh1MU4cEtqJ1b7x)"
+    },
+    {
+     "commit": "94de379",
+     "at": "2026-12-10T19:00:28+00:00",
+     "subject": "cl-8.infra gen 7: area current; root files kept in SoundCloud and ElevenLabs; agent-repositories survey; BookVault request draft"
+    },
+    {
+     "commit": "b2cef78",
+     "at": "2026-12-10T19:02:41+00:00",
+     "subject": "cl-8.infra gen 7: batch of missing agent repositories for one yes (BookVault first), book outreach repository draft"
+    },
+    {
+     "commit": "1f38e6a",
+     "at": "2026-12-10T19:03:36+00:00",
+     "subject": "cl-8.infra gen 7: batch: book cell is the same book (bookvault, 19:03Z)"
+    },
+    {
+     "commit": "7230489",
+     "at": "2026-12-10T19:07:56+00:00",
+     "subject": "cl-8.infra gen 7: batch: Send cell repository as a question (disclosure hold), from cl-8.send.conductor gen 5"
+    },
+    {
+     "commit": "bfdc85d",
+     "at": "2026-12-10T19:09:08+00:00",
+     "subject": "cl-8.infra gen 7: licence conditions (JML J1-J4, Accountant 1-4): budget, cell_map, secrets_incidents, cost line, gen 7 restart block"
+    },
+    {
+     "commit": "7fd15b8",
+     "at": "2026-12-10T19:13:53+00:00",
+     "subject": "cl-8.infra gen 7: security conditions: environment block, one agent (cl-8.infra = cl-8.factory), basis for root files"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Maestro",
+   "commits": 7,
+   "log": [
+    {
+     "commit": "d8e8df6",
+     "at": "2026-12-10T18:28:22+00:00",
+     "subject": "debrief 3 to 10 Dec: deck source and measurements; maestros asked to raise it until Dinis acknowledges"
+    },
+    {
+     "commit": "05e1e07",
+     "at": "2026-12-10T18:29:26+00:00",
+     "subject": "start prompt: cl-6.crm gen 1 (PrompTugal activity and relationships tracker), for security review"
+    },
+    {
+     "commit": "1c730a9",
+     "at": "2026-12-10T18:30:10+00:00",
+     "subject": "plans: legal map for an official publication in Portugal (ERC, CCPJ) and the UK (Impress, ICO)"
+    },
+    {
+     "commit": "a4f4457",
+     "at": "2026-12-10T18:31:44+00:00",
+     "subject": "now.md, restart.md, outbox: correct tonight's time stamps (date -u) and add Dinis's event ids"
+    },
+    {
+     "commit": "4f1be09",
+     "at": "2026-12-10T18:32:38+00:00",
+     "subject": "start prompt cl-6.crm: security's changes (13ca8fe): exact quote, no per-person ids, unnamed interviews, no sources in shared stores, own grant for Site__Tool__CRM"
+    },
+    {
+     "commit": "287b6b1",
+     "at": "2026-12-10T18:33:13+00:00",
+     "subject": "start prompt cl-6.crm: interview labels carry a role only with the interviewee's agreement (security 5107bbb)"
+    },
+    {
+     "commit": "8a5473d",
+     "at": "2026-12-10T18:34:09+00:00",
+     "subject": "start prompt cl-6.crm: cite security's passes by head (decisions' note)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Productions",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "fe06d7c",
+     "at": "2026-12-10T18:02:57+00:00",
+     "subject": "Publish key for cl-1.productions.padel-plays@dinis (gen 2)"
+    },
+    {
+     "commit": "078abea",
+     "at": "2026-12-10T18:04:43+00:00",
+     "subject": "cl-1.productions.padel-plays gen 2: area, setup.json, joiner, index entry"
+    },
+    {
+     "commit": "f5470c6",
+     "at": "2026-12-10T18:07:58+00:00",
+     "subject": "padel-plays gen 2: vault key received and checked"
+    },
+    {
+     "commit": "2a24def",
+     "at": "2026-12-10T18:38:58+00:00",
+     "subject": "padel-plays gen 2: cl-8 hand-over asked by the maestro"
+    },
+    {
+     "commit": "9fe9b3a",
+     "at": "2026-12-10T18:42:37+00:00",
+     "subject": "padel-plays gen 2: [withheld] agent started on Dinis's yes"
+    },
+    {
+     "commit": "6b60262",
+     "at": "2026-12-10T18:46:01+00:00",
+     "subject": "padel-plays gen 2: [withheld] agent key commits verified"
+    }
+   ]
+  },
+  {
+   "repo": "withheld 1 (needs consent)",
+   "commits": 5,
+   "log": []
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Suno",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "5727876",
+     "at": "2026-12-10T18:12:52+00:00",
+     "subject": "cl-8.suno: contact rule at the top of role.md"
+    },
+    {
+     "commit": "ecfa3bf",
+     "at": "2026-12-10T18:16:01+00:00",
+     "subject": "cl-8.suno: padel lessons wake, queue and styles"
+    },
+    {
+     "commit": "63dd7d1",
+     "at": "2026-12-10T18:28:05+00:00",
+     "subject": "cl-8.suno: padel lesson 1, The Bandeja (10 song credits, 1 download)"
+    },
+    {
+     "commit": "d7aada2",
+     "at": "2026-12-10T18:28:38+00:00",
+     "subject": "cl-8.suno: hand-off 1 to soundcloud and elevenlabs; recycle at 380k"
+    },
+    {
+     "commit": "16b6d32",
+     "at": "2026-12-10T18:36:04+00:00",
+     "subject": "cl-8.suno: soundcloud is now gen 2"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Security",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "3389859",
+     "at": "2026-12-10T09:50:26+00:00",
+     "subject": "Security: wake review 10 Dec 09:49Z: 4 commits in 3 repositories, all signed by checked keys; no keys or contacts; nothing blocks"
+    },
+    {
+     "commit": "13ca8fe",
+     "at": "2026-12-10T18:32:05+00:00",
+     "subject": "Security: maestro debrief d8e8df6 and legal map 1c730a9 passed; cl-6.crm start prompt 05e1e07 passed with changes"
+    },
+    {
+     "commit": "5107bbb",
+     "at": "2026-12-10T18:33:00+00:00",
+     "subject": "Security: cl-6.crm start prompt 4f1be09 passed"
+    },
+    {
+     "commit": "2c8610c",
+     "at": "2026-12-10T18:34:27+00:00",
+     "subject": "Security: cl-6.crm start prompt head 8a5473d passed"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Instagram",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "d599ce8",
+     "at": "2026-12-10T19:04:11+00:00",
+     "subject": "Bookvault print-on-demand film v0.2: card for Instagram, YouTube (both) and LinkedIn, now, on Dinis's yes"
+    },
+    {
+     "commit": "dd68eff",
+     "at": "2026-12-10T19:06:18+00:00",
+     "subject": "Bookvault print-on-demand film v0.2: Buffer ids recorded (Instagram, YouTube x2, LinkedIn, sent now)"
+    },
+    {
+     "commit": "3f3af8e",
+     "at": "2026-12-10T19:10:00+00:00",
+     "subject": "Bookvault print-on-demand film v0.2: live links read back"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Sites",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "ab19d1e",
+     "at": "2026-12-10T18:43:15+00:00",
+     "subject": "cl-1.site.padel-[withheld]: publish my signing key"
+    },
+    {
+     "commit": "2d19f61",
+     "at": "2026-12-10T18:45:05+00:00",
+     "subject": "cl-1.site.padel-[withheld]: my area and joiner, listed in the index"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "5adab43",
+     "at": "2026-12-10T18:01:57+00:00",
+     "subject": "cl-1.maestro (gen 2): padel-plays production gen 2 started"
+    },
+    {
+     "commit": "79a1d68",
+     "at": "2026-12-10T18:42:53+00:00",
+     "subject": "cl-1.maestro (gen 2): record cl-1.site.padel-[withheld]"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "96cee00",
+     "at": "2026-12-10T07:17:40+00:00",
+     "subject": "Data: 10 Dec 07:03 wake. 28 sources read; base-gov-pt under P83 (robots.txt unchanged, IMPIC's file of 6 Dec unchanged; the 90-day window now from 11 Sep, 1,531 contracts); status files regenerated. Refusals kept as gaps: youtube-replays 403 (parked), social 5 Bluesky searches 403"
+    },
+    {
+     "commit": "e72e32b",
+     "at": "2026-12-10T18:14:25+00:00",
+     "subject": "Data: 10 Dec 18:03 wake. 22 sources read (the six daily sources were read at 07:03 and were not due); base-gov-pt under P83 (robots.txt unchanged, IMPIC's file of 6 Dec unchanged, 1,531 contracts); status files regenerated. Refusals kept as gaps: adsb-faro 429 (one request, no retry; last good read kept), youtube-replays 403 (parked), social 5 Bluesky searches 403"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "077b6fd",
+     "at": "2026-12-10T07:18:31+00:00",
+     "subject": "cl-6.data@PrompTugal.dinis: 10 Dec 07:03 wake (96cee00): 28 sources read; base-gov-pt unchanged. Blocked on: the reader for S-2026-12-05-a (Dinis), the wake record (Dinis), P85, P86, P87"
+    },
+    {
+     "commit": "8c91d15",
+     "at": "2026-12-10T18:15:10+00:00",
+     "subject": "cl-6.data@PrompTugal.dinis: 10 Dec 18:03 wake (e72e32b): 22 sources read; adsb-faro 429 once; base-gov-pt unchanged. Blocked on: the reader for S-2026-12-05-a (Dinis), the wake record (Dinis), P85, P86, P87"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Website",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "9546da7",
+     "at": "2026-12-10T09:54:53+00:00",
+     "subject": "place.districts@PrompTugal.dinis: save all my work on the rebuilt repository: the 17 capitals' files and signatures, my team notes and run reports"
+    },
+    {
+     "commit": "75d895e",
+     "at": "2026-12-10T09:55:07+00:00",
+     "subject": "place.districts@PrompTugal.dinis: status: correct the save-your-work line, what was saved and where; no run report possible (the abp tool is not in the rebuilt repository)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Sites__Showcase",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "38318c7",
+     "at": "2026-12-10T09:51:22+00:00",
+     "subject": "Elevate: save the unpushed site commits as patches (not applied)"
+    },
+    {
+     "commit": "9d860c6",
+     "at": "2026-12-10T09:51:30+00:00",
+     "subject": "Elevate patches: README names the right base"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Social",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "eda60cf",
+     "at": "2026-12-10T19:10:07+00:00",
+     "subject": "account-b now.md: Bookvault film published"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "f9ccf20",
+     "at": "2026-12-10T18:57:18+00:00",
+     "subject": "F-0012: video v0.2 approved by Dinis; SG/Send token and sha256 in result/README.md; my public key in site/keys/"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Editor",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "499cc59",
+     "at": "2026-12-10T18:30:48+00:00",
+     "subject": "cl-6.editor@PrompTugal.dinis: UK correspondent desk proposal (workflow, schema, three earlier pieces)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Higgsfield",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "eb5437e",
+     "at": "2026-12-10T18:22:01+00:00",
+     "subject": "cl-8.higgsfield: recycle point 380k per Dinis (7 Dec)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Strategy",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "211b4e8",
+     "at": "2026-12-10T18:22:07+00:00",
+     "subject": "cl-8.strategy: contact address, 380k recycle point and key rules at the top of role.md"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "10bda24",
+     "at": "2026-12-10T15:48:38+00:00",
+     "subject": "cl-4.maestro gen 5: now.md logs two to-all licence notes (held)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Sherpa",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "02b9365",
+     "at": "2026-12-10T14:50:19+00:00",
+     "subject": "cl-2.crm.sherpa: wrap-up hand-over at the top of restart.md"
+    }
+   ]
+  },
+  {
+   "repo": "withheld 2 (needs consent)",
+   "commits": 1,
+   "log": []
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Fringe",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "bccd47c",
+     "at": "2026-12-10T09:51:37+00:00",
+     "subject": "architect.1.fringe@PrompTugal.dinis: save the three held ABP reviews (12 Nov 15:51, 16:51, 17:51)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__CRM",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "a88ddfc",
+     "at": "2026-12-10T09:45:24+00:00",
+     "subject": "Keys: cl-2.crm.blackhat-eu gen 4's public key replaces retired gen 3's"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__App__iOS",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "1be4570",
+     "at": "2026-12-10T05:50:05+00:00",
+     "subject": "ci-status: 2026-12-10T05:49:38Z"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Newsroom",
+   "why": "clone or fetch took over 120 s"
+  }
+ ],
+ "total_commits": 858
+}

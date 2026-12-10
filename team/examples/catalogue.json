@@ -327,6 +327,17 @@
       "commit_at": "2026-12-04T18:03:16Z",
       "shareable": "check",
       "note": "New in the 4 Dec evening harvest; not yet reviewed by the critic or signed off. Likely the public side of F-0004."
+    },
+    {
+      "kind": "video",
+      "title": "Bookvault print-on-demand film (v0.2)",
+      "what": "A portrait video, 1080x1920, 41.7 s, made for Bookvault's print-on-demand service; the video is signed off by Dinis Cruz (requests/F-0012/sign-off.json).",
+      "link": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
+      "repo": "SovereignWeb-Site/Site__Delivery__F-0012__Bookvault",
+      "commit": "f9ccf20",
+      "commit_at": "2026-12-10",
+      "shareable": "check",
+      "note": "Added by the 10 Dec harvest; not yet checked (README, link fetch)."
     }
   ],
   "start_here": [

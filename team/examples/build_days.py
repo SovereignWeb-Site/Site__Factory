@@ -2,6 +2,25 @@
 # From the repository root: python3 team/examples/build_days.py
 import glob, html, json, os, re
 e = html.escape
+
+# Agent identifiers not in keys/*.json or team/site/known-agents.txt become "an agent" (tools/check.mjs rule, conductor gen 4, 5 Dec 12:42Z).
+def _known():
+    k = set()
+    for f in glob.glob("keys/*.json"):
+        try: k.add(json.load(open(f))["agent"].lower())
+        except Exception: pass
+    if os.path.exists("team/site/known-agents.txt"):
+        k |= {l.strip().lower() for l in open("team/site/known-agents.txt") if l.strip() and not l.startswith("#")}
+    return k
+KNOWN = _known()
+_ID = re.compile(r"(?<![\w.@/-])([A-Za-z0-9][\w.-]*@[A-Za-z][\w-]*(?:\.[A-Za-z][\w-]*)*)")
+_TLD = re.compile(r"\.(ai|com|org|net|io|site|uk|pt|dev|app|co|eu|info)$", re.I)
+def agents(t):
+    def f(m):
+        i = m.group(1).rstrip("."); lo = i.lower()
+        if _TLD.search(i) or lo in KNOWN or re.sub(r"-\d+@", "@", lo) in KNOWN: return m.group(0)
+        return "an agent"
+    return _ID.sub(f, t)
 def md(text):  # small Markdown subset: headings, bullets, bold, code, paragraphs
     out, inlist = [], False
     for line in text.splitlines():
@@ -70,7 +89,7 @@ for d in days:
     if h:
         parts.append(f'<p>{len(h["repos"])} repositories, {h["total_commits"]} commits. {e(h["how"])}.</p><div class="tbl"><table><thead><tr><th>Repository</th><th>Commits</th><th>Last subject</th></tr></thead><tbody>')
         for r in h["repos"]:
-            name = e(r["repo"]); last = e(r["log"][-1]["subject"]) if r["log"] else ""
+            name = e(r["repo"]); last = e(agents(r["log"][-1]["subject"])) if r["log"] else ""
             if "/" in r["repo"]: name = f'<a href="https://github.com/{name}">{name}</a>'
             parts.append(f"<tr><td>{name}</td><td>{r['commits']}</td><td>{last}</td></tr>")
         parts.append("</tbody></table></div>")
