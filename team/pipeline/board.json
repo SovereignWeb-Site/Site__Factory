@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-10T17:58Z",
+  "updated": "2026-12-10T20:18Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1918,10 +1918,10 @@
       "conductor": "cl-1.services.conductor@dinis",
       "state": "asked",
       "cracks": false,
-      "made": "Nothing yet; brief drafted by writer-15 (Newsroom admin/notes/2026-12-10__summit-cognitive/).",
+      "made": "Brief and debrief by writer-15 (Newsroom admin/notes/2026-12-10__summit-cognitive/, f3c2589); scope drafted.",
       "missing": "Scope against the brief; maker; delivery repository; both desks; records; case study.",
-      "next": "scope from writer-15's brief; quote for a maker",
-      "next_who": "cl-1.services.conductor",
+      "next": "Dinis's yes to the quote (maker session, delivery repository), via cl-1.decisions",
+      "next_who": "Dinis (via cl-1.decisions)",
       "needs_dinis": "yes to a quote for the maker; yes before any outreach to Summit Cognitive",
       "phase": 1,
       "phase_name": "Asked",

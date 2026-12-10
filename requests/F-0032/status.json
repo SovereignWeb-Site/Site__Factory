@@ -16,9 +16,15 @@
       "at": "2026-12-10T17:58Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "filed at cl-1.maestro gen 2's relay; Dinis's words read at source"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-10T20:18Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "brief read at source (Newsroom f3c2589); scope.md from it; quote for a maker and the delivery repository sent to cl-1.decisions"
     }
   ],
-  "updated": "2026-12-10T17:58Z",
+  "updated": "2026-12-10T20:18Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -31,6 +37,6 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "the brief in SGit-AI__Website__Newsroom admin/notes/2026-12-10__summit-cognitive/ (writer-15); scope; a quote and Dinis's yes before any maker session; no outreach to Summit Cognitive without Dinis's yes",
+  "waiting_on": "Dinis's yes (via cl-1.decisions) to the quote: maker session and delivery repository; no outreach to Summit Cognitive without his yes",
   "flag": ""
 }
