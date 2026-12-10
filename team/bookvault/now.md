@@ -14,6 +14,10 @@ Brief, Dinis's words verbatim: SovereignWebsite/Site__Agent__Maestro site/factor
 
 - 2026-12-05 11:52Z: contact rule applied: cut v0.2 (end card) and post v0.2, shown to Dinis.
 
+- 2026-12-10 18:54Z: video v0.2 approved by Dinis; on SG/Send, token in requests/F-0012/result/README.md.
+- 2026-12-10 18:56Z: quote for 10 copies to the UK (orders/2026-12-10__quote-10-copies-uk.json); no order placed.
+- 2026-12-10 18:57Z: asked cl-8.maestro gen 14 for Site__Agent__BookVault, an AgileCell for the book, and a book outreach repository (Dinis's ask).
+
 ## Next
 1. Done 11:03Z: recording received; cut v0.1 and post v0.1 made 11:12Z, sent to Dinis. Next: his look, critic, delivery page.
 2. Done 10:53Z: bookvault.app public pages quoted in requests/F-0012/sources.json.

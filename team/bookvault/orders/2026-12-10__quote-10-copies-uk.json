@@ -1,0 +1,51 @@
+{
+  "what": "Quote only, for 10 copies of 'One Human, Nine Agents, Nineteen Hours' to the United Kingdom, asked by Dinis in the owner session at about 18:50Z 10 Dec 2026. No order placed, no address used.",
+  "how": "Bookvault's public quote page (https://quote.bookvault.app/) run headless with Playwright (quote.js); the page's own calls to api.bookvault.app/v3/CalculateTitle and /Dispatch, not logged in.",
+  "at": "2026-12-10T18:55Z",
+  "spec": "perfect bound, matt, 246 x 189 mm, White 80gsm Bond, Cover Board, 134 colour pages (the active title's spec in SGit-AI/SGit-AI__Website__Book__The-Ultimate-Insider briefs/2026-12-01__in-session/01-bookvault.md); spine 7.37 mm, 274 g a copy (Bookvault's answer)",
+  "production": {
+    "per_copy_gbp": 5.25,
+    "copies": 10,
+    "total_gbp": 52.5,
+    "printed_by": "Bookvault UK (partner 1)"
+  },
+  "delivery_uk": [
+    {
+      "service": "Royal Mail 1st Class",
+      "detail": "Untracked | Postal Service",
+      "tracked": false,
+      "delivery_gbp": 9.22,
+      "days_after_dispatch": "1 to 2",
+      "total_gbp": 61.72
+    },
+    {
+      "service": "DPD",
+      "detail": "Tracked (Mon - Fri)",
+      "tracked": true,
+      "delivery_gbp": 8.23,
+      "days_after_dispatch": "1 to 1",
+      "total_gbp": 60.73
+    },
+    {
+      "service": "DPD",
+      "detail": "Pre 10:30 Tracked (Mon - Fri)",
+      "tracked": true,
+      "delivery_gbp": 24.1,
+      "days_after_dispatch": "1 to 1",
+      "total_gbp": 76.6
+    },
+    {
+      "service": "DPD",
+      "detail": "Pre 12:00 Tracked (Mon - Fri)",
+      "tracked": true,
+      "delivery_gbp": 17.14,
+      "days_after_dispatch": "1 to 1",
+      "total_gbp": 69.64
+    }
+  ],
+  "not_in_this_quote": [
+    "production speed upgrades (Express, Priority): the public page does not price them; on 1 Dec for one copy they added £4.86 (Express) and £8.41 (Priority), per the book team's record",
+    "any account plan discount or VAT treatment",
+    "The Delivery Group services offered on the 1 Dec order (not listed by the public page)"
+  ]
+}
