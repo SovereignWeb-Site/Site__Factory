@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-11T21:10Z",
+  "updated": "2026-12-11T21:12Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1995,8 +1995,8 @@
       "conductor": "cl-1.services.conductor@dinis",
       "state": "checking",
       "cracks": false,
-      "made": "Template and secure file transfer review, draft 0.4 (Site__Agent__Conductor 6b472fc), passed the independent critic (de098b4); opinionated view drafted, kept in a vault until Dinis signs.",
-      "missing": "Dinis's signed opinionated view; the delivery site; the critic's site check and replicate try; sign-off.",
+      "made": "Template and review (draft 0.4) passed the critic; analysis-only site live at https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/ with the banner; the view kept in a vault until Dinis signs.",
+      "missing": "Dinis's signed view; the critic's site check and replicate try; sign-off.",
       "next": "Dinis reads the analysis and signs or amends the view; the maker builds the site in Site__Delivery__F-0035__Secure-File-Transfer (created, IaC 7903fcc)",
       "next_who": "Dinis",
       "needs_dinis": "read the analysis (draft 0.4) and sign or amend the opinionated view",
