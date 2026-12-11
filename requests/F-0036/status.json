@@ -40,9 +40,15 @@
       "at": "2026-12-11T21:31Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "package updated with the lead's three Our view fixes and bio cities removed: delivery dev 6d093e3 (checked at source), live vault head obj-cas-imm-26cfb1110627 (checked in vault/manifest.json), cell da215ff; sign-off now on 6d093e3"
+    },
+    {
+      "state": "awaiting sign-off",
+      "at": "2026-12-11T22:03Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "package updated after Dinis's word in the maker's session (~21:58 UTC, as the maker reports) that media live in the vault only: delivery dev c1393fd (checked at source), vault head obj-cas-imm-c88a3f39a27e (checked), cell 845222a; sign-off now on c1393fd"
     }
   ],
-  "updated": "2026-12-11T21:31Z",
+  "updated": "2026-12-11T22:03Z",
   "phase": 6,
   "phase_name": "Sign-off",
   "version": "v1",
@@ -85,7 +91,7 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "Dinis's sign-off on 6d093e3 (or later), read at source",
+  "waiting_on": "Dinis's sign-off on c1393fd (or later), read at source",
   "flag": "",
   "repository": "SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027"
 }
