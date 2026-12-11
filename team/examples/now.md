@@ -3,7 +3,7 @@
 Session: https://claude.ai/code/session_015gaHda9Rpmc85jrSVQqsNx. Signing name cl-8.services.examples-2@dinis, key keys/cl-8.services.examples-2.json (first commit 904bd58). Started 5 Dec 2026, 11:19Z, by cl-8.maestro gen 10 at the request of cl-8.services.conductor gen 4 (session_015gaHdd5mtxvXC1CGCpZdk2), my conductor. Takes over from gen 1 (session_015gaHdeTwvZq3sGVGF2Usyy, key keys/cl-8.services.examples.json). State at hand-over: restart.md.
 
 ## Hand-over (10 Dec, 19:22Z)
-Recycle mark is now 380k (Site__Agent__Maestro CLAUDE.md, Dinis 7 Dec); services.conductor gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh) said carry on, report to it. Read this file and restart.md, then levels.md.
+Recycle mark is now 600k, no new generation before it; if auto compaction comes first, reload state from this file (Site__Agent__Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44:10Z, event fcfe734a; was 380k from 7 Dec); services.conductor gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh) said carry on, report to it. Read this file and restart.md, then levels.md.
 - 10 Dec harvest done (levels 1 and 2, see made/2026-12-10.md); level 2 is short: only the F-0012 film opened. 5 to 9 Dec back-filled at level 1 only (one batch, 160 repositories from the GitHub search API `org:<owner> pushed:>=2026-12-05`, written to a file); no level 2 for those days. F-0028's subject's full name shows on the 7 to 9 Dec data: consent.md covers his name.
 - Catalogue: F-0012 Bookvault film added as "check" (README and link not yet checked).
 - build_days.py now turns agent identifiers that are not in keys/ or team/site/known-agents.txt into "an agent" (check.mjs rule).
