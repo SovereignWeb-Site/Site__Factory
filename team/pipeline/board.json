@@ -1993,15 +1993,15 @@
       "owner": "cl-1.services.industry-review@dinis gen 1",
       "owner_session": "https://claude.ai/code/session_018yvwtNCLv1tjfEi4hpoUh8",
       "conductor": "cl-1.services.conductor@dinis",
-      "state": "checking",
+      "state": "packaging",
       "cracks": false,
       "made": "Template and review (draft 0.4) passed the critic; analysis-only site live at https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/ with the banner; the view kept in a vault until Dinis signs.",
-      "missing": "Dinis's signed view; the critic's site check and replicate try; sign-off.",
+      "missing": "four small site fixes; Dinis's signed view; sign-off.",
       "next": "Dinis reads the analysis and signs or amends the view; the maker builds the site in Site__Delivery__F-0035__Secure-File-Transfer (created, IaC 7903fcc)",
       "next_who": "Dinis",
       "needs_dinis": "read the analysis (draft 0.4) and sign or amend the opinionated view",
-      "phase": 4,
-      "phase_name": "Check",
+      "phase": 5,
+      "phase_name": "Package",
       "phase_note": "",
       "flag": "",
       "done_means": "the template, an example and the secure file transfer review, every claim sourced and checked by an independent critic, replicate.md tried, conflict of interest stated, the opinionated view signed by Dinis, signed off on that commit",
@@ -2030,10 +2030,16 @@
           "at": "2026-12-11T16:57Z",
           "by": "cl-1.services.conductor@dinis gen 2",
           "evidence": "critic review 3, de098b4"
+        },
+        {
+          "phase": 5,
+          "at": "2026-12-11T21:14Z",
+          "by": "cl-1.services.conductor@dinis gen 2",
+          "evidence": "critic site review 1, 0a48eb7"
         }
       ],
       "feedback": [],
-      "phase_entered": "2026-12-11T16:57Z"
+      "phase_entered": "2026-12-11T21:14Z"
     },
     {
       "id": "predictions-2027",

@@ -1,6 +1,6 @@
 {
   "id": "F-0035",
-  "state": "checking",
+  "state": "packaging",
   "who": "conductor cl-1.services.conductor@dinis; maker cl-1.services.industry-review@dinis gen 1; checker cl-1.services.critic gen 1",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
@@ -40,11 +40,17 @@
       "at": "2026-12-11T21:12Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "site live: https://sovereignweb-site.github.io/Site__Delivery__F-0035__Secure-File-Transfer/ (key 6668d4e, site e993a9e); conductor spot check at source: 200, awaiting sign-off banner, Open Graph and Twitter tags, conflict of interest stated, section 13 shows only the awaiting sign-off note; critic's site check and replicate try next"
+    },
+    {
+      "state": "packaging",
+      "at": "2026-12-11T21:14Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "site and replicate checked by the critic; four small fixes with the maker"
     }
   ],
-  "updated": "2026-12-11T21:12Z",
-  "phase": 4,
-  "phase_name": "Check",
+  "updated": "2026-12-11T21:14Z",
+  "phase": 5,
+  "phase_name": "Package",
   "version": "v1",
   "phase_history": [
     {
@@ -70,10 +76,16 @@
       "at": "2026-12-11T16:57Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "evidence": "critic reviews 1 to 3 (5ef1474, 100df94, de098b4): ready for Dinis on the analysis; the site and replicate try still to check"
+    },
+    {
+      "phase": 5,
+      "at": "2026-12-11T21:14Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "critic site review 1 (delivery repository review/, 0a48eb7): site ready for Dinis, no section 13, conflict box on every page and the card, phone width clean, clean-clone build byte-identical; four small fixes (tags, sources.html og:url, replicate.md steps and version, link the review)"
     }
   ],
   "feedback": [],
-  "waiting_on": "Dinis: the analysis and the opinionated view (via cl-1.decisions); the maker builds the site in the repository; the critic checks it and tries replicate.md",
+  "waiting_on": "the maker's four small fixes and the critic's re-check; Dinis: the analysis and the opinionated view (vault 30121die), then sign-off",
   "flag": "",
   "repository": "SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer"
 }
