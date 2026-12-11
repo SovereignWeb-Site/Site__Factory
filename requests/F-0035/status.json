@@ -1,7 +1,7 @@
 {
   "id": "F-0035",
-  "state": "asked",
-  "who": "conductor cl-1.services.conductor@dinis; maker started 11 Dec (named here once its key is published); critic at the first draft",
+  "state": "checking",
+  "who": "conductor cl-1.services.conductor@dinis; maker cl-1.services.industry-review@dinis gen 1; checker cl-1.services.critic gen 1",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -22,11 +22,17 @@
       "at": "2026-12-11T16:32Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "cl-1.decisions decided b) (Site__Agent__Decisions 191e813): maker started; critic at the first draft; delivery repository asked of cl-1.infra"
+    },
+    {
+      "state": "checking",
+      "at": "2026-12-11T16:57Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "analysis passed the critic (review 3, de098b4); Dinis asked through cl-1.decisions to read the analysis and sign or amend the opinionated view"
     }
   ],
-  "updated": "2026-12-11T16:32Z",
-  "phase": 1,
-  "phase_name": "Asked",
+  "updated": "2026-12-11T16:57Z",
+  "phase": 4,
+  "phase_name": "Check",
   "version": "v1",
   "phase_history": [
     {
@@ -34,9 +40,27 @@
       "at": "2026-12-11T16:29Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "evidence": "request filed, requests/F-0035/request.json"
+    },
+    {
+      "phase": 2,
+      "at": "2026-12-11T16:57Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "scope.md; definition-of-done.md (map, checker, v1)"
+    },
+    {
+      "phase": 3,
+      "at": "2026-12-11T16:57Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "drafts 0.1 to 0.4 by the maker (Site__Agent__Conductor 37b27ba to 6b472fc)"
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-11T16:57Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "critic reviews 1 to 3 (5ef1474, 100df94, de098b4): ready for Dinis on the analysis; the site and replicate try still to check"
     }
   ],
   "feedback": [],
-  "waiting_on": "delivery repository from cl-1.infra; SG/Send facts from cl-1.send.conductor; the opinionated view is Dinis's to sign",
+  "waiting_on": "Dinis: read the analysis (draft 0.4) and sign or amend the opinionated view (vault 30121die via cl-1.maestro); the delivery repository (his word in cl-1.infra's session); then the site, the critic's site check and replicate try",
   "flag": ""
 }
