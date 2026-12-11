@@ -110,3 +110,4 @@ Session https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv. Reports to cl-8
 - 23:48Z 10 Dec: POLICY (Dinis, relayed by cl-4.maestro via cl-4.services.conductor gen 3): no agent attaches maestro home repositories (Site__Agent__Maestro__Claude__<n>, Site__Agent__Maestro). I will not add_repo or use them; the old local clone /home/user/Site__Agent__Maestro from earlier is not used from now on.
 - 23:48Z 10 Dec: F-0033 cell and delivery repositories recorded as requested, not yet created; reply sent
 - 00:10Z 11 Dec: F-0033 words_2 (wrap up as a release) recorded; phase unchanged; no board.py; reply sent
+- 00:18Z 11 Dec: F-0033 release 1.0 critic PASS, raw files may stay up, add-on video recorded; phase unchanged; no board.py; reply sent

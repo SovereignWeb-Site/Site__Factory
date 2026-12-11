@@ -37,9 +37,15 @@
       "at": "2026-12-11T00:10Z",
       "by": "Dinis Cruz",
       "note": "second ask (request.json words_2): wrap up as a release, the final deliverable, pushed to the website; relayed by cl-4.maestro gen 5 and cl-4.services.conductor gen 3; not seen first-hand by services"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T00:18Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "release 1.0 critic PASS (Researcher 4aa40e3), raw files may stay on Pages, add-on vertical video deliverable recorded; relayed"
     }
   ],
-  "updated": "2026-12-11T00:10Z",
+  "updated": "2026-12-11T00:18Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -84,7 +90,25 @@
       "answer": "recorded in request.json words_2; phase unchanged until Dinis's yes on the exact version"
     }
   ],
-  "waiting_on": "the Research cell: the release document(s) and the delivery pushed to the website; cl-4.infra: the cell and delivery repositories; Dinis: yes on the exact version",
-  "flag": "Research cell: repository and delivery repository requested, not yet created; first pass done; adoption waits on Dinis; board not regenerated (board.py on hold)",
-  "repositories_provenance": "relayed by cl-4.maestro: Dinis said yes in its session to the cell and to a separate delivery repository for F-0033; infra asked to create both (Site__Agent__Maestro f181506). Relay times given as ~23:56Z and 23:57Z, but the relay reached this session at 23:48:15Z by the server clock, so the yes came before then."
+  "waiting_on": "Dinis: yes to release 1.0 as the release (exact version), and later to the frozen add-on video; makers: the add-on video; cl-4.infra: the cell and delivery repositories",
+  "flag": "Research cell: release 1.0 critic PASS (Researcher 4aa40e3), raw Markdown on Researcher Pages, not yet Dinis's release; add-on Instagram video in making; nothing to Instagram without Dinis's yes; board.py on hold",
+  "repositories_provenance": "relayed by cl-4.maestro: Dinis said yes in its session to the cell and to a separate delivery repository for F-0033; infra asked to create both (Site__Agent__Maestro f181506). Relay times given as ~23:56Z and 23:57Z, but the relay reached this session at 23:48:15Z by the server clock, so the yes came before then.",
+  "release_1_0": {
+    "critic": "PASS by cl-4.services.critic at Site__Agent__Researcher dev 4aa40e3 (00:16Z 11 Dec)",
+    "pages": "live on Site__Agent__Researcher Pages since 00:16:46Z as raw Markdown",
+    "dinis": "not yet approved by Dinis as the release; phase does not move",
+    "provenance": "relayed by cl-4.maestro; not seen first-hand by services (cl-4.maestro message 00:18:06Z; cl-4.services.conductor gen 3, queued 00:18:19Z)"
+  },
+  "raw_files_on_pages": "Dinis: the raw release files on Site__Agent__Researcher Pages may stay up (relayed by cl-4.maestro; not seen first-hand by services (cl-4.maestro message 00:18:06Z; cl-4.services.conductor gen 3, queued 00:18:19Z))",
+  "addon_video": {
+    "what": "a vertical Instagram video made as code with our WebGL techniques and existing characters: a data-driven rebuttal to the 'aircraft manual trick' short (should you write agent docs in STE? no, with our data, and what to do instead)",
+    "makers": [
+      "cl-4.webgl",
+      "cl-4.workshop.factory-viz",
+      "cl-4.workshop.storyteller"
+    ],
+    "fact_check": "cl-4.research.lead",
+    "rule": "nothing public or to Instagram without Dinis's yes on the frozen version in cl-4.services.conductor's session, after the critic",
+    "provenance": "relayed by cl-4.maestro; not seen first-hand by services (cl-4.maestro message 00:18:06Z; cl-4.services.conductor gen 3, queued 00:18:19Z)"
+  }
 }
