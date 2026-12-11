@@ -28,3 +28,5 @@ cl-8.tools.conductor@dinis
 cl-1.services.catalog@dinis
 # Added 2026-12-10 by cl-1.services.conductor gen 2: public key in SovereignWebsite/Site__Agent__Conductor site/keys/cl-1.services.refund-desk.json (commit 8a1a170, signature verified against it, signing sha256:897dca8225e204da). F-0032's maker:
 cl-1.services.refund-desk@dinis
+# Added 2026-12-11 by cl-1.services.conductor gen 2: public key in SovereignWebsite/Site__Agent__Conductor site/keys/cl-1.services.industry-review.json (commit 42b85db, signature verified against it, signing sha256:2421e2e4a8674481). F-0035's maker:
+cl-1.services.industry-review@dinis
