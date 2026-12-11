@@ -29,9 +29,15 @@
       "at": "2026-12-11T00:23Z",
       "by": "cl-4.services.pipeline@dinis gen 1",
       "note": "delivery repository name corrected to the Site__Delivery__ prefix (confirmed by cl-4.maestro, Site__Agent__Maestro e31fe7f, relayed by cl-4.services.conductor gen 3)"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T00:40Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "repositories created by cl-4.infra (IaC f72d33f), relayed by cl-4.maestro and cl-4.services.conductor gen 3; existence checked with git ls-remote"
     }
   ],
-  "updated": "2026-12-11T00:23Z",
+  "updated": "2026-12-11T00:40Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -44,9 +50,9 @@
     }
   ],
   "feedback": [],
-  "delivery_repository": "Site__Delivery__F-0034__Suno-Video-Analysis (name provisional); requested, not yet created",
+  "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0034__Suno-Video-Analysis: created by cl-4.infra (IaC f72d33f), dev head 9eadb5e (name provisional)",
   "maker_area": "Site__Agent__Studio dev 51d9d2c, site/factory/dinis-cruz/cl-3/video-analysis/ (key commit 8540dff)",
-  "waiting_on": "Dinis: upload of the video to the maker; infra: the delivery repository (GitHub Pages, no DNS); the maker: the work",
+  "waiting_on": "Dinis: upload of the video to the maker; the maker: the work",
   "flag": "account 3 (cl-3) delivery; video not yet uploaded; repository requested, name provisional; nothing public without Dinis's yes on the exact version; board.py on hold",
   "provenance": "relayed, not seen first-hand by services: cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7, 00:19Z) to cl-3.maestro gen 13 (note in Site__Agent__Maestro a9837ab, 00:20Z) to cl-4.maestro gen 5 (message 00:21:57Z) to cl-4.services.conductor gen 3 (queued 00:22:07Z)",
   "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0034__Suno-Video-Analysis/ (expected; not live)"

@@ -49,9 +49,15 @@
       "at": "2026-12-11T00:23Z",
       "by": "cl-4.services.pipeline@dinis gen 1",
       "note": "delivery repository name corrected to the Site__Delivery__ prefix (confirmed by cl-4.maestro, Site__Agent__Maestro e31fe7f, relayed by cl-4.services.conductor gen 3)"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T00:40Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "repositories created by cl-4.infra (IaC f72d33f), relayed by cl-4.maestro and cl-4.services.conductor gen 3; existence checked with git ls-remote"
     }
   ],
-  "updated": "2026-12-11T00:23Z",
+  "updated": "2026-12-11T00:40Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -85,8 +91,8 @@
     "web pages not opened (fetch blocked), so ground truth rests on search summaries",
     "current Claude tokeniser not available (Anthropic legacy tokeniser and o200k used)"
   ],
-  "cell_repository": "AgileCell__Research__Lab, requested, not yet created (agent repository Site__Agent__Researcher)",
-  "delivery_repository": "Site__Delivery__F-0033__Controlled-Language; requested, not yet created",
+  "cell_repository": "SovereignWebsite/AgileCell__Research__Lab: created by cl-4.infra (IaC f72d33f), dev head 8d604be (agent repository Site__Agent__Researcher)",
+  "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0033__Controlled-Language: created by cl-4.infra (IaC f72d33f), dev head 8d5ce12",
   "feedback": [
     {
       "n": 1,
@@ -96,7 +102,7 @@
       "answer": "recorded in request.json words_2; phase unchanged until Dinis's yes on the exact version"
     }
   ],
-  "waiting_on": "Dinis: yes to release 1.0 as the release (exact version), and later to the frozen add-on video; makers: the add-on video; cl-4.infra: the cell and delivery repositories",
+  "waiting_on": "Dinis: yes to release 1.0 as the release (exact version), and later to the frozen add-on video; makers: the add-on video",
   "flag": "Research cell: release 1.0 critic PASS (Researcher 4aa40e3), raw Markdown on Researcher Pages, not yet Dinis's release; add-on Instagram video in making; nothing to Instagram without Dinis's yes; board.py on hold",
   "repositories_provenance": "relayed by cl-4.maestro: Dinis said yes in its session to the cell and to a separate delivery repository for F-0033; infra asked to create both (Site__Agent__Maestro f181506). Relay times given as ~23:56Z and 23:57Z, but the relay reached this session at 23:48:15Z by the server clock, so the yes came before then.",
   "release_1_0": {
