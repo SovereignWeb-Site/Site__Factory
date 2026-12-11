@@ -18,6 +18,9 @@ Brief, Dinis's words verbatim: SovereignWebsite/Site__Agent__Maestro site/factor
 - 2026-12-10 18:56Z: quote for 10 copies to the UK (orders/2026-12-10__quote-10-copies-uk.json); no order placed.
 - 2026-12-10 18:57Z: asked cl-8.maestro gen 14 for Site__Agent__BookVault, an AgileCell for the book, and a book outreach repository (Dinis's ask).
 
+- 2026-12-11: Dinis said yes to joining AgileCell__Marketing__Book (the cell for this book) instead of a new cell; told cl-8.infra gen 7 and the conductor.
+- 2026-12-11: Bookvault API v4 read (https://api.bookvault.app/swagger/docs/v4): POST /v4/order/validate, POST /v4/order?payMethod=Draft (address, orderLines isbn+quantity, dispatchRequest, productionLevel, partner), header x-bookvault-api-key. A draft order for 10 copies needs the key, his address (passed only to Bookvault, never written) and his yes on one quote.
+
 ## Next
 1. Done 11:03Z: recording received; cut v0.1 and post v0.1 made 11:12Z, sent to Dinis. Next: his look, critic, delivery page.
 2. Done 10:53Z: bookvault.app public pages quoted in requests/F-0012/sources.json.
