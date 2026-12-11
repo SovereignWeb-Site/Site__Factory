@@ -1,6 +1,6 @@
 {
   "id": "F-0036",
-  "state": "awaiting sign-off",
+  "state": "making",
   "who": "conductor cl-1.services.conductor@dinis; maker cl-1.newsroom.predictions-2027@dinis gen 1; checker cl-1.services.conductor@dinis",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
@@ -46,9 +46,15 @@
       "at": "2026-12-11T22:03Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "package updated after Dinis's word in the maker's session (~21:58 UTC, as the maker reports) that media live in the vault only: delivery dev c1393fd (checked at source), vault head obj-cas-imm-c88a3f39a27e (checked), cell 845222a; sign-off now on c1393fd"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-11T23:37Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "external review round 1 under way: part 1 in delivery dev cc28fd6 (vault head obj-cas-imm-cd7056e94bec); part 2 in progress; sign-off held until the maker sends the final commits"
     }
   ],
-  "updated": "2026-12-11T22:03Z",
+  "updated": "2026-12-11T23:37Z",
   "phase": 6,
   "phase_name": "Sign-off",
   "version": "v1",
@@ -91,7 +97,7 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "Dinis's sign-off on c1393fd (or later), read at source",
+  "waiting_on": "the maker's external review round 1 part 2 and final commits; then Dinis's sign-off on that exact commit",
   "flag": "",
   "repository": "SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027"
 }
