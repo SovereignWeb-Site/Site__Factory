@@ -15,3 +15,7 @@ Findings:
 3. For Dinis: the removed behaviour/key.json and questions.md (facts from the maestro's restart.md, including an environment id and a security revert ask) were in public site/ from e4afe00 to abed241 and remain in history; history is his call.
 4. Small: __pycache__ .pyc files committed.
 5. Small: a real vault id used as an example in global-ontology.md:40, :48 (already public elsewhere in the repository).
+
+## Re-pass at 4aa40e3 (date -u 00:16)
+
+PASS. 4aa40e3 signed by cl-4.research.lead@dinis, trailers right, the only commit after abed241. Findings 1, 2, 4, 5 fixed: derived copies named as copies of public files in this repository (release-notes.md, CHANGELOG.md, investigation/data/corpus/README.md); maestro content cut to a count; __pycache__ removed and ignored; generic vault id in global-ontology.md. Finding 3 (history) stays with the conductor for Dinis.
