@@ -28,9 +28,15 @@
       "at": "2026-12-10T20:21Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "cl-1.decisions decided a) (Site__Agent__Decisions 11e8bc4): maker started, cl-1.services.refund-desk@dinis gen 1; delivery repository Site__Delivery__F-0032__Refund-Desk asked of cl-1.infra gen 2"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T14:23Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "delivery repository SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk created by cl-1.infra (SovereignWebsite__IaC dev 85cdd80) on Dinis's yes in its session, 11 Dec; checked at source; maker told"
     }
   ],
-  "updated": "2026-12-10T20:21Z",
+  "updated": "2026-12-11T14:23Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -43,6 +49,7 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "delivery repository from cl-1.infra; no outreach to Summit Cognitive without Dinis's yes; voice or video runs quoted per piece",
-  "flag": ""
+  "waiting_on": "the maker publishes its key in the repository and builds the chat desk and records; no outreach to Summit Cognitive without Dinis's yes; voice or video runs quoted per piece",
+  "flag": "",
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk"
 }

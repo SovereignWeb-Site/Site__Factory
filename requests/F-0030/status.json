@@ -17,9 +17,15 @@
       "at": "2026-12-08T18:31Z",
       "by": "cl-1.services.conductor@dinis gen 1",
       "note": "filed"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T14:23Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "delivery repository SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep created by cl-1.infra (SovereignWebsite__IaC dev 85cdd80) on Dinis's yes in its session, 11 Dec; checked at source; maker told"
     }
   ],
-  "updated": "2026-12-08T18:31Z",
+  "updated": "2026-12-11T14:23Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -32,6 +38,7 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "cl-1.infra: the delivery repository; the film lead: delivery contents and replicate.md",
-  "flag": "film made and approved before filing; packaging next"
+  "waiting_on": "the film lead packages the film into the repository",
+  "flag": "film made and approved before filing; packaging next",
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep"
 }
