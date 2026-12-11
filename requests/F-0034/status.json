@@ -1,0 +1,46 @@
+{
+  "id": "F-0034",
+  "state": "asked",
+  "title": "Suno video analysis: how it was made, a public vault of every step, and Suno's gaps",
+  "who": "cl-3 (account 3): maker cl-3.services.video-analysis@dinis gen 1, parent cl-3.services.conductor gen 3",
+  "conductor": "cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7)",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-11T00:14Z",
+      "by": "Dinis Cruz",
+      "note": "in cl-3.services.video's session (words_1); relayed, not seen first-hand by services"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T00:20Z",
+      "by": "Dinis Cruz",
+      "note": "yes to the agent and the repository, GitHub Pages, no DNS, in cl-4.maestro's session (words_2); relayed"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T00:22Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "note": "filed at cl-4.services.conductor gen 3's ask"
+    }
+  ],
+  "updated": "2026-12-11T00:22Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "version": "v1",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-11T00:22Z",
+      "by": "cl-4.services.pipeline@dinis gen 1",
+      "evidence": "request filed, requests/F-0034/request.json (Dinis's words relayed via cl-3 and cl-4 maestros and cl-4.services.conductor)"
+    }
+  ],
+  "feedback": [],
+  "delivery_repository": "Delivery__F-0034__Suno-Video-Analysis (name provisional: no video name given yet); requested, not yet created",
+  "maker_area": "Site__Agent__Studio dev 51d9d2c, site/factory/dinis-cruz/cl-3/video-analysis/ (key commit 8540dff)",
+  "waiting_on": "Dinis: upload of the video to the maker; infra: the delivery repository (GitHub Pages, no DNS); the maker: the work",
+  "flag": "account 3 (cl-3) delivery; video not yet uploaded; repository requested, name provisional; nothing public without Dinis's yes on the exact version; board.py on hold",
+  "provenance": "relayed, not seen first-hand by services: cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7, 00:19Z) to cl-3.maestro gen 13 (note in Site__Agent__Maestro a9837ab, 00:20Z) to cl-4.maestro gen 5 (message 00:21:57Z) to cl-4.services.conductor gen 3 (queued 00:22:07Z)"
+}

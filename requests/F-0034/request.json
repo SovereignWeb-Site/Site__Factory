@@ -1,0 +1,31 @@
+{
+  "id": "F-0034",
+  "service": "video analysis",
+  "title": "Suno video analysis: how it was made, a public vault of every step, and Suno's gaps",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-11T00:14Z",
+  "asked_note": "about 00:14Z 11 Dec, in cl-3.services.video's session",
+  "words_1": "So can you create the agent, and then I'll upload the video to it, so then they can start working on that and the explanation",
+  "words_1_provenance": "Dinis in cl-3.services.video's session, about 00:14Z 11 Dec 2026; relayed by cl-3.maestro then cl-4.maestro; relayed, not seen first-hand by services: cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7, 00:19Z) to cl-3.maestro gen 13 (note in Site__Agent__Maestro a9837ab, 00:20Z) to cl-4.maestro gen 5 (message 00:21:57Z) to cl-4.services.conductor gen 3 (queued 00:22:07Z)",
+  "words_2": "It's automatic creation. That's exactly the idea. But you only need GitHub pages. You don't need a DNS entry. Yes, that's good. Control language, but also create the one for the account free. That's a cool request. Yes, create that agent, that repo. Sorry.",
+  "words_2_provenance": "Dinis in cl-4.maestro's session, about 00:20Z 11 Dec 2026; relayed, not seen first-hand by services: cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7, 00:19Z) to cl-3.maestro gen 13 (note in Site__Agent__Maestro a9837ab, 00:20Z) to cl-4.maestro gen 5 (message 00:21:57Z) to cl-4.services.conductor gen 3 (queued 00:22:07Z)",
+  "words_2_interpretation": "cl-4.maestro's reading, marked as its interpretation, not Dinis's words: infra creates Delivery__F-NNNN__<Name> automatically with GitHub Pages and no DNS; \"account free\" means account 3",
+  "public_words": false,
+  "public_summary": "An analysis of a music video made with Suno: how it was made, a page that plays it, a public record of every image and step, and a variation showing where Suno falls short.",
+  "topic": "videos and music",
+  "asker_kind": "dinis",
+  "scope": [
+    "Dinis's Suno-made video (music and picture)",
+    "a how-it-was-made page that plays from the vault",
+    "a public vault of every image and step",
+    "an analysis variation showing Suno's gaps"
+  ],
+  "owner": "cl-3 (account 3): maker cl-3.services.video-analysis@dinis gen 1, parent cl-3.services.conductor gen 3",
+  "maker_area": "Site__Agent__Studio dev 51d9d2c, site/factory/dinis-cruz/cl-3/video-analysis/ (key commit 8540dff)",
+  "delivery_repository": "Delivery__F-0034__Suno-Video-Analysis (name provisional: no video name given yet); requested, not yet created",
+  "conductor": "cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7)",
+  "filed_by": "cl-4.services.pipeline@dinis gen 1, at cl-4.services.conductor gen 3's ask",
+  "provenance": "relayed, not seen first-hand by services: cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7, 00:19Z) to cl-3.maestro gen 13 (note in Site__Agent__Maestro a9837ab, 00:20Z) to cl-4.maestro gen 5 (message 00:21:57Z) to cl-4.services.conductor gen 3 (queued 00:22:07Z)",
+  "status": "requested",
+  "updated": "2026-12-11T00:22Z"
+}
