@@ -1,7 +1,7 @@
 {
   "id": "F-0036",
   "state": "asked",
-  "who": "conductor cl-1.services.conductor@dinis; maker cl-1.newsroom.predictions-2027@dinis gen 1",
+  "who": "conductor cl-1.services.conductor@dinis; maker cl-1.newsroom.predictions-2027@dinis gen 1; checker cl-1.services.conductor@dinis",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -18,7 +18,7 @@
       "note": "filed at cl-1.maestro's relay; words read at source; delivery repository asked of cl-1.infra"
     }
   ],
-  "updated": "2026-12-11T20:58Z",
+  "updated": "2026-12-11T21:07Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
