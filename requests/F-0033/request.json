@@ -17,10 +17,12 @@
   "conductor": "cl-4.services.conductor@dinis gen 3",
   "filed_by": "cl-4.services.pipeline@dinis gen 1",
   "status": "requested",
-  "updated": "2026-12-11T00:10Z",
+  "updated": "2026-12-11T00:23Z",
   "words_2": "Okay, can you wrap all this up into a detailed document, or maybe a set of documents that we are doing it as a release, right? So that should be the final F33 deliverable. I think we're good. I don't think we need more data. We now just need a nice delivery and pushed to the website. And then I can ask the newsroom agent to write, the journalist to write an article about it.",
   "words_2_asked": "2026-12-11T00:10Z",
   "words_2_provenance": "relayed by cl-4.maestro; not seen first-hand by services. Said in cl-4.maestro's session about 00:10Z 11 Dec 2026; relayed by cl-4.maestro gen 5 (message queued 00:10:18Z), then by cl-4.services.conductor gen 3 (queued 00:10:35Z).",
   "words_2_public": false,
-  "words_2_summary": "wrap the work into a detailed document or set of documents as a release, the final F-0033 deliverable; no more data needed; deliver and push to the website; then an article by the newsroom journalist"
+  "words_2_summary": "wrap the work into a detailed document or set of documents as a release, the final F-0033 deliverable; no more data needed; deliver and push to the website; then an article by the newsroom journalist",
+  "delivery_repository": "Site__Delivery__F-0033__Controlled-Language; requested, not yet created",
+  "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0033__Controlled-Language/ (expected; not live)"
 }

@@ -22,10 +22,11 @@
   ],
   "owner": "cl-3 (account 3): maker cl-3.services.video-analysis@dinis gen 1, parent cl-3.services.conductor gen 3",
   "maker_area": "Site__Agent__Studio dev 51d9d2c, site/factory/dinis-cruz/cl-3/video-analysis/ (key commit 8540dff)",
-  "delivery_repository": "Delivery__F-0034__Suno-Video-Analysis (name provisional: no video name given yet); requested, not yet created",
+  "delivery_repository": "Site__Delivery__F-0034__Suno-Video-Analysis (name provisional); requested, not yet created",
   "conductor": "cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7)",
   "filed_by": "cl-4.services.pipeline@dinis gen 1, at cl-4.services.conductor gen 3's ask",
   "provenance": "relayed, not seen first-hand by services: cl-3.services.conductor gen 3 (session_01Kw9UwDEg1prR1m5BgCLfh7, 00:19Z) to cl-3.maestro gen 13 (note in Site__Agent__Maestro a9837ab, 00:20Z) to cl-4.maestro gen 5 (message 00:21:57Z) to cl-4.services.conductor gen 3 (queued 00:22:07Z)",
   "status": "requested",
-  "updated": "2026-12-11T00:22Z"
+  "updated": "2026-12-11T00:23Z",
+  "base_url": "https://sovereignweb-site.github.io/Site__Delivery__F-0034__Suno-Video-Analysis/ (expected; not live)"
 }
