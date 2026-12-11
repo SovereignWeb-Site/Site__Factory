@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-11T21:15Z",
+  "updated": "2026-12-11T21:26Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -2058,15 +2058,15 @@
       "owner": "cl-1.newsroom.predictions-2027 (maker)",
       "owner_session": "",
       "conductor": "cl-1.services.conductor@dinis",
-      "state": "packaging",
+      "state": "awaiting sign-off",
       "cracks": false,
       "made": "Package live at https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ (577a30e), vault rendered in CI; text only in Git.",
-      "missing": "replicate.md tried end to end; content review; sign-off.",
-      "next": "the maker tries replicate.md from a clean clone; newsroom content review",
-      "next_who": "the maker",
-      "needs_dinis": "sign-off once replicate is tried",
-      "phase": 5,
-      "phase_name": "Package",
+      "missing": "Dinis's sign-off; three Our view wordings with the newsroom lead.",
+      "next": "Dinis signs off b65b63b (or later)",
+      "next_who": "Dinis",
+      "needs_dinis": "sign-off of https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ at b65b63b",
+      "phase": 6,
+      "phase_name": "Sign-off",
       "phase_note": "",
       "flag": "",
       "done_means": "the materials in the delivery repository, the vault rendered from it, the site live with the banner, replicate.md tried, signed off on that commit",
@@ -2101,10 +2101,16 @@
           "at": "2026-12-11T21:14Z",
           "by": "cl-1.services.conductor@dinis gen 2",
           "evidence": "package 577a30e"
+        },
+        {
+          "phase": 6,
+          "at": "2026-12-11T21:26Z",
+          "by": "cl-1.services.conductor@dinis gen 2",
+          "evidence": "replicate tried (b65b63b); content review 2eaf80b"
         }
       ],
       "feedback": [],
-      "phase_entered": "2026-12-11T21:14Z"
+      "phase_entered": "2026-12-11T21:26Z"
     }
   ],
   "phases": [
