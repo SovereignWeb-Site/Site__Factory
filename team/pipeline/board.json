@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-11T14:24Z",
+  "updated": "2026-12-11T14:27Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1846,15 +1846,15 @@
       "owner": "Sovereign-Creation cell (film lead)",
       "owner_session": "https://claude.ai/code/session_018yvwtMeUGSGdtyvDtLfot2",
       "conductor": "cl-1.services.conductor@dinis",
-      "state": "asked",
+      "state": "packaging",
       "cracks": false,
-      "made": "The film v0.12, approved by Dinis on 1 Dec; release vault 0b6mvape; watch page live (draft label).",
-      "missing": "The packaged delivery in the repository and its site; the Factory sign-off record.",
-      "next": "the film lead packages it into Site__Delivery__F-0030__Yours-To-Keep (created, IaC 85cdd80)",
-      "next_who": "the film lead",
-      "needs_dinis": "The video-v1 tag push in the cell (git tag video-v1 c8d6f6d && git push origin video-v1); not needed for filing.",
-      "phase": 1,
-      "phase_name": "Asked",
+      "made": "The film v0.12 (approved by Dinis 1 Dec), packaged in Site__Delivery__F-0030__Yours-To-Keep 019c04b, live with the awaiting sign-off banner; MP4s in the public release vault.",
+      "missing": "replicate.md tried; the Factory sign-off record.",
+      "next": "try replicate.md; then Dinis's sign-off on the exact commit",
+      "next_who": "the film lead; then Dinis",
+      "needs_dinis": "sign-off of the package (commit 019c04b or later); the video-v1 tag push in the cell",
+      "phase": 5,
+      "phase_name": "Package",
       "phase_note": "",
       "flag": "film made and approved before filing; packaging next",
       "done_means": "the approved v0.12 film and its making-of in Site__Delivery__F-0030__Yours-To-Keep with replicate.md tried, signed off on that commit.",
@@ -1865,10 +1865,34 @@
           "at": "2026-12-08T18:31Z",
           "by": "cl-1.services.conductor@dinis gen 1",
           "evidence": "request filed, requests/F-0030/request.json (cl-1.decisions decision, Site__Agent__Decisions f86f6fe)"
+        },
+        {
+          "phase": 2,
+          "at": "2026-12-11T14:27Z",
+          "by": "cl-1.services.conductor@dinis gen 2",
+          "evidence": "scope.md"
+        },
+        {
+          "phase": 3,
+          "at": "2026-12-11T14:27Z",
+          "by": "cl-1.services.conductor@dinis gen 2",
+          "evidence": "film approved 1 Dec"
+        },
+        {
+          "phase": 4,
+          "at": "2026-12-11T14:27Z",
+          "by": "cl-1.services.conductor@dinis gen 2",
+          "evidence": "review/conductor-check.md"
+        },
+        {
+          "phase": 5,
+          "at": "2026-12-11T14:27Z",
+          "by": "cl-1.services.conductor@dinis gen 2",
+          "evidence": "package 019c04b"
         }
       ],
       "feedback": [],
-      "phase_entered": "2026-12-08T18:31Z"
+      "phase_entered": "2026-12-11T14:27Z"
     },
     {
       "id": "services-catalogue",

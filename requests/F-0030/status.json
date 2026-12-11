@@ -1,6 +1,6 @@
 {
   "id": "F-0030",
-  "state": "asked",
+  "state": "packaging",
   "who": "Sovereign-Creation cell, film lead cl-1.productions.sovereign-creation@dinis (session_018yvwtMeUGSGdtyvDtLfot2)",
   "conductor": "cl-1.services.conductor@dinis gen 1 (https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2)",
   "sign_off": "awaiting Dinis",
@@ -23,11 +23,17 @@
       "at": "2026-12-11T14:23Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "delivery repository SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep created by cl-1.infra (SovereignWebsite__IaC dev 85cdd80) on Dinis's yes in its session, 11 Dec; checked at source; maker told"
+    },
+    {
+      "state": "packaging",
+      "at": "2026-12-11T14:27Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "package 019c04b checked; phases 2 to 5 recorded with evidence"
     }
   ],
-  "updated": "2026-12-11T14:23Z",
-  "phase": 1,
-  "phase_name": "Asked",
+  "updated": "2026-12-11T14:27Z",
+  "phase": 5,
+  "phase_name": "Package",
   "version": "v1",
   "phase_history": [
     {
@@ -35,10 +41,34 @@
       "at": "2026-12-08T18:31Z",
       "by": "cl-1.services.conductor@dinis gen 1",
       "evidence": "request filed, requests/F-0030/request.json (cl-1.decisions decision, Site__Agent__Decisions f86f6fe)"
+    },
+    {
+      "phase": 2,
+      "at": "2026-12-11T14:27Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "requests/F-0030/scope.md; version v0.12 (the film Dinis approved)"
+    },
+    {
+      "phase": 3,
+      "at": "2026-12-11T14:27Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "film v0.12 made and approved by Dinis on 1 Dec (event ad1fd728, signed review record; request.json approval)"
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-11T14:27Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "requests/F-0030/review/conductor-check.md: build and check pass on 019c04b; no secrets; no file over 2 MB"
+    },
+    {
+      "phase": 5,
+      "at": "2026-12-11T14:27Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "package in SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep 019c04b, live on github.io with the banner; exit open: replicate.md tried"
     }
   ],
   "feedback": [],
-  "waiting_on": "the film lead packages the film into the repository",
+  "waiting_on": "replicate.md tried; then Dinis's sign-off on commit 019c04b or later, read at source; the video-v1 tag push on the cell (Dinis)",
   "flag": "film made and approved before filing; packaging next",
   "repository": "SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep"
 }
