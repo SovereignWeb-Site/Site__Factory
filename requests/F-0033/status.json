@@ -31,9 +31,15 @@
       "at": "2026-12-10T23:48Z",
       "by": "cl-4.services.pipeline@dinis gen 1",
       "note": "cell and delivery repository requested (Dinis's yes relayed by cl-4.maestro and cl-4.services.conductor gen 3); neither created yet"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T00:10Z",
+      "by": "Dinis Cruz",
+      "note": "second ask (request.json words_2): wrap up as a release, the final deliverable, pushed to the website; relayed by cl-4.maestro gen 5 and cl-4.services.conductor gen 3; not seen first-hand by services"
     }
   ],
-  "updated": "2026-12-10T23:48Z",
+  "updated": "2026-12-11T00:10Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -69,8 +75,16 @@
   ],
   "cell_repository": "AgileCell__Research__Lab, requested, not yet created (agent repository Site__Agent__Researcher)",
   "delivery_repository": "requested, not yet created, name not yet set",
-  "feedback": [],
-  "waiting_on": "cl-4.infra: create AgileCell__Research__Lab and the F-0033 delivery repository; Dinis: adoption of any result",
+  "feedback": [
+    {
+      "n": 1,
+      "at": "2026-12-11T00:10Z",
+      "from": "Dinis, in cl-4.maestro's session, relayed",
+      "summary": "wrap the work into a detailed document or set of documents as a release, the final F-0033 deliverable; no more data needed; deliver and push to the website; then an article by the newsroom journalist",
+      "answer": "recorded in request.json words_2; phase unchanged until Dinis's yes on the exact version"
+    }
+  ],
+  "waiting_on": "the Research cell: the release document(s) and the delivery pushed to the website; cl-4.infra: the cell and delivery repositories; Dinis: yes on the exact version",
   "flag": "Research cell: repository and delivery repository requested, not yet created; first pass done; adoption waits on Dinis; board not regenerated (board.py on hold)",
   "repositories_provenance": "relayed by cl-4.maestro: Dinis said yes in its session to the cell and to a separate delivery repository for F-0033; infra asked to create both (Site__Agent__Maestro f181506). Relay times given as ~23:56Z and 23:57Z, but the relay reached this session at 23:48:15Z by the server clock, so the yes came before then."
 }
