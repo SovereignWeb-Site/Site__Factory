@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-11T16:32Z",
+  "updated": "2026-12-11T16:34Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1913,7 +1913,7 @@
       "conductor": "cl-1.services.conductor@dinis",
       "state": "asked",
       "cracks": false,
-      "made": "Plan (Site__Agent__Conductor 79a093c). Security review entry drafted, vCISO pack idea (Site__Services__Catalog 7d709bc).",
+      "made": "Plan (Site__Agent__Conductor 79a093c). Four entries in Site__Services__Catalog: security review (drafted), vCISO pack, skills with teams, villagers (ideas; 3033c62).",
       "missing": "Entry shape, index, three drafted entries.",
       "next": "Dinis reviews the two entries and gives vCISO pack v1 contents",
       "next_who": "Dinis (via cl-1.decisions)",

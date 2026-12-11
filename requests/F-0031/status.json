@@ -34,9 +34,15 @@
       "at": "2026-12-09T16:49Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "claimed for account A on cl-2's release (686389d) and cl-1.maestro gen 2's confirmation; basis Dinis's paste in cl-1.maestro's session (event 841c2463, read at source in Site__Agent__Decisions 4138737). Maker cl-1.services.catalog@dinis gen 1 (session_018yvwtNjpWK7eFkkWtafiam). Dinis picked security review and vCISO pack first (cl-1.decisions's session, event 3eef1983, Site__Agent__Decisions bb5e570); drafts in Site__Services__Catalog 7d709bc"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T16:34Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "maker reports four entries: security review drafted; vCISO pack, skills with teams, villagers as ideas (Site__Services__Catalog 3033c62; skills with teams from Dinis in the maker's session)"
     }
   ],
-  "updated": "2026-12-09T16:49Z",
+  "updated": "2026-12-11T16:34Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
