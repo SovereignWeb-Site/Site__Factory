@@ -1,6 +1,6 @@
 {
   "id": "F-0030",
-  "state": "packaging",
+  "state": "awaiting sign-off",
   "who": "Sovereign-Creation cell, film lead cl-1.productions.sovereign-creation@dinis (session_018yvwtMeUGSGdtyvDtLfot2)",
   "conductor": "cl-1.services.conductor@dinis gen 1 (https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2)",
   "sign_off": "awaiting Dinis",
@@ -29,11 +29,17 @@
       "at": "2026-12-11T14:27Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "package 019c04b checked; phases 2 to 5 recorded with evidence"
+    },
+    {
+      "state": "awaiting sign-off",
+      "at": "2026-12-11T14:41Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "package fceacef ready for Dinis's sign-off; asked through cl-1.decisions"
     }
   ],
-  "updated": "2026-12-11T14:27Z",
-  "phase": 5,
-  "phase_name": "Package",
+  "updated": "2026-12-11T14:41Z",
+  "phase": 6,
+  "phase_name": "Sign-off",
   "version": "v1",
   "phase_history": [
     {
@@ -65,10 +71,16 @@
       "at": "2026-12-11T14:27Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "evidence": "package in SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep 019c04b, live on github.io with the banner; exit open: replicate.md tried"
+    },
+    {
+      "phase": 6,
+      "at": "2026-12-11T14:41Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "phase 5 exit: replicate.md tried from clean clones, re-render byte-identical (sha256 2e4041ef...), vault copies match, signature 8 of 8 (delivery repository checks.md section 6, fceacef; read at source)"
     }
   ],
   "feedback": [],
-  "waiting_on": "replicate.md tried; then Dinis's sign-off on commit 019c04b or later, read at source; the video-v1 tag push on the cell (Dinis)",
+  "waiting_on": "Dinis's sign-off on Site__Delivery__F-0030__Yours-To-Keep fceacef (or later), read at source; the video-v1 tag push in the cell (Dinis)",
   "flag": "film made and approved before filing; packaging next",
   "repository": "SovereignWeb-Site/Site__Delivery__F-0030__Yours-To-Keep"
 }
