@@ -1,6 +1,6 @@
 {
   "id": "F-0036",
-  "state": "making",
+  "state": "packaging",
   "who": "conductor cl-1.services.conductor@dinis; maker cl-1.newsroom.predictions-2027@dinis gen 1; checker cl-1.services.conductor@dinis",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
@@ -22,11 +22,17 @@
       "at": "2026-12-11T21:10Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "delivery repository created (SovereignWebsite__IaC 7903fcc, dev 4131a7f) on Dinis's \"Yes create those repos\" in cl-1.infra's session; checked at source; maker told"
+    },
+    {
+      "state": "packaging",
+      "at": "2026-12-11T21:14Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "package 577a30e checked (phase 4); phase 5 Package"
     }
   ],
-  "updated": "2026-12-11T21:10Z",
-  "phase": 3,
-  "phase_name": "Make",
+  "updated": "2026-12-11T21:14Z",
+  "phase": 5,
+  "phase_name": "Package",
   "version": "v1",
   "phase_history": [
     {
@@ -46,10 +52,22 @@
       "at": "2026-12-11T21:10Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "evidence": "the maker's work in the newsroom cell, packaged next"
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-11T21:14Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "review/conductor-check.md: live with banner, text only in Git, signer check first, no private keys"
+    },
+    {
+      "phase": 5,
+      "at": "2026-12-11T21:14Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "evidence": "package 577a30e live on github.io; exit open: replicate.md tried, content review"
     }
   ],
   "feedback": [],
-  "waiting_on": "the maker commits its key and the tree to the repository",
+  "waiting_on": "replicate.md tried end to end; the newsroom's content review; then Dinis's sign-off on the exact commit",
   "flag": "",
   "repository": "SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027"
 }
