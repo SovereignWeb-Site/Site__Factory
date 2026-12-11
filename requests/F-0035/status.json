@@ -1,7 +1,7 @@
 {
   "id": "F-0035",
   "state": "asked",
-  "who": "conductor cl-1.services.conductor@dinis; makers not yet named",
+  "who": "conductor cl-1.services.conductor@dinis; maker started 11 Dec (named here once its key is published); critic at the first draft",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -16,9 +16,15 @@
       "at": "2026-12-11T16:29Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "filed at cl-1.maestro's relay; words read at source"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-11T16:32Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "cl-1.decisions decided b) (Site__Agent__Decisions 191e813): maker started; critic at the first draft; delivery repository asked of cl-1.infra"
     }
   ],
-  "updated": "2026-12-11T16:29Z",
+  "updated": "2026-12-11T16:32Z",
   "phase": 1,
   "phase_name": "Asked",
   "version": "v1",
@@ -31,6 +37,6 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "SG/Send facts from cl-1.send.conductor; a quote for makers and a critic, Dinis's yes via cl-1.decisions; the opinionated view is Dinis's to sign",
+  "waiting_on": "delivery repository from cl-1.infra; SG/Send facts from cl-1.send.conductor; the opinionated view is Dinis's to sign",
   "flag": ""
 }

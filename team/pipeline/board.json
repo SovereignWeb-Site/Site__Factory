@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-11T16:29Z",
+  "updated": "2026-12-11T16:32Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1997,9 +1997,9 @@
       "cracks": false,
       "made": "Request and draft scope.",
       "missing": "Makers and critic; the template; the example; the secure file transfer review.",
-      "next": "quote for makers and a critic to cl-1.decisions; SG/Send facts from cl-1.send.conductor",
-      "next_who": "cl-1.services.conductor",
-      "needs_dinis": "yes to the quote; he signs the opinionated view",
+      "next": "maker drafts the template (started 11 Dec); cl-1.infra creates the delivery repository",
+      "next_who": "the maker; cl-1.infra",
+      "needs_dinis": "he signs the opinionated view",
       "phase": 1,
       "phase_name": "Asked",
       "phase_note": "",
