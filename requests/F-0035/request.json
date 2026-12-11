@@ -1,0 +1,25 @@
+{
+  "id": "F-0035",
+  "service": "industry review (new service)",
+  "title": "Industry review for investors: template, example and first delivery on secure file transfer",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-11T16:28Z",
+  "asker_kind": "dinis",
+  "topic": "industry review; secure file transfer; AI impact; maturity model",
+  "words": "\"So I just had a really good call with an analyst that wants to pay for a security review. So this is for investors that want to get into a particular industry. I want to review if this is a good time to go into an industry, right? And when what I would like us to do, I want us to do an example of what we will deliver and also do a template of analysis, and we'll do a delivery on the industry, and let's use the industry of secure file transfer, and let's compare our offering of secure send and the multiple options that we have, and the services that we provide, and then have an opinionated view of it, right? [...] I'll do a view of the market where I provide an analysis of it, and I'll provide an opinionated view of it, and I'll provide and I'll provide kind of like the guidance of where I think the industry should be going and where the agentic flows should be where AI impacts on it. And I think that's the analysis. I think the analysis is that what is the AI impact on that industry? You know, I created a maturity model in the past for stuff like this. So let's again do something similar, and basically let's map it out. Let's kind of approach this from point of view is what will this market look like now? What will it look like in 6 months, a year from now? What are the entries of the market? What are the flows? And map it up, and we create an example.\"",
+  "words_source": "voice (iOS) by Dinis in cl-1.maestro gen 2's session, event 40893cc4-28ba-4a2b-94c2-be103967d72c, 16:28:34Z 11 Dec; read at source by the filer; brief: SovereignWebsite/Site__Agent__Maestro__Claude__1 da4a143 site/factory/dinis-cruz/cl-1/memos/2026-12-11__industry-review-secure-file-transfer.md",
+  "public_words": true,
+  "words_note": "His words say \"security review\" where the memo says industry review; the rest of the note (investors, whether to enter an industry) is an industry review. The analyst who asked is not named; any details go in a vault only, with consent.",
+  "conflict_of_interest": "We sell one of the products compared (SG/Send and its services). Stated in the delivery.",
+  "input": "SG/Send facts from cl-1.send.conductor@dinis (product map and charter); prior maturity models: Risk-Mandate/riskmandate.ai site/ramm.md and the-cyber-boardroom/SGraph-AI__App__Send 'who can pull the plug' fractal maturity model brief (July 2026), as the memo lists, not yet read; method: F-0003 and F-0011 (research briefings with an independent critic and replicate checks)",
+  "outputs": [
+    "an analysis template (reusable)",
+    "an example of what we deliver",
+    "a first delivery: secure file transfer, comparing SG/Send, its options and services with the market"
+  ],
+  "related": [
+    "F-0003",
+    "F-0011"
+  ],
+  "status": "requested"
+}
