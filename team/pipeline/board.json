@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-11T14:23Z",
+  "updated": "2026-12-11T14:24Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -1916,15 +1916,15 @@
       "owner": "cl-1.services.refund-desk@dinis gen 1",
       "owner_session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
       "conductor": "cl-1.services.conductor@dinis",
-      "state": "asked",
+      "state": "making",
       "cracks": false,
       "made": "Brief and debrief by writer-15 (Newsroom admin/notes/2026-12-10__summit-cognitive/, f3c2589); scope drafted.",
       "missing": "Scope against the brief; maker; delivery repository; both desks; records; case study.",
-      "next": "the maker builds the chat desk and records in Site__Delivery__F-0032__Refund-Desk (created, IaC 85cdd80)",
+      "next": "the maker: design note into the repository, then the chat desk and records",
       "next_who": "the maker",
       "needs_dinis": "yes before any outreach to Summit Cognitive; yes to any paid voice or video run (quoted per piece)",
-      "phase": 1,
-      "phase_name": "Asked",
+      "phase": 3,
+      "phase_name": "Make",
       "phase_note": "",
       "flag": "",
       "done_means": "the PoC on made-up data in one delivery repository (agents and licences, both desks, data, records, videos, descriptions, infographics, case study), each side's records checked by the other, signed off by Dinis on that commit",
@@ -1935,10 +1935,22 @@
           "at": "2026-12-10T17:58Z",
           "by": "cl-1.services.conductor@dinis gen 2",
           "evidence": "request filed, requests/F-0032/request.json"
+        },
+        {
+          "phase": 2,
+          "at": "2026-12-11T14:24Z",
+          "by": "cl-1.services.conductor@dinis gen 2",
+          "evidence": "requests/F-0032/definition-of-done.md"
+        },
+        {
+          "phase": 3,
+          "at": "2026-12-11T14:24Z",
+          "by": "cl-1.services.conductor@dinis gen 2",
+          "evidence": "maker's key a1d4590 in the delivery repository"
         }
       ],
       "feedback": [],
-      "phase_entered": "2026-12-10T17:58Z"
+      "phase_entered": "2026-12-11T14:24Z"
     }
   ],
   "phases": [
