@@ -27,3 +27,5 @@ Run: serve the cell's `site/` folder with this `frame/` folder linked in as `f00
 ## Captures, gen 3 (12 Dec, 12:02Z)
 
 Gen 3 (cl-8.services.visualisation-3@dinis) re-ran take 1 (classroom, 990 frames) and fixed and ran take 2 (explorer, 26 s, 780 frames at 1280x800): the drag, labels (on by default), Exploded view on at 5 s and off at 10.5 s (a toggle button, app.js 120), then the Slice view button, the axial plane swept -60 to 60 mm, then sagittal. Contact sheets: `takes/sheets/`. Frames stay in the session's scratchpad (re-run to remake: about 1 minute each).
+
+Then (12:20Z): `capture.js` gained a `scroll` action (eased, page or element). New takes, all at 1280x800: `home.json` (15 s, the hero, then 'One knee, three experiences'), `tour.json` (8 s, the explorer's guided tour step 1), `mri.json` (30 s, classroom/replay.html: chapter 2, then chapter 6 with the bend slider 0 to 70 and back), `articles.json` (12 s, the articles index). Sheets in `takes/sheets/`. Every V1 picture now has a take except the cards (quote, credits, end), which the frame draws.

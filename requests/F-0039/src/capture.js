@@ -1,7 +1,7 @@
 // Captures one take of the Knee VR site, served locally from the cell's repository, frame by frame on a virtual clock
 // (vt.js, from F-0014): 30 fps screenshots of the page while scripted actions run at set times, as a viewer would.
 //   BASE=http://localhost:8770/ node capture.js <take.json> <out-dir>
-// take.json: {"page", "w", "h", "secs", "settle" (ms), "actions": [{"at", "do": click|select|range|drag, "sel", ...}]}
+// take.json: {"page", "w", "h", "secs", "settle" (ms), "actions": [{"at", "do": click|select|range|drag|scroll (from, to in px, eased; sel optional), "sel", ...}]}
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path')
 const [, , takePath, out] = process.argv, take = JSON.parse(fs.readFileSync(takePath, 'utf8')), FPS = 30, BASE = process.env.BASE || 'http://localhost:8770/'
 ;(async () => {
@@ -17,6 +17,7 @@ const [, , takePath, out] = process.argv, take = JSON.parse(fs.readFileSync(take
     if (a.do === 'click') return p.locator(a.sel).first().click({ force: true })
     if (a.do === 'select') return p.evaluate(([s, v]) => { const e = document.querySelector(s); e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })) }, [a.sel, a.value])
     if (a.do === 'range') { const v = Math.round(a.from + (a.to - a.from) * k); return p.evaluate(([s, v]) => { const e = document.querySelector(s); e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })) }, [a.sel, v]) }
+    if (a.do === 'scroll') { const y = Math.round(a.from + (a.to - a.from) * (k * k * (3 - 2 * k))); return p.evaluate(([s, y]) => { const e = s ? document.querySelector(s) : document.scrollingElement; e.scrollTop = y }, [a.sel || '', y]) }
     if (a.do === 'drag') { const bb = await p.locator(a.sel).first().boundingBox(), x0 = bb.x + bb.width * (a.x ?? .5), y0 = bb.y + bb.height * (a.y ?? .5)
       if (k === 0) { await p.mouse.move(x0, y0); return p.mouse.down() }
       await p.mouse.move(x0 + (a.dx || 0) * k, y0 + (a.dy || 0) * k); if (k >= 1) await p.mouse.up() }

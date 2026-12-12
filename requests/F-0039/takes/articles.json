@@ -1,0 +1,3 @@
+{"note": "V1 shot 15 (the guided tour articles): the articles index, a slow scroll.",
+ "page": "articles/index.html", "w": 1280, "h": 800, "secs": 12, "settle": 3000,
+ "actions": [ {"at": 2, "do": "scroll", "from": 0, "to": 700, "dur": 8} ]}

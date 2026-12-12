@@ -1,0 +1,8 @@
+{"note": "V1 shots 11 to 13 (MRI walkthrough: the chapter list; chapter 2's marker; chapter 6's bend slider). Chapters by #chapterList button order (replay.js 48-58); #replayBend 0 to 70 (shown only where the chapter has a bend).",
+ "page": "classroom/replay.html", "w": 1280, "h": 800, "secs": 30, "settle": 5000,
+ "actions": [
+  {"at": 5, "do": "click", "sel": "#chapterList button:nth-child(2)"},
+  {"at": 16, "do": "click", "sel": "#chapterList button:nth-child(6)"},
+  {"at": 19, "do": "range", "sel": "#replayBend", "from": 0, "to": 70, "dur": 5},
+  {"at": 25, "do": "range", "sel": "#replayBend", "from": 70, "to": 0, "dur": 3}
+ ]}
