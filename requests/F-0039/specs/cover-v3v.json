@@ -1,0 +1,37 @@
+{
+ "note": "Cover for V3V (the brief's section 3 title; section 11: 1080x1920 and 1280x720). Draft. Shot 1 (t=2) is the 16:9 cover; shot 2 (t=6, the end-card layout, the knee lower and smaller) is the 9:16 cover.",
+ "shots": [
+  {
+   "from": 0,
+   "to": 4,
+   "kind": "title",
+   "mark": true,
+   "blend": 0.01,
+   "title": [
+    "Built by AI agents in a day",
+    "Learn the knee in 3D and VR"
+   ],
+   "knee": {
+    "spin": 0,
+    "turn": -0.5
+   }
+  },
+  {
+   "from": 4,
+   "to": 8,
+   "kind": "end",
+   "mark": true,
+   "blend": 0.01,
+   "title": [
+    "Built by AI agents in a day",
+    "Learn the knee in 3D and VR"
+   ],
+   "knee": {
+    "spin": 0,
+    "turn": -0.5
+   }
+  }
+ ],
+ "disclaimer": "For learning anatomy only; not medical advice.",
+ "credit": "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)"
+}

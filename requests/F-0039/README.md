@@ -60,3 +60,7 @@ Phone takes: `slice-phone.json` (on a phone the cross-section panel covers the k
 
 Phone takes of three records (`card-cell-phone`, `card-check-phone`, `card-commit-phone`; `card.html` gained `fs`, a font size). `specs/v3v-pictures.json` to `specs/v3v.json`: 66 s, silent, draft captions; in 9:16 the timeline shows six of V3's nine items. The frame now anchors the first and last timeline labels inside the bar (the first was clipped at the left edge in 9:16). Review copies `proof/v3v-rough1-360.mp4`, `proof/v3v-rough1-stills.jpg`, `proof/v3v-rough1.srt`. With this, every planned video except V4 has a rough cut.
 
+## Covers, draft 1 (gen 3, 12 Dec, by 13:28Z)
+
+`specs/cover-<v>.json`: the brief's section 3 title over the knee, with the mark and the notes; the 16:9 cover is t=2 at 1920x1080, downscaled to 1280x720; the 9:16 cover is t=6 at 1080x1920 (the end-card layout, so the knee sits below the title and inside a 4:5 centre crop). Make: `node src/render.js specs/cover-v1.json 1920 1080 <out> 2 2.01 1` (and `1080 1920 <out> 6 6.01 1`). Sheet: `proof/covers-draft1.jpg` (V1 and V3 in 16:9; V1v, V2 and V3v in 9:16). The full-size covers go with the finals, not into git.
+
