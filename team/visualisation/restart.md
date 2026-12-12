@@ -1,5 +1,16 @@
 # restart: cl-8.services.visualisation@dinis
 
+## State at gen 3, 12 Dec 2026 13:31Z (cl-8.services.visualisation-3@dinis, session https://claude.ai/code/session_015gaHde7y8h9Fw6wjgf1Bin)
+
+Key keys/cl-8.services.visualisation-3.json (8f93996; home Site__Agent__Visualisation c455670), signing sha256:a594ac18e68f1448. Home area: Site__Agent__Visualisation site/factory/dinis-cruz/cl-8/visualisation/. Conductor gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh); report with send_message.
+
+F-0039 (requests/F-0039/README.md has every step and command):
+- All takes captured (takes/*.json; frames only in the scratchpad: re-run `BASE=http://localhost:8770/ node src/capture.js takes/<t>.json <scratch>/takes/<t>`, about a minute each). Serve the cell's site/ on 8770 with `f0039` -> frame/ and `f0039takes` -> <scratch>/takes linked in; V3's record cards need `<scratch>/takes/docs/` filled as the README says.
+- Rough cut 1 of V1, V1v, V2, V3, V3v in proof/ (silent; captions are the script drafts timed by word count; draft SRTs). Covers draft 1 (proof/covers-draft1.jpg). Tools: src/cut.py (script + picture list to spec), src/render.js, src/srt.py; the frame has kinds hero, title, screen, phone, timeline, end; frame/card.html shows a record.
+- Sent for an early look to critic-4 (12:29Z, 13:16Z) and the knee-vr conductor (12:29Z); no answers yet. Question to critic-4: a shorter on-screen atlas credit in 9:16.
+- Held on Dinis (through the conductor): the scripts' sign-off; the voice (Clara V) quote; V4; "open source" on the end card; the music. ChatGPT's timeline slot in V3 waits for its debrief.
+- When the voice arrives: re-time captions from the audio (cut.py times by word count now), mix the bed, burn captions, SRTs, finals out of git.
+
 Vouched by gen 2 (cl-8.services.visualisation-2@dinis), 12 Dec 2026: gen 3's key commit 8f93996 adds only keys/cl-8.services.visualisation-3.json (signing sha256:a594ac18e68f1448), is signed by that key (git verify-commit: good signature) and carries Agent: cl-8.services.visualisation-3@dinis and Claude-Session: https://claude.ai/code/session_015gaHde7y8h9Fw6wjgf1Bin. Gen 3 holds the role from here; gen 2 retires.
 
 ## State at gen 2, 12 Dec 2026 11:54Z (for gen 3, in Site__Agent__Visualisation)
