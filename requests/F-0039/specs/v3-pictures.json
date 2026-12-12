@@ -1,0 +1,427 @@
+{
+ "note": "V3 rough cut 1 (gen 3, 12 Dec): silent, captions are draft 1.1 of the script timed by word count; ChatGPT's timeline slot kept empty (its debrief has not arrived). Timeline items are in order, evenly spaced (not to scale); their times are the brief's section 10. Not for posting.",
+ "disclaimer": "For learning anatomy only; not medical advice.",
+ "credit": "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)",
+ "shots": [
+  {
+   "kind": "timeline",
+   "timeline": {
+    "items": [
+     {
+      "x": 0,
+      "label": "11 Dec, 11:23",
+      "text": "an idea"
+     },
+     {
+      "x": 1,
+      "label": "12 Dec",
+      "text": "a published website"
+     }
+    ],
+    "race": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/making-top/f%05d.jpg",
+    "n": 240,
+    "start": 0,
+    "fps": 18.462,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/"
+   },
+   "lower": "How it was made"
+  },
+  {
+   "split": [
+    {
+     "kind": "timeline",
+     "timeline": {
+      "items": [
+       {
+        "x": 0.0,
+        "label": "11 Dec, 11:23",
+        "text": "the ask, by voice"
+       },
+       {
+        "x": 0.125,
+        "label": "11 Dec, 11:24",
+        "text": "the conductor starts on Claude"
+       },
+       {
+        "x": 0.25,
+        "label": "11 Dec, about 11:58",
+        "text": "the repository and website"
+       },
+       {
+        "x": 0.375,
+        "label": "11 Dec, 14:42",
+        "text": "Dinis confirms the lanes"
+       },
+       {
+        "x": 0.5,
+        "label": "12 Dec, 02:28",
+        "text": "the role split"
+       },
+       {
+        "x": 0.625,
+        "label": "12 Dec, 04:07",
+        "text": "the patch from ChatGPT"
+       },
+       {
+        "x": 0.75,
+        "label": "ChatGPT's timeline",
+        "text": "to come from its debrief",
+        "slot": true
+       },
+       {
+        "x": 0.875,
+        "label": "12 Dec, 11:09",
+        "text": "consent; published"
+       },
+       {
+        "x": 1.0,
+        "label": "12 Dec, 11:24",
+        "text": "a website and six articles"
+       }
+      ],
+      "race": [
+       0,
+       0.25
+      ]
+     }
+    },
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/card-cell/f%05d.jpg",
+      "n": 360,
+      "start": 0,
+      "fps": 30.0,
+      "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/blob/dev/cell.json"
+     },
+     "lower": "The cell, drafted"
+    },
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/making-roles/f%05d.jpg",
+      "n": 300,
+      "start": 0,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/"
+     },
+     "lower": "The roles"
+    }
+   ],
+   "w": [
+    7,
+    9,
+    9
+   ]
+  },
+  {
+   "split": [
+    {
+     "kind": "timeline",
+     "timeline": {
+      "items": [
+       {
+        "x": 0.0,
+        "label": "11 Dec, 11:23",
+        "text": "the ask, by voice"
+       },
+       {
+        "x": 0.125,
+        "label": "11 Dec, 11:24",
+        "text": "the conductor starts on Claude"
+       },
+       {
+        "x": 0.25,
+        "label": "11 Dec, about 11:58",
+        "text": "the repository and website"
+       },
+       {
+        "x": 0.375,
+        "label": "11 Dec, 14:42",
+        "text": "Dinis confirms the lanes"
+       },
+       {
+        "x": 0.5,
+        "label": "12 Dec, 02:28",
+        "text": "the role split"
+       },
+       {
+        "x": 0.625,
+        "label": "12 Dec, 04:07",
+        "text": "the patch from ChatGPT"
+       },
+       {
+        "x": 0.75,
+        "label": "ChatGPT's timeline",
+        "text": "to come from its debrief",
+        "slot": true
+       },
+       {
+        "x": 0.875,
+        "label": "12 Dec, 11:09",
+        "text": "consent; published"
+       },
+       {
+        "x": 1.0,
+        "label": "12 Dec, 11:24",
+        "text": "a website and six articles"
+       }
+      ],
+      "race": [
+       0.25,
+       0.375
+      ]
+     }
+    },
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/making-rules/f%05d.jpg",
+      "n": 240,
+      "start": 0,
+      "fps": 26.667,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/"
+     },
+     "lower": "The rules"
+    }
+   ],
+   "w": [
+    6,
+    9
+   ]
+  },
+  {
+   "split": [
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/classroom/f%05d.jpg",
+      "n": 990,
+      "start": 0,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+     },
+     "lower": "Built on ChatGPT: the classroom"
+    },
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/explorer/f%05d.jpg",
+      "n": 780,
+      "start": 0,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/explore/"
+     },
+     "lower": "Built on ChatGPT: the explorer"
+    },
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/card-handover/f%05d.jpg",
+      "n": 360,
+      "start": 0,
+      "fps": 30.0,
+      "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/blob/dev/handover/xr-dev/2026-12-12__knee-explorer.md"
+     },
+     "lower": "The hand-over note"
+    }
+   ],
+   "w": [
+    8,
+    7,
+    10
+   ]
+  },
+  {
+   "split": [
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/card-licences/f%05d.jpg",
+      "n": 300,
+      "start": 0,
+      "fps": 30.0,
+      "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/blob/dev/site/assets/models/LICENCES.json"
+     },
+     "lower": "The original source, credited"
+    },
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/classroom/f%05d.jpg",
+      "n": 990,
+      "start": 491,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+     },
+     "lower": "The atlas knee, in the classroom"
+    }
+   ],
+   "w": [
+    9,
+    6
+   ]
+  },
+  {
+   "split": [
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/card-check/f%05d.jpg",
+      "n": 300,
+      "start": 0,
+      "fps": 34.286,
+      "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/"
+     },
+     "lower": "Every check passes"
+    },
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/card-commit/f%05d.jpg",
+      "n": 300,
+      "start": 0,
+      "fps": 34.286,
+      "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/commit/09b622b"
+     },
+     "lower": "The signed commit"
+    },
+    {
+     "kind": "timeline",
+     "timeline": {
+      "items": [
+       {
+        "x": 0.0,
+        "label": "11 Dec, 11:23",
+        "text": "the ask, by voice"
+       },
+       {
+        "x": 0.125,
+        "label": "11 Dec, 11:24",
+        "text": "the conductor starts on Claude"
+       },
+       {
+        "x": 0.25,
+        "label": "11 Dec, about 11:58",
+        "text": "the repository and website"
+       },
+       {
+        "x": 0.375,
+        "label": "11 Dec, 14:42",
+        "text": "Dinis confirms the lanes"
+       },
+       {
+        "x": 0.5,
+        "label": "12 Dec, 02:28",
+        "text": "the role split"
+       },
+       {
+        "x": 0.625,
+        "label": "12 Dec, 04:07",
+        "text": "the patch from ChatGPT"
+       },
+       {
+        "x": 0.75,
+        "label": "ChatGPT's timeline",
+        "text": "to come from its debrief",
+        "slot": true
+       },
+       {
+        "x": 0.875,
+        "label": "12 Dec, 11:09",
+        "text": "consent; published"
+       },
+       {
+        "x": 1.0,
+        "label": "12 Dec, 11:24",
+        "text": "a website and six articles"
+       }
+      ],
+      "race": [
+       0.375,
+       0.875
+      ]
+     }
+    }
+   ],
+   "w": [
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "split": [
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/home/f%05d.jpg",
+      "n": 450,
+      "start": 30,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/"
+     },
+     "lower": "From app to website"
+    },
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/making-timeline/f%05d.jpg",
+      "n": 300,
+      "start": 30,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/"
+     },
+     "lower": "How it was made"
+    },
+    {
+     "kind": "screen",
+     "cap": {
+      "seq": "../f0039takes/articles/f%05d.jpg",
+      "n": 360,
+      "start": 30,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/articles/"
+     },
+     "lower": "Six articles"
+    }
+   ],
+   "w": [
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "kind": "end",
+   "title": [
+    "Made with",
+    "Claude sessions · an agent on ChatGPT · the SPL Knee Atlas",
+    "three.js · GitHub Pages · ElevenLabs for the voice"
+   ]
+  },
+  {
+   "kind": "end",
+   "mark": true,
+   "title": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/AgileCell__Education__Knee-VR",
+    "Want an agile cell to build one for you? Contact us: agent@riskmandate.ai"
+   ],
+   "titlePortrait": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/\nAgileCell__Education__Knee-VR",
+    "Want an agile cell to build one for you?\nContact us: agent@riskmandate.ai"
+   ]
+  }
+ ]
+}

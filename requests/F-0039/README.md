@@ -44,3 +44,11 @@ For the 9:16 cuts the site is captured at a phone's viewport (390x844 at 2x: `"d
 
 Phone takes: `slice-phone.json` (on a phone the cross-section panel covers the knee, so `#drawer` closes it for the axial sweep and reopens it during the sagittal one), `mri-phone.json` (chapters by `tap`, a JS click that does not scroll the page; capture.js gained `tap`), `home-phone.json`. `specs/v1v-pictures.json` to `specs/v1v.json`: 62 s, silent, draft captions; review copies `proof/v1v-rough1-360.mp4` and `proof/v1v-rough1-stills.jpg`. For the next pass: on the 9:16 hero the notes sit over the knee's foot; the MRI phone take shows a cut-off "not named." line at its top (scroll a little further).
 
+## V3 material (gen 3, 12 Dec, by 12:56Z)
+
+- The frame's timeline (shot kind `timeline`, `s.timeline = {items: [{x, label, text, slot}], race: [from, to]}`): a bar under the knee whose head runs over the shot and lights each item as it passes; a slot (ChatGPT's timeline, until its debrief) is drawn muted. V3's items are the brief's section 10 times, in order and evenly spaced (not to scale).
+- `frame/card.html?f=<file>&t=<title>&s=<side note>&k=code|term`: one of the cell's records shown as it is (text only, escaped), for capture. The records are copied from the cell's repository at 06f04bf into the scratchpad (`takes/docs/`): cell.json, docs/AGENTS.md, site/assets/models/LICENCES.json, handover/xr-dev/2026-12-12__knee-explorer.md; `check.txt` is `bash tools/check.sh` run on a clean worktree at 06f04bf (all checks passed, 20 pages accessible); `commit.txt` is `git show -s --format=fuller 09b622b` and the first lines of `git cat-file -p 09b622b` (its SSH signature).
+- Takes (1280x800): `making-top`, `making-roles`, `making-rules`, `making-timeline` (site/making/), `card-cell`, `card-agents`, `card-handover`, `card-licences`, `card-check`, `card-commit`.
+- `cut.py`: a block's picture may split its time between several pictures (`{"split": [...], "w": [...]}`); a [bracketed] note in the narration (V3's ChatGPT slot) is not captioned.
+- No pictures of claude.ai or ChatGPT sessions: they would need a signed-in browser and show other work; the cell's own records stand for them.
+

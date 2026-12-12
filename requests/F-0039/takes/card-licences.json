@@ -1,0 +1,17 @@
+{
+ "note": "V3: how the model was made from the atlas (1280x800).",
+ "page": "f0039/card.html?f=../f0039takes/docs/LICENCES.json&t=site/assets/models/LICENCES.json&s=the atlas, credited",
+ "w": 1280,
+ "h": 800,
+ "secs": 10,
+ "settle": 2500,
+ "actions": [
+  {
+   "at": 1.5,
+   "do": "scroll",
+   "from": 0,
+   "to": 250,
+   "dur": 6
+  }
+ ]
+}

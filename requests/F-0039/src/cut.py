@@ -1,5 +1,6 @@
 # Builds a frame spec for one video from its script (scripts/<v>.txt: "[shot | seconds]" then the narration) and its
-# picture list (specs/<v>-pictures.json: one entry per script block, in order). Captions come from the narration,
+# picture list (specs/<v>-pictures.json: one entry per script block, in order; an entry may split its block between
+# several pictures). Captions come from the narration,
 # split at sentences (and at commas or colons when a sentence is long), timed by word count inside each shot until the
 # voice exists; with the voice, re-time from the audio. Made by cl-8.services.visualisation-3@dinis for F-0039.
 #   python3 -I cut.py <script.txt> <pictures.json> <out-spec.json>
@@ -16,6 +17,8 @@ for line in open(script, encoding='utf-8'):
         blocks.append({'label': m.group(1).strip(), 'secs': float(m.group(2)), 'text': ''})
     else:
         blocks[-1]['text'] = (blocks[-1]['text'] + ' ' + line.strip()).strip()
+for b in blocks:  # a [bracketed] note inside the narration (a slot, a direction) is not spoken, so not captioned
+    b['text'] = re.sub(r'\s*\[[^\]]*\]', '', b['text']).strip()
 
 pics = json.load(open(pictures, encoding='utf-8'))
 assert len(pics['shots']) == len(blocks), f"{len(pics['shots'])} pictures for {len(blocks)} script blocks"
@@ -44,10 +47,17 @@ def pieces(text):
 
 shots, captions, t = [], [], 0.0
 for b, p in zip(blocks, pics['shots']):
-    shot = dict(p)
-    shot['from'], shot['to'] = round(t, 3), round(t + b['secs'], 3)
-    shot['script'] = b['label']
-    shots.append(shot)
+    # a block's picture may be {"split": [pictures], "w": [weights]}: the block's time divided between them in order
+    parts = p['split'] if 'split' in p else [p]
+    ws = p.get('w') or [1] * len(parts)
+    u = t
+    for q, w in zip(parts, ws):
+        d = b['secs'] * w / sum(ws)
+        shot = dict(q)
+        shot['from'], shot['to'] = round(u, 3), round(u + d, 3)
+        shot['script'] = b['label']
+        shots.append(shot)
+        u += d
     if b['text']:
         ps = pieces(b['text'])
         words = [len(x.split()) for x in ps]

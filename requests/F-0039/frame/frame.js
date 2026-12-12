@@ -86,13 +86,15 @@ const L = PORTRAIT ? {
   title:  {kx: 0, ky: -60, kh: 820, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
   screen: {kx: 0, ky: -150, kh: 480, bx: 0, by: 280, bs: .82, bo: 1, px: 0, py: -2600, ps: .58},
   end:    {kx: 0, ky: -200, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
-  phone:  {kx: 0, ky: -1700, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: 120, ps: .66}
+  phone:  {kx: 0, ky: -1700, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: 120, ps: .66},
+  timeline: {kx: 0, ky: 330, kh: 640, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58}
 } : {
   hero:   {kx: 0, ky: -20, kh: 720, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58},
   title:  {kx: 0, ky: -170, kh: 540, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58},
   screen: {kx: 690, ky: -20, kh: 600, bx: -230, by: 20, bs: .92, bo: 1, px: 0, py: -2600, ps: .58},
   end:    {kx: 0, ky: -220, kh: 420, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58},
-  phone:  {kx: 560, ky: -20, kh: 560, bx: -1400, by: 0, bs: .92, bo: 0, px: -300, py: 0, ps: .52}
+  phone:  {kx: 560, ky: -20, kh: 560, bx: -1400, by: 0, bs: .92, bo: 0, px: -300, py: 0, ps: .52},
+  timeline: {kx: 0, ky: 170, kh: 480, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58}
 }
 const shotAt = t => SPEC.shots.find(s => t >= s.from && t < s.to) || SPEC.shots[SPEC.shots.length - 1]
 function layoutAt(t) {
@@ -121,6 +123,18 @@ function overlay(t, s) {
   Object.assign(no.style, PORTRAIT ? {left: px(60), right: px(60), bottom: px(405), top: '', textAlign: 'center'} : {left: px(80), bottom: px(28), top: ''}); no.style.opacity = notes.length ? Math.min(1, ease((t - SPEC.shots[0].from) / .4)) : 0
   const mk = $('mark'); mk.style.fontSize = px(PORTRAIT ? 52 : 40); Object.assign(mk.style, PORTRAIT ? {right: px(60), top: px(260)} : {right: px(70), top: px(56)})
   mk.style.opacity = s.mark ? fade(t, s) : 0
+  // the timeline (gen 3): s.timeline = {items: [{x (0 to 1), label, text, slot}], race: [from, to]}; the head runs from
+  // race[0] to race[1] over the shot's first 80% and each item appears as the head passes it. A slot is drawn muted.
+  const tlEl = $('tl'), tw = PORTRAIT ? 900 : 1600
+  Object.assign(tlEl.style, {left: px((W - tw) / 2), width: px(tw), top: px(PORTRAIT ? 1080 : 700), fontSize: px(PORTRAIT ? 30 : 28)})
+  tlEl.style.opacity = s.timeline ? fade(t, s) : 0
+  if (s.timeline) { const [r0, r1] = s.timeline.race || [0, 1], hx = r0 + (r1 - r0) * ease(Math.min(1, (t - s.from) / ((s.to - s.from) * .8)))
+    $('tlFill').style.width = px(hx * tw); $('tlHead').style.left = px(hx * tw)
+    if (tlEl.dataset.shot !== String(s.from)) { tlEl.dataset.shot = String(s.from); tlEl.querySelectorAll('.it').forEach(e => e.remove())
+      s.timeline.items.forEach((it, i) => { const e = document.createElement('div'); e.className = 'it' + (it.slot ? ' slot' : ''); e.style.left = px(it.x * tw)
+        const d = document.createElement('div'); d.style[i % 2 ? 'top' : 'bottom'] = px(26); d.innerHTML = '<b></b><span></span>'
+        d.querySelector('b').textContent = it.label; d.querySelector('span').textContent = it.text; e.append(document.createElement('i'), d); tlEl.append(e) }) }
+    tlEl.querySelectorAll('.it').forEach((e, i) => { const x = s.timeline.items[i].x; e.style.opacity = hx + 1e-6 >= x ? Math.min(1, (hx - x) * 12 + .25) : 0 }) }
   const c = (SPEC.captions || []).find(c => t >= c.from && t < c.to), cap = $('cap')
   cap.textContent = c ? c.text : ''; cap.style.fontSize = px(PORTRAIT ? 50 : 44); cap.style.maxWidth = px(PORTRAIT ? 940 : 1500)
   // 9:16: clear of the top 250 px and the bottom 400 px (the brief, section 4)

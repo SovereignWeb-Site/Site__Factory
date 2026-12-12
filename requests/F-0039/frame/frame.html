@@ -18,12 +18,23 @@ canvas{display:block}
 .note{position:absolute;color:var(--muted);font-weight:500;opacity:0;line-height:1.35}
 .mark{position:absolute;display:flex;align-items:center;gap:.5em;font-weight:700;color:var(--text);opacity:0}
 .mark b{color:var(--accent)}
+.tl{position:absolute;opacity:0}
+.tl .bar{position:absolute;left:0;right:0;top:0;height:6px;border-radius:3px;background:rgba(144,230,211,.18)}
+.tl .fill{position:absolute;left:0;top:0;height:6px;border-radius:3px;background:var(--accent)}
+.tl .head{position:absolute;top:-9px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--warm);box-shadow:0 0 24px rgba(242,184,128,.7)}
+.tl .it{position:absolute;width:0;opacity:0}
+.tl .it i{position:absolute;left:-7px;top:-4px;width:14px;height:14px;border-radius:50%;background:var(--accent)}
+.tl .it div{position:absolute;transform:translateX(-50%);white-space:pre-line;text-align:center;width:max-content;max-width:12em}
+.tl .it b{display:block;color:var(--accent);font-weight:600}
+.tl .it span{color:var(--text);font-weight:500}
+.tl .it.slot span{color:var(--muted);font-style:italic}
 </style></head>
 <body><div id="stage"><div class="ov">
 <div class="title" id="title"><h1 id="t1"></h1><p id="t2"></p><p id="t3" class="t3"></p></div>
 <div class="lower" id="lower"><i></i><span id="lowerText"></span></div>
 <div class="note" id="note"></div>
 <div class="mark" id="mark"><span>Knee <b>VR</b></span></div>
+<div class="tl" id="tl"><div class="bar"></div><div class="fill" id="tlFill"></div><div class="head" id="tlHead"></div></div>
 <div class="cap" id="cap"></div>
 </div></div>
 <script type="module" src="frame.js"></script>

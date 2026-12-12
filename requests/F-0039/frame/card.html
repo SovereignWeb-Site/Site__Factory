@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Knee VR video record card (F-0039)</title>
+<!-- A record of the cell shown as it is, for capture: card.html?f=<file>&t=<title>&k=code|term. Text only, escaped; no
+     scripts or fonts from outside. Made by cl-8.services.visualisation-3@dinis for F-0039 (V3), 12 Dec 2026. -->
+<style>
+@font-face{font-family:Inter;src:url(../explore/vendor/inter.woff2) format('woff2');font-weight:100 900}
+:root{--bg:#0a1317;--panel:#101e23;--accent:#90e6d3;--warm:#f2b880;--text:#e8f1ef;--muted:#9fb5b0}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,sans-serif}
+header{position:sticky;top:0;display:flex;align-items:center;gap:12px;padding:16px 28px;background:var(--panel);border-bottom:1px solid rgba(144,230,211,.25);font-weight:600;font-size:20px}
+header i{width:10px;height:10px;border-radius:50%;background:var(--warm)}
+header span{color:var(--muted);font-weight:500;margin-left:auto;font-size:16px}
+pre{margin:0;padding:24px 28px 80px;font:500 19px/1.55 ui-monospace,'DejaVu Sans Mono',Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+body.term pre{color:#cfe9e2}
+.k{color:var(--accent)}.s{color:var(--warm)}.p{color:var(--accent);font-weight:700}.ok{color:#7fe0a0}
+</style></head>
+<body><header><i></i><b id="t"></b><span id="f"></span></header><pre id="c"></pre>
+<script type="module">
+const q = new URLSearchParams(location.search), f = q.get('f'), k = q.get('k') || 'code'
+document.body.className = k; document.getElementById('t').textContent = q.get('t') || f; document.getElementById('f').textContent = q.get('s') || ''
+const esc = s => s.replace(/[&<>]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;'})[c])
+const text = await (await fetch(f)).text(), pre = document.getElementById('c')
+let h = esc(text)
+if (k === 'term') h = h.replace(/^(\$ .*)$/gm, '<span class="p">$1</span>').replace(/(passed|All checks passed\.[^\n]*)/g, '<span class="ok">$1</span>')
+else if (/\.json$/.test(f)) h = h.replace(/(&quot;|")([^"\n]*)("\s*:)/g, '<span class="k">"$2"</span>:').replace(/:\s*"([^"\n]*)"/g, ': <span class="s">"$1"</span>')
+else h = h.replace(/^(#+ .*)$/gm, '<span class="k">$1</span>')
+pre.innerHTML = h
+</script></body></html>

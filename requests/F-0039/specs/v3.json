@@ -1,0 +1,612 @@
+{
+ "note": "V3 rough cut 1 (gen 3, 12 Dec): silent, captions are draft 1.1 of the script timed by word count; ChatGPT's timeline slot kept empty (its debrief has not arrived). Timeline items are in order, evenly spaced (not to scale); their times are the brief's section 10. Not for posting.",
+ "shots": [
+  {
+   "kind": "timeline",
+   "timeline": {
+    "items": [
+     {
+      "x": 0,
+      "label": "11 Dec, 11:23",
+      "text": "an idea"
+     },
+     {
+      "x": 1,
+      "label": "12 Dec",
+      "text": "a published website"
+     }
+    ],
+    "race": [
+     0,
+     1
+    ]
+   },
+   "from": 0.0,
+   "to": 12.0,
+   "script": "hook: the knee turning; the timeline bar racing"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/making-top/f%05d.jpg",
+    "n": 240,
+    "start": 0,
+    "fps": 18.462,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/"
+   },
+   "lower": "How it was made",
+   "from": 12.0,
+   "to": 25.0,
+   "script": "the ask: Dinis's words over the timeline"
+  },
+  {
+   "kind": "timeline",
+   "timeline": {
+    "items": [
+     {
+      "x": 0.0,
+      "label": "11 Dec, 11:23",
+      "text": "the ask, by voice"
+     },
+     {
+      "x": 0.125,
+      "label": "11 Dec, 11:24",
+      "text": "the conductor starts on Claude"
+     },
+     {
+      "x": 0.25,
+      "label": "11 Dec, about 11:58",
+      "text": "the repository and website"
+     },
+     {
+      "x": 0.375,
+      "label": "11 Dec, 14:42",
+      "text": "Dinis confirms the lanes"
+     },
+     {
+      "x": 0.5,
+      "label": "12 Dec, 02:28",
+      "text": "the role split"
+     },
+     {
+      "x": 0.625,
+      "label": "12 Dec, 04:07",
+      "text": "the patch from ChatGPT"
+     },
+     {
+      "x": 0.75,
+      "label": "ChatGPT's timeline",
+      "text": "to come from its debrief",
+      "slot": true
+     },
+     {
+      "x": 0.875,
+      "label": "12 Dec, 11:09",
+      "text": "consent; published"
+     },
+     {
+      "x": 1.0,
+      "label": "12 Dec, 11:24",
+      "text": "a website and six articles"
+     }
+    ],
+    "race": [
+     0,
+     0.25
+    ]
+   },
+   "from": 25.0,
+   "to": 32.0,
+   "script": "a cell in Claude: the session, its first commits, cell.json, the roles"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/card-cell/f%05d.jpg",
+    "n": 360,
+    "start": 0,
+    "fps": 30.0,
+    "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/blob/dev/cell.json"
+   },
+   "lower": "The cell, drafted",
+   "from": 32.0,
+   "to": 41.0,
+   "script": "a cell in Claude: the session, its first commits, cell.json, the roles"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/making-roles/f%05d.jpg",
+    "n": 300,
+    "start": 0,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/"
+   },
+   "lower": "The roles",
+   "from": 41.0,
+   "to": 50.0,
+   "script": "a cell in Claude: the session, its first commits, cell.json, the roles"
+  },
+  {
+   "kind": "timeline",
+   "timeline": {
+    "items": [
+     {
+      "x": 0.0,
+      "label": "11 Dec, 11:23",
+      "text": "the ask, by voice"
+     },
+     {
+      "x": 0.125,
+      "label": "11 Dec, 11:24",
+      "text": "the conductor starts on Claude"
+     },
+     {
+      "x": 0.25,
+      "label": "11 Dec, about 11:58",
+      "text": "the repository and website"
+     },
+     {
+      "x": 0.375,
+      "label": "11 Dec, 14:42",
+      "text": "Dinis confirms the lanes"
+     },
+     {
+      "x": 0.5,
+      "label": "12 Dec, 02:28",
+      "text": "the role split"
+     },
+     {
+      "x": 0.625,
+      "label": "12 Dec, 04:07",
+      "text": "the patch from ChatGPT"
+     },
+     {
+      "x": 0.75,
+      "label": "ChatGPT's timeline",
+      "text": "to come from its debrief",
+      "slot": true
+     },
+     {
+      "x": 0.875,
+      "label": "12 Dec, 11:09",
+      "text": "consent; published"
+     },
+     {
+      "x": 1.0,
+      "label": "12 Dec, 11:24",
+      "text": "a website and six articles"
+     }
+    ],
+    "race": [
+     0.25,
+     0.375
+    ]
+   },
+   "from": 50.0,
+   "to": 56.0,
+   "script": "the licence round and the rules"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/making-rules/f%05d.jpg",
+    "n": 240,
+    "start": 0,
+    "fps": 26.667,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/"
+   },
+   "lower": "The rules",
+   "from": 56.0,
+   "to": 65.0,
+   "script": "the licence round and the rules"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/classroom/f%05d.jpg",
+    "n": 990,
+    "start": 0,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "lower": "Built on ChatGPT: the classroom",
+   "from": 65.0,
+   "to": 73.0,
+   "script": "ChatGPT builds"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/explorer/f%05d.jpg",
+    "n": 780,
+    "start": 0,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/explore/"
+   },
+   "lower": "Built on ChatGPT: the explorer",
+   "from": 73.0,
+   "to": 80.0,
+   "script": "ChatGPT builds"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/card-handover/f%05d.jpg",
+    "n": 360,
+    "start": 0,
+    "fps": 30.0,
+    "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/blob/dev/handover/xr-dev/2026-12-12__knee-explorer.md"
+   },
+   "lower": "The hand-over note",
+   "from": 80.0,
+   "to": 90.0,
+   "script": "ChatGPT builds"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/card-licences/f%05d.jpg",
+    "n": 300,
+    "start": 0,
+    "fps": 30.0,
+    "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/blob/dev/site/assets/models/LICENCES.json"
+   },
+   "lower": "The original source, credited",
+   "from": 90.0,
+   "to": 99.0,
+   "script": "the original source, credited"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/classroom/f%05d.jpg",
+    "n": 990,
+    "start": 491,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "lower": "The atlas knee, in the classroom",
+   "from": 99.0,
+   "to": 105.0,
+   "script": "the original source, credited"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/card-check/f%05d.jpg",
+    "n": 300,
+    "start": 0,
+    "fps": 34.286,
+    "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/"
+   },
+   "lower": "Every check passes",
+   "from": 105.0,
+   "to": 112.0,
+   "script": "review and publish"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/card-commit/f%05d.jpg",
+    "n": 300,
+    "start": 0,
+    "fps": 34.286,
+    "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/commit/09b622b"
+   },
+   "lower": "The signed commit",
+   "from": 112.0,
+   "to": 119.0,
+   "script": "review and publish"
+  },
+  {
+   "kind": "timeline",
+   "timeline": {
+    "items": [
+     {
+      "x": 0.0,
+      "label": "11 Dec, 11:23",
+      "text": "the ask, by voice"
+     },
+     {
+      "x": 0.125,
+      "label": "11 Dec, 11:24",
+      "text": "the conductor starts on Claude"
+     },
+     {
+      "x": 0.25,
+      "label": "11 Dec, about 11:58",
+      "text": "the repository and website"
+     },
+     {
+      "x": 0.375,
+      "label": "11 Dec, 14:42",
+      "text": "Dinis confirms the lanes"
+     },
+     {
+      "x": 0.5,
+      "label": "12 Dec, 02:28",
+      "text": "the role split"
+     },
+     {
+      "x": 0.625,
+      "label": "12 Dec, 04:07",
+      "text": "the patch from ChatGPT"
+     },
+     {
+      "x": 0.75,
+      "label": "ChatGPT's timeline",
+      "text": "to come from its debrief",
+      "slot": true
+     },
+     {
+      "x": 0.875,
+      "label": "12 Dec, 11:09",
+      "text": "consent; published"
+     },
+     {
+      "x": 1.0,
+      "label": "12 Dec, 11:24",
+      "text": "a website and six articles"
+     }
+    ],
+    "race": [
+     0.375,
+     0.875
+    ]
+   },
+   "from": 119.0,
+   "to": 125.0,
+   "script": "review and publish"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/home/f%05d.jpg",
+    "n": 450,
+    "start": 30,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/"
+   },
+   "lower": "From app to website",
+   "from": 125.0,
+   "to": 130.0,
+   "script": "from app to website"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/making-timeline/f%05d.jpg",
+    "n": 300,
+    "start": 30,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/making/"
+   },
+   "lower": "How it was made",
+   "from": 130.0,
+   "to": 135.0,
+   "script": "from app to website"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/articles/f%05d.jpg",
+    "n": 360,
+    "start": 30,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/articles/"
+   },
+   "lower": "Six articles",
+   "from": 135.0,
+   "to": 140.0,
+   "script": "from app to website"
+  },
+  {
+   "kind": "end",
+   "title": [
+    "Made with",
+    "Claude sessions · an agent on ChatGPT · the SPL Knee Atlas",
+    "three.js · GitHub Pages · ElevenLabs for the voice"
+   ],
+   "from": 140.0,
+   "to": 155.0,
+   "script": "the resources, side by side"
+  },
+  {
+   "kind": "end",
+   "mark": true,
+   "title": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/AgileCell__Education__Knee-VR",
+    "Want an agile cell to build one for you? Contact us: agent@riskmandate.ai"
+   ],
+   "titlePortrait": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/\nAgileCell__Education__Knee-VR",
+    "Want an agile cell to build one for you?\nContact us: agent@riskmandate.ai"
+   ],
+   "from": 155.0,
+   "to": 167.0,
+   "script": "end card"
+  }
+ ],
+ "captions": [
+  {
+   "from": 0.3,
+   "to": 6.9,
+   "text": "On the eleventh of December, at 11:23, an idea was spoken."
+  },
+  {
+   "from": 6.9,
+   "to": 11.7,
+   "text": "The next day, it was a published website."
+  },
+  {
+   "from": 12.3,
+   "to": 14.996,
+   "text": "Dinis Cruz asked, by voice,"
+  },
+  {
+   "from": 14.996,
+   "to": 20.926,
+   "text": "for a cell to teach the knee in 3D and VR,"
+  },
+  {
+   "from": 20.926,
+   "to": 24.7,
+   "text": "with a partner, on Claude and ChatGPT."
+  },
+  {
+   "from": 25.3,
+   "to": 30.084,
+   "text": "A minute later, a conductor agent was running on Claude."
+  },
+  {
+   "from": 30.084,
+   "to": 35.825,
+   "text": "Within the hour its key was published and the cell was drafted:"
+  },
+  {
+   "from": 35.825,
+   "to": 37.739,
+   "text": "its purpose, its roles,"
+  },
+  {
+   "from": 37.739,
+   "to": 42.045,
+   "text": "shared rules for agents on Claude and on ChatGPT,"
+  },
+  {
+   "from": 42.045,
+   "to": 44.916,
+   "text": "and a kit for the partner."
+  },
+  {
+   "from": 44.916,
+   "to": 49.7,
+   "text": "Infra created the repository and the website the same morning."
+  },
+  {
+   "from": 50.3,
+   "to": 53.803,
+   "text": "Then reviewers began checking the conductor's licence to operate,"
+  },
+  {
+   "from": 53.803,
+   "to": 56.916,
+   "text": "and the first review passed within the hour."
+  },
+  {
+   "from": 56.916,
+   "to": 61.586,
+   "text": "The rules held throughout: signed commits, each agent in its own lane,"
+  },
+  {
+   "from": 61.586,
+   "to": 64.7,
+   "text": "no secrets, consent first, and never medical advice."
+  },
+  {
+   "from": 65.3,
+   "to": 70.044,
+   "text": "The build itself was done on ChatGPT."
+  },
+  {
+   "from": 70.044,
+   "to": 75.467,
+   "text": "An agent on Dinis's account built the classroom,"
+  },
+  {
+   "from": 75.467,
+   "to": 83.6,
+   "text": "the explorer and the MRI walkthrough, with tests and a hand-over note,"
+  },
+  {
+   "from": 83.6,
+   "to": 89.7,
+   "text": "and the patch was uploaded early the next morning."
+  },
+  {
+   "from": 90.3,
+   "to": 94.414,
+   "text": "The knee comes from the SPL Knee Atlas,"
+  },
+  {
+   "from": 94.414,
+   "to": 96.986,
+   "text": "from the Surgical Planning Laboratory."
+  },
+  {
+   "from": 96.986,
+   "to": 102.643,
+   "text": "Its surfaces were selected, cleaned, simplified and converted for the web,"
+  },
+  {
+   "from": 102.643,
+   "to": 104.7,
+   "text": "under the atlas's licence."
+  },
+  {
+   "from": 105.3,
+   "to": 110.15,
+   "text": "On Claude, the conductor reviewed the patch: it applied cleanly,"
+  },
+  {
+   "from": 110.15,
+   "to": 115.0,
+   "text": "every check and test passed, and the licences were recorded."
+  },
+  {
+   "from": 115.0,
+   "to": 119.85,
+   "text": "It paused on the MRI until Dinis gave his consent."
+  },
+  {
+   "from": 119.85,
+   "to": 124.7,
+   "text": "Then it was published, with the build credited to ChatGPT."
+  },
+  {
+   "from": 125.3,
+   "to": 132.121,
+   "text": "Within fifteen minutes the app became a full website,"
+  },
+  {
+   "from": 132.121,
+   "to": 139.7,
+   "text": "with a guided tour of six articles and their screenshots."
+  },
+  {
+   "from": 140.3,
+   "to": 148.637,
+   "text": "Claude sessions, an agent on ChatGPT, an open anatomy atlas, three."
+  },
+  {
+   "from": 148.637,
+   "to": 154.7,
+   "text": "js, GitHub Pages, and ElevenLabs for this voice."
+  },
+  {
+   "from": 155.3,
+   "to": 159.522,
+   "text": "One person, a team of AI agents, about a day."
+  },
+  {
+   "from": 159.522,
+   "to": 162.056,
+   "text": "All of this is open source."
+  },
+  {
+   "from": 162.056,
+   "to": 165.856,
+   "text": "Want an agile cell to build one for you?"
+  },
+  {
+   "from": 165.856,
+   "to": 166.7,
+   "text": "Contact us."
+  }
+ ],
+ "disclaimer": "For learning anatomy only; not medical advice.",
+ "credit": "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)"
+}

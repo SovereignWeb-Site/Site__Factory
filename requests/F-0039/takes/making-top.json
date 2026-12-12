@@ -1,0 +1,17 @@
+{
+ "note": "V3: How it was made: the heading and the workflow (1280x800).",
+ "page": "making/index.html",
+ "w": 1280,
+ "h": 800,
+ "secs": 8,
+ "settle": 2500,
+ "actions": [
+  {
+   "at": 1.5,
+   "do": "scroll",
+   "from": 0,
+   "to": 480,
+   "dur": 5
+  }
+ ]
+}
