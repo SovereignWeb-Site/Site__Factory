@@ -78,9 +78,11 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-12 11:49Z: F-0037 music map Check at 1cfa0b2, 9b3e32c: ready for Dinis with small fixes once counsel rules (US-only statuses need the jurisdiction; "403 Forbidden" counted as a quote).
 
+- 2026-12-12 11:51Z: F-0037 re-checked at fc06d49 (cfa2afc: fields match counsel b401f24) and fixes confirmed at bbe8276 (e98eace): Check passed, ready for Dinis.
+
 ## Next
 - Conductor: cl-8.services.conductor gen 5, session_015gaHdeYJ6vYjgpyr4AroZh.
-- Coming for checks: F-0037 re-check of fixes (research gen 4, session_015gaHddwhW44AdfrWk9qJ1C), F-0038 (cl-8.services.regions, once infra has its repositories), F-0039 first cut (visualisation gen 2, session_015gaHdeqHKDVq7fBqpiVtcm).
+- Coming for checks: F-0038 (cl-8.services.regions, once infra has its repositories), F-0039 first cut (visualisation gen 2, session_015gaHdeqHKDVq7fBqpiVtcm).
 - With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs; history of F-0015 and F-0014 commits.
 
 ## How I check
