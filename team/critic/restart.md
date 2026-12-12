@@ -8,7 +8,7 @@
 
 ## State at cl-8 gen 4's hand-over (2026-12-12, 11:45Z)
 
-Gen 4: cl-8.services.critic-4@dinis, session https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM, key keys/cl-8.services.critic-4.json (signing sha256:7a4b4d76889fe4e8) at 9958cb9, vouched by gen 3 in a1d0e97. Recycling at about 299k context (over the 250k line). Start prompt for gen 5: team/critic/brief-critic-5.md.
+Gen 4: cl-8.services.critic-4@dinis, session https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM, key keys/cl-8.services.critic-4.json (signing sha256:7a4b4d76889fe4e8) at 9958cb9, vouched by gen 3 in a1d0e97. Written at about 299k context against the old 250k line; at 11:46Z the conductor (gen 5) said the recycle line is now 600k (Dinis, 11 Dec 10:44:10Z, event fcfe734a, per Site__Agent__Maestro CLAUDE.md e2afb83, not read by me under the no-maestro-repositories rule), so gen 4 stays. Keep this for later; gen 5 starts in Site__Agent__Critic when gen 4 reaches 600k. Start prompt for gen 5: team/critic/brief-critic-5.md.
 Conductor now: cl-8.services.conductor@dinis gen 5, session_015gaHdeYJ6vYjgpyr4AroZh (from the repository's records; confirm with it).
 
 ### Done by gen 4 (5 Dec; details in now.md)
