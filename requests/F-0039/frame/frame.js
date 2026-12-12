@@ -60,6 +60,20 @@ const screen = new T.Mesh(new T.PlaneGeometry(SW, SH), screenMat); screen.positi
 const texCache = new Map(), loader = new T.TextureLoader()
 const texture = url => { if (!texCache.has(url)) texCache.set(url, loader.loadAsync(url).then(x => { x.colorSpace = T.SRGBColorSpace; return x })); return texCache.get(url) }
 
+// ---- the phone: a capture of the site at a phone's viewport (390x844 at 2x, so 780x1688 pixels), for the 9:16 cuts
+// (gen 3, cl-8.services.visualisation-3@dinis). A shot of kind "phone" shows it; cap.seq or cap.img as for "screen".
+const PW = 780, PH = 1688, BZ = 26
+const phone = new T.Group(); scene.add(phone)
+const pShadow = new T.Mesh(rounded(PW + 2 * BZ + 50, PH + 2 * BZ + 50, 90), new T.MeshBasicMaterial({color: 0x000000, transparent: true, opacity: .35}))
+pShadow.position.set(14, -22, -4); phone.add(pShadow)
+phone.add(new T.Mesh(rounded(PW + 2 * BZ, PH + 2 * BZ, 84), new T.MeshBasicMaterial({color: 0x101e23})))
+const pRim = new T.Mesh(rounded(PW + 2 * BZ + 4, PH + 2 * BZ + 4, 86), new T.MeshBasicMaterial({color: 0x90e6d3, transparent: true, opacity: .28}))
+pRim.position.z = -1; phone.add(pRim)
+const phoneMat = new T.MeshBasicMaterial({color: 0xffffff})
+const pScreen = new T.Mesh(rounded(PW, PH, 60), phoneMat); pScreen.position.z = 1; phone.add(pScreen)
+{ const uv = pScreen.geometry.attributes.uv, pos = pScreen.geometry.attributes.position
+  for (let i = 0; i < uv.count; i++) uv.setXY(i, pos.getX(i) / PW + .5, pos.getY(i) / PH + .5) }
+
 // ---- the knee: the cell's own model, loader and shader, centred and scaled to a height in pixels
 const kneeRoot = new T.Group(), knee = new T.Group(); kneeRoot.add(knee); scene.add(kneeRoot)
 const meshes = await loadModel(knee)
@@ -68,15 +82,17 @@ knee.position.sub(centre); const KH = size.y
 
 // ---- layouts: where the knee and the browser frame sit for each kind of shot, in each shape
 const L = PORTRAIT ? {
-  hero:   {kx: 0, ky: 90, kh: 1150, bx: 0, by: -1400, bs: .8, bo: 0},
-  title:  {kx: 0, ky: -60, kh: 820, bx: 0, by: -1400, bs: .8, bo: 0},
-  screen: {kx: 0, ky: -150, kh: 480, bx: 0, by: 280, bs: .82, bo: 1},
-  end:    {kx: 0, ky: -200, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0}
+  hero:   {kx: 0, ky: 90, kh: 1150, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
+  title:  {kx: 0, ky: -60, kh: 820, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
+  screen: {kx: 0, ky: -150, kh: 480, bx: 0, by: 280, bs: .82, bo: 1, px: 0, py: -2600, ps: .58},
+  end:    {kx: 0, ky: -200, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
+  phone:  {kx: 0, ky: -1700, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: 120, ps: .66}
 } : {
-  hero:   {kx: 0, ky: -20, kh: 720, bx: -1400, by: 0, bs: .92, bo: 0},
-  title:  {kx: 0, ky: -170, kh: 540, bx: -1400, by: 0, bs: .92, bo: 0},
-  screen: {kx: 690, ky: -20, kh: 600, bx: -230, by: 20, bs: .92, bo: 1},
-  end:    {kx: 0, ky: -220, kh: 420, bx: -1400, by: 0, bs: .92, bo: 0}
+  hero:   {kx: 0, ky: -20, kh: 720, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58},
+  title:  {kx: 0, ky: -170, kh: 540, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58},
+  screen: {kx: 690, ky: -20, kh: 600, bx: -230, by: 20, bs: .92, bo: 1, px: 0, py: -2600, ps: .58},
+  end:    {kx: 0, ky: -220, kh: 420, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58},
+  phone:  {kx: 560, ky: -20, kh: 560, bx: -1400, by: 0, bs: .92, bo: 0, px: -300, py: 0, ps: .52}
 }
 const shotAt = t => SPEC.shots.find(s => t >= s.from && t < s.to) || SPEC.shots[SPEC.shots.length - 1]
 function layoutAt(t) {
@@ -122,8 +138,10 @@ window.__render = async t => {
   browser.position.set(l.bx, l.by + Math.sin(t * .6) * 6, 0); browser.scale.setScalar(l.bs)
   browser.rotation.set(Math.sin(t * .4) * .012, PORTRAIT ? 0 : .10 + Math.sin(t * .3) * .015, 0)
   browser.visible = l.bo > .01 || s.kind === 'screen'
+  phone.position.set(l.px, l.py + Math.sin(t * .6) * 6, 0); phone.scale.setScalar(l.ps); phone.rotation.set(0, Math.sin(t * .3) * .03, 0)
+  phone.visible = l.py > -2400
   if (s.cap) { const c = s.cap, url = c.seq ? c.seq.replace('%05d', String(Math.min(c.n - 1, Math.floor((t - s.from) * (c.fps || 30)) + (c.start || 0))).padStart(5, '0')) : c.img
-    screenMat.map = await texture(url); screenMat.needsUpdate = true; setAddress(c.address || 'sovereignwebsite.github.io/AgileCell__Education__Knee-VR') }
+    const m = s.kind === 'phone' ? phoneMat : screenMat; m.map = await texture(url); m.needsUpdate = true; setAddress(c.address || 'sovereignwebsite.github.io/AgileCell__Education__Knee-VR') }
   overlay(t, s)
   renderer.render(scene, camera)
 }

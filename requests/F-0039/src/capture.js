@@ -1,13 +1,13 @@
 // Captures one take of the Knee VR site, served locally from the cell's repository, frame by frame on a virtual clock
 // (vt.js, from F-0014): 30 fps screenshots of the page while scripted actions run at set times, as a viewer would.
 //   BASE=http://localhost:8770/ node capture.js <take.json> <out-dir>
-// take.json: {"page", "w", "h", "secs", "settle" (ms), "actions": [{"at", "do": click|select|range|drag|scroll (from, to in px, eased; sel optional), "sel", ...}]}
+// take.json: {"page", "w", "h", "dpr" (optional, 2 for the phone takes), "secs", "settle" (ms), "actions": [{"at", "do": click|select|range|drag|scroll (from, to in px, eased; sel optional), "sel", ...}]}
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path')
 const [, , takePath, out] = process.argv, take = JSON.parse(fs.readFileSync(takePath, 'utf8')), FPS = 30, BASE = process.env.BASE || 'http://localhost:8770/'
 ;(async () => {
   fs.mkdirSync(out, { recursive: true })
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] })
-  const p = await b.newPage({ viewport: { width: take.w || 1280, height: take.h || 800 } })
+  const p = await b.newPage({ viewport: { width: take.w || 1280, height: take.h || 800 }, deviceScaleFactor: take.dpr || 1 })
   p.on('pageerror', e => console.log('ERR', e.message.slice(0, 160)))
   await p.route('**/*', r => r.request().url().startsWith(BASE) ? r.continue() : r.abort())
   await p.addInitScript({ path: path.join(__dirname, 'vt.js') })

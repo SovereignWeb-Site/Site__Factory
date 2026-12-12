@@ -1,0 +1,177 @@
+{
+ "note": "V2 rough cut 1 (gen 3, 12 Dec): 9:16, silent, captions are draft 1 of the script timed by word count; pictures from takes/classroom-phone.json (390x844 at 2x) in the frame's phone. Not for posting.",
+ "shots": [
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 0,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "from": 0.0,
+   "to": 5.0,
+   "script": "hook: the knee above the table"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 150,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "from": 5.0,
+   "to": 8.0,
+   "script": "rotate"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 240,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "from": 8.0,
+   "to": 11.0,
+   "script": "room, posterior view"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 330,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "from": 11.0,
+   "to": 17.0,
+   "script": "layers"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 510,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "from": 17.0,
+   "to": 20.0,
+   "script": "select a part"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 600,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "from": 20.0,
+   "to": 26.0,
+   "script": "exploded, then flexion"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 780,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "from": 26.0,
+   "to": 31.0,
+   "script": "VR"
+  },
+  {
+   "kind": "end",
+   "mark": true,
+   "title": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/AgileCell__Education__Knee-VR",
+    "Want one built for your subject? Contact us: agent@riskmandate.ai"
+   ],
+   "titlePortrait": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/\nAgileCell__Education__Knee-VR",
+    "Want one built for your subject?\nContact us: agent@riskmandate.ai"
+   ],
+   "from": 31.0,
+   "to": 45.0,
+   "script": "end card"
+  }
+ ],
+ "captions": [
+  {
+   "from": 0.3,
+   "to": 4.7,
+   "text": "Imagine a teaching room with a human knee floating above the table."
+  },
+  {
+   "from": 5.3,
+   "to": 7.7,
+   "text": "Turn it in your hand."
+  },
+  {
+   "from": 8.3,
+   "to": 10.7,
+   "text": "Walk around it."
+  },
+  {
+   "from": 11.3,
+   "to": 16.7,
+   "text": "Peel back the layers: bones, cartilage, menisci, ligaments, tendons."
+  },
+  {
+   "from": 17.3,
+   "to": 19.7,
+   "text": "Touch any part to name it."
+  },
+  {
+   "from": 20.3,
+   "to": 25.7,
+   "text": "Pull the joint apart, then bend it and watch everything move together."
+  },
+  {
+   "from": 26.3,
+   "to": 30.7,
+   "text": "And in a VR headset, you are standing in the room."
+  },
+  {
+   "from": 31.3,
+   "to": 32.372,
+   "text": "Knee VR."
+  },
+  {
+   "from": 32.372,
+   "to": 34.516,
+   "text": "Free, in your browser."
+  },
+  {
+   "from": 34.516,
+   "to": 37.732,
+   "text": "For learning anatomy, not medical advice."
+  },
+  {
+   "from": 37.732,
+   "to": 43.628,
+   "text": "Open source, and if you want one built for your subject,"
+  },
+  {
+   "from": 43.628,
+   "to": 44.7,
+   "text": "contact us."
+  }
+ ],
+ "disclaimer": "For learning anatomy only; not medical advice.",
+ "credit": "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)"
+}

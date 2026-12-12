@@ -1,0 +1,13 @@
+{"note": "V2 (9:16): the classroom at a phone's viewport (390x844 at 2x). Script blocks: hook 0-5 s, rotate 5-8, posterior 8-11, layers 11-17, a part 17-20, exploded then flexion 20-26, VR 26-31.",
+ "page": "classroom/index.html", "w": 390, "h": 844, "dpr": 2, "secs": 32, "settle": 5000,
+ "actions": [
+  {"at": 5, "do": "drag", "sel": "canvas", "dx": 220, "dur": 2.5},
+  {"at": 8.2, "do": "select", "sel": "#roomView", "value": "posterior"},
+  {"at": 11, "do": "click", "sel": "#layersButton"},
+  {"at": 17, "do": "select", "sel": "#partSelect", "value": "medial"},
+  {"at": 20, "do": "click", "sel": "#closePart"},
+  {"at": 20.3, "do": "click", "sel": "#exploded"},
+  {"at": 22.8, "do": "click", "sel": "#intact"},
+  {"at": 23.2, "do": "range", "sel": "#flexion", "from": 0, "to": 70, "dur": 2.5},
+  {"at": 26, "do": "click", "sel": "#vr"}
+ ]}

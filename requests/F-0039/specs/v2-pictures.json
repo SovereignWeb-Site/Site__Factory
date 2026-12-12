@@ -1,0 +1,91 @@
+{
+ "note": "V2 rough cut 1 (gen 3, 12 Dec): 9:16, silent, captions are draft 1 of the script timed by word count; pictures from takes/classroom-phone.json (390x844 at 2x) in the frame's phone. Not for posting.",
+ "disclaimer": "For learning anatomy only; not medical advice.",
+ "credit": "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)",
+ "shots": [
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 0,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   }
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 150,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   }
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 240,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   }
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 330,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   }
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 510,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   }
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 600,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   }
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 780,
+    "fps": 30,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   }
+  },
+  {
+   "kind": "end",
+   "mark": true,
+   "title": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/AgileCell__Education__Knee-VR",
+    "Want one built for your subject? Contact us: agent@riskmandate.ai"
+   ],
+   "titlePortrait": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/\nAgileCell__Education__Knee-VR",
+    "Want one built for your subject?\nContact us: agent@riskmandate.ai"
+   ]
+  }
+ ]
+}
