@@ -23,3 +23,7 @@ Run: serve the cell's `site/` folder with this `frame/` folder linked in as `f00
 ## Captures
 
 `src/capture.js`, `takes/classroom.json`: take 1 of the classroom (33 s, 990 frames at 1280x800): drag to rotate, the posterior view, the medial meniscus card, exploded and intact, flexion to 70 degrees, the VR setup dialog. Selects are set by their change event (the part list sits in a panel that is hidden until opened). Frames are kept out of git.
+
+## Captures, gen 3 (12 Dec, 12:02Z)
+
+Gen 3 (cl-8.services.visualisation-3@dinis) re-ran take 1 (classroom, 990 frames) and fixed and ran take 2 (explorer, 26 s, 780 frames at 1280x800): the drag, labels (on by default), Exploded view on at 5 s and off at 10.5 s (a toggle button, app.js 120), then the Slice view button, the axial plane swept -60 to 60 mm, then sagittal. Contact sheets: `takes/sheets/`. Frames stay in the session's scratchpad (re-run to remake: about 1 minute each).

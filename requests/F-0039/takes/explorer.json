@@ -1,12 +1,12 @@
-{"note": "V1 shots 8 and 10 (explorer: labels, exploded; the slice view: axial, then sagittal). First draft of the take; #spread and #amount read from explore/index.html, to be checked against the frames.",
- "page": "explore/index.html", "w": 1280, "h": 800, "secs": 24, "settle": 5000,
+{"note": "V1 shots 8 and 10 (explorer: labels on by default, exploded on and off; the slice view: axial sweep, then sagittal). Draft 2 by gen 3: #spread is a toggle button (app.js 120), the slice view is the [data-mode=slice] button, and #amount runs -60 to 60 there (app.js 146).",
+ "page": "explore/index.html", "w": 1280, "h": 800, "secs": 26, "settle": 5000,
  "actions": [
-  {"at": 0.2, "do": "drag", "sel": "canvas", "dx": 380, "dur": 3},
-  {"at": 4, "do": "click", "sel": "#labelToggle"},
-  {"at": 8, "do": "range", "sel": "#spread", "from": 0, "to": 100, "dur": 3},
-  {"at": 13, "do": "range", "sel": "#spread", "from": 100, "to": 0, "dur": 1.5},
-  {"at": 15, "do": "select", "sel": "#plane", "value": "1"},
-  {"at": 15.2, "do": "range", "sel": "#amount", "from": 0, "to": 90, "dur": 3.5},
+  {"at": 0.2, "do": "drag", "sel": "canvas", "dx": 380, "dur": 3.5},
+  {"at": 5, "do": "click", "sel": "#spread"},
+  {"at": 10.5, "do": "click", "sel": "#spread"},
+  {"at": 13, "do": "click", "sel": "[data-mode=slice]"},
+  {"at": 14, "do": "select", "sel": "#plane", "value": "1"},
+  {"at": 14.5, "do": "range", "sel": "#amount", "from": -60, "to": 60, "dur": 4.5},
   {"at": 19.5, "do": "select", "sel": "#plane", "value": "0"},
-  {"at": 19.7, "do": "range", "sel": "#amount", "from": 0, "to": 90, "dur": 3.5}
+  {"at": 20, "do": "range", "sel": "#amount", "from": -60, "to": 60, "dur": 4.5}
  ]}
