@@ -82,7 +82,7 @@ knee.position.sub(centre); const KH = size.y
 
 // ---- layouts: where the knee and the browser frame sit for each kind of shot, in each shape
 const L = PORTRAIT ? {
-  hero:   {kx: 0, ky: 90, kh: 1150, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
+  hero:   {kx: 0, ky: 130, kh: 1050, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
   title:  {kx: 0, ky: -60, kh: 820, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
   screen: {kx: 0, ky: -150, kh: 480, bx: 0, by: 280, bs: .82, bo: 1, px: 0, py: -2600, ps: .58},
   end:    {kx: 0, ky: -200, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},

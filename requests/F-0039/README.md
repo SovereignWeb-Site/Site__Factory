@@ -42,7 +42,7 @@ For the 9:16 cuts the site is captured at a phone's viewport (390x844 at 2x: `"d
 
 ## V1v rough cut 1 (gen 3, 12 Dec, by 12:51Z)
 
-Phone takes: `slice-phone.json` (on a phone the cross-section panel covers the knee, so `#drawer` closes it for the axial sweep and reopens it during the sagittal one), `mri-phone.json` (chapters by `tap`, a JS click that does not scroll the page; capture.js gained `tap`), `home-phone.json`. `specs/v1v-pictures.json` to `specs/v1v.json`: 62 s, silent, draft captions; review copies `proof/v1v-rough1-360.mp4` and `proof/v1v-rough1-stills.jpg`. For the next pass: on the 9:16 hero the notes sit over the knee's foot; the MRI phone take shows a cut-off "not named." line at its top (scroll a little further).
+Phone takes: `slice-phone.json` (on a phone the cross-section panel covers the knee, so `#drawer` closes it for the axial sweep and reopens it during the sagittal one), `mri-phone.json` (chapters by `tap`, a JS click that does not scroll the page; capture.js gained `tap`), `home-phone.json`. `specs/v1v-pictures.json` to `specs/v1v.json`: 62 s, silent, draft captions; review copies `proof/v1v-rough1-360.mp4` and `proof/v1v-rough1-stills.jpg`. Fixed since (by 13:36Z): the 9:16 hero knee is a little smaller and higher (ky 130, kh 1050), clear of the notes; the MRI phone take rests at 330 px, without the cut-off line. V1v's 0-6 s and 32-45 s re-rendered; the review copy and stills replaced.
 
 ## V3 material (gen 3, 12 Dec, by 12:56Z)
 
