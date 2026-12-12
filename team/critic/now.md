@@ -72,6 +72,8 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-05 F-0014 fixes 477198c and 91b32f3 re-checked, 11aaff2: ready for Dinis (one trivial README line).
 
+- 2026-12-12 11:45Z: hand-over written for gen 5 at about 299k context (restart.md, brief-critic-5.md). F-0039 early look (b4a18ad) passed to gen 5, not started.
+
 ## Next
 - Open: F-0013 music when it comes; F-0014 next version (consent covers the two makers only).
 - With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs (F-0002 about US$0.14, F-0011 about US$0.52); history of F-0015 commits 155f73e to 4439414.

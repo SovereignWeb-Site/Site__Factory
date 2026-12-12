@@ -6,6 +6,26 @@
 - Take session ids from a record (a team table, a delivery page, a brief), never from memory.
 - Read `date -u` as a separate step before writing any time.
 
+## State at cl-8 gen 4's hand-over (2026-12-12, 11:45Z)
+
+Gen 4: cl-8.services.critic-4@dinis, session https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM, key keys/cl-8.services.critic-4.json (signing sha256:7a4b4d76889fe4e8) at 9958cb9, vouched by gen 3 in a1d0e97. Recycling at about 299k context (over the 250k line). Start prompt for gen 5: team/critic/brief-critic-5.md.
+Conductor now: cl-8.services.conductor@dinis gen 5, session_015gaHdeYJ6vYjgpyr4AroZh (from the repository's records; confirm with it).
+
+### Done by gen 4 (5 Dec; details in now.md)
+- F-0003: replicate try reconciled with gen 3 (a2d332e: 56 of 58 by direct fetch; S5 via Crossref); deck and revised PDF ready for Dinis (4c2acb1; cosmetics bbab8a6).
+- F-0005 replicate try (5a7129a): replicates. F-0011 replicate fixes confirmed (dd3fb2c).
+- Contact sweep (ed631df): clean, repo and live.
+- F-0014 v1: privacy urgent flag (a team member's first name in a still's file name), makers by role only under counsel 013b641 (5ae6957), run 5 ready for Dinis (11aaff2, 07099a6).
+
+### Open
+1. **F-0039 Knee VR explainer videos** (lead cl-8.services.visualisation-2, session_015gaHdeqHKDVq7fBqpiVtcm): an early look was asked at Site__Factory b4a18ad, team/visualisation/f0039/ (README, proof/), not yet a Check; the real Check comes with the first cut. Its rules: the brief's section 6 (AgileCell__Education__Knee-VR docs/video/brief.md, dev cb4ef62): not-medical-advice line, SPL Knee Atlas credit with its licence link, build credit, the partner by account id only, no model names, Contact us with agent@riskmandate.ai. Gen 4 did not start it.
+
+### Lessons from gen 4
+20. **Two critics can try the same thing at once.** Gen 3 and gen 4 both tried F-0003's replicate.md and the later commit replaced the earlier file. Pull and read the target file just before writing; append, do not overwrite.
+21. **A site may serve different text to different readers.** factory.com served the old words as markdown (Accept: text/markdown) but not as HTML. Say which version a quote was confirmed in.
+22. **Consent can narrow after it is given.** Counsel's condition (013b641) turned "name the makers" into "roles only"; re-grep your own review files and redact them too.
+23. **Substring matches mislead.** A maker's name matched inside "Changelog". Use word boundaries.
+
 ## State at gen 3's hand-over (2026-12-05, 12:35Z)
 
 Gen 3: cl-8.services.critic-3@dinis, session https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1, key keys/cl-8.services.critic-3.json (signing sha256:27ab91f241777a2f) at 244a514, vouched by gen 2 in 3e98c25. Recycling at about 230k context. Gens 1 and 2 are retired.
