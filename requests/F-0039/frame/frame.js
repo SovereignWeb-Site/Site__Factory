@@ -68,15 +68,15 @@ knee.position.sub(centre); const KH = size.y
 
 // ---- layouts: where the knee and the browser frame sit for each kind of shot, in each shape
 const L = PORTRAIT ? {
-  hero:   {kx: 0, ky: 40, kh: 900, bx: 0, by: -1400, bs: .78, bo: 0},
-  title:  {kx: 0, ky: -170, kh: 700, bx: 0, by: -1400, bs: .78, bo: 0},
-  screen: {kx: 0, ky: -190, kh: 430, bx: 0, by: 390, bs: .8, bo: 1},
-  end:    {kx: 0, ky: -230, kh: 600, bx: 0, by: -1400, bs: .78, bo: 0}
+  hero:   {kx: 0, ky: 90, kh: 1150, bx: 0, by: -1400, bs: .8, bo: 0},
+  title:  {kx: 0, ky: -60, kh: 820, bx: 0, by: -1400, bs: .8, bo: 0},
+  screen: {kx: 0, ky: -150, kh: 480, bx: 0, by: 280, bs: .82, bo: 1},
+  end:    {kx: 0, ky: -200, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0}
 } : {
-  hero:   {kx: 0, ky: 10, kh: 780, bx: -1400, by: 0, bs: .92, bo: 0},
+  hero:   {kx: 0, ky: -20, kh: 720, bx: -1400, by: 0, bs: .92, bo: 0},
   title:  {kx: 0, ky: -170, kh: 540, bx: -1400, by: 0, bs: .92, bo: 0},
   screen: {kx: 690, ky: -20, kh: 600, bx: -230, by: 20, bs: .92, bo: 1},
-  end:    {kx: 0, ky: -190, kh: 480, bx: -1400, by: 0, bs: .92, bo: 0}
+  end:    {kx: 0, ky: -220, kh: 420, bx: -1400, by: 0, bs: .92, bo: 0}
 }
 const shotAt = t => SPEC.shots.find(s => t >= s.from && t < s.to) || SPEC.shots[SPEC.shots.length - 1]
 function layoutAt(t) {
@@ -90,19 +90,25 @@ const $ = id => document.getElementById(id)
 const fade = (t, s, d = .4) => Math.min(ease((t - s.from) / d), ease((s.to - t) / d))
 function overlay(t, s) {
   const px = v => `${v}px`, sc = PORTRAIT ? 1 : 1
-  $('title').style.top = px(PORTRAIT ? 330 : 150); $('t1').style.fontSize = px(PORTRAIT ? 120 : 112); $('t2').style.fontSize = px(PORTRAIT ? 44 : 40)
-  $('t1').textContent = s.title ? s.title[0] : ''; $('t2').textContent = s.title ? s.title[1] || '' : ''
+  $('title').style.top = px(s.kind === 'end' ? (PORTRAIT ? 330 : 110) : (PORTRAIT ? 330 : 150)); $('t1').style.fontSize = px(PORTRAIT ? 120 : 112); $('t2').style.fontSize = px(PORTRAIT ? 44 : 40)
+  const tl = (s.title && PORTRAIT && s.titlePortrait) || s.title
+  $('t1').textContent = tl ? tl[0] : ''; $('t2').textContent = tl ? tl[1] || '' : ''; $('t3').textContent = tl ? tl[2] || '' : ''
+  $('t3').style.fontSize = px(PORTRAIT ? 42 : 40); $('t2').style.whiteSpace = $('t3').style.whiteSpace = 'pre-line'
+  if (PORTRAIT && s.kind === 'end') { $('t1').style.fontSize = px(96); $('t2').style.fontSize = px(36) }
   $('title').style.opacity = s.title ? fade(t, s) : 0
   const lo = $('lower'); lo.style.fontSize = px(PORTRAIT ? 36 : 30); $('lowerText').textContent = s.lower || ''
-  Object.assign(lo.style, PORTRAIT ? {left: px(60), top: px(270)} : {left: px(80), top: px(70)}); lo.style.opacity = s.lower ? fade(t, s) : 0
-  const no = $('note'); no.textContent = s.note || ''; no.style.fontSize = px(PORTRAIT ? 30 : 24)
-  Object.assign(no.style, PORTRAIT ? {left: px(60), right: px(60), top: px(1430), textAlign: 'center'} : {left: px(80), bottom: px(36)}); no.style.opacity = s.note ? fade(t, s) : 0
+  Object.assign(lo.style, PORTRAIT ? {left: px(60), top: px(255)} : {left: px(80), top: px(70)}); lo.style.opacity = s.lower ? fade(t, s) : 0
+  // the notes: the video's own (SPEC.disclaimer: "For learning anatomy only; not medical advice.") and, whenever the knee
+  // is on screen, the atlas credit (SPEC.credit); a shot can add its own (s.note). Small but legible, in every shape.
+  const notes = [s.note, SPEC.disclaimer, SPEC.credit].filter(Boolean), no = $('note'); no.textContent = [...new Set(notes)].join('\n')
+  no.style.whiteSpace = 'pre-line'; no.style.fontSize = px(PORTRAIT ? 30 : 24)
+  Object.assign(no.style, PORTRAIT ? {left: px(60), right: px(60), bottom: px(405), top: '', textAlign: 'center'} : {left: px(80), bottom: px(28), top: ''}); no.style.opacity = notes.length ? Math.min(1, ease((t - SPEC.shots[0].from) / .4)) : 0
   const mk = $('mark'); mk.style.fontSize = px(PORTRAIT ? 52 : 40); Object.assign(mk.style, PORTRAIT ? {right: px(60), top: px(260)} : {right: px(70), top: px(56)})
   mk.style.opacity = s.mark ? fade(t, s) : 0
   const c = (SPEC.captions || []).find(c => t >= c.from && t < c.to), cap = $('cap')
   cap.textContent = c ? c.text : ''; cap.style.fontSize = px(PORTRAIT ? 50 : 44); cap.style.maxWidth = px(PORTRAIT ? 940 : 1500)
   // 9:16: clear of the top 250 px and the bottom 400 px (the brief, section 4)
-  Object.assign(cap.style, PORTRAIT ? {bottom: px(430), top: ''} : {bottom: px(84), top: ''}); cap.style.opacity = c ? Math.min(ease((t - c.from) / .15), ease((c.to - t) / .15)) : 0
+  Object.assign(cap.style, PORTRAIT ? {bottom: px(520), top: ''} : {bottom: px(110), top: ''}); cap.style.opacity = c ? Math.min(ease((t - c.from) / .15), ease((c.to - t) / .15)) : 0
 }
 
 // ---- one frame

@@ -8,18 +8,19 @@ html,body{margin:0;background:var(--bg);overflow:hidden;font-family:Inter,sans-s
 #stage{position:relative}
 canvas{display:block}
 .ov{position:absolute;inset:0;pointer-events:none}
-.title{position:absolute;left:0;right:0;text-align:center;opacity:0}
+.title{position:absolute;left:0;right:0;padding:0 70px;text-align:center;opacity:0}
 .title h1{margin:0;font-weight:700;letter-spacing:-.02em;color:var(--text)}
-.title p{margin:.35em 0 0;color:var(--accent);font-weight:500}
+.title p{margin:.35em 0 0;color:var(--accent);font-weight:500;overflow-wrap:anywhere}
+.title p.t3{color:var(--text);font-weight:600}
 .lower{position:absolute;display:flex;align-items:center;gap:.6em;background:rgba(16,30,35,.92);border:1px solid rgba(144,230,211,.35);border-radius:999px;padding:.45em 1.1em .45em .8em;font-weight:600;opacity:0}
 .lower i{width:.6em;height:.6em;border-radius:50%;background:var(--warm);display:inline-block}
 .cap{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;text-align:center;font-weight:600;line-height:1.25;background:rgba(10,19,23,.82);border-radius:.4em;padding:.3em .7em;opacity:0;white-space:pre-line}
-.note{position:absolute;color:var(--muted);font-weight:500;opacity:0}
+.note{position:absolute;color:var(--muted);font-weight:500;opacity:0;line-height:1.35}
 .mark{position:absolute;display:flex;align-items:center;gap:.5em;font-weight:700;color:var(--text);opacity:0}
 .mark b{color:var(--accent)}
 </style></head>
 <body><div id="stage"><div class="ov">
-<div class="title" id="title"><h1 id="t1"></h1><p id="t2"></p></div>
+<div class="title" id="title"><h1 id="t1"></h1><p id="t2"></p><p id="t3" class="t3"></p></div>
 <div class="lower" id="lower"><i></i><span id="lowerText"></span></div>
 <div class="note" id="note"></div>
 <div class="mark" id="mark"><span>Knee <b>VR</b></span></div>

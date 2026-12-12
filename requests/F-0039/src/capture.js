@@ -15,7 +15,7 @@ const [, , takePath, out] = process.argv, take = JSON.parse(fs.readFileSync(take
   await p.evaluate(() => __vt.start())
   async function act(a, k) {
     if (a.do === 'click') return p.locator(a.sel).first().click({ force: true })
-    if (a.do === 'select') return p.locator(a.sel).first().selectOption(a.value)
+    if (a.do === 'select') return p.evaluate(([s, v]) => { const e = document.querySelector(s); e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })) }, [a.sel, a.value])
     if (a.do === 'range') { const v = Math.round(a.from + (a.to - a.from) * k); return p.evaluate(([s, v]) => { const e = document.querySelector(s); e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })) }, [a.sel, v]) }
     if (a.do === 'drag') { const bb = await p.locator(a.sel).first().boundingBox(), x0 = bb.x + bb.width * (a.x ?? .5), y0 = bb.y + bb.height * (a.y ?? .5)
       if (k === 0) { await p.mouse.move(x0, y0); return p.mouse.down() }

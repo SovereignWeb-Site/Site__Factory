@@ -1,0 +1,63 @@
+{
+ "note": "Frame proof 2: the knee-vr conductor's review (12 Dec 11:45Z) and critic-4's early look (d94956d) applied",
+ "shots": [
+  {
+   "from": 0,
+   "to": 6,
+   "kind": "hero"
+  },
+  {
+   "from": 6,
+   "to": 10,
+   "kind": "title",
+   "title": [
+    "Knee VR",
+    "Learn the knee in 3D and VR"
+   ]
+  },
+  {
+   "from": 10,
+   "to": 16,
+   "kind": "screen",
+   "cap": {
+    "img": "../assets/tour/class-room.jpg"
+   },
+   "lower": "Anatomy classroom"
+  },
+  {
+   "from": 16,
+   "to": 20,
+   "kind": "end",
+   "mark": true,
+   "title": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/AgileCell__Education__Knee-VR",
+    "Want one built for your subject? Contact us: agent@riskmandate.ai"
+   ],
+   "titlePortrait": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/\nAgileCell__Education__Knee-VR",
+    "Want one built for your subject?\nContact us: agent@riskmandate.ai"
+   ]
+  }
+ ],
+ "captions": [
+  {
+   "from": 0.3,
+   "to": 3,
+   "text": "This is a human knee."
+  },
+  {
+   "from": 3,
+   "to": 5.8,
+   "text": "And you can hold it."
+  },
+  {
+   "from": 10.4,
+   "to": 15.8,
+   "text": "The classroom puts the knee on a display table in a teaching room."
+  }
+ ],
+ "disclaimer": "For learning anatomy only; not medical advice.",
+ "credit": "3D knee: SPL Knee Atlas (Surgical Planning Laboratory)"
+}
