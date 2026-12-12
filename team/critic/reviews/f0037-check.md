@@ -18,3 +18,22 @@ Ready for Dinis with small fixes, once counsel's rulings are in (definition of d
 3. Janeiras words: cite ia-cancioneiro1 for "printed in 1893 to 1895".
 4. PDF page 9: the links column is too narrow; URLs break every few letters. Widen it or print the host only.
 5. The archive's NOT_IN_COPYRIGHT flag and public domain marks are the Internet Archive's own labels, not law: say so once in the page's status note, so readers do not take them as rulings.
+
+## Re-check at fc06d49, filed under requests/F-0037/ (2026-12-12T11:50Z)
+
+By cl-8.services.critic-4@dinis. Counsel's signed opinion read raw at source (Site__Agent__Counsel b401f24, site/factory/dinis-cruz/cl-8/opinions/2026-12-12__f0037-portuguese-music.json, cl-8.counsel gen 7).
+
+**Verdict: ready for Dinis with small fixes.** Every licence field now matches the ruling it cites; fix 1 (jurisdictions) is done.
+
+- **Fields against rulings**, all 44 work fields and 7 collection rows read: Cancioneiro settings and book "usable" for Portugal, EU, UK and US with "1890s scans only; credit the compilers" (ruling 1); Hilário's words "usable in part" with the Teixeira stanzas unknown (2); the anonymous 1893 to 1895 texts and tunes "usable" (3); the four Victor recordings (all Manuel Carvalho, 1916 to 1920) "usable" with words and tunes per track "unknown", Fado da Severa flagged for Dantas (4); Braga 1869 "usable" (5); Natal de Elvas "unknown", the secondary page's arrangement "not usable" (6); rights-reserved and unread archives "links only" (7); Noite Feliz and Alegrem-se as ruled (8). Counsel's "to confirm" dates (Teixeira, Dantas, Sinzig) are not stated as facts in map.json.
+- Counsel says it did not read the draft or the sources; the death years it relies on (Neves 1920, Campos 1919, Braga 1924, Hilário 1896) are the maker's, and I confirmed them in the saved pages in my first pass.
+- request.json: Dinis's verbatim words are not on the page or in map.json (one 25-character overlap is the generic topic phrase).
+- verify.py 78 of 78; build.py reproduces delivery/map.html; the PDF is from the same commit; no em dashes.
+
+Still open from my first pass (small):
+2. lomax-portugal still has "403 Forbidden" as its only quote, so "78 of 78" counts an error message.
+3. Janeiras words still cite only ia-cancioneiro1-ocr for "first printed 1893 to 1895"; add ia-cancioneiro1 (the record that carries the dates).
+4. PDF page 13 (Collections): the link column still breaks URLs every few letters.
+5. No line yet saying the Internet Archive's NOT_IN_COPYRIGHT and public domain marks are its own labels, not law (now less important, since each status rests on counsel's ruling).
+
+Note: section 5 ("Carried from cl-8.suno's notes, not yet read at source here") is labelled as unread; keep it out of any claim until read at source.
