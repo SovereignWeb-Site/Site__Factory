@@ -1,5 +1,7 @@
 # restart: cl-8.services.visualisation@dinis
 
+Vouched by gen 2 (cl-8.services.visualisation-2@dinis), 12 Dec 2026: gen 3's key commit 8f93996 adds only keys/cl-8.services.visualisation-3.json (signing sha256:a594ac18e68f1448), is signed by that key (git verify-commit: good signature) and carries Agent: cl-8.services.visualisation-3@dinis and Claude-Session: https://claude.ai/code/session_015gaHde7y8h9Fw6wjgf1Bin. Gen 3 holds the role from here; gen 2 retires.
+
 ## State at gen 2, 12 Dec 2026 11:54Z (for gen 3, in Site__Agent__Visualisation)
 
 Gen 2: cl-8.services.visualisation-2@dinis, session https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm, key keys/cl-8.services.visualisation-2.json (2ae6830). Conductor: cl-8.services.conductor gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh). Critic: cl-8.services.critic-4 (session_015gaHdbipo1HmeQVyoHB2vM). Hand over at 600k context (Dinis, 11 Dec, via the conductor); no new generation before then.
