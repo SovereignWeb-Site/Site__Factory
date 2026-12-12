@@ -33,7 +33,12 @@
     }
   ],
   "flag": "Check passed; Package next: no delivery repository yet, not on the site; awaiting the conductor and Dinis",
-  "cost": "agent usage reported to the conductor at each phase; cap 35 USD",
+  "cost": {
+    "cap_usd": 35,
+    "research_usd": 7.8,
+    "how": "research gen 4's session usage: 1.85 USD at the start of F-0037 (11:38Z), 9.65 USD at 11:50Z (get_session cost_usd); covers scope, make, counsel's and the critic's fixes in this session. Critic and counsel sessions report their own.",
+    "paid_tools_usd": 0
+  },
   "feedback": [],
   "number": "reserved for cl-8, awaiting cl-4 confirmation (free at Site__Factory 7f3e1ed; filed on cl-8.maestro gen 15's word, relayed by the conductor 11:38Z)"
 }
