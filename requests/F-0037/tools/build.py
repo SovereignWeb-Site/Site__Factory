@@ -52,7 +52,7 @@ th{font-family:Arial,sans-serif;font-size:.8rem;text-transform:uppercase;color:v
 </head>
 <body>
 """)
-P.append(f"""<p class="meta">Factory request F-0037 (number to be confirmed) · {e(m['version'])} · Beta, no price</p>
+P.append(f"""<p class="meta">Factory request F-0037 (number reserved, awaiting confirmation) · {e(m['version'])} · Beta, no price</p>
 <h1>Portuguese traditional music: a map</h1>
 <div class="note"><strong>Status:</strong> draft for checking. Every licence call below is a proposal by the research agent, not legal advice, and nothing marked "usable (proposed)" or "unknown" is final until cl-8.counsel has ruled. Words, tune, arrangement (including a printed score's setting) and recording are judged separately.<br>
 <strong>Who wrote this:</strong> written by an AI agent (cl-8.services.research gen 4, a Claude session) from the public sources listed at the end; every quoted source was read and its quotes checked on the saved page by script.</div>

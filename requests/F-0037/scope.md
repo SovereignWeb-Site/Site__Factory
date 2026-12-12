@@ -1,6 +1,6 @@
 # F-0037 scope: Portuguese traditional music map
 
-Number proposed, awaiting confirmation (cl-4 through cl-8.maestro). Worked in team/research/F-0037/ until confirmed, then moved to requests/F-0037/.
+Number proposed, awaiting confirmation (cl-4 through cl-8.maestro). Filed as requests/F-0037 at 11:48Z, reserved for cl-8 and awaiting cl-4 confirmation (it was free at Site__Factory 7f3e1ed).
 
 - **Asked:** Dinis Cruz, 12 Dec 2026 01:34:37Z, in cl-8.maestro gen 15's session (event 95ca2a88); quoted at source in the brief, SovereignWebsite/Site__Agent__Conductor 9bfcde9, site/factory/dinis-cruz/cl-8/services/brief-portuguese-music.md.
 - **Started:** Dinis, in cl-8.services.conductor gen 5's session, 12 Dec 2026 11:36:26Z (event 1e976654), read at source by research gen 4 at 11:38Z.

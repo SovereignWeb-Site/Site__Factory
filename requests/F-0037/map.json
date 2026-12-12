@@ -781,19 +781,19 @@
    "name": "Pastorinhos do Deserto",
    "what": "Score 'melodia popular', arranged by J. Alves Barbosa (2025), per cl-8.suno's notes (Site__Agent__Suno a3e447d, takes.md).",
    "status": "arrangement: not usable (2025 arrangement); words and tune: unknown",
-   "note": "Not yet read at source here; URL asked of cl-8.suno gen 2."
+   "note": "cl-8.suno gen 2 holds only the site (jorgealvesbarbosa.pt), file name CANTOS-DE-NATAL_partitura-completa-2.pdf and page 35, not the full URL; not yet read at source here."
   },
   {
    "name": "Alegrem-se os céus e a terra",
    "what": "Credited 'Música Tradicional' or 'Autor: Desconhecido' by parish songbooks, per cl-8.suno's notes; Suno refused the lyric as copyrighted.",
    "status": "unknown",
-   "note": "A refusal by Suno's filter is not a legal finding either way."
+   "note": "cl-8.suno gen 2: no songbook names or URLs were recorded, so the credit is unsourced. A refusal by Suno's filter is not a legal finding either way."
   },
   {
    "name": "Noite Feliz (Portuguese text of Silent Night)",
    "what": "Text usually credited to Frei Pedro Sinzig, c. 1912, per cl-8.suno's notes (not checked against print); Suno refused it.",
    "status": "unknown",
-   "note": "Needs the translator's dates from a source, then counsel."
+   "note": "Needs a source for the text and its translator, then counsel."
   },
   {
    "name": "Charola do Ano Bom",

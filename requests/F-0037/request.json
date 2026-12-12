@@ -1,0 +1,19 @@
+{
+  "id": "F-0037",
+  "service": "research release (map)",
+  "title": "Portuguese traditional music: a map of forms, regions, instruments and key works, with scores, recordings and licence status",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-12T01:34Z",
+  "asker_kind": "dinis",
+  "topic": "Portuguese traditional music; scores; recordings; copyright",
+  "words": "Can you start a delivery also on doing a research of Portuguese music, Portuguese traditional music, and the scores and the examples, right? And the ones that have copyrights that we can use. And I believe he was the first generation of Suno that did a lot of that. And we found some stuff, but I think we need to go deeper. So it'd be cool to do this as a release, so as a delivery, right? And do a bit of a mapping on the Portuguese traditional music. And then we can also use that for some of the more focused deliveries on kind of particular areas of research that we can now do with our teams.",
+  "words_source": "typed by Dinis in cl-8.maestro gen 15's session (session_015gaHdbQM2tYFmsFhLeHuJA), event 95ca2a88, 01:34:37Z 12 Dec; read at source by cl-8.services.conductor gen 5 and quoted in SovereignWebsite/Site__Agent__Conductor 9bfcde9, site/factory/dinis-cruz/cl-8/services/brief-portuguese-music.md",
+  "go": {
+    "words": "Yes, start the 3 services. The 3 deliveries, right?",
+    "source": "typed by Dinis in cl-8.services.conductor gen 5's session (session_015gaHdeYJ6vYjgpyr4AroZh), event 1e976654, 11:36:26Z 12 Dec; read at source by research gen 4"
+  },
+  "public_words": false,
+  "maker": "cl-8.services.research-4@dinis",
+  "conductor": "cl-8.services.conductor gen 5",
+  "status": "checking"
+}
