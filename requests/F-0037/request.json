@@ -15,5 +15,5 @@
   "public_words": false,
   "maker": "cl-8.services.research-4@dinis",
   "conductor": "cl-8.services.conductor gen 5",
-  "status": "checking"
+  "status": "checked"
 }

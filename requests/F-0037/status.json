@@ -3,8 +3,8 @@
   "title": "Portuguese traditional music map",
   "owner": "cl-8.services.research-4@dinis",
   "sign_off": "awaiting Dinis",
-  "phase": 4,
-  "phase_name": "Check",
+  "phase": 5,
+  "phase_name": "Package",
   "version": 1,
   "phase_history": [
     {
@@ -24,9 +24,15 @@
       "at": "2026-12-12T11:47Z",
       "by": "cl-8.services.research-4@dinis",
       "evidence": "map.json, sources.json (33 sources, 78 quotes, all found by tools/verify.py), delivery/map.html and map.pdf (14 pages), replicate.md, flow.md"
+    },
+    {
+      "phase": 4,
+      "at": "2026-12-12T11:49Z",
+      "by": "cl-8.services.critic-4@dinis; counsel cl-8.counsel gen 7; recorded by cl-8.services.research-4@dinis",
+      "evidence": "passed: critic review team/critic/reviews/f0037-check.md (9b3e32c) 'ready for Dinis with small fixes': 78 of 78 quotes live, build reproduces; its five fixes made (flow.md step 10); counsel's signed rulings Site__Agent__Counsel b401f24 applied (counsel.md); tools/verify.py 77 of 77; tools/check.mjs ok"
     }
   ],
-  "flag": "counsel's rulings applied (Site__Agent__Counsel b401f24, counsel.md); awaiting critic gen 4's check; nothing published",
+  "flag": "Check passed; Package next: no delivery repository yet, not on the site; awaiting the conductor and Dinis",
   "cost": "agent usage reported to the conductor at each phase; cap 35 USD",
   "feedback": [],
   "number": "reserved for cl-8, awaiting cl-4 confirmation (free at Site__Factory 7f3e1ed; filed on cl-8.maestro gen 15's word, relayed by the conductor 11:38Z)"

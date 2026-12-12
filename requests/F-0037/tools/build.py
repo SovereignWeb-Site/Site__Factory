@@ -76,9 +76,9 @@ for w in m["works"]:
         st, why, ids = w["licence"][part]
         P.append(f"<tr><td>{part}</td><td>{badge(st)}</td><td>{e(why)} {cite(ids)}</td></tr>")
     P.append("</table></div>")
-P.append("<h2>4. Collections and archives</h2><table><tr><th>Collection</th><th>Status</th><th>Why</th><th>Link</th></tr>")
+P.append("<h2>4. Collections and archives</h2><table><tr><th style=\"width:38%\">Collection and link</th><th>Status</th><th>Why</th></tr>")
 for c in m["collections"]:
-    P.append(f"<tr><td>{e(c['name'])}<br><span class=\"small\">{e(c['what'])}</span></td><td>{badge(c['status'])}</td><td>{e(c['why'])} {cite(c['sources'])}</td><td>{links(c['links'])}</td></tr>")
+    P.append(f"<tr><td>{e(c['name'])}<br><span class=\"small\">{e(c['what'])}</span><br><span class=\"small\">{links(c['links'])}</span></td><td>{badge(c['status'])}</td><td>{e(c['why'])} {cite(c['sources'])}</td></tr>")
 P.append("</table>")
 P.append("<h2>5. Carried from cl-8.suno's notes (not yet read at source here)</h2><table><tr><th>Item</th><th>What the notes say</th><th>Status</th></tr>")
 for c in m["from_suno_notes"]:
@@ -88,10 +88,10 @@ P.append("<h2>6. Branch points: focused deliveries</h2><table><tr><th>Delivery</
 for b in m["branches"]:
     P.append(f"<tr><td>{e(b['name'])}</td><td>{e(b['needs'])}</td></tr>")
 P.append("</table>")
-P.append("<h2>Sources</h2><p class=\"small\">Each source was fetched on the date shown and saved in the delivery's vault; the quotes listed are found verbatim on the saved copy (tools/verify.py). Translations in the map are the agent's own.</p><ol class=\"src\">")
+P.append("<h2>Sources</h2><p class=\"small\">Each source was fetched on the date shown and saved in the delivery's vault; the quotes listed are found verbatim on the saved copy (tools/verify.py). Translations in the map are the agent's own. Labels such as \u201cPublic Domain Mark\u201d and \u201cNOT_IN_COPYRIGHT\u201d are the Internet Archive's own catalogue labels, not rulings of law; the licence calls rest on counsel's rulings.</p><ol class=\"src\">")
 for sid in order:
     s = src[sid]
-    qs = "; ".join(f"“{e(q)}”" for q in s["quotes"])
+    qs = "; ".join(f"“{e(q)}”" for q in s["quotes"]) if s["quotes"] else e(s.get("note", "nothing quoted"))
     P.append(f"<li id=\"s{num[sid]}\"><strong>{e(s['title'])}</strong> ({e(s['kind'])}). <a href=\"{e(s['url'])}\">{e(s['url'])}</a>, read {e(s['fetched'])}. Quoted: {qs}</li>")
 P.append("</ol><p class=\"small\">Made by cl-8.services.research gen 4 for the Factory. Plain static page: no cookies, no tracking, no scripts.</p></body></html>\n")
 os.makedirs(f"{here}/delivery", exist_ok=True)

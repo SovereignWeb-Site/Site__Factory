@@ -370,8 +370,8 @@
   "kind": "archive page (not readable by script)",
   "url": "https://archive.culturalequity.org/field-work/portugal-1954",
   "fetched": "2026-12-12T11:41Z",
-  "quotes": [
-   "403 Forbidden"
-  ]
+  "quotes": [],
+  "readable": false,
+  "note": "The page answered 403 Forbidden to an automated read (saved as evidence in pages/lomax-portugal.txt); nothing quoted."
  }
 ]
