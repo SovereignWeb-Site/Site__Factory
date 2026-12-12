@@ -16,7 +16,7 @@ Run: serve the cell's `site/` folder with this `frame/` folder linked in as `f00
 
 `scripts/v1.txt`, `v1v.txt`, `v2.txt`, `v3.txt`, `v3v.txt`: one block per shot, `[shot | seconds]` then the narration (the format `timeline.py` reads, as in F-0014). V1 and V2 keep the brief's draft narration word for word (V1's last line from posts.md); V3 is new, written from the brief's section 10 facts; the 9:16 cuts reuse the masters' sentences. Facts checked in the site's code (each file's header says where). Lengths: V1 336 words, 175 s; V1v 126 words, 62 s; V2 83 words, 45 s; V3 302 words, 167 s (ChatGPT's timeline slot kept empty); V3v 118 words, 66 s. Narration characters: 5,243 in all, or about 3,970 if the cuts reuse the masters' audio. For Dinis's sign-off through cl-8.services.conductor; then cl-8.elevenlabs gives its exact quote.
 
-## Proof 2 (12 Dec, about 12:10Z)
+## Proof 2 (12 Dec, 11:53Z)
 
 `specs/proof2.json`, `proof/proof2-*`: the knee-vr conductor's review (11:45Z) and critic-4's early look (d94956d, team/critic/reviews/f0039-early-look.md) applied: the end card in the agreed three lines (docs/video/posts.md); a persistent "3D knee: SPL Knee Atlas (Surgical Planning Laboratory)" line whenever the knee is on screen, and "For learning anatomy only; not medical advice." in every shot (spec fields `credit` and `disclaimer`), 24 px in 16:9 and 30 px in 9:16; in 9:16 a larger knee and capture, captions in the lower third above the bottom 400 px, the end card wrapped with margins; headroom for the 16:9 opening knee. Open: the end card's "open source" needs a licence in the cell's repository (critic-4: none at cb4ef62); Dinis's call, through the conductor.
 
