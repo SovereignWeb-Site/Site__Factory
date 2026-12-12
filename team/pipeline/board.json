@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-11T23:37Z",
+  "updated": "2026-12-12T00:01Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -2062,7 +2062,7 @@
       "cracks": false,
       "made": "Package live at https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ (577a30e), vault rendered in CI; text only in Git.",
       "missing": "Dinis's sign-off.",
-      "next": "the maker finishes external review round 1 (part 2); then Dinis signs off the final commit",
+      "next": "two follow-ups land (review files into the vault, Our view text); then Dinis signs off the final commit (current cb6c414)",
       "next_who": "the maker",
       "needs_dinis": "sign-off once the maker sends the final commit (held)",
       "phase": 6,
