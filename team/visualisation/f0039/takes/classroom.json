@@ -1,0 +1,13 @@
+{"note": "V1 shots 4 to 7 (classroom: rotate, posterior view, layers and the medial meniscus, exploded, flexion, VR setup)",
+ "page": "classroom/index.html", "w": 1280, "h": 800, "secs": 33, "settle": 5000,
+ "actions": [
+  {"at": 0.2, "do": "drag", "sel": "canvas", "dx": 420, "dur": 3.2},
+  {"at": 4.5, "do": "select", "sel": "#roomView", "value": "posterior"},
+  {"at": 8.5, "do": "click", "sel": "#layersButton"},
+  {"at": 10, "do": "select", "sel": "#partSelect", "value": "medial"},
+  {"at": 16, "do": "click", "sel": "#closePart"},
+  {"at": 16.5, "do": "click", "sel": "#exploded"},
+  {"at": 20.5, "do": "click", "sel": "#intact"},
+  {"at": 21.5, "do": "range", "sel": "#flexion", "from": 0, "to": 70, "dur": 4},
+  {"at": 28, "do": "click", "sel": "#vr"}
+ ]}
