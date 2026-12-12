@@ -64,9 +64,15 @@
       "at": "2026-12-12T00:39Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "final pins from the maker: delivery dev 2b0c06f (checked at source), vault head obj-cas-imm-e3a827045fed (checked in vault/manifest.json), signed manifest AgileCell__News__Newsroom 6d49579 (758 files); follow-ups in (review records in vault reviews/; Our view with its author's approved lines). Sign-off unheld, on 2b0c06f"
+    },
+    {
+      "state": "awaiting sign-off",
+      "at": "2026-12-12T01:11Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "superseding final pins: delivery dev 2a8e393 (adds the plain copy at plain/, on Dinis's yes of 12 Dec as relayed by the newsroom), vault head obj-cas-imm-1d0cd084cb58, signed manifest cell e5416af (758 files); delivery commit and vault head checked at source; sign-off on 2a8e393"
     }
   ],
-  "updated": "2026-12-12T00:39Z",
+  "updated": "2026-12-12T01:11Z",
   "phase": 6,
   "phase_name": "Sign-off",
   "version": "v1",
@@ -109,7 +115,7 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "Dinis's sign-off on 2b0c06f, read at source",
+  "waiting_on": "Dinis's sign-off on 2a8e393, read at source",
   "flag": "",
   "repository": "SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027"
 }
