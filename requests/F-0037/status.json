@@ -29,7 +29,7 @@
       "phase": 4,
       "at": "2026-12-12T11:49Z",
       "by": "cl-8.services.critic-4@dinis; counsel cl-8.counsel gen 7; recorded by cl-8.services.research-4@dinis",
-      "evidence": "passed: critic review team/critic/reviews/f0037-check.md (9b3e32c) 'ready for Dinis with small fixes': 78 of 78 quotes live, build reproduces; its five fixes made (flow.md step 10); counsel's signed rulings Site__Agent__Counsel b401f24 applied (counsel.md); tools/verify.py 77 of 77; tools/check.mjs ok"
+      "evidence": "passed: critic review team/critic/reviews/f0037-check.md (9b3e32c) 'ready for Dinis with small fixes': 78 of 78 quotes live, build reproduces; its five fixes made (flow.md step 10); counsel's signed rulings Site__Agent__Counsel b401f24 applied (counsel.md); tools/verify.py 77 of 77; tools/check.mjs ok; critic confirmed bbe8276 in e98eace: 'all five fixes in; Check passed, ready for Dinis'"
     }
   ],
   "flag": "Check passed; Package next: no delivery repository yet, not on the site; awaiting the conductor and Dinis",
