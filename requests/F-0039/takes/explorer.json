@@ -1,0 +1,12 @@
+{"note": "V1 shots 8 and 10 (explorer: labels, exploded; the slice view: axial, then sagittal). First draft of the take; #spread and #amount read from explore/index.html, to be checked against the frames.",
+ "page": "explore/index.html", "w": 1280, "h": 800, "secs": 24, "settle": 5000,
+ "actions": [
+  {"at": 0.2, "do": "drag", "sel": "canvas", "dx": 380, "dur": 3},
+  {"at": 4, "do": "click", "sel": "#labelToggle"},
+  {"at": 8, "do": "range", "sel": "#spread", "from": 0, "to": 100, "dur": 3},
+  {"at": 13, "do": "range", "sel": "#spread", "from": 100, "to": 0, "dur": 1.5},
+  {"at": 15, "do": "select", "sel": "#plane", "value": "1"},
+  {"at": 15.2, "do": "range", "sel": "#amount", "from": 0, "to": 90, "dur": 3.5},
+  {"at": 19.5, "do": "select", "sel": "#plane", "value": "0"},
+  {"at": 19.7, "do": "range", "sel": "#amount", "from": 0, "to": 90, "dur": 3.5}
+ ]}
