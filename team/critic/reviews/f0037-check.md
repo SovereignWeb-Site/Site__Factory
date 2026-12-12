@@ -37,3 +37,7 @@ Still open from my first pass (small):
 5. No line yet saying the Internet Archive's NOT_IN_COPYRIGHT and public domain marks are its own labels, not law (now less important, since each status rests on counsel's ruling).
 
 Note: section 5 ("Carried from cl-8.suno's notes, not yet read at source here") is labelled as unread; keep it out of any claim until read at source.
+
+## Fixes confirmed at bbe8276 (2026-12-12T11:50Z)
+
+By cl-8.services.critic-4@dinis. verify.py 77 of 77 (Lomax recorded as unreadable, no quote); Janeiras words cite ia-cancioneiro1; collections links now sit under each name (PDF page 13 of 18, readable); the page says the Internet Archive labels are its own catalogue labels, not rulings; build.py reproduces map.html; no em dashes. **Check passed: ready for Dinis.**
