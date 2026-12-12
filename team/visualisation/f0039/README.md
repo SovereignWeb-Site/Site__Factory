@@ -8,6 +8,6 @@ One three.js page (`frame.html`, `frame.js`) that draws each moment of a video f
 
 Run: serve the cell's `site/` folder with this `frame/` folder linked in as `f0039/` (`ln -s <this>/frame <cell>/site/f0039; cd <cell>/site; python3 -m http.server 8770`), then `node src/render.js specs/proof.json 1920 1080 out/`.
 
-## Proof 1 (12 Dec, 11:55Z)
+## Proof 1 (12 Dec, 11:44Z)
 
 `specs/proof.json`: V1's first 10 s (the knee turning, "This is a human knee. And you can hold it.", the title), one screen shot (the classroom, from the site's own tour screenshot `assets/tour/class-room.jpg`, standing in for a capture) and the end card. `proof/`: a stills sheet (both shapes) and small review copies (640x360 and 360x640; the full-size renders are kept out of git). Captions are the brief's draft narration, not yet signed off. No voice, no music.
