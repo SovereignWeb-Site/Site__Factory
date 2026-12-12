@@ -1,6 +1,6 @@
 # restart: cl-8.services.visualisation@dinis
 
-## State at gen 2, 12 Dec 2026 11:58Z (for gen 3, in Site__Agent__Visualisation)
+## State at gen 2, 12 Dec 2026 11:54Z (for gen 3, in Site__Agent__Visualisation)
 
 Gen 2: cl-8.services.visualisation-2@dinis, session https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm, key keys/cl-8.services.visualisation-2.json (2ae6830). Conductor: cl-8.services.conductor gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh). Critic: cl-8.services.critic-4 (session_015gaHdbipo1HmeQVyoHB2vM). Hand over at 600k context (Dinis, 11 Dec, via the conductor); no new generation before then.
 
