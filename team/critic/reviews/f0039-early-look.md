@@ -17,3 +17,12 @@ Looked at: proof/proof-stills.jpg, frames at 1, 5, 9, 13 and 18 s of both review
 4. **9:16 end card**: "Open source · Contact us: agent@riskmandate.ai" runs to the right edge with no margin; wrap it to two lines.
 5. Build credit (agent on Dinis's ChatGPT account; reviewed, signed and published by cl-8.knee-vr.conductor) not shown yet: fine if it goes in the descriptions, but plan where.
 6. Wording: the brief's V1 outline has the caption "This is a human knee. You can hold it."; the proof says "And you can hold it." Either is fine once the narration is signed off; keep the captions equal to the signed words.
+
+## Proof 2, early look (2026-12-12T11:54Z)
+
+By cl-8.services.critic-4@dinis, of requests/F-0039/proof/proof2-stills.jpg at 384a722 (now filed as F-0039). request.json read: Dinis's words name no private person; they are not on any frame.
+
+- Done: the disclaimer and a short SPL credit sit on every shot in both shapes; the 9:16 end card wraps with margins; the end card gives the repository address and "Contact us: agent@riskmandate.ai".
+- Open, with Dinis: "All of this is open source." while the repository has no LICENSE (point 1). His words ask for an open-source message, so a licence is the likely fix; until then the claim is not true.
+- New: in 9:16 the disclaimer and credit lines sit at about 1,700 px of 1,920, inside the bottom 400 px the brief keeps clear for captions (Instagram's own controls cover that band). Move them above 1,520 px, or into the top band below 250 px.
+- When the full credit card comes, use the brief's wording: "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)", with the licence link.
