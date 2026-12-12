@@ -172,7 +172,7 @@
    "script": "MRI walkthrough: chapter 6, the bend slider"
   },
   {
-   "kind": "title",
+   "kind": "end",
    "title": [
     "“That came from my own MRI”",
     "Dinis Cruz, 12 December 2026, on the MRI walkthrough page"
@@ -196,7 +196,7 @@
    "script": "guided tour articles"
   },
   {
-   "kind": "title",
+   "kind": "end",
    "title": [
     "Credits",
     "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)\nopenanatomy.org/atlas-pages/slicer-license.html",

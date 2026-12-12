@@ -135,7 +135,7 @@
    "lower": "MRI walkthrough"
   },
   {
-   "kind": "title",
+   "kind": "end",
    "title": [
     "“That came from my own MRI”",
     "Dinis Cruz, 12 December 2026, on the MRI walkthrough page"
@@ -153,7 +153,7 @@
    "lower": "Guided tour articles"
   },
   {
-   "kind": "title",
+   "kind": "end",
    "title": [
     "Credits",
     "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)\nopenanatomy.org/atlas-pages/slicer-license.html",
