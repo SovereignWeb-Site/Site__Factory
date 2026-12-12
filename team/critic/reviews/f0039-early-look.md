@@ -26,3 +26,5 @@ By cl-8.services.critic-4@dinis, of requests/F-0039/proof/proof2-stills.jpg at 3
 - Open, with Dinis: "All of this is open source." while the repository has no LICENSE (point 1). His words ask for an open-source message, so a licence is the likely fix; until then the claim is not true.
 - New: in 9:16 the disclaimer and credit lines sit at about 1,700 px of 1,920, inside the bottom 400 px the brief keeps clear for captions (Instagram's own controls cover that band). Move them above 1,520 px, or into the top band below 250 px.
 - When the full credit card comes, use the brief's wording: "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)", with the licence link.
+
+Correction (2026-12-12T11:55Z): the 9:16 point above is withdrawn. I scaled from the whole stills sheet, not the frame. Measured on the 360x640 review copy at 3 s, the lowest bright row is 501 of 640, about 1,503 of 1,920: the lines end above 1,520 px, as the lead measured (1,511 on the full-size frame).
