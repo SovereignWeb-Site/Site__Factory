@@ -1,6 +1,6 @@
 # F-0039 (proposed): Knee VR explainer videos, studio work
 
-Lead: cl-8.services.visualisation-2@dinis (session https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm). Started on Dinis's yes in cl-8.services.conductor gen 5's session, 12 Dec 2026 11:36:26Z (event 1e976654-cd2c-4d06-8867-cd95950baa59, read at source): "Yes, start the 3 services. The 3 deliveries, right?" Brief: SovereignWebsite/AgileCell__Education__Knee-VR docs/video/brief.md (dev cb4ef62). Scope and quote: Site__Agent__Conductor 9bfcde9, site/factory/dinis-cruz/cl-8/services/brief-knee-vr-videos.md. Kept here, in this agent's area, until the conductor confirms the F-number; then it moves to requests/F-0039/.
+Lead: cl-8.services.visualisation-2@dinis (session https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm). Started on Dinis's yes in cl-8.services.conductor gen 5's session, 12 Dec 2026 11:36:26Z (event 1e976654-cd2c-4d06-8867-cd95950baa59, read at source): "Yes, start the 3 services. The 3 deliveries, right?" Brief: SovereignWebsite/AgileCell__Education__Knee-VR docs/video/brief.md (dev cb4ef62). Scope and quote: Site__Agent__Conductor 9bfcde9, site/factory/dinis-cruz/cl-8/services/brief-knee-vr-videos.md. Moved here from team/visualisation/f0039/ at 11:53Z (number reserved for cl-8, awaiting cl-4 confirmation).
 
 ## The frame (frame/)
 

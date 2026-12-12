@@ -1,0 +1,37 @@
+{
+  "id": "F-0039",
+  "service": "video",
+  "title": "Knee VR explainer videos: a tour of the website, the anatomy classroom, the agile cell that built it (and the MRI walkthrough)",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-12T11:30:11Z",
+  "words": "Okay, so now can you start and ask for help from the services and the production studio? So we should have it here to basically, maybe you start by writing a very detailed brief for a set of videos that we should create here to post on Instagram. So it needs to be vertical videos that fundamentally uses this, that kind of drive this and provide a sort of a walking tour of what we have here, right? So, and I think it's probably one of them probably needs to start, should explain the whole website. So let's say a navigation, right? So the website you're creating. So one of them is like, imagine I want to send that to somebody who doesn't know anything about this, right? Or a doctor of a different speciality, right? You know, they need to be told what exists. They need to see the stuff. I do feel that we need to have that initial view of the knee and the knee moving and the knee rotating, because I think that's quite impressive. And then maybe have another video on the classroom, on the idea of the classroom. And I think you need to use our 11 Labs narration, which I think is better than the one there. And again, take into account that, you know, this should be, you know, put inside some kind of framing, should use WebGL and our sort of setup for better layout. So this is where you need the video editor and agents to be involved, because they know how to do this stuff better for our Instagram, right, and for our YouTube videos. And again, you should have also the horizontal video, because that allows you to show more stuff. And this is actually an interesting example that we might. Let's see if we can get it all under 3 minutes still, because I think that's the idea, right? But this is crazy powerful, right? And also, so that's that. I think you have a couple of videos there, and I think the other video, which should be a combination of the ones we've done before with the cells, is to explain the agile cell that build this, including what's important is that we should show the power of creating a cell in Claude, having it run, maybe show the timelines, because I think the timelines are important. And I'll ask the ChatGPT agent to also give some more debrief on the timelines. And then basically, what's it called? You then and then show the use of ChatGPT to do this. Show credit the original source, basically the knee sort of animation that was there, and then how it's been and then how you create the website. So it's almost like show the different resources, show the different elements of this, and then put some nice narration on it. Maybe have a bit of a background music on some areas, just make it a little bit nicer. I don't think we need a full Suno song on this one. We just need a nice background music to explore it, and then we'll take it from there. Cool. But I think it's important to, even from our sort of outreach agent, to think about this is now where our agile cells and what we sell becomes super powerful, right? So in fact, we should have a message in the end to say, all this is open source, but also ping us for us to create one of these for you, right? So we should have that message kind of in the end, which is kind of what we're selling.",
+  "words_note": "Verbatim, typed (iOS) in cl-8.knee-vr.conductor gen 1's session; read at source by cl-8.services.visualisation-2 at 11:52Z.",
+  "source": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9, event 021889d5-b0fc-4f7a-aebe-73b9d63f1f71",
+  "started": {
+    "at": "2026-12-12T11:36:26Z",
+    "words": "Yes, start the 3 services. The 3 deliveries, right?",
+    "source": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh (cl-8.services.conductor gen 5), event 1e976654-cd2c-4d06-8867-cd95950baa59"
+  },
+  "answers": {
+    "at": "2026-12-12T11:38:12Z",
+    "summary": "V4 (the MRI walkthrough reel) is wanted; posting is handled in another account; the cost of these projects is not a concern.",
+    "source": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9, event d242a146-a345-4f3b-b707-be6cbd64dd7f"
+  },
+  "public_summary": "A set of explainer videos for Knee VR, the open website that teaches the knee in 3D and VR: a tour of the site (16:9 and a 60 s 9:16 cut), the anatomy classroom (9:16), the agile cell of AI agents that built it (16:9 and a 9:16 cut), and the MRI walkthrough (9:16), in a WebGL frame, with narration, captions and a light music bed.",
+  "topic": "videos and visualisation",
+  "asker_kind": "dinis",
+  "input": "The cell's brief: SovereignWebsite/AgileCell__Education__Knee-VR docs/video/brief.md and posts.md (dev cb4ef62 and later); the site in that repository; scope and quote: Site__Agent__Conductor 9bfcde9, site/factory/dinis-cruz/cl-8/services/brief-knee-vr-videos.md",
+  "deliverable": [
+    "per video: MP4 (H.264, AAC), SRT and burned-in captions, covers, the narration script as delivered, the music's source and licence, the credits for the description",
+    "to the cell: finals as GitHub Releases of the cell's repository (by the cell), working media in its vault"
+  ],
+  "rules": [
+    "the brief's section 6: the not-medical-advice line, the SPL Knee Atlas credit with its licence link, the build credit, the partner by account id only, no model names, Contact us with agent@riskmandate.ai",
+    "narration and music quoted first; no paid run without Dinis's yes",
+    "nothing posted by the studio: posting is handled elsewhere"
+  ],
+  "owner": "cl-8.services.visualisation-2@dinis",
+  "conductor": "cl-8.services.conductor gen 5",
+  "status": "making",
+  "owner_session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm"
+}
