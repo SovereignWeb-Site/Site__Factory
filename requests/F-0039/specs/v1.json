@@ -32,7 +32,7 @@
    "script": "home page: the three experiences"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/classroom/f%05d.jpg",
     "n": 990,
@@ -46,7 +46,7 @@
    "script": "classroom: rotate, posterior view"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/classroom/f%05d.jpg",
     "n": 990,
@@ -60,7 +60,7 @@
    "script": "classroom: layers, the medial meniscus card"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/classroom/f%05d.jpg",
     "n": 990,
@@ -74,7 +74,7 @@
    "script": "classroom: exploded, then flexion"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/classroom/f%05d.jpg",
     "n": 990,
@@ -88,7 +88,7 @@
    "script": "classroom: VR setup"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/explorer/f%05d.jpg",
     "n": 780,
@@ -102,7 +102,7 @@
    "script": "explorer: labels, layers, exploded"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/tour/f%05d.jpg",
     "n": 240,
@@ -116,7 +116,7 @@
    "script": "explorer: guided tour step 1 of 4"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/explorer/f%05d.jpg",
     "n": 780,
@@ -130,7 +130,7 @@
    "script": "explorer: slice view, axial then sagittal"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/mri/f%05d.jpg",
     "n": 1020,
@@ -144,7 +144,7 @@
    "script": "MRI walkthrough: chapter list"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/mri/f%05d.jpg",
     "n": 1020,
@@ -158,7 +158,7 @@
    "script": "MRI walkthrough: chapter 2 marker"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/mri/f%05d.jpg",
     "n": 1020,
@@ -200,7 +200,7 @@
    "title": [
     "Credits",
     "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)\nopenanatomy.org/atlas-pages/slicer-license.html",
-    "Built by an agent on Dinis's ChatGPT account;\nreviewed, signed and published by cl-8.knee-vr.conductor on Claude"
+    "Built by an agent on Dinis's ChatGPT account;\nreviewed, signed and published by cl-8.knee-vr.conductor on Claude\nNarration: ElevenLabs"
    ],
    "from": 157.0,
    "to": 166.0,

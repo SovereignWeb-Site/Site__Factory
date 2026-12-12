@@ -80,13 +80,14 @@ const meshes = await loadModel(knee)
 const box = new T.Box3().setFromObject(knee), size = box.getSize(new T.Vector3()), centre = box.getCenter(new T.Vector3())
 knee.position.sub(centre); const KH = size.y
 
-// ---- layouts: where the knee and the browser frame sit for each kind of shot, in each shape
+// ---- layouts (gen 3 added "wide": a capture that already shows the knee large, given the width, the side knee away): where the knee and the browser frame sit for each kind of shot, in each shape
 const L = PORTRAIT ? {
   hero:   {kx: 0, ky: 130, kh: 1050, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
   title:  {kx: 0, ky: -60, kh: 820, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
   screen: {kx: 0, ky: -150, kh: 480, bx: 0, by: 280, bs: .82, bo: 1, px: 0, py: -2600, ps: .58},
   end:    {kx: 0, ky: -200, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58},
   phone:  {kx: 0, ky: -1700, kh: 420, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: 120, ps: .66},
+  wide:   {kx: 0, ky: -1500, kh: 480, bx: 0, by: 280, bs: .82, bo: 1, px: 0, py: -2600, ps: .58},
   timeline: {kx: 0, ky: 330, kh: 640, bx: 0, by: -1400, bs: .8, bo: 0, px: 0, py: -2600, ps: .58}
 } : {
   hero:   {kx: 0, ky: -20, kh: 720, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58},
@@ -94,6 +95,7 @@ const L = PORTRAIT ? {
   screen: {kx: 690, ky: -20, kh: 600, bx: -230, by: 20, bs: .92, bo: 1, px: 0, py: -2600, ps: .58},
   end:    {kx: 0, ky: -220, kh: 420, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58},
   phone:  {kx: 560, ky: -20, kh: 560, bx: -1400, by: 0, bs: .92, bo: 0, px: -300, py: 0, ps: .52},
+  wide:   {kx: 0, ky: -1300, kh: 600, bx: 110, by: 0, bs: 1.0, bo: 1, px: 0, py: -2600, ps: .58},
   timeline: {kx: 0, ky: 170, kh: 480, bx: -1400, by: 0, bs: .92, bo: 0, px: 0, py: -2600, ps: .58}
 }
 const shotAt = t => SPEC.shots.find(s => t >= s.from && t < s.to) || SPEC.shots[SPEC.shots.length - 1]
@@ -152,7 +154,7 @@ window.__render = async t => {
   pose(meshes, kn.bend || 0, kn.spread || 0)
   browser.position.set(l.bx, l.by + Math.sin(t * .6) * 6, 0); browser.scale.setScalar(l.bs)
   browser.rotation.set(Math.sin(t * .4) * .012, PORTRAIT ? 0 : .10 + Math.sin(t * .3) * .015, 0)
-  browser.visible = l.bo > .01 || s.kind === 'screen'
+  browser.visible = l.bo > .01 || s.kind === 'screen' || s.kind === 'wide'
   phone.position.set(l.px, l.py + Math.sin(t * .6) * 6, 0); phone.scale.setScalar(l.ps); phone.rotation.set(0, Math.sin(t * .3) * .03, 0)
   phone.visible = l.py > -2400
   if (s.cap) { const c = s.cap, url = c.seq ? c.seq.replace('%05d', String(Math.min(c.n - 1, Math.floor((t - s.from) * (c.fps || 30)) + (c.start || 0))).padStart(5, '0')) : c.img

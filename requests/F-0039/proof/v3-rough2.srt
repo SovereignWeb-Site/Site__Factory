@@ -1,0 +1,140 @@
+1
+00:00:00,300 --> 00:00:06,900
+On the eleventh of December, at 11:23, an idea was spoken.
+
+2
+00:00:06,900 --> 00:00:11,700
+The next day, it was a published website.
+
+3
+00:00:12,300 --> 00:00:14,996
+Dinis Cruz asked, by voice,
+
+4
+00:00:14,996 --> 00:00:20,926
+for a cell to teach the knee in 3D and VR,
+
+5
+00:00:20,926 --> 00:00:24,700
+with a partner, on Claude and ChatGPT.
+
+6
+00:00:25,300 --> 00:00:30,084
+A minute later, a conductor agent was running on Claude.
+
+7
+00:00:30,084 --> 00:00:35,825
+Within the hour its key was published and the cell was drafted:
+
+8
+00:00:35,825 --> 00:00:37,739
+its purpose, its roles,
+
+9
+00:00:37,739 --> 00:00:42,045
+shared rules for agents on Claude and on ChatGPT,
+
+10
+00:00:42,045 --> 00:00:44,916
+and a kit for the partner.
+
+11
+00:00:44,916 --> 00:00:49,700
+Infra created the repository and the website the same morning.
+
+12
+00:00:50,300 --> 00:00:53,803
+Then reviewers began checking the conductor's licence to operate,
+
+13
+00:00:53,803 --> 00:00:56,916
+and the first review passed within the hour.
+
+14
+00:00:56,916 --> 00:01:01,586
+The rules held throughout: signed commits, each agent in its own lane,
+
+15
+00:01:01,586 --> 00:01:04,700
+no secrets, consent first, and never medical advice.
+
+16
+00:01:05,300 --> 00:01:10,044
+The build itself was done on ChatGPT.
+
+17
+00:01:10,044 --> 00:01:15,467
+An agent on Dinis's account built the classroom,
+
+18
+00:01:15,467 --> 00:01:23,600
+the explorer and the MRI walkthrough, with tests and a hand-over note,
+
+19
+00:01:23,600 --> 00:01:29,700
+and the patch was uploaded early the next morning.
+
+20
+00:01:30,300 --> 00:01:34,414
+The knee comes from the SPL Knee Atlas,
+
+21
+00:01:34,414 --> 00:01:36,986
+from the Surgical Planning Laboratory.
+
+22
+00:01:36,986 --> 00:01:42,643
+Its surfaces were selected, cleaned, simplified and converted for the web,
+
+23
+00:01:42,643 --> 00:01:44,700
+under the atlas's licence.
+
+24
+00:01:45,300 --> 00:01:50,150
+On Claude, the conductor reviewed the patch: it applied cleanly,
+
+25
+00:01:50,150 --> 00:01:55,000
+every check and test passed, and the licences were recorded.
+
+26
+00:01:55,000 --> 00:01:59,850
+It paused on the MRI until Dinis gave his consent.
+
+27
+00:01:59,850 --> 00:02:04,700
+Then it was published, with the build credited to ChatGPT.
+
+28
+00:02:05,300 --> 00:02:12,121
+Within fifteen minutes the app became a full website,
+
+29
+00:02:12,121 --> 00:02:19,700
+with a guided tour of six articles and their screenshots.
+
+30
+00:02:20,300 --> 00:02:29,100
+Claude sessions, an agent on ChatGPT, an open anatomy atlas, three.js,
+
+31
+00:02:29,100 --> 00:02:34,700
+GitHub Pages, and ElevenLabs for this voice.
+
+32
+00:02:35,300 --> 00:02:39,522
+One person, a team of AI agents, about a day.
+
+33
+00:02:39,522 --> 00:02:42,056
+All of this is open source.
+
+34
+00:02:42,056 --> 00:02:45,856
+Want an agile cell to build one for you?
+
+35
+00:02:45,856 --> 00:02:46,700
+Contact us.
+

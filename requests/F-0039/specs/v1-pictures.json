@@ -25,7 +25,7 @@
    "lower": "Home: three ways in"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/classroom/f%05d.jpg",
     "n": 990,
@@ -36,7 +36,7 @@
    "lower": "Anatomy classroom"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/classroom/f%05d.jpg",
     "n": 990,
@@ -47,7 +47,7 @@
    "lower": "Anatomy classroom"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/classroom/f%05d.jpg",
     "n": 990,
@@ -58,7 +58,7 @@
    "lower": "Anatomy classroom"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/classroom/f%05d.jpg",
     "n": 990,
@@ -69,7 +69,7 @@
    "lower": "Anatomy classroom"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/explorer/f%05d.jpg",
     "n": 780,
@@ -80,7 +80,7 @@
    "lower": "3D explorer"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/tour/f%05d.jpg",
     "n": 240,
@@ -91,7 +91,7 @@
    "lower": "3D explorer: guided tour"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/explorer/f%05d.jpg",
     "n": 780,
@@ -102,7 +102,7 @@
    "lower": "3D explorer: slice view"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/mri/f%05d.jpg",
     "n": 1020,
@@ -113,7 +113,7 @@
    "lower": "MRI walkthrough"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/mri/f%05d.jpg",
     "n": 1020,
@@ -124,7 +124,7 @@
    "lower": "MRI walkthrough"
   },
   {
-   "kind": "screen",
+   "kind": "wide",
    "cap": {
     "seq": "../f0039takes/mri/f%05d.jpg",
     "n": 1020,
@@ -157,7 +157,7 @@
    "title": [
     "Credits",
     "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)\nopenanatomy.org/atlas-pages/slicer-license.html",
-    "Built by an agent on Dinis's ChatGPT account;\nreviewed, signed and published by cl-8.knee-vr.conductor on Claude"
+    "Built by an agent on Dinis's ChatGPT account;\nreviewed, signed and published by cl-8.knee-vr.conductor on Claude\nNarration: ElevenLabs"
    ]
   },
   {

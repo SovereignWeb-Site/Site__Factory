@@ -202,7 +202,7 @@
   {
    "split": [
     {
-     "kind": "screen",
+     "kind": "wide",
      "cap": {
       "seq": "../f0039takes/classroom/f%05d.jpg",
       "n": 990,
@@ -213,7 +213,7 @@
      "lower": "Built on ChatGPT: the classroom"
     },
     {
-     "kind": "screen",
+     "kind": "wide",
      "cap": {
       "seq": "../f0039takes/explorer/f%05d.jpg",
       "n": 780,
@@ -255,7 +255,7 @@
      "lower": "The original source, credited"
     },
     {
-     "kind": "screen",
+     "kind": "wide",
      "cap": {
       "seq": "../f0039takes/classroom/f%05d.jpg",
       "n": 990,
