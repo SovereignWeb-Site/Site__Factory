@@ -1,6 +1,6 @@
 {
   "id": "F-0036",
-  "state": "making",
+  "state": "awaiting sign-off",
   "who": "conductor cl-1.services.conductor@dinis; maker cl-1.newsroom.predictions-2027@dinis gen 1; checker cl-1.services.conductor@dinis",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
@@ -58,9 +58,15 @@
       "at": "2026-12-12T00:01Z",
       "by": "cl-1.services.conductor@dinis gen 2",
       "note": "external review round 1 parts 1 and 2 in: delivery dev cb6c414 (checked at source), vault head obj-cas-imm-11a32233cb89 (checked), cell 80aaa73 with a signed sha256 manifest of 754 files. Sign-off still held: two follow-ups may move it (the newsroom's review files into vault reviews/; Our view text from the lead)"
+    },
+    {
+      "state": "awaiting sign-off",
+      "at": "2026-12-12T00:39Z",
+      "by": "cl-1.services.conductor@dinis gen 2",
+      "note": "final pins from the maker: delivery dev 2b0c06f (checked at source), vault head obj-cas-imm-e3a827045fed (checked in vault/manifest.json), signed manifest AgileCell__News__Newsroom 6d49579 (758 files); follow-ups in (review records in vault reviews/; Our view with its author's approved lines). Sign-off unheld, on 2b0c06f"
     }
   ],
-  "updated": "2026-12-12T00:01Z",
+  "updated": "2026-12-12T00:39Z",
   "phase": 6,
   "phase_name": "Sign-off",
   "version": "v1",
@@ -103,7 +109,7 @@
     }
   ],
   "feedback": [],
-  "waiting_on": "two follow-ups (newsroom review files into vault reviews/; Our view text from the lead); then Dinis's sign-off on the final commit",
+  "waiting_on": "Dinis's sign-off on 2b0c06f, read at source",
   "flag": "",
   "repository": "SovereignWeb-Site/Site__Delivery__F-0036__Predictions-2027"
 }
