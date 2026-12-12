@@ -133,6 +133,7 @@ function overlay(t, s) {
     if (tlEl.dataset.shot !== String(s.from)) { tlEl.dataset.shot = String(s.from); tlEl.querySelectorAll('.it').forEach(e => e.remove())
       s.timeline.items.forEach((it, i) => { const e = document.createElement('div'); e.className = 'it' + (it.slot ? ' slot' : ''); e.style.left = px(it.x * tw)
         const d = document.createElement('div'); d.style[i % 2 ? 'top' : 'bottom'] = px(26); d.innerHTML = '<b></b><span></span>'
+        const n = s.timeline.items.length; if (it.x <= 0) Object.assign(d.style, {transform: 'translateX(-12px)', textAlign: 'left'}); else if (it.x >= 1 && n > 1) Object.assign(d.style, {transform: 'translateX(calc(-100% + 12px))', textAlign: 'right'})
         d.querySelector('b').textContent = it.label; d.querySelector('span').textContent = it.text; e.append(document.createElement('i'), d); tlEl.append(e) }) }
     tlEl.querySelectorAll('.it').forEach((e, i) => { const x = s.timeline.items[i].x; e.style.opacity = hx + 1e-6 >= x ? Math.min(1, (hx - x) * 12 + .25) : 0 }) }
   const c = (SPEC.captions || []).find(c => t >= c.from && t < c.to), cap = $('cap')

@@ -1,0 +1,18 @@
+{
+ "note": "V3v (9:16): card-cell at a phone's viewport (390x844 at 2x).",
+ "page": "f0039/card.html?f=../f0039takes/docs/cell.json&t=cell.json&fs=13",
+ "w": 390,
+ "h": 844,
+ "dpr": 2,
+ "secs": 8,
+ "settle": 2000,
+ "actions": [
+  {
+   "at": 1,
+   "do": "scroll",
+   "from": 0,
+   "to": 1400,
+   "dur": 6.5
+  }
+ ]
+}

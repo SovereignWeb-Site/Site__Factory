@@ -1,0 +1,18 @@
+{
+ "note": "V3v (9:16): card-check at a phone's viewport (390x844 at 2x).",
+ "page": "f0039/card.html?f=../f0039takes/docs/check.txt&t=tools/check.sh&k=term&fs=12",
+ "w": 390,
+ "h": 844,
+ "dpr": 2,
+ "secs": 6,
+ "settle": 2000,
+ "actions": [
+  {
+   "at": 0.5,
+   "do": "scroll",
+   "from": 0,
+   "to": 900,
+   "dur": 5
+  }
+ ]
+}

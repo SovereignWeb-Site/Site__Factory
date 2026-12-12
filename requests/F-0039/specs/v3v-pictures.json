@@ -1,0 +1,220 @@
+{
+ "note": "V3v rough cut 1 (gen 3, 12 Dec): 9:16, silent, captions are draft 1 of the script timed by word count; phone takes and the timeline. Not for posting. In 9:16 the timeline shows six of V3's nine items (the ask, the conductor, the repository, the patch, ChatGPT's slot, published).",
+ "disclaimer": "For learning anatomy only; not medical advice.",
+ "credit": "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)",
+ "shots": [
+  {
+   "kind": "timeline",
+   "timeline": {
+    "items": [
+     {
+      "x": 0,
+      "label": "11 Dec, 11:23",
+      "text": "an idea"
+     },
+     {
+      "x": 1,
+      "label": "12 Dec",
+      "text": "a published website"
+     }
+    ],
+    "race": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "split": [
+    {
+     "kind": "timeline",
+     "timeline": {
+      "items": [
+       {
+        "x": 0.0,
+        "label": "11 Dec, 11:23",
+        "text": "the ask, by voice"
+       },
+       {
+        "x": 0.2,
+        "label": "11 Dec, 11:24",
+        "text": "the conductor starts on Claude"
+       },
+       {
+        "x": 0.4,
+        "label": "11 Dec, about 11:58",
+        "text": "the repository and website"
+       },
+       {
+        "x": 0.6,
+        "label": "12 Dec, 04:07",
+        "text": "the patch from ChatGPT"
+       },
+       {
+        "x": 0.8,
+        "label": "ChatGPT's timeline",
+        "text": "to come from its debrief",
+        "slot": true
+       },
+       {
+        "x": 1.0,
+        "label": "12 Dec, 11:09",
+        "text": "consent; published"
+       }
+      ],
+      "race": [
+       0,
+       0.4
+      ]
+     }
+    },
+    {
+     "kind": "phone",
+     "cap": {
+      "seq": "../f0039takes/card-cell-phone/f%05d.jpg",
+      "n": 240,
+      "start": 0,
+      "fps": 30.0,
+      "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/blob/dev/cell.json"
+     }
+    }
+   ],
+   "w": [
+    5,
+    7
+   ]
+  },
+  {
+   "split": [
+    {
+     "kind": "phone",
+     "cap": {
+      "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+      "n": 960,
+      "start": 600,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+     }
+    },
+    {
+     "kind": "phone",
+     "cap": {
+      "seq": "../f0039takes/slice-phone/f%05d.jpg",
+      "n": 270,
+      "start": 12,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/explore/"
+     }
+    },
+    {
+     "kind": "phone",
+     "cap": {
+      "seq": "../f0039takes/mri-phone/f%05d.jpg",
+      "n": 390,
+      "start": 15,
+      "fps": 30.0,
+      "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html"
+     }
+    }
+   ],
+   "w": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "split": [
+    {
+     "kind": "phone",
+     "cap": {
+      "seq": "../f0039takes/card-check-phone/f%05d.jpg",
+      "n": 180,
+      "start": 0,
+      "fps": 30.0,
+      "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/"
+     }
+    },
+    {
+     "kind": "phone",
+     "cap": {
+      "seq": "../f0039takes/card-commit-phone/f%05d.jpg",
+      "n": 180,
+      "start": 0,
+      "fps": 30.0,
+      "address": "github.com/SovereignWebsite/AgileCell__Education__Knee-VR/commit/09b622b"
+     }
+    },
+    {
+     "kind": "timeline",
+     "timeline": {
+      "items": [
+       {
+        "x": 0.0,
+        "label": "11 Dec, 11:23",
+        "text": "the ask, by voice"
+       },
+       {
+        "x": 0.2,
+        "label": "11 Dec, 11:24",
+        "text": "the conductor starts on Claude"
+       },
+       {
+        "x": 0.4,
+        "label": "11 Dec, about 11:58",
+        "text": "the repository and website"
+       },
+       {
+        "x": 0.6,
+        "label": "12 Dec, 04:07",
+        "text": "the patch from ChatGPT"
+       },
+       {
+        "x": 0.8,
+        "label": "ChatGPT's timeline",
+        "text": "to come from its debrief",
+        "slot": true
+       },
+       {
+        "x": 1.0,
+        "label": "12 Dec, 11:09",
+        "text": "consent; published"
+       }
+      ],
+      "race": [
+       0.4,
+       1
+      ]
+     }
+    }
+   ],
+   "w": [
+    5,
+    5,
+    4
+   ]
+  },
+  {
+   "kind": "end",
+   "title": [
+    "3D knee",
+    "modified extract of the SPL Knee Atlas\n(Surgical Planning Laboratory)",
+    "openanatomy.org/atlas-pages/slicer-license.html"
+   ]
+  },
+  {
+   "kind": "end",
+   "mark": true,
+   "title": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/AgileCell__Education__Knee-VR",
+    "Want an agile cell to build one for you? Contact us: agent@riskmandate.ai"
+   ],
+   "titlePortrait": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/\nAgileCell__Education__Knee-VR",
+    "Want an agile cell to build one for you?\nContact us: agent@riskmandate.ai"
+   ]
+  }
+ ]
+}

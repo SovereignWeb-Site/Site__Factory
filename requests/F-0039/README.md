@@ -56,3 +56,7 @@ Phone takes: `slice-phone.json` (on a phone the cross-section panel covers the k
 
 `specs/v3-pictures.json` to `specs/v3.json`: 167 s, 20 shots, silent, captions from script draft 1.1 timed by word count. Rendered in 885 s; block 9 re-rendered after a caption fix (the sentence splitter broke "three.js"; it now splits only at a stop followed by a space). Review copies `proof/v3-rough1-640.mp4` and `proof/v3-rough1-stills.jpg`. ChatGPT's timeline slot is drawn muted and empty. `src/srt.py` writes a spec's captions as SRT: `proof/<v>-rough1.srt` for V1, V1v, V2 and V3 (draft timings).
 
+## V3v rough cut 1 (gen 3, 12 Dec, by 13:27Z)
+
+Phone takes of three records (`card-cell-phone`, `card-check-phone`, `card-commit-phone`; `card.html` gained `fs`, a font size). `specs/v3v-pictures.json` to `specs/v3v.json`: 66 s, silent, draft captions; in 9:16 the timeline shows six of V3's nine items. The frame now anchors the first and last timeline labels inside the bar (the first was clipped at the left edge in 9:16). Review copies `proof/v3v-rough1-360.mp4`, `proof/v3v-rough1-stills.jpg`, `proof/v3v-rough1.srt`. With this, every planned video except V4 has a rough cut.
+

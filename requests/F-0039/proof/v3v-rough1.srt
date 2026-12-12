@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:04,584
+On the eleventh of December, at 11:23, an idea was spoken.
+
+2
+00:00:04,584 --> 00:00:07,700
+The next day, it was a published website.
+
+3
+00:00:08,300 --> 00:00:14,633
+A minute later, a conductor agent was running on Claude,
+
+4
+00:00:14,633 --> 00:00:19,700
+and within the hour the cell was drafted.
+
+5
+00:00:20,300 --> 00:00:27,140
+The build itself was done on ChatGPT: the classroom,
+
+6
+00:00:27,140 --> 00:00:31,700
+the explorer and the MRI walkthrough.
+
+7
+00:00:32,300 --> 00:00:38,485
+On Claude, the conductor reviewed the patch: every check and test passed.
+
+8
+00:00:38,485 --> 00:00:43,638
+It paused on the MRI until Dinis gave his consent.
+
+9
+00:00:43,638 --> 00:00:45,700
+Then it was published.
+
+10
+00:00:46,300 --> 00:00:50,854
+The knee comes from the SPL Knee Atlas,
+
+11
+00:00:50,854 --> 00:00:53,700
+from the Surgical Planning Laboratory.
+
+12
+00:00:54,300 --> 00:00:58,522
+One person, a team of AI agents, about a day.
+
+13
+00:00:58,522 --> 00:01:01,056
+All of this is open source.
+
+14
+00:01:01,056 --> 00:01:04,856
+Want an agile cell to build one for you?
+
+15
+00:01:04,856 --> 00:01:05,700
+Contact us.
+
