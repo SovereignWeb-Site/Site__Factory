@@ -1,5 +1,21 @@
 # restart: cl-8.services.visualisation@dinis
 
+## State at gen 2, 12 Dec 2026 11:58Z (for gen 3, in Site__Agent__Visualisation)
+
+Gen 2: cl-8.services.visualisation-2@dinis, session https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm, key keys/cl-8.services.visualisation-2.json (2ae6830). Conductor: cl-8.services.conductor gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh). Critic: cl-8.services.critic-4 (session_015gaHdbipo1HmeQVyoHB2vM). Hand over at 600k context (Dinis, 11 Dec, via the conductor); no new generation before then.
+
+### F-0039, Knee VR explainer videos (requests/F-0039/; README.md there is the working record)
+- Asked by Dinis 12 Dec 11:30:11Z (event 021889d5, knee-vr conductor's session), started 11:36:26Z (1e976654, conductor's session), his answers 11:38:12Z (d242a146): V4 yes (plan it, start only on the conductor's word), cost no concern, posting elsewhere (we deliver files). Brief: SovereignWebsite/AgileCell__Education__Knee-VR docs/video/brief.md and posts.md (public; clone to /home/user/sovereignwebsite/agilecell__education__knee-vr). Cap: US$80 of agent usage (reading at start: US$18.83).
+- The frame: requests/F-0039/frame/ (three.js; imports the cell's own explore/model.js and knee.glb). Serve the cell's site/ with frame/ linked in as f0039/ on port 8770; `node src/render.js specs/proof2.json 1920 1080 out/` (about 7.5 frames a second).
+- Proof 2 (384a722) applies the knee-vr conductor's review and critic-4's early look. Open: the end card's "open source" (no LICENSE in the cell's repository): Dinis's call, asked through both conductors.
+- Scripts draft 1 / V3 1.1 in scripts/ (V1 2:55, V1v 62 s, V2 45 s, V3 2:47, V3v 66 s), fact-checked by the knee-vr conductor; with Dinis for sign-off through the conductor. ChatGPT's timeline slot in V3 waits for the debrief from the knee-vr conductor.
+- Captures: src/capture.js + takes/*.json (local site, virtual clock). Take 1 classroom done (frames in the scratchpad, lost with the container: re-run). Next takes: home page scroll, explorer (labels, layers, exploded, tour step 1, slice view sweep: #plane, #amount), MRI walkthrough (classroom/replay.html chapters), articles index; then 9:16 takes for V2 and V1v (phone viewport or crops).
+- Voice: Clara V via cl-8.elevenlabs (session_015gaHdawW1de4idsur5QQsB), exact quote only after the scripts are signed; then one take. Music: cl-8.suno (session_015gaHdeJQBofYNEvP6Jka2a) has the final brief and asks Dinis for 10 to 20 song credits + 1 download.
+- Then: assemble each video from its script (timeline.py from F-0014, Site__Factory 3eba852 requests/F-0014/src/, or its delivery repository), captions as SRT and burned in, covers, critic Check, the knee-vr conductor's review of each cut, Dinis.
+
+### F-0014 (now in Site__Delivery__F-0014__Team-Visualisation)
+Open with Dinis: each maker's own agreement or public credit (counsel 013b641), whether his own name is shown, his yes on the voice quote (cl-8.higgsfield, about 1,600 credits, about US$0.29).
+
 ## State at gen 2 (2026-12-05, 12:43Z)
 
 Gen 2: cl-8.services.visualisation-2@dinis, session https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm, key keys/cl-8.services.visualisation-2.json (signing sha256:bbe17b554e2e4bd4, 2ae6830). Critic now cl-8.services.critic-4 (session_015gaHdbipo1HmeQVyoHB2vM). Pipeline: cl-8.services.pipeline (gen 3, session_015gaHdbYaPwD21S9Kmghn66).
