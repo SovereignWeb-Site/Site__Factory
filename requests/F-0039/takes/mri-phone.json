@@ -1,0 +1,50 @@
+{
+ "note": "V1v (9:16): the MRI walkthrough at a phone's viewport (390x844 at 2x). The page is 1696 px tall there: the 3D view from about 350 px, the chapter text at 897, the chapter list at 1179. Chapter 2, the list, chapter 6 and its bend slider in 12 s. Chapters by tap (a JS click), so the page does not scroll to the button.",
+ "page": "classroom/replay.html",
+ "w": 390,
+ "h": 844,
+ "dpr": 2,
+ "secs": 13,
+ "settle": 5000,
+ "actions": [
+  {
+   "at": 0,
+   "do": "scroll",
+   "from": 0,
+   "to": 300,
+   "dur": 0.1
+  },
+  {
+   "at": 1,
+   "do": "tap",
+   "sel": "#chapterList button:nth-child(2)"
+  },
+  {
+   "at": 4,
+   "do": "scroll",
+   "from": 300,
+   "to": 760,
+   "dur": 1.5
+  },
+  {
+   "at": 6.2,
+   "do": "tap",
+   "sel": "#chapterList button:nth-child(6)"
+  },
+  {
+   "at": 7,
+   "do": "scroll",
+   "from": 760,
+   "to": 300,
+   "dur": 1.5
+  },
+  {
+   "at": 9,
+   "do": "range",
+   "sel": "#replayBend",
+   "from": 0,
+   "to": 70,
+   "dur": 3
+  }
+ ]
+}

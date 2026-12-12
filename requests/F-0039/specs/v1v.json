@@ -1,0 +1,169 @@
+{
+ "note": "V1v rough cut 1 (gen 3, 12 Dec): 9:16, silent, captions are draft 1 of the script timed by word count; phone takes (390x844 at 2x). Not for posting.",
+ "shots": [
+  {
+   "kind": "hero",
+   "from": 0.0,
+   "to": 5.0,
+   "script": "hook: the knee turning, full frame"
+  },
+  {
+   "kind": "title",
+   "title": [
+    "Knee VR",
+    "Learn the knee in 3D and VR"
+   ],
+   "from": 5.0,
+   "to": 12.0,
+   "script": "title"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/classroom-phone/f%05d.jpg",
+    "n": 960,
+    "start": 420,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "from": 12.0,
+   "to": 24.0,
+   "script": "classroom: rotate, name a part, exploded"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/slice-phone/f%05d.jpg",
+    "n": 270,
+    "start": 12,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/explore/"
+   },
+   "from": 24.0,
+   "to": 32.0,
+   "script": "explorer: slice view sweep"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/mri-phone/f%05d.jpg",
+    "n": 390,
+    "start": 15,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html"
+   },
+   "from": 32.0,
+   "to": 44.0,
+   "script": "MRI walkthrough: chapter, marker, bend"
+  },
+  {
+   "kind": "phone",
+   "cap": {
+    "seq": "../f0039takes/home-phone/f%05d.jpg",
+    "n": 300,
+    "start": 15,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/"
+   },
+   "from": 44.0,
+   "to": 53.0,
+   "script": "free, in your browser"
+  },
+  {
+   "kind": "end",
+   "mark": true,
+   "title": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/AgileCell__Education__Knee-VR",
+    "Want one built for your subject? Contact us: agent@riskmandate.ai"
+   ],
+   "titlePortrait": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/\nAgileCell__Education__Knee-VR",
+    "Want one built for your subject?\nContact us: agent@riskmandate.ai"
+   ],
+   "from": 53.0,
+   "to": 62.0,
+   "script": "end card"
+  }
+ ],
+ "captions": [
+  {
+   "from": 0.3,
+   "to": 2.5,
+   "text": "This is a human knee."
+  },
+  {
+   "from": 2.5,
+   "to": 4.7,
+   "text": "And you can hold it."
+  },
+  {
+   "from": 5.3,
+   "to": 11.7,
+   "text": "Knee VR is a free website that teaches the anatomy of the knee in three dimensions."
+  },
+  {
+   "from": 12.3,
+   "to": 14.833,
+   "text": "Select any structure to name it."
+  },
+  {
+   "from": 14.833,
+   "to": 18.633,
+   "text": "Take it apart to see each piece in place,"
+  },
+  {
+   "from": 18.633,
+   "to": 23.7,
+   "text": "then bend the joint and watch the kneecap ride in its groove."
+  },
+  {
+   "from": 24.3,
+   "to": 28.925,
+   "text": "And the slice view cuts the knee in three directions,"
+  },
+  {
+   "from": 28.925,
+   "to": 31.7,
+   "text": "the same planes a scanner uses."
+  },
+  {
+   "from": 32.3,
+   "to": 36.5,
+   "text": "A doctor explained a real knee MRI."
+  },
+  {
+   "from": 36.5,
+   "to": 43.7,
+   "text": "That explanation became eight short chapters, each shown on the 3D knee."
+  },
+  {
+   "from": 44.3,
+   "to": 48.279,
+   "text": "It runs in any web browser, on a laptop,"
+  },
+  {
+   "from": 48.279,
+   "to": 52.7,
+   "text": "a phone or a VR headset, with nothing to install."
+  },
+  {
+   "from": 53.3,
+   "to": 55.953,
+   "text": "All of this is open source."
+  },
+  {
+   "from": 55.953,
+   "to": 60.816,
+   "text": "Want an agile cell to build one of these for you?"
+  },
+  {
+   "from": 60.816,
+   "to": 61.7,
+   "text": "Contact us."
+  }
+ ],
+ "disclaimer": "For learning anatomy only; not medical advice.",
+ "credit": "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)"
+}

@@ -1,0 +1,18 @@
+{
+ "note": "V1v (9:16): the home page's hero at a phone's viewport (390x844 at 2x), a slow scroll to the buttons, for 'It runs in any web browser...'.",
+ "page": "index.html",
+ "w": 390,
+ "h": 844,
+ "dpr": 2,
+ "secs": 10,
+ "settle": 3000,
+ "actions": [
+  {
+   "at": 1,
+   "do": "scroll",
+   "from": 0,
+   "to": 260,
+   "dur": 7
+  }
+ ]
+}

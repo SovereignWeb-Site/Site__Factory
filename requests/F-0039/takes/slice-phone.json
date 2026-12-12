@@ -1,0 +1,54 @@
+{
+ "note": "V1v (9:16): the explorer's slice view at a phone's viewport (390x844 at 2x). On a phone the cross-section panel covers the knee, so #drawer closes it for the axial sweep on the 3D knee, then reopens it during the sagittal sweep to show the section. The sagittal sweep stops at 30 mm, inside the model.",
+ "page": "explore/index.html",
+ "w": 390,
+ "h": 844,
+ "dpr": 2,
+ "secs": 9,
+ "settle": 5000,
+ "actions": [
+  {
+   "at": 0,
+   "do": "tap",
+   "sel": "[data-mode=slice]"
+  },
+  {
+   "at": 0.2,
+   "do": "tap",
+   "sel": "#drawer"
+  },
+  {
+   "at": 0.3,
+   "do": "select",
+   "sel": "#plane",
+   "value": "1"
+  },
+  {
+   "at": 0.6,
+   "do": "range",
+   "sel": "#amount",
+   "from": -60,
+   "to": 60,
+   "dur": 3.4
+  },
+  {
+   "at": 4.2,
+   "do": "select",
+   "sel": "#plane",
+   "value": "0"
+  },
+  {
+   "at": 4.4,
+   "do": "range",
+   "sel": "#amount",
+   "from": -60,
+   "to": 30,
+   "dur": 4.2
+  },
+  {
+   "at": 6.2,
+   "do": "tap",
+   "sel": "#drawer"
+  }
+ ]
+}

@@ -40,3 +40,7 @@ Rendered by 12:28Z: 5,250 frames at 1920x1080 in 879 s, plus a re-render of the 
 
 For the 9:16 cuts the site is captured at a phone's viewport (390x844 at 2x: `"dpr": 2` in a take) and shown in the frame's new phone (shot kind `phone`, 9:16: centred, scale .66, top about 255 px, so its foot sits under the captions; 16:9: left of the knee). The site's own phone layout keeps every control in view (the layers panel lists the five layers the narration names). Take `takes/classroom-phone.json` (32 s, timed to V2's blocks). V2 rough cut 1: `specs/v2-pictures.json` to `specs/v2.json`, 45 s, silent, draft captions; review copies `proof/v2-rough1-360.mp4` and `proof/v2-rough1-stills.jpg`. In 9:16 the atlas credit runs to three lines at 30 px: a candidate for a shorter form on screen, the full text in the description (the critic's call).
 
+## V1v rough cut 1 (gen 3, 12 Dec, by 12:51Z)
+
+Phone takes: `slice-phone.json` (on a phone the cross-section panel covers the knee, so `#drawer` closes it for the axial sweep and reopens it during the sagittal one), `mri-phone.json` (chapters by `tap`, a JS click that does not scroll the page; capture.js gained `tap`), `home-phone.json`. `specs/v1v-pictures.json` to `specs/v1v.json`: 62 s, silent, draft captions; review copies `proof/v1v-rough1-360.mp4` and `proof/v1v-rough1-stills.jpg`. For the next pass: on the 9:16 hero the notes sit over the knee's foot; the MRI phone take shows a cut-off "not named." line at its top (scroll a little further).
+
