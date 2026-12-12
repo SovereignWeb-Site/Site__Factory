@@ -1,0 +1,426 @@
+{
+ "note": "V1 rough cut 1 (gen 3, 12 Dec): silent, captions are draft 1 of the script timed by word count; pictures from the takes in takes/ (frames served from the scratchpad as ../f0039takes/). Not for posting: the script, the end card's 'open source' and the voice wait on Dinis.",
+ "shots": [
+  {
+   "kind": "hero",
+   "from": 0.0,
+   "to": 6.0,
+   "script": "hook: the knee turning, close"
+  },
+  {
+   "kind": "title",
+   "title": [
+    "Knee VR",
+    "Learn the knee in 3D and VR"
+   ],
+   "from": 6.0,
+   "to": 21.0,
+   "script": "title: Knee VR, learn the knee in 3D and VR"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/home/f%05d.jpg",
+    "n": 450,
+    "start": 30,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/"
+   },
+   "lower": "Home: three ways in",
+   "from": 21.0,
+   "to": 35.0,
+   "script": "home page: the three experiences"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/classroom/f%05d.jpg",
+    "n": 990,
+    "start": 0,
+    "fps": 21.25,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "lower": "Anatomy classroom",
+   "from": 35.0,
+   "to": 47.0,
+   "script": "classroom: rotate, posterior view"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/classroom/f%05d.jpg",
+    "n": 990,
+    "start": 255,
+    "fps": 23.7,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "lower": "Anatomy classroom",
+   "from": 47.0,
+   "to": 57.0,
+   "script": "classroom: layers, the medial meniscus card"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/classroom/f%05d.jpg",
+    "n": 990,
+    "start": 492,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "lower": "Anatomy classroom",
+   "from": 57.0,
+   "to": 67.0,
+   "script": "classroom: exploded, then flexion"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/classroom/f%05d.jpg",
+    "n": 990,
+    "start": 792,
+    "fps": 24.75,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/"
+   },
+   "lower": "Anatomy classroom",
+   "from": 67.0,
+   "to": 75.0,
+   "script": "classroom: VR setup"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/explorer/f%05d.jpg",
+    "n": 780,
+    "start": 0,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/explore/"
+   },
+   "lower": "3D explorer",
+   "from": 75.0,
+   "to": 87.0,
+   "script": "explorer: labels, layers, exploded"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/tour/f%05d.jpg",
+    "n": 240,
+    "start": 30,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/explore/"
+   },
+   "lower": "3D explorer: guided tour",
+   "from": 87.0,
+   "to": 93.0,
+   "script": "explorer: guided tour step 1 of 4"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/explorer/f%05d.jpg",
+    "n": 780,
+    "start": 390,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/explore/"
+   },
+   "lower": "3D explorer: slice view",
+   "from": 93.0,
+   "to": 105.0,
+   "script": "explorer: slice view, axial then sagittal"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/mri/f%05d.jpg",
+    "n": 1020,
+    "start": 0,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html"
+   },
+   "lower": "MRI walkthrough",
+   "from": 105.0,
+   "to": 117.0,
+   "script": "MRI walkthrough: chapter list"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/mri/f%05d.jpg",
+    "n": 1020,
+    "start": 360,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html"
+   },
+   "lower": "MRI walkthrough",
+   "from": 117.0,
+   "to": 127.0,
+   "script": "MRI walkthrough: chapter 2 marker"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/mri/f%05d.jpg",
+    "n": 1020,
+    "start": 660,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html"
+   },
+   "lower": "MRI walkthrough",
+   "from": 127.0,
+   "to": 137.0,
+   "script": "MRI walkthrough: chapter 6, the bend slider"
+  },
+  {
+   "kind": "title",
+   "title": [
+    "“That came from my own MRI”",
+    "Dinis Cruz, 12 December 2026, on the MRI walkthrough page"
+   ],
+   "from": 137.0,
+   "to": 147.0,
+   "script": "quote card: whose knee"
+  },
+  {
+   "kind": "screen",
+   "cap": {
+    "seq": "../f0039takes/articles/f%05d.jpg",
+    "n": 360,
+    "start": 30,
+    "fps": 30.0,
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/articles/"
+   },
+   "lower": "Guided tour articles",
+   "from": 147.0,
+   "to": 157.0,
+   "script": "guided tour articles"
+  },
+  {
+   "kind": "title",
+   "title": [
+    "Credits",
+    "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)\nopenanatomy.org/atlas-pages/slicer-license.html",
+    "Built by an agent on Dinis's ChatGPT account;\nreviewed, signed and published by cl-8.knee-vr.conductor on Claude"
+   ],
+   "from": 157.0,
+   "to": 166.0,
+   "script": "credits card"
+  },
+  {
+   "kind": "end",
+   "mark": true,
+   "title": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/AgileCell__Education__Knee-VR",
+    "Want one built for your subject? Contact us: agent@riskmandate.ai"
+   ],
+   "titlePortrait": [
+    "All of this is open source.",
+    "github.com/SovereignWebsite/\nAgileCell__Education__Knee-VR",
+    "Want one built for your subject?\nContact us: agent@riskmandate.ai"
+   ],
+   "from": 166.0,
+   "to": 175.0,
+   "script": "end card"
+  }
+ ],
+ "captions": [
+  {
+   "from": 0.3,
+   "to": 3.0,
+   "text": "This is a human knee."
+  },
+  {
+   "from": 3.0,
+   "to": 5.7,
+   "text": "And you can hold it."
+  },
+  {
+   "from": 6.3,
+   "to": 12.883,
+   "text": "Knee VR is a free website that teaches the anatomy of the knee in three dimensions."
+  },
+  {
+   "from": 12.883,
+   "to": 16.586,
+   "text": "It runs in any web browser, on a laptop,"
+  },
+  {
+   "from": 16.586,
+   "to": 20.7,
+   "text": "a phone or a VR headset, with nothing to install."
+  },
+  {
+   "from": 21.3,
+   "to": 25.906,
+   "text": "There are three ways in: an anatomy classroom, a 3D explorer,"
+  },
+  {
+   "from": 25.906,
+   "to": 29.256,
+   "text": "and a walkthrough of a real knee MRI."
+  },
+  {
+   "from": 29.256,
+   "to": 31.769,
+   "text": "All three use the same model:"
+  },
+  {
+   "from": 31.769,
+   "to": 34.7,
+   "text": "seventeen structures from an open anatomy atlas."
+  },
+  {
+   "from": 35.3,
+   "to": 40.789,
+   "text": "The classroom puts the knee on a display table in a teaching room."
+  },
+  {
+   "from": 40.789,
+   "to": 45.011,
+   "text": "Turn it, walk around the table, look from the front,"
+  },
+  {
+   "from": 45.011,
+   "to": 46.7,
+   "text": "the side or behind."
+  },
+  {
+   "from": 47.3,
+   "to": 49.986,
+   "text": "Select any structure to name it."
+  },
+  {
+   "from": 49.986,
+   "to": 52.224,
+   "text": "Here is the medial meniscus,"
+  },
+  {
+   "from": 52.224,
+   "to": 56.7,
+   "text": "the C-shaped pad that spreads the load across the joint."
+  },
+  {
+   "from": 57.3,
+   "to": 61.329,
+   "text": "Take it apart to see each piece in place,"
+  },
+  {
+   "from": 61.329,
+   "to": 66.7,
+   "text": "then bend the joint and watch the kneecap ride in its groove."
+  },
+  {
+   "from": 67.3,
+   "to": 74.7,
+   "text": "Open it in a headset and the same classroom becomes a room you can stand in."
+  },
+  {
+   "from": 75.3,
+   "to": 83.347,
+   "text": "The 3D explorer is the workbench: every part on its own, labels,"
+  },
+  {
+   "from": 83.347,
+   "to": 86.7,
+   "text": "layers and an exploded view."
+  },
+  {
+   "from": 87.3,
+   "to": 92.7,
+   "text": "A four-step guided tour ends with a self-check."
+  },
+  {
+   "from": 93.3,
+   "to": 100.425,
+   "text": "And the slice view cuts the knee in three directions,"
+  },
+  {
+   "from": 100.425,
+   "to": 104.7,
+   "text": "the same planes a scanner uses."
+  },
+  {
+   "from": 105.3,
+   "to": 108.369,
+   "text": "Which brings us to the MRI walkthrough."
+  },
+  {
+   "from": 108.369,
+   "to": 111.438,
+   "text": "A doctor explained a real knee MRI."
+  },
+  {
+   "from": 111.438,
+   "to": 116.7,
+   "text": "That explanation became eight short chapters, each shown on the 3D knee."
+  },
+  {
+   "from": 117.3,
+   "to": 120.657,
+   "text": "Each chapter turns the knee,"
+  },
+  {
+   "from": 120.657,
+   "to": 126.7,
+   "text": "cuts a matching section and marks where to look."
+  },
+  {
+   "from": 127.3,
+   "to": 136.7,
+   "text": "Bend the knee and see why the doctor called two opposing surfaces \"kissing lesions\"."
+  },
+  {
+   "from": 137.3,
+   "to": 142.427,
+   "text": "The scan is the knee of Dinis Cruz, who started this project,"
+  },
+  {
+   "from": 142.427,
+   "to": 146.7,
+   "text": "and he chose to share it as a teaching example."
+  },
+  {
+   "from": 147.3,
+   "to": 148.406,
+   "text": "New here?"
+  },
+  {
+   "from": 148.406,
+   "to": 152.276,
+   "text": "Six short articles walk you through everything,"
+  },
+  {
+   "from": 152.276,
+   "to": 156.7,
+   "text": "with screenshots of exactly what you will see."
+  },
+  {
+   "from": 157.3,
+   "to": 162.1,
+   "text": "The knee comes from the SPL Knee Atlas, used under its licence."
+  },
+  {
+   "from": 162.1,
+   "to": 165.7,
+   "text": "Knee VR is for learning anatomy, not medical advice."
+  },
+  {
+   "from": 166.3,
+   "to": 168.953,
+   "text": "All of this is open source."
+  },
+  {
+   "from": 168.953,
+   "to": 173.816,
+   "text": "Want an agile cell to build one of these for you?"
+  },
+  {
+   "from": 173.816,
+   "to": 174.7,
+   "text": "Contact us."
+  }
+ ],
+ "disclaimer": "For learning anatomy only; not medical advice.",
+ "credit": "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)"
+}
