@@ -76,9 +76,11 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-12 11:46Z: not recycling: recycle line is 600k (conductor gen 5, citing Dinis 11 Dec). F-0039 early look at b4a18ad, d94956d: four points before the first cut (open source claim without a licence; SPL credit; not-medical-advice line; 9:16 end card margin).
 
+- 2026-12-12 11:49Z: F-0037 music map Check at 1cfa0b2, 9b3e32c: ready for Dinis with small fixes once counsel rules (US-only statuses need the jurisdiction; "403 Forbidden" counted as a quote).
+
 ## Next
 - Conductor: cl-8.services.conductor gen 5, session_015gaHdeYJ6vYjgpyr4AroZh.
-- Coming for checks: F-0037 (research gen 4), F-0038 (cl-8.services.regions, once infra has its repositories), F-0039 first cut (visualisation gen 2, session_015gaHdeqHKDVq7fBqpiVtcm).
+- Coming for checks: F-0037 re-check of fixes (research gen 4, session_015gaHddwhW44AdfrWk9qJ1C), F-0038 (cl-8.services.regions, once infra has its repositories), F-0039 first cut (visualisation gen 2, session_015gaHdeqHKDVq7fBqpiVtcm).
 - With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs; history of F-0015 and F-0014 commits.
 
 ## How I check
