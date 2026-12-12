@@ -1,0 +1,49 @@
+identifier: loc-jukebox-34865-fado-da-severa
+contributor: Hessel Digital Library
+creator: bourdon, rosario ; carvalho, manuel
+credits: Courtesy of Sony Music Entertainment or EMI Music; digitized by the Library of Congress Packard Campus.
+date: 1919-12-08
+description: Fado da Severa — sound recording, 1919-12-08.
+
+ABOUT
+Sound recording digitized by the Library of Congress Packard Campus for
+Audio Visual Conservation and made available through the National
+Jukebox. Discs in the Jukebox come from the recorded-sound collections
+of Sony Music Entertainment and UMG.
+
+PERFORMERS/PARTICIPANTS: bourdon, rosario ; carvalho, manuel
+MATRIX/TAKE: B-23518/1.
+GENRE/LANGUAGE: popular music; vocal; ethnic music; portuguese; victor ; portuguese
+
+SOURCE (original)
+https://www.loc.gov/item/jukebox-34865/
+
+RIGHTS
+Public domain. Sound recording first published 1919; under the Music
+Modernization Act (17 U.S.C. sec. 1401) recordings first published in
+1919 entered the public domain 100 years after publication.
+Inclusion in the National Jukebox courtesy of Sony Music Entertainment
+or EMI Music; digitized by the Library of Congress.
+
+PROVENANCE (this copy)
+Mirrored from the Library of Congress National Jukebox (tile.loc.gov,
+fetched 2026-09-30). Bit-exact copy of the LOC-served MP3; no processing.
+
+Mirrored to archive.org by the Hessel Digital Library (HDL) for
+preservation access.
+external-identifier: jukebox-34865
+language: portuguese
+licenseurl: https://creativecommons.org/publicdomain/mark/1.0/
+mediatype: audio
+possible-copyright-status: Not in copyright. Pre-1972 sound recording first published 1919; protection expired under 17 U.S.C. sec. 1401.
+publisher: Library of Congress National Jukebox
+rights: Public domain. Sound recording first published 1919; statutory protection ended per Music Modernization Act, 17 U.S.C. sec. 1401 (100 years after publication + transition).
+subject: popular music; vocal; ethnic music; portuguese; victor; 78rpm; disc recording; National Jukebox; Library of Congress; acoustic recording; digital preservation
+title: Fado da Severa
+uploader: indexinglibrarian@gmail.com
+publicdate: 2026-10-05 15:35:22
+addeddate: 2026-10-05 15:35:22
+curation: [curator]validator@archive.org[/curator][date]20261005154846[/date][comment]checked for malware[/comment]
+matrix: B-23518/1.
+collection_added: audio_music; 78rpm
+collection: hessel-digital-library; 78rpm; audio_music

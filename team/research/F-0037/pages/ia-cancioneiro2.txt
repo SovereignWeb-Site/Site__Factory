@@ -1,0 +1,27 @@
+identifier: cancioneiro-de-musicas-populares-vol-2-1895
+mediatype: texts
+creator: Neves, César das, 1841-1920, compil.; Campos, Gualdino de, 1847-1919, co-autor; Braga, Teófilo, 1843-1924, pref.
+date: 1895
+description: <span style="color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);">Cancioneiro de musicas populares contendo letra e musica de canções, serenatas, chulas, danças, descantes, cantigas dos campos e das ruas, fados, romances, hymnos nacionaes, cantos patrioticos, canticos religiosos de origem popular, canticos liturgicos popularisados, canções políticas, cantilenas, cantos maritimos, etc. e cançonetas estrangeiras vulgarizadas em Portugal / collecção recolhida e escrupulosamente trasladada para canto e piano por Cesar A. das Neves ; coord. a parte poetica por Gualdino de Campos ; pref. pelo Exmo Sr. Dr. Teophilo Braga. - V. 1, fasc. 1 (1893)-V. 3, fasc. n. 75 (1899). - Porto : Typ. Occidental, 1893-1899. - 33 cm</span>
+language: por
+licenseurl: http://creativecommons.org/publicdomain/mark/1.0/
+scanner: Internet Archive HTML5 Uploader 1.6.4
+subject: Cancioneiros populares portugueses; Canções populares portuguesas; Música tradicional portuguesa; cancioneiro; musica; musica portuguesa; cantigas; cantos; hymnos; hinos; chulas; dancas; teofilo braga; cesar das neves; gualdino de campos; portugal
+title: Cancioneiro De Musicas Populares Vol 2 1895
+uploader: pedroatom@gmail.com
+publicdate: 2021-06-18 18:57:28
+addeddate: 2021-06-18 18:57:28
+curation: [curator]validator@archive.org[/curator][date]20210618190657[/date][comment]checked for malware[/comment]
+identifier-access: http://archive.org/details/cancioneiro-de-musicas-populares-vol-2-1895
+identifier-ark: ark:/13960/t5n98wp1d
+ppi: 600
+ocr: tesseract 5.0.0-alpha-20201231-10-g1236
+ocr_parameters: -l por
+ocr_module_version: 0.0.13
+ocr_detected_script: Latin
+ocr_detected_script_conf: 0.8100
+ocr_detected_lang: pt
+ocr_detected_lang_conf: 1.0000
+page_number_confidence: 52.88
+pdf_module_version: 0.0.14
+collection: booksbylanguage_portuguese; booksbylanguage

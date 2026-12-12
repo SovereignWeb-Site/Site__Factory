@@ -1,0 +1,33 @@
+identifier: cantospopulares01braggoog
+scanner: google
+title: Cantos Populares do Archipelago Acoriano
+creator: Theophilo Braga
+mediatype: texts
+collection: europeanlibraries
+possible-copyright-status: NOT_IN_COPYRIGHT
+identifier-access: http://www.archive.org/details/cantospopulares01braggoog
+year: 1869
+date: 1869
+scandate: 20070226
+copyright-region: US
+description: Book digitized by Google from the library of Oxford University and uploaded to the Internet Archive by user tpb.
+language: Portuguese
+identifier-ark: ark:/13960/t6c254w36
+imagecount: 779
+publicdate: 2008-10-14 03:55:24
+source: http://books.google.com/books?id=Hb8GAAAAQAAJ&oe=UTF-8
+contributor: Oxford University
+sponsor: Google
+uploader: tpb
+foldoutcount: 0
+ocr: ABBYY FineReader 8.0
+repub_state: 4
+backup_location: ia903602_16
+openlibrary_edition: OL23427974M
+openlibrary_work: OL13800672W
+addeddate: 2008-10-14 03:55:24
+ocr_module_version: 0.0.14
+ocr_converted: abbyy-to-hocr 1.1.11
+page_number_confidence: 100
+page_number_module_version: 1.0.5
+pdf_module_version: 0.0.25

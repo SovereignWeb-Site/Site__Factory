@@ -1,0 +1,377 @@
+[
+ {
+  "id": "unesco-fado",
+  "title": "UNESCO Intangible Cultural Heritage: Fado, urban popular song of Portugal",
+  "kind": "official listing",
+  "url": "https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "Fado is a performance genre incorporating music and poetry widely practised by various communities in Lisbon.",
+   "traditionally accompanied by a wire-strung acoustic guitar and the Portuguese guitarra – a pear-shaped cittern with twelve wire strings, unique to Portugal",
+   "Inscribed in 2011 (6.COM) on the Representative List of the Intangible Cultural Heritage of Humanity"
+  ]
+ },
+ {
+  "id": "unesco-cante",
+  "title": "UNESCO Intangible Cultural Heritage: Cante Alentejano",
+  "kind": "official listing",
+  "url": "https://ich.unesco.org/en/RL/cante-alentejano-polyphonic-singing-from-alentejo-southern-portugal-01007",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "Cante Alentejano is a genre of traditional two-part singing performed by amateur choral groups in southern Portugal",
+   "performed without instrumentation",
+   "A vast repertoire of traditional poetry is set to existing or newly created melodies.",
+   "Inscribed in 2014 (9.COM) on the Representative List of the Intangible Cultural Heritage of Humanity"
+  ]
+ },
+ {
+  "id": "wp-fado",
+  "title": "Wikipedia (English): Fado",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Fado",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "is a music genre which can be traced to the 1820s in Lisbon, Portugal, but probably has much earlier origins"
+  ]
+ },
+ {
+  "id": "wp-pt-fado-coimbra",
+  "title": "Wikipédia (Portuguese): Fado de Coimbra",
+  "kind": "encyclopaedia",
+  "url": "https://pt.wikipedia.org/wiki/Fado_de_Coimbra",
+  "fetched": "2026-12-12T11:40Z",
+  "quotes": [
+   "o Fado de Coimbra tem as suas origens trovadoresca nos estudantes de todo o país que levavam as suas guitarras para Coimbra",
+   "Dos cantores ditos \"clássicos\", destaques para Augusto Hilário"
+  ]
+ },
+ {
+  "id": "wp-music-pt",
+  "title": "Wikipedia (English): Music of Portugal",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Portugal",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "The people of the Azores islands maintain some distinct musical traditions, such as the traditionally fiddle-driven chamarrita dance.",
+   "Music in Madeira is widespread and mainly uses local musical instruments such as the Machete, rajao, Brinquinho and Cavaquinho, which are used in traditional Folklore dances like the Bailinho da Madeira.",
+   "musical heritage is closely related to the traditional music of Galicia, Cantabria and Asturias",
+   "Traditional bagpipes (gaita-de-fole transmontana)"
+  ]
+ },
+ {
+  "id": "wp-pt-pauliteiros",
+  "title": "Wikipédia (Portuguese): Pauliteiros de Miranda",
+  "kind": "encyclopaedia",
+  "url": "https://pt.wikipedia.org/wiki/Pauliteiros_de_Miranda",
+  "fetched": "2026-12-12T11:40Z",
+  "quotes": [
+   "são grupos de homens que bailam ritmos tradicionais da Terra de Miranda, no nordeste de Portugal, Trás-os-Montes."
+  ]
+ },
+ {
+  "id": "wp-corridinho",
+  "title": "Wikipedia (English): Corridinho",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Corridinho",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "The corridinho is a form of Portuguese folk dance, namely in the Algarve",
+   "It is danced by couples who always move together."
+  ]
+ },
+ {
+  "id": "wp-pt-desgarrada",
+  "title": "Wikipédia (Portuguese): Desgarrada",
+  "kind": "encyclopaedia",
+  "url": "https://pt.wikipedia.org/wiki/Desgarrada",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "Desgarrada é uma cantiga popular em que os cantadores vão improvisando, desafiando e respondendo um ao outro, normalmente ao som de concertina."
+  ]
+ },
+ {
+  "id": "wp-pt-janeiras",
+  "title": "Wikipédia (Portuguese): Janeiras",
+  "kind": "encyclopaedia",
+  "url": "https://pt.wikipedia.org/wiki/Janeiras",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "é uma tradição em Portugal que consiste no cantar de músicas pelas ruas por grupos de pessoas anunciando o nascimento de Jesus, desejando um feliz ano novo."
+  ]
+ },
+ {
+  "id": "wp-pt-reis",
+  "title": "Wikipédia (Portuguese): Cantar dos Reis",
+  "kind": "encyclopaedia",
+  "url": "https://pt.wikipedia.org/wiki/Cantar_dos_Reis",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "é uma tradição secular portuguesa celebrada por volta do dia de Reis.",
+   "É muito semelhante à tradição das janeiras, que usa como pretexto o ano-novo."
+  ]
+ },
+ {
+  "id": "wp-pt-chamarrita",
+  "title": "Wikipédia (Portuguese): Chamarrita",
+  "kind": "encyclopaedia",
+  "url": "https://pt.wikipedia.org/wiki/Chamarrita",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "A chamarrita dos Açores é uma dança em compasso 3/4, tradicionalmente tocada ao violino, com ou sem acompanhamento."
+  ]
+ },
+ {
+  "id": "wp-guitarra",
+  "title": "Wikipedia (English): Portuguese guitar",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Portuguese_guitar",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "is a plucked string instrument with twelve steel strings, strung in six courses of two strings.",
+   "It is iconically associated with the fado musical genre."
+  ]
+ },
+ {
+  "id": "wp-braguesa",
+  "title": "Wikipedia (English): Viola braguesa",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Viola_braguesa",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "Viola braguesa is a stringed instrument from Braga in northwestern Portugal.",
+   "It has 10 strings in 5 courses."
+  ]
+ },
+ {
+  "id": "wp-campanica",
+  "title": "Wikipedia (English): Viola campaniça",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Viola_campani%C3%A7a",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "is a portuguese stringed musical instrument from Vila Verde de Ficalho, in the Serpa Municipality (South-eastern Portugal)."
+  ]
+ },
+ {
+  "id": "wp-violadaterra",
+  "title": "Wikipedia (English): Viola da terra",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Viola_da_terra",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "Viola da terra is a stringed musical instrument from the islands of the Azores"
+  ]
+ },
+ {
+  "id": "wp-cavaquinho",
+  "title": "Wikipedia (English): Cavaquinho",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Cavaquinho",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "is a small Portuguese string instrument in the European guitar family, with four wires or gut strings.",
+   "The machete is a variety of the cavaquinho from Madeira."
+  ]
+ },
+ {
+  "id": "wp-adufe",
+  "title": "Wikipedia (English): Adufe",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Adufe",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "The adufe is a traditional square frame drum of Moorish origin",
+   "it was traditionally used in the Beira region of Castelo Branco"
+  ]
+ },
+ {
+  "id": "wp-giacometti",
+  "title": "Wikipedia (English): Michel Giacometti",
+  "kind": "encyclopaedia",
+  "url": "https://en.wikipedia.org/wiki/Michel_Giacometti",
+  "fetched": "2026-12-12T11:38Z",
+  "quotes": [
+   "was a French ethnomusicologist from Corsica who made important field recordings in Portugal."
+  ]
+ },
+ {
+  "id": "wp-pt-hilario",
+  "title": "Wikipédia (Portuguese): Augusto Hilário",
+  "kind": "encyclopaedia",
+  "url": "https://pt.wikipedia.org/wiki/Augusto_Hil%C3%A1rio",
+  "fetched": "2026-12-12T11:41Z",
+  "quotes": [
+   "Morte 3 de abril de 1896",
+   "Os temas de sua autoria correram o país de lés a lés, ficando imortalizado o Fado Hilário"
+  ]
+ },
+ {
+  "id": "ia-cancioneiro1",
+  "title": "Internet Archive: Cancioneiro de Musicas Populares, vol. 1 (César das Neves and Gualdino de Campos, Porto, 1893 to 1895), item metadata",
+  "kind": "archive record",
+  "url": "https://archive.org/details/cancioneiro-de-musicas-populares-vol-1-1895",
+  "fetched": "2026-12-12T11:39Z",
+  "quotes": [
+   "Neves, César das, 1841-1920, compil.",
+   "Campos, Gualdino de, 1847-1919, co-autor",
+   "Braga, Teófilo, 1843-1924, pref.",
+   "licenseurl: http://creativecommons.org/publicdomain/mark/1.0/"
+  ]
+ },
+ {
+  "id": "ia-cancioneiro2",
+  "title": "Internet Archive: Cancioneiro de Musicas Populares, vol. 2, item metadata",
+  "kind": "archive record",
+  "url": "https://archive.org/details/cancioneiro-de-musicas-populares-vol-2-1895",
+  "fetched": "2026-12-12T11:39Z",
+  "quotes": [
+   "licenseurl: http://creativecommons.org/publicdomain/mark/1.0/"
+  ]
+ },
+ {
+  "id": "ia-cancioneiro3",
+  "title": "Internet Archive: Cancioneiro de Musicas Populares, vol. 3 (1898), item metadata",
+  "kind": "archive record",
+  "url": "https://archive.org/details/cancioneiro-de-musicas-populares-vol-3-1898",
+  "fetched": "2026-12-12T11:39Z",
+  "quotes": [
+   "licenseurl: http://creativecommons.org/publicdomain/mark/1.0/"
+  ]
+ },
+ {
+  "id": "ia-cancioneiro1-ocr",
+  "title": "Cancioneiro de Musicas Populares, vol. 1: the Internet Archive's OCR text of the printed book",
+  "kind": "primary (scan text)",
+  "url": "https://archive.org/details/cancioneiro-de-musicas-populares-vol-1-1895",
+  "fetched": "2026-12-12T11:43Z",
+  "quotes": [
+   "A Chula é o typo classico da nossa musica popular. O Minho e o Douro são as provincias onde esta musica é melhor",
+   "os instrumentos que ordinariamente acompanham a chula",
+   "rebecas, violões, violas, guitarras, tambor e",
+   "Com esta musica cantam-se tambem as Janeiras.",
+   "JANEIRAS",
+   "SANTOS REIS",
+   "NOITE DE NATAL",
+   "CHULA DE AMARANTE",
+   "Tia Annica de Loulé",
+   "1.º por Hilario",
+   "Fado Serenata, (por Hilario.)",
+   "Chula de S. Martinho de Dume, districto de Braga",
+   "A's Estrellas",
+   "Canna Verde"
+  ]
+ },
+ {
+  "id": "ia-cancioneiro2-ocr",
+  "title": "Cancioneiro de Musicas Populares, vol. 2: the Internet Archive's OCR text of the printed book",
+  "kind": "primary (scan text)",
+  "url": "https://archive.org/details/cancioneiro-de-musicas-populares-vol-2-1895",
+  "fetched": "2026-12-12T11:43Z",
+  "quotes": [
+   "dos quaes é este o terceiro e ultimo que publicamos",
+   "Augusto Hylario Costa Alves, terceirannista da Umversidade e aspirante a medico naval, falleceu em Vizeu",
+   "Às ultimas doze estrophes são do academico Fausto Guedes Teixeira"
+  ]
+ },
+ {
+  "id": "ia-hylario",
+  "title": "Internet Archive: Fado do hylario, 78 rpm recording, 1916 (Library of Congress National Jukebox copy), item metadata",
+  "kind": "archive record",
+  "url": "https://archive.org/details/loc-jukebox-20280-fado-do-hylario",
+  "fetched": "2026-12-12T11:41Z",
+  "quotes": [
+   "creator: carvalho, manuel ; king's orchestra ; king, edward t.",
+   "rights: Public domain. Sound recording first published 1916; statutory protection ended per Music Modernization Act, 17 U.S.C. sec. 1401 (100 years after publication + transition).",
+   "contributor: Hessel Digital Library"
+  ]
+ },
+ {
+  "id": "ia-severa",
+  "title": "Internet Archive: Fado da Severa, 78 rpm recording, 1919 (Library of Congress National Jukebox copy), item metadata",
+  "kind": "archive record",
+  "url": "https://archive.org/details/loc-jukebox-34865-fado-da-severa",
+  "fetched": "2026-12-12T11:39Z",
+  "quotes": [
+   "creator: bourdon, rosario ; carvalho, manuel",
+   "rights: Public domain. Sound recording first published 1919; statutory protection ended per Music Modernization Act, 17 U.S.C. sec. 1401 (100 years after publication + transition)."
+  ]
+ },
+ {
+  "id": "ia-pontadelgada",
+  "title": "Internet Archive: Fado de Ponta Delgada, 78 rpm recording, 1919 (Library of Congress National Jukebox copy), item metadata",
+  "kind": "archive record",
+  "url": "https://archive.org/details/loc-jukebox-33170-fado-de-ponta-delgada",
+  "fetched": "2026-12-12T11:41Z",
+  "quotes": [
+   "creator: bourdon, rosario ; carvalho, manuel ; cabral, guilherme",
+   "rights: Public domain. Sound recording first published 1919; statutory protection ended per Music Modernization Act, 17 U.S.C. sec. 1401 (100 years after publication + transition)."
+  ]
+ },
+ {
+  "id": "ia-dobadoira",
+  "title": "Internet Archive: A dobadoira, 78 rpm recording, 1920 (Library of Congress National Jukebox copy), item metadata",
+  "kind": "archive record",
+  "url": "https://archive.org/details/loc-jukebox-37285-a-dobadoira",
+  "fetched": "2026-12-12T11:41Z",
+  "quotes": [
+   "creator: carvalho, manuel ; abreu, adelino",
+   "rights: Public domain. Sound recording first published 1920; statutory protection ended per Music Modernization Act, 17 U.S.C. sec. 1401 (100 years after publication + transition)."
+  ]
+ },
+ {
+  "id": "ia-acores",
+  "title": "Internet Archive: Cantos Populares do Archipelago Acoriano (Teófilo Braga, 1869), item metadata",
+  "kind": "archive record",
+  "url": "https://archive.org/details/cantospopulares01braggoog",
+  "fetched": "2026-12-12T11:41Z",
+  "quotes": [
+   "creator: Theophilo Braga",
+   "date: 1869",
+   "possible-copyright-status: NOT_IN_COPYRIGHT"
+  ]
+ },
+ {
+  "id": "ia-gallop",
+  "title": "Internet Archive: Portugal, A Book of Folk-Ways (Rodney Gallop; 1961 Cambridge University Press printing), item metadata",
+  "kind": "archive record",
+  "url": "https://archive.org/details/portugalbookoffo0000rodn",
+  "fetched": "2026-12-12T11:41Z",
+  "quotes": [
+   "date: 1961",
+   "access-restricted-item: true"
+  ]
+ },
+ {
+  "id": "beths-elvas",
+  "title": "Beth's Notes: Natal de Elvas",
+  "kind": "secondary (teaching resource)",
+  "url": "https://bethsnotesplus.com/2018/10/natal-de-elvas.html",
+  "fetched": "2026-12-12T11:40Z",
+  "quotes": [
+   "(Folk song from Portugal)",
+   "Olhei para o céu, estava estrelado",
+   "© 2026 Beth’s Notes Inc."
+  ]
+ },
+ {
+  "id": "amp-home",
+  "title": "A Música Portuguesa a Gostar Dela Própria: home page",
+  "kind": "archive home page",
+  "url": "https://amusicaportuguesaagostardelapropria.org/",
+  "fetched": "2026-12-12T11:40Z",
+  "quotes": [
+   "882 videos",
+   "© 2023 All Rights Reserved"
+  ]
+ },
+ {
+  "id": "lomax-portugal",
+  "title": "Association for Cultural Equity: Alan Lomax, Portugal 1954 (field work page)",
+  "kind": "archive page (not readable by script)",
+  "url": "https://archive.culturalequity.org/field-work/portugal-1954",
+  "fetched": "2026-12-12T11:41Z",
+  "quotes": [
+   "403 Forbidden"
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "F-0037 (proposed; awaiting confirmation through cl-8.maestro)",
+  "title": "Portuguese traditional music map",
+  "owner": "cl-8.services.research-4@dinis",
+  "sign_off": "awaiting Dinis",
+  "phase": 4,
+  "phase_name": "Check",
+  "version": 1,
+  "phase_history": [
+    {"phase": 1, "at": "2026-12-12T11:36Z", "by": "Dinis (yes) / cl-8.services.conductor gen 5", "evidence": "conductor gen 5's session, event 1e976654 (yes); the ask at event 95ca2a88 in cl-8.maestro gen 15's session, quoted in Site__Agent__Conductor 9bfcde9 brief-portuguese-music.md"},
+    {"phase": 2, "at": "2026-12-12T11:45Z", "by": "cl-8.services.research-4@dinis", "evidence": "scope.md (definition of done, 10 lines)"},
+    {"phase": 3, "at": "2026-12-12T11:47Z", "by": "cl-8.services.research-4@dinis", "evidence": "map.json, sources.json (33 sources, 78 quotes, all found by tools/verify.py), delivery/map.html and map.pdf (14 pages), replicate.md, flow.md"}
+  ],
+  "flag": "licence calls with cl-8.counsel; check with cl-8.services.critic gen 4; nothing published",
+  "cost": "agent usage reported to the conductor at each phase; cap 35 USD",
+  "feedback": []
+}

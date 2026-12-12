@@ -1,0 +1,50 @@
+identifier: portugalbookoffo0000rodn
+boxid: IA41350302
+camera: Sony Alpha-A6300 (Control)
+collection: internetarchivebooks; printdisabled; inlibrary
+contributor: Internet Archive
+creator: Rodney Gallop
+date: 1961
+language: eng
+mediatype: texts
+metasource_catalog: openlibrary
+old_pallet: IA-CB-2000319
+openlibrary_edition: OL51016173M
+openlibrary_work: OL37812126W
+operator: associate-radel-luchavez@archive.org
+page-progression: lr
+publisher: Cambridge University Press
+rcs_key: 27010
+repub_state: 19
+scandate: 20240708103905
+scanner: station15.cebu.archive.org
+scanningcenter: cebu
+scribe3_search_catalog: bwb
+scribe3_search_id: KT-768-621
+title: Portugal - A Book of Folk-Ways
+tts_version: 6.8-initial-131-g6b0abc54
+uploader: station15.cebu@archive.org
+publicdate: 2024-07-08 09:30:00
+access-restricted-item: true
+identifier-access: http://archive.org/details/portugalbookoffo0000rodn
+identifier-ark: ark:/13960/s24s16mqsnq
+imagecount: 338
+autocrop_version: 0.0.17_books-serials-20230720-0.3
+ppi: 360
+republisher_operator: associate-cristy-pintor@archive.org
+republisher_date: 20240721062138
+republisher_time: 333
+foldoutcount: 0
+ocr: tesseract 5.3.0-6-g76ae
+ocr_parameters: -l eng
+ocr_module_version: 0.0.21
+ocr_detected_script: Latin
+ocr_detected_script_conf: 1.0000
+ocr_detected_lang: en
+ocr_detected_lang_conf: 1.0000
+external-identifier: urn:lcp:portugalbookoffo0000rodn:epub:c3913e02-7254-4cac-9495-0b816ad92042; urn:lcp:portugalbookoffo0000rodn:lcpdf:8a933072-0769-4f44-9f71-c0233e79e6ff; urn:acs6:portugalbookoffo0000rodn:pdf:2f6dce24-45f6-49e7-abf6-17f230fa1c28
+page_number_confidence: 100
+page_number_module_version: 1.0.5
+pdf_degraded: invalid-jp2-headers
+pdf_module_version: 0.0.25
+addeddate: 2026-03-26 07:17:23
