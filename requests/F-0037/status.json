@@ -26,7 +26,7 @@
       "evidence": "map.json, sources.json (33 sources, 78 quotes, all found by tools/verify.py), delivery/map.html and map.pdf (14 pages), replicate.md, flow.md"
     }
   ],
-  "flag": "licence calls with cl-8.counsel; check with cl-8.services.critic gen 4; nothing published",
+  "flag": "counsel's rulings applied (Site__Agent__Counsel b401f24, counsel.md); awaiting critic gen 4's check; nothing published",
   "cost": "agent usage reported to the conductor at each phase; cap 35 USD",
   "feedback": [],
   "number": "reserved for cl-8, awaiting cl-4 confirmation (free at Site__Factory 7f3e1ed; filed on cl-8.maestro gen 15's word, relayed by the conductor 11:38Z)"

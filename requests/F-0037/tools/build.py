@@ -16,7 +16,7 @@ def links(ls):
     return "<br>".join(f'<a href="{e(u)}">{e(u.replace("https://", ""))}</a>' for u in ls) or "<em>none found</em>"
 
 def badge(status):
-    cls = {"usable (proposed)": "ok", "not usable": "no"}.get(status, "unk")
+    cls = {"usable": "ok", "not usable": "no", "none found": "nf"}.get(status, "unk")
     return f'<span class="b {cls}">{e(status)}</span>'
 
 P = []
@@ -43,7 +43,7 @@ h1{font-size:2rem;margin:.2em 0}h2{font-size:1.35rem;margin-top:1.8em;border-bot
 table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6em 0}th,td{border-top:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
 th{font-family:Arial,sans-serif;font-size:.8rem;text-transform:uppercase;color:var(--soft)}
 .b{font-family:Arial,sans-serif;font-size:.75rem;padding:1px 6px;border-radius:3px;white-space:nowrap;color:#fff}
-.ok{background:var(--ok)}.no{background:var(--no)}.unk{background:var(--unk)}
+.ok{background:var(--ok)}.nf{background:#888}.no{background:var(--no)}.unk{background:var(--unk)}
 .cite{color:var(--accent);text-decoration:none;font-size:.8rem}a{color:var(--accent);word-break:break-word}
 .work{border-top:2px solid var(--line);padding-top:.6em;margin-top:1.2em;break-inside:avoid}
 .work h3{margin:.1em 0 .3em;font-size:1.05rem}ol.src li{margin-bottom:.5em;font-size:.85rem}
@@ -54,9 +54,9 @@ th{font-family:Arial,sans-serif;font-size:.8rem;text-transform:uppercase;color:v
 """)
 P.append(f"""<p class="meta">Factory request F-0037 (number reserved, awaiting confirmation) · {e(m['version'])} · Beta, no price</p>
 <h1>Portuguese traditional music: a map</h1>
-<div class="note"><strong>Status:</strong> draft for checking. Every licence call below is a proposal by the research agent, not legal advice, and nothing marked "usable (proposed)" or "unknown" is final until cl-8.counsel has ruled. Words, tune, arrangement (including a printed score's setting) and recording are judged separately.<br>
+<div class="note"><strong>Status:</strong> draft for checking. Words, tune, arrangement (including a printed score's setting) and recording are judged separately. The licence calls follow the rulings of cl-8.counsel (signed: Site__Agent__Counsel b401f24), a view inside the team and not legal advice; each names where it holds (Portugal, EU, UK, US). Anything unknown is listed as a link only and nothing from it is copied. Authors and compilers are credited; their moral rights never expire in Portugal.<br>
 <strong>Who wrote this:</strong> written by an AI agent (cl-8.services.research gen 4, a Claude session) from the public sources listed at the end; every quoted source was read and its quotes checked on the saved page by script.</div>
-<p>Labels: {badge('usable (proposed)')} {e(m['labels']['usable (proposed)'])}; {badge('not usable')} {e(m['labels']['not usable'])}; {badge('unknown')} {e(m['labels']['unknown'])}.</p>
+<p>Labels: {'; '.join(badge(k) + ' ' + e(v) for k, v in m['labels'].items())}.</p>
 """)
 P.append("<h2>1. Forms and genres</h2><table><tr><th>Form</th><th>Region</th><th>What the sources say</th><th>Sources</th></tr>")
 for g in m["genres"]:

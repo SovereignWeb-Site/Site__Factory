@@ -1,9 +1,11 @@
 {
- "version": "v1 draft, 12 December 2026",
+ "version": "v1 draft with counsel's rulings, 12 December 2026",
  "labels": {
-  "usable (proposed)": "research proposes it can be used; not final until cl-8.counsel rules",
-  "not usable": "in copyright or all rights reserved on the evidence found",
-  "unknown": "not settled; not used until it is"
+  "usable": "cl-8.counsel ruled it usable in the places named (a team view, not legal advice)",
+  "usable in part": "usable except the part named",
+  "not usable": "in copyright or all rights reserved on the evidence found; links only",
+  "unknown": "not settled; nothing copied, link only",
+  "none found": "no free item found in this pass"
  },
  "genres": [
   {
@@ -180,31 +182,31 @@
    },
    "licence": {
     "words": [
-     "usable (proposed)",
-     "Hilário died in 1896 (Wikipédia; the Cancioneiro's own note of his death). Exception: the last twelve stanzas of the third fado are by Fausto Guedes Teixeira, whose dates were not found: unknown for those stanzas.",
+     "usable in part",
+     "Hilário's words: usable everywhere (he died in 1896). The last twelve stanzas of the third fado are by Fausto Guedes Teixeira: unknown until his death year is found in a primary authority record (Biblioteca Nacional de Portugal); US usable anyway. Counsel ruling 2 (Site__Agent__Counsel b401f24).",
      [
       "wp-pt-hilario",
       "ia-cancioneiro2-ocr"
      ]
     ],
     "tune": [
-     "usable (proposed)",
-     "Music by Hilário, died 1896.",
+     "usable",
+     "Music by Hilário, died 1896: usable everywhere. Counsel ruling 2 (Site__Agent__Counsel b401f24).",
      [
       "wp-pt-hilario",
       "ia-cancioneiro2-ocr"
      ]
     ],
     "arrangement": [
-     "usable (proposed)",
-     "Printed in the Cancioneiro de Musicas Populares, compiled and set by César das Neves (1841 to 1920) with Gualdino de Campos (1847 to 1919); the Internet Archive marks the scan public domain. For counsel: the setting's authors died over 100 years ago.",
+     "usable",
+     "Portugal, EU, UK and US: the setting is César das Neves's (died 1920, with Gualdino de Campos, died 1919), published 1893 to 1898. Use the 1890s scans only, and credit the compilers. Counsel ruling 1 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1"
      ]
     ],
     "recording": [
-     "usable (proposed)",
-     "The archive copy carries a United States public domain statement (17 U.S.C. sec. 1401). Not a ruling for Portugal or the EU: for counsel. Also unknown whether this is the same tune as the printed fados.",
+     "usable",
+     "Portugal, EU, UK: the 50-year producer's and performer's rights ended around 1970, before the 2013 extension; US: 17 U.S.C. sec. 1401. Counsel ruling 4 (Site__Agent__Counsel b401f24). Still unknown whether this record is the same tune as the printed fados.",
      [
       "ia-hylario"
      ]
@@ -233,29 +235,29 @@
    },
    "licence": {
     "words": [
-     "unknown",
-     "Traditional text as printed; no author named in what was read. For counsel: an anonymous text printed in 1893 to 1895.",
+     "usable",
+     "Portugal, EU, UK and US: anonymous, first printed 1893 to 1895, so the 70 years from publication ended long ago; US, published before 1931. If a named author is found, recheck. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "tune": [
-     "unknown",
-     "Traditional tune as printed; no composer named.",
+     "usable",
+     "As for the words: anonymous tune first printed 1893 to 1895. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "arrangement": [
-     "usable (proposed)",
-     "Printed in the Cancioneiro de Musicas Populares, compiled and set by César das Neves (1841 to 1920) with Gualdino de Campos (1847 to 1919); the Internet Archive marks the scan public domain. For counsel: the setting's authors died over 100 years ago.",
+     "usable",
+     "Portugal, EU, UK and US: the setting is César das Neves's (died 1920, with Gualdino de Campos, died 1919), published 1893 to 1898. Use the 1890s scans only, and credit the compilers. Counsel ruling 1 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1"
      ]
     ],
     "recording": [
-     "unknown",
-     "No recording found.",
+     "none found",
+     "No free recording found in this pass.",
      []
     ]
    },
@@ -280,29 +282,29 @@
    },
    "licence": {
     "words": [
-     "unknown",
-     "Traditional religious legend as printed; no author named.",
+     "usable",
+     "Portugal, EU, UK and US: anonymous, first printed 1893 to 1895, so the 70 years from publication ended long ago; US, published before 1931. If a named author is found, recheck. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "tune": [
-     "unknown",
-     "No composer named.",
+     "usable",
+     "As for the words: anonymous tune first printed 1893 to 1895. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "arrangement": [
-     "usable (proposed)",
-     "Printed in the Cancioneiro de Musicas Populares, compiled and set by César das Neves (1841 to 1920) with Gualdino de Campos (1847 to 1919); the Internet Archive marks the scan public domain. For counsel: the setting's authors died over 100 years ago.",
+     "usable",
+     "Portugal, EU, UK and US: the setting is César das Neves's (died 1920, with Gualdino de Campos, died 1919), published 1893 to 1898. Use the 1890s scans only, and credit the compilers. Counsel ruling 1 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1"
      ]
     ],
     "recording": [
-     "unknown",
-     "No recording found.",
+     "none found",
+     "No free recording found in this pass.",
      []
     ]
    },
@@ -327,29 +329,29 @@
    },
    "licence": {
     "words": [
-     "unknown",
-     "Traditional religious legend as printed; no author named.",
+     "usable",
+     "Portugal, EU, UK and US: anonymous, first printed 1893 to 1895, so the 70 years from publication ended long ago; US, published before 1931. If a named author is found, recheck. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "tune": [
-     "unknown",
-     "No composer named.",
+     "usable",
+     "As for the words: anonymous tune first printed 1893 to 1895. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "arrangement": [
-     "usable (proposed)",
-     "Printed in the Cancioneiro de Musicas Populares, compiled and set by César das Neves (1841 to 1920) with Gualdino de Campos (1847 to 1919); the Internet Archive marks the scan public domain. For counsel: the setting's authors died over 100 years ago.",
+     "usable",
+     "Portugal, EU, UK and US: the setting is César das Neves's (died 1920, with Gualdino de Campos, died 1919), published 1893 to 1898. Use the 1890s scans only, and credit the compilers. Counsel ruling 1 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1"
      ]
     ],
     "recording": [
-     "unknown",
-     "No recording found.",
+     "none found",
+     "No free recording found in this pass.",
      []
     ]
    },
@@ -373,29 +375,29 @@
    },
    "licence": {
     "words": [
-     "unknown",
-     "No author named.",
+     "usable",
+     "Portugal, EU, UK and US: anonymous, first printed 1893 to 1895, so the 70 years from publication ended long ago; US, published before 1931. If a named author is found, recheck. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "tune": [
-     "unknown",
-     "No composer named.",
+     "usable",
+     "As for the words: anonymous tune first printed 1893 to 1895. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "arrangement": [
-     "usable (proposed)",
-     "Printed in the Cancioneiro de Musicas Populares, compiled and set by César das Neves (1841 to 1920) with Gualdino de Campos (1847 to 1919); the Internet Archive marks the scan public domain. For counsel: the setting's authors died over 100 years ago.",
+     "usable",
+     "Portugal, EU, UK and US: the setting is César das Neves's (died 1920, with Gualdino de Campos, died 1919), published 1893 to 1898. Use the 1890s scans only, and credit the compilers. Counsel ruling 1 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1"
      ]
     ],
     "recording": [
-     "unknown",
-     "No recording found.",
+     "none found",
+     "No free recording found in this pass.",
      []
     ]
    },
@@ -419,29 +421,29 @@
    },
    "licence": {
     "words": [
-     "unknown",
-     "No author named.",
+     "usable",
+     "Portugal, EU, UK and US: anonymous, first printed 1893 to 1895, so the 70 years from publication ended long ago; US, published before 1931. If a named author is found, recheck. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "tune": [
-     "unknown",
-     "No composer named.",
+     "usable",
+     "As for the words: anonymous tune first printed 1893 to 1895. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "arrangement": [
-     "usable (proposed)",
-     "Printed in the Cancioneiro de Musicas Populares, compiled and set by César das Neves (1841 to 1920) with Gualdino de Campos (1847 to 1919); the Internet Archive marks the scan public domain. For counsel: the setting's authors died over 100 years ago.",
+     "usable",
+     "Portugal, EU, UK and US: the setting is César das Neves's (died 1920, with Gualdino de Campos, died 1919), published 1893 to 1898. Use the 1890s scans only, and credit the compilers. Counsel ruling 1 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1"
      ]
     ],
     "recording": [
-     "unknown",
-     "No recording found.",
+     "none found",
+     "No free recording found in this pass.",
      []
     ]
    },
@@ -465,29 +467,29 @@
    },
    "licence": {
     "words": [
-     "unknown",
-     "No author named.",
+     "usable",
+     "Portugal, EU, UK and US: anonymous, first printed 1893 to 1895, so the 70 years from publication ended long ago; US, published before 1931. If a named author is found, recheck. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "tune": [
-     "unknown",
-     "No composer named.",
+     "usable",
+     "As for the words: anonymous tune first printed 1893 to 1895. Counsel ruling 3 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1-ocr"
      ]
     ],
     "arrangement": [
-     "usable (proposed)",
-     "Printed in the Cancioneiro de Musicas Populares, compiled and set by César das Neves (1841 to 1920) with Gualdino de Campos (1847 to 1919); the Internet Archive marks the scan public domain. For counsel: the setting's authors died over 100 years ago.",
+     "usable",
+     "Portugal, EU, UK and US: the setting is César das Neves's (died 1920, with Gualdino de Campos, died 1919), published 1893 to 1898. Use the 1890s scans only, and credit the compilers. Counsel ruling 1 (Site__Agent__Counsel b401f24).",
      [
       "ia-cancioneiro1"
      ]
     ],
     "recording": [
-     "unknown",
-     "No recording found.",
+     "none found",
+     "No free recording found in this pass.",
      []
     ]
    },
@@ -512,28 +514,28 @@
    "licence": {
     "words": [
      "unknown",
-     "Given as 'Folk song from Portugal' by a secondary source only; no primary print found yet.",
+     "A secondary 'folk song' label is not enough: needs a dated primary print (anonymous and over 70 years old, or by an author who died before 1956). Counsel ruling 6 (Site__Agent__Counsel b401f24).",
      [
       "beths-elvas"
      ]
     ],
     "tune": [
      "unknown",
-     "As for the words.",
+     "As for the words. Counsel ruling 6 (Site__Agent__Counsel b401f24).",
      [
       "beths-elvas"
      ]
     ],
     "arrangement": [
      "not usable",
-     "The Beth's Notes page is '© 2026 Beth’s Notes Inc.'; its transcription and notes are not used.",
+     "The Beth's Notes page is '© 2026 Beth’s Notes Inc.'; its transcription and notes are not used. Never copy that page's own text, translation or arrangement. Counsel ruling 6 (Site__Agent__Counsel b401f24).",
      [
       "beths-elvas"
      ]
     ],
     "recording": [
-     "unknown",
-     "No recording found.",
+     "none found",
+     "No free recording found in this pass.",
      []
     ]
    },
@@ -558,14 +560,14 @@
    "licence": {
     "words": [
      "unknown",
-     "Author not named in the record.",
+     "Per track: usable only if traditional or by an author who died before 1956; not yet traced. Flag: it may sing Júlio Dantas's words from his play A Severa (1901); if so they are protected in Portugal, EU and UK until his term ends (counsel's dates to confirm), usable in the US. Check the label or the sung text. Counsel ruling 4 (Site__Agent__Counsel b401f24).",
      [
       "ia-severa"
      ]
     ],
     "tune": [
      "unknown",
-     "Composer not named in the record.",
+     "As for the words: not yet traced. Counsel ruling 4 (Site__Agent__Counsel b401f24).",
      [
       "ia-severa"
      ]
@@ -578,8 +580,8 @@
      ]
     ],
     "recording": [
-     "usable (proposed)",
-     "United States public domain statement on the archive copy; for counsel on Portugal and the EU.",
+     "usable",
+     "Portugal, EU, UK: the 50-year producer's and performer's rights ended around 1970, before the 2013 extension; US: 17 U.S.C. sec. 1401. Counsel ruling 4 (Site__Agent__Counsel b401f24).",
      [
       "ia-severa"
      ]
@@ -606,14 +608,14 @@
    "licence": {
     "words": [
      "unknown",
-     "Not settled; the record credits Guilherme Cabral without saying for what.",
+     "Per track: usable only if traditional or by an author who died before 1956; not yet traced. Counsel ruling 4 (Site__Agent__Counsel b401f24).",
      [
       "ia-pontadelgada"
      ]
     ],
     "tune": [
      "unknown",
-     "As for the words.",
+     "As for the words: not yet traced. Counsel ruling 4 (Site__Agent__Counsel b401f24).",
      [
       "ia-pontadelgada"
      ]
@@ -626,8 +628,8 @@
      ]
     ],
     "recording": [
-     "usable (proposed)",
-     "United States public domain statement on the archive copy; for counsel.",
+     "usable",
+     "Portugal, EU, UK: the 50-year producer's and performer's rights ended around 1970, before the 2013 extension; US: 17 U.S.C. sec. 1401. Counsel ruling 4 (Site__Agent__Counsel b401f24).",
      [
       "ia-pontadelgada"
      ]
@@ -654,14 +656,14 @@
    "licence": {
     "words": [
      "unknown",
-     "Not settled; the record credits Adelino Abreu without saying for what.",
+     "Per track: usable only if traditional or by an author who died before 1956; not yet traced. Counsel ruling 4 (Site__Agent__Counsel b401f24).",
      [
       "ia-dobadoira"
      ]
     ],
     "tune": [
      "unknown",
-     "As for the words.",
+     "As for the words: not yet traced. Counsel ruling 4 (Site__Agent__Counsel b401f24).",
      [
       "ia-dobadoira"
      ]
@@ -674,8 +676,8 @@
      ]
     ],
     "recording": [
-     "usable (proposed)",
-     "United States public domain statement on the archive copy; for counsel.",
+     "usable",
+     "Portugal, EU, UK: the 50-year producer's and performer's rights ended around 1970, before the 2013 extension; US: 17 U.S.C. sec. 1401. Counsel ruling 4 (Site__Agent__Counsel b401f24).",
      [
       "ia-dobadoira"
      ]
@@ -690,8 +692,8 @@
   {
    "name": "Cancioneiro de Musicas Populares (César das Neves, Gualdino de Campos; preface by Teófilo Braga), 3 vols, Porto, 1893 to 1898",
    "what": "Words and music of chulas, dances, fados, religious and seasonal songs; the main free score source found.",
-   "status": "usable (proposed)",
-   "why": "Public domain mark on all three archive scans; compilers died 1919 and 1920, the preface writer 1924. For counsel.",
+   "status": "usable",
+   "why": "Portugal, EU, UK and US: compilers died 1919 and 1920, preface writer 1924; published 1893 to 1898. Use the 1890s scans only; credit the compilers. Counsel ruling 1 (Site__Agent__Counsel b401f24).",
    "links": [
     "https://archive.org/details/cancioneiro-de-musicas-populares-vol-1-1895",
     "https://archive.org/details/cancioneiro-de-musicas-populares-vol-2-1895",
@@ -706,8 +708,8 @@
   {
    "name": "Cantos Populares do Archipelago Açoriano (Teófilo Braga, 1869)",
    "what": "Texts of Azorean popular songs (no music seen).",
-   "status": "usable (proposed)",
-   "why": "Archive status 'NOT_IN_COPYRIGHT'; Braga died 1924. For counsel.",
+   "status": "usable",
+   "why": "Usable everywhere: collected folk texts published 1869; Braga died 1924. Counsel ruling 5 (Site__Agent__Counsel b401f24).",
    "links": [
     "https://archive.org/details/cantospopulares01braggoog"
    ],
@@ -719,8 +721,8 @@
   {
    "name": "Library of Congress National Jukebox: Portuguese-language 78 rpm records, 1907 to 1924 (copies on the Internet Archive)",
    "what": "About 40 items found by one search, among them the fados above.",
-   "status": "usable (proposed)",
-   "why": "Each copy carries a United States public domain statement for the recording only; words and tunes are separate; Portugal and the EU for counsel. The Library of Congress pages refuse scripted reads: a person should confirm each item there.",
+   "status": "usable in part",
+   "why": "Recordings of 1916 to 1920 ruled usable everywhere (Counsel ruling 4 (Site__Agent__Counsel b401f24)); other years and the words and tunes inside, item by item. The Library of Congress pages refuse scripted reads: a person should confirm each item there.",
    "links": [
     "https://archive.org/search?query=identifier%3Aloc-jukebox*+AND+subject%3Aportuguese"
    ],
@@ -733,7 +735,7 @@
    "name": "A Música Portuguesa a Gostar Dela Própria",
    "what": "Video archive of Portuguese traditional music; 882 music videos listed.",
    "status": "not usable",
-   "why": "Site states '© 2023 All Rights Reserved'. Links only; any use needs the archive's permission.",
+   "why": "Site states '© 2023 All Rights Reserved'. Plain links are fine; no download, re-upload, embedding round restrictions or copied descriptions. Counsel ruling 7 (Site__Agent__Counsel b401f24).",
    "links": [
     "https://amusicaportuguesaagostardelapropria.org/"
    ],
@@ -745,7 +747,7 @@
    "name": "Michel Giacometti's field recordings",
    "what": "Field recordings across Portugal by the ethnomusicologist (1929 to 1990).",
    "status": "unknown",
-   "why": "No public archive page with terms found in this pass.",
+   "why": "No public archive page with terms found in this pass. Links only. Counsel ruling 7 (Site__Agent__Counsel b401f24).",
    "links": [],
    "sources": [
     "wp-giacometti"
@@ -755,7 +757,7 @@
    "name": "Alan Lomax, Portugal 1954 (Association for Cultural Equity)",
    "what": "Field recordings.",
    "status": "unknown",
-   "why": "The archive page answered '403 Forbidden' to an automated read; a person should read its terms.",
+   "why": "The archive page answered '403 Forbidden' to an automated read; a person should read its terms. Links only. Counsel ruling 7 (Site__Agent__Counsel b401f24).",
    "links": [
     "https://archive.culturalequity.org/field-work/portugal-1954"
    ],
@@ -767,7 +769,7 @@
    "name": "Rodney Gallop, Portugal: A Book of Folk-Ways",
    "what": "Study of Portuguese folk customs and song (1961 printing on the Internet Archive).",
    "status": "unknown",
-   "why": "Borrow-only on the archive ('access-restricted-item: true'); not read.",
+   "why": "Borrow-only on the archive ('access-restricted-item: true'); not read. Links only. Counsel ruling 7 (Site__Agent__Counsel b401f24).",
    "links": [
     "https://archive.org/details/portugalbookoffo0000rodn"
    ],
@@ -787,13 +789,13 @@
    "name": "Alegrem-se os céus e a terra",
    "what": "Credited 'Música Tradicional' or 'Autor: Desconhecido' by parish songbooks, per cl-8.suno's notes; Suno refused the lyric as copyrighted.",
    "status": "unknown",
-   "note": "cl-8.suno gen 2: no songbook names or URLs were recorded, so the credit is unsourced. A refusal by Suno's filter is not a legal finding either way."
+   "note": "cl-8.suno gen 2: no songbook names or URLs were recorded, so the credit is unsourced. A refusal by Suno's filter is not a legal finding either way. A modern songbook's 'Música Tradicional' is not evidence; needs the earliest dated print. Counsel ruling 8."
   },
   {
    "name": "Noite Feliz (Portuguese text of Silent Night)",
    "what": "Text usually credited to Frei Pedro Sinzig, c. 1912, per cl-8.suno's notes (not checked against print); Suno refused it.",
-   "status": "unknown",
-   "note": "Needs a source for the text and its translator, then counsel."
+   "status": "tune (Gruber): usable; Portuguese text: unknown",
+   "note": "Needs the translator's death year from a primary record and a dated print. Counsel ruling 8 (Site__Agent__Counsel b401f24)."
   },
   {
    "name": "Charola do Ano Bom",

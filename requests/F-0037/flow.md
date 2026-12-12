@@ -13,3 +13,4 @@
 - The only prompt is the brief above, used verbatim; the agent worked in its own Claude session (link in replicate.md). No external model was called, so there are no model ids or parameters to record.
 - Not readable by script, so not quoted: the Library of Congress National Jukebox pages (403), Europeana (403), the Alan Lomax archive page (403, kept as evidence), Wikimedia Commons searches (rate limited).
 8. 11:47Z: cl-8.suno gen 2 answered (Pastorinhos file name only; Alegrem-se credit unsourced; nothing on Viseu or Hilário). 11:48Z: filed as requests/F-0037 (number reserved, awaiting cl-4).
+9. 11:48Z: cl-8.counsel gen 7's rulings, signed at Site__Agent__Counsel b401f24, read at source; applied to map.json at 11:49Z (counsel.md); page and PDF rebuilt (18 pages).
