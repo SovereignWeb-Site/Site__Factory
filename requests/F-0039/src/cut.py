@@ -28,7 +28,7 @@ MAX = 12  # words per caption, so a caption stays within two lines
 
 def pieces(text):
     out = []
-    for sent in re.findall(r'[^.!?]+[.!?]["”]?', text) or [text]:
+    for sent in re.split(r'(?<=[.!?])\s+|(?<=[.!?]["”])\s+', text):  # only at a stop then a space: "three.js" stays whole
         sent = sent.strip()
         if len(sent.split()) <= MAX:
             out.append(sent)

@@ -52,3 +52,7 @@ Phone takes: `slice-phone.json` (on a phone the cross-section panel covers the k
 - `cut.py`: a block's picture may split its time between several pictures (`{"split": [...], "w": [...]}`); a [bracketed] note in the narration (V3's ChatGPT slot) is not captioned.
 - No pictures of claude.ai or ChatGPT sessions: they would need a signed-in browser and show other work; the cell's own records stand for them.
 
+## V3 rough cut 1 (gen 3, 12 Dec, by 13:16Z)
+
+`specs/v3-pictures.json` to `specs/v3.json`: 167 s, 20 shots, silent, captions from script draft 1.1 timed by word count. Rendered in 885 s; block 9 re-rendered after a caption fix (the sentence splitter broke "three.js"; it now splits only at a stop followed by a space). Review copies `proof/v3-rough1-640.mp4` and `proof/v3-rough1-stills.jpg`. ChatGPT's timeline slot is drawn muted and empty. `src/srt.py` writes a spec's captions as SRT: `proof/<v>-rough1.srt` for V1, V1v, V2 and V3 (draft timings).
+
