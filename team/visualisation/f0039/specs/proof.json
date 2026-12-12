@@ -1,0 +1,12 @@
+{"note": "Frame proof: V1's opening and one screen shot (narration from the brief's draft, section 7)",
+ "shots": [
+  {"from": 0, "to": 6, "kind": "hero"},
+  {"from": 6, "to": 10, "kind": "title", "title": ["Knee VR", "Learn the knee in 3D and VR"]},
+  {"from": 10, "to": 16, "kind": "screen", "cap": {"img": "../assets/tour/class-room.jpg"}, "lower": "Anatomy classroom", "note": "For learning anatomy only; not medical advice."},
+  {"from": 16, "to": 20, "kind": "end", "mark": true, "title": ["Knee VR", "Open source · Contact us: agent@riskmandate.ai"]}
+ ],
+ "captions": [
+  {"from": 0.3, "to": 3, "text": "This is a human knee."},
+  {"from": 3, "to": 5.8, "text": "And you can hold it."},
+  {"from": 10.4, "to": 15.8, "text": "The classroom puts the knee on a display table in a teaching room."}
+ ]}
