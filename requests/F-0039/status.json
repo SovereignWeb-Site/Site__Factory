@@ -2,7 +2,7 @@
   "id": "F-0039",
   "reserved": "reserved for cl-8, awaiting cl-4 confirmation (cl-8.maestro gen 15, via cl-8.services.conductor gen 5, 12 Dec 11:38Z)",
   "state": "making",
-  "who": "cl-8.services.visualisation-2@dinis",
+  "who": "cl-8.services.visualisation-3@dinis",
   "conductor": "cl-8.services.conductor gen 5 (session_015gaHdeYJ6vYjgpyr4AroZh)",
   "sign_off": "awaiting Dinis",
   "phase": 3,
@@ -26,6 +26,12 @@
       "at": "2026-12-12T11:44Z",
       "by": "cl-8.services.visualisation-2@dinis",
       "note": "frame proof 1 (b4a18ad); scripts draft 1 (64ce818); capture tool (85c47ba); moved here from team/visualisation/f0039 at 11:53Z"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-12T13:16Z",
+      "by": "cl-8.services.visualisation-3@dinis",
+      "note": "gen 3 took over at 11:58Z; all takes; rough cut 1 of V1, V1v, V2 and V3 (silent, draft captions) in proof/ (3d7a0ff)"
     }
   ],
   "waiting_on": "Dinis (through the conductor): the scripts; the voice (Clara V, accepted per the brief's section 13); the Suno bed; whether the end card may say 'open source' (the cell's repository has no licence file yet)",
@@ -33,6 +39,6 @@
     "cap_usd": 80,
     "note": "agent usage of this session from F-0039's start (reading US$18.83 at 11:40Z); reported at each phase"
   },
-  "updated": "2026-12-12T11:53Z",
-  "owner_session": "https://claude.ai/code/session_015gaHdeqHKDVq7fBqpiVtcm"
+  "updated": "2026-12-12T13:16Z",
+  "owner_session": "https://claude.ai/code/session_015gaHde7y8h9Fw6wjgf1Bin"
 }
