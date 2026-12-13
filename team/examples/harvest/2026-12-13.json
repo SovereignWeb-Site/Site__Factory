@@ -1,0 +1,5780 @@
+{
+ "day": "2026-12-13",
+ "how": "git clone --bare --shallow-since of each repository pushed that day; unique commits on any branch between 00:00Z and 23:59Z by committer date",
+ "repos": [
+  {
+   "repo": "SovereignWebsite/Site__Template__Health-Check",
+   "commits": 143,
+   "log": [
+    {
+     "commit": "ab2cddd",
+     "at": "2026-12-13T00:04:05+00:00",
+     "subject": "Add Digital Me to the Health Check rehearsal with five local views"
+    },
+    {
+     "commit": "27e5407",
+     "at": "2026-12-13T00:05:10+00:00",
+     "subject": "Digital Me design lab: drive adaptive questions and a selectable portrait from a local event graph"
+    },
+    {
+     "commit": "f3e0fe9",
+     "at": "2026-12-13T00:13:37+00:00",
+     "subject": "Digital Me: ?digitalMe=0 turns it off in the rehearsal (cg-1.google.conductor, PR #7)"
+    },
+    {
+     "commit": "83ba1e1",
+     "at": "2026-12-13T00:20:05+00:00",
+     "subject": "Merge remote-tracking branch 'origin/dev' into pr6fix"
+    },
+    {
+     "commit": "8b0d6cb",
+     "at": "2026-12-13T00:20:18+00:00",
+     "subject": "PR #6 keeper fixes: drop a remembered device key when signing in without Remember me; README on the admin page script"
+    },
+    {
+     "commit": "6f45aad",
+     "at": "2026-12-13T00:20:31+00:00",
+     "subject": "Health check history design: dashboard, Remember me, Google entry at home, sheet formatting, credit meter (cg-1.google.conductor, PR #6)"
+    },
+    {
+     "commit": "0ac3fcc",
+     "at": "2026-12-13T00:32:40+00:00",
+     "subject": "Design lab: offline feedback across all five designs and the design packs, local encryption demo (cg-1.design, PR #8)"
+    },
+    {
+     "commit": "32e5b42",
+     "at": "2026-12-13T00:36:16+00:00",
+     "subject": "Deploys: version every script, module import and data URL with one deploy id, so returning browsers upgrade cleanly"
+    },
+    {
+     "commit": "a8876f3",
+     "at": "2026-12-13T00:43:36+00:00",
+     "subject": "Health check: History dashboard leaves locked or missing values out of the line and labels them, no NaN"
+    },
+    {
+     "commit": "804b275",
+     "at": "2026-12-13T00:43:36+00:00",
+     "subject": "Health check: no passphrase in Google mode; the data key lives in the person's Drive app data"
+    },
+    {
+     "commit": "c74ad12",
+     "at": "2026-12-13T00:43:36+00:00",
+     "subject": "Health check: forget device storage on every end-of-session path, with tests for the reviewer's four cases"
+    },
+    {
+     "commit": "68d281e",
+     "at": "2026-12-13T00:43:36+00:00",
+     "subject": "Health check: forgetDevice() removes any remembered device key and marker on sign-out and account change (cl-1.google.dev's patch)"
+    },
+    {
+     "commit": "87ac1d4",
+     "at": "2026-12-13T00:44:05+00:00",
+     "subject": "Tests: asset-version accepts that only store.mjs imports G17 now (every G17 import still checked unstamped)"
+    },
+    {
+     "commit": "a5062e7",
+     "at": "2026-12-13T00:44:29+00:00",
+     "subject": "Health check home: explore and compare the five designs, themes, packs, Digital Me and example visits"
+    },
+    {
+     "commit": "ba72e74",
+     "at": "2026-12-13T00:44:29+00:00",
+     "subject": "Health check home: usable without Google again (rehearsal), with Google Drive as a prominent explicit opt-in"
+    },
+    {
+     "commit": "283533f",
+     "at": "2026-12-13T00:45:07+00:00",
+     "subject": "Health check: credit meter in demo mode only; admin agents page script-free again"
+    },
+    {
+     "commit": "248fa64",
+     "at": "2026-12-13T00:48:09+00:00",
+     "subject": "Health check rehearsal: seven sample profiles, back-dated checks and a series generator for realistic history"
+    },
+    {
+     "commit": "02250bb",
+     "at": "2026-12-13T00:50:32+00:00",
+     "subject": "cl-1.google.conductor: gen 3 key in place; gen 2 key retired"
+    },
+    {
+     "commit": "4738b6b",
+     "at": "2026-12-13T00:54:05+00:00",
+     "subject": "Keys: cl-1.google.dev gen 3 key in place; gen 2 key retired"
+    },
+    {
+     "commit": "b496f09",
+     "at": "2026-12-13T00:55:25+00:00",
+     "subject": "Health check: History and Digital Me list visits by date, not save order"
+    },
+    {
+     "commit": "fb781ec",
+     "at": "2026-12-13T00:55:25+00:00",
+     "subject": "Health check: show the signed-in person's name, photo and email, from memory only"
+    },
+    {
+     "commit": "af7090f",
+     "at": "2026-12-13T00:55:25+00:00",
+     "subject": "Health check: a refresh signs the person back in silently in Google mode"
+    },
+    {
+     "commit": "be29de5",
+     "at": "2026-12-13T01:01:41+00:00",
+     "subject": "Health check: Digital Me viewer, five modes (PR #9)"
+    },
+    {
+     "commit": "0cafb7f",
+     "at": "2026-12-13T01:02:22+00:00",
+     "subject": "Health check: \"Continue as before\" button in place of a silent sign-in at load; revoke a token after a failed sign-in"
+    },
+    {
+     "commit": "9f16f1e",
+     "at": "2026-12-13T01:19:23+00:00",
+     "subject": "Health check: a professional home page in the style of the Google visit"
+    },
+    {
+     "commit": "2dfa064",
+     "at": "2026-12-13T01:19:52+00:00",
+     "subject": "Health check: a \"What changed\" page at /changes/, readable instead of the raw JSON"
+    },
+    {
+     "commit": "26dcb2d",
+     "at": "2026-12-13T01:25:34+00:00",
+     "subject": "Health check: the Design lab and /designs/ to the home page's standard"
+    },
+    {
+     "commit": "67a7552",
+     "at": "2026-12-13T01:28:02+00:00",
+     "subject": "Build: the top bar's \"what changed\" link opens /changes/ instead of the raw changes.json"
+    },
+    {
+     "commit": "5c5b3e4",
+     "at": "2026-12-13T01:37:38+00:00",
+     "subject": "Integrate adaptive rehearsal, graph editor and visit reflections on current dev"
+    },
+    {
+     "commit": "de043bc",
+     "at": "2026-12-13T01:39:47+00:00",
+     "subject": "Navigate reported changes from the figure and retain the visit interval"
+    },
+    {
+     "commit": "c205578",
+     "at": "2026-12-13T01:40:17+00:00",
+     "subject": "Health check: automatic sign-in on a return visit with G17 v0.6.0 identity (G17 v0.7.0 pinned from e85058e)"
+    },
+    {
+     "commit": "90caa54",
+     "at": "2026-12-13T01:41:41+00:00",
+     "subject": "Digital Me viewer: escape every template value once, at the builder (Semgrep HC9-1)"
+    },
+    {
+     "commit": "3d8e8b8",
+     "at": "2026-12-13T01:42:49+00:00",
+     "subject": "Health check: Digital Me opens straight into the viewer, every visit and question selected"
+    },
+    {
+     "commit": "6496de1",
+     "at": "2026-12-13T01:43:55+00:00",
+     "subject": "Design lab: escape the product name, repository and stamp label too (review N1 on 26dcb2d)"
+    },
+    {
+     "commit": "e9f69bb",
+     "at": "2026-12-13T01:46:40+00:00",
+     "subject": "Health check: the visit uses the screen width"
+    },
+    {
+     "commit": "18958e5",
+     "at": "2026-12-13T01:46:40+00:00",
+     "subject": "Health check: collapse and resize the visit's left navigation column"
+    },
+    {
+     "commit": "f746886",
+     "at": "2026-12-13T01:46:40+00:00",
+     "subject": "Health check: the signed-in name and email never break mid-word"
+    },
+    {
+     "commit": "5ec6bb5",
+     "at": "2026-12-13T01:50:21+00:00",
+     "subject": "Health check: every page costs 10p on the simulated credit meter"
+    },
+    {
+     "commit": "9ccecaf",
+     "at": "2026-12-13T01:50:21+00:00",
+     "subject": "Health check: the first screen after sign-in is a dashboard"
+    },
+    {
+     "commit": "4e0a681",
+     "at": "2026-12-13T01:52:52+00:00",
+     "subject": "Privacy: name the layout preference health.layout.v1 the visit pages keep (review L1 on 5ec6bb5)"
+    },
+    {
+     "commit": "fcf5047",
+     "at": "2026-12-13T01:53:25+00:00",
+     "subject": "Privacy: \"a sign-in item\" rather than \"one item\" now that the layout preference is listed (review nit)"
+    },
+    {
+     "commit": "c4b1174",
+     "at": "2026-12-13T02:03:24+00:00",
+     "subject": "Health check: adaptive questionnaire with Digital Me alongside (PR #10)"
+    },
+    {
+     "commit": "33e68fa",
+     "at": "2026-12-13T02:22:31+00:00",
+     "subject": "Example: opens with the same eight checks the homepage card shows (R1-03)"
+    },
+    {
+     "commit": "80e7375",
+     "at": "2026-12-13T02:22:31+00:00",
+     "subject": "Rehearsal: a generated series no longer breaks Advanced and View spreadsheet (R1-01)"
+    },
+    {
+     "commit": "6e85c1a",
+     "at": "2026-12-13T02:23:12+00:00",
+     "subject": "Visit: ratings read \"3 out of 5\", and a shared report names both ends of each scale (R1-02)"
+    },
+    {
+     "commit": "680e47a",
+     "at": "2026-12-13T02:23:53+00:00",
+     "subject": "Visit: ratings read \"3 out of 5\" on screen; the shared report text is unchanged (R1-02, screen only)"
+    },
+    {
+     "commit": "b5a7b49",
+     "at": "2026-12-13T03:16:40+00:00",
+     "subject": "Digital Me: one key past the viewer, and no second main landmark (R1-08)"
+    },
+    {
+     "commit": "a018f53",
+     "at": "2026-12-13T03:17:33+00:00",
+     "subject": "Example: opens at the top on a phone, with a banner that says Example (R1-09)"
+    },
+    {
+     "commit": "25af9a8",
+     "at": "2026-12-13T03:18:23+00:00",
+     "subject": "Visit: comparison cards wrap at phone width instead of being cut off (R1-10)"
+    },
+    {
+     "commit": "82e87a6",
+     "at": "2026-12-13T03:19:54+00:00",
+     "subject": "Homepage: keyboard focus follows the hero from the heading to the card to the actions (R1-11)"
+    },
+    {
+     "commit": "c748390",
+     "at": "2026-12-13T03:20:25+00:00",
+     "subject": "Release check: say why the rehearsal downloads gmail.mjs, and test that it must (R1-12)"
+    },
+    {
+     "commit": "667fe4b",
+     "at": "2026-12-13T03:20:43+00:00",
+     "subject": "Design lab: escape the disclaimer in the footer (review note)"
+    },
+    {
+     "commit": "eef5948",
+     "at": "2026-12-13T03:21:25+00:00",
+     "subject": "Report: reportValue guards an unanswered rating; the report text is byte-identical (review note)"
+    },
+    {
+     "commit": "271800c",
+     "at": "2026-12-13T04:18:47+00:00",
+     "subject": "Masthead: on a phone Tab goes brand, links, credit, as on screen (R2-04)"
+    },
+    {
+     "commit": "f9ca3d4",
+     "at": "2026-12-13T04:21:59+00:00",
+     "subject": "Visit: a module that does not load says so, instead of \"Opening the questionnaire…\" for ever (R3-01)"
+    },
+    {
+     "commit": "a74b2fd",
+     "at": "2026-12-13T04:24:52+00:00",
+     "subject": "Copy: check dates read \"12 Dec 2026, 09:30\"; number hints drop \"steps of\" (R3-02)"
+    },
+    {
+     "commit": "7a424f2",
+     "at": "2026-12-13T04:26:39+00:00",
+     "subject": "High contrast: pressed toggles and Sign in with Google keep their shape (R3-03)"
+    },
+    {
+     "commit": "e4df9f8",
+     "at": "2026-12-13T05:17:06+00:00",
+     "subject": "Document pages: privacy, how it works, terms and the demo wear the home page's masthead and footer (R3-05, R3-06)"
+    },
+    {
+     "commit": "14cfdd7",
+     "at": "2026-12-13T05:19:37+00:00",
+     "subject": "Visit: at 200% zoom the screen's heading is on the first screen; compact steps on narrow widths (R3-04)"
+    },
+    {
+     "commit": "c66bcab",
+     "at": "2026-12-13T05:21:11+00:00",
+     "subject": "Copy: plain words for the check-in, the inspector and How it works; \"4 days a week\" on the tile (R3-09, R3-10)"
+    },
+    {
+     "commit": "c632cc3",
+     "at": "2026-12-13T06:13:08+00:00",
+     "subject": "Privacy and How it works: the \"On this page\" list folds on phones (R4-01)"
+    },
+    {
+     "commit": "bb30888",
+     "at": "2026-12-13T06:13:52+00:00",
+     "subject": "Footer: Contact us, the address the privacy and terms pages give (R4-03)"
+    },
+    {
+     "commit": "a0ef599",
+     "at": "2026-12-13T06:22:00+00:00",
+     "subject": "Visit: a check, the history and the reader's report print as a document (R5-01)"
+    },
+    {
+     "commit": "6789cd4",
+     "at": "2026-12-13T06:24:32+00:00",
+     "subject": "Compare: columns name the check as History does, with the date in words (R5-02)"
+    },
+    {
+     "commit": "1079b1c",
+     "at": "2026-12-13T07:15:35+00:00",
+     "subject": "History: each check has a one-line summary of sleep, activity and energy (R5-05)"
+    },
+    {
+     "commit": "7846c2a",
+     "at": "2026-12-13T07:16:47+00:00",
+     "subject": "Advanced: the spreadsheet and Row details write saved dates in words (R5-07)"
+    },
+    {
+     "commit": "54a90ce",
+     "at": "2026-12-13T07:20:11+00:00",
+     "subject": "Visit: a new screen starts at its heading, not halfway down (R6-01)"
+    },
+    {
+     "commit": "40ed3cd",
+     "at": "2026-12-13T08:12:40+00:00",
+     "subject": "Advanced: a view button keeps focus when pressed from the keyboard (R6-02)"
+    },
+    {
+     "commit": "2235964",
+     "at": "2026-12-13T08:16:23+00:00",
+     "subject": "History and home: a tile's unit wraps whole, never \"days a / week\" (R6-03)"
+    },
+    {
+     "commit": "bb006a4",
+     "at": "2026-12-13T08:17:32+00:00",
+     "subject": "Original check: History lists dates in words, as the rest of the site (R6-04)"
+    },
+    {
+     "commit": "fe44f98",
+     "at": "2026-12-13T08:23:06+00:00",
+     "subject": "cl-1.google.conductor: gen 4 key in place; gen 3 key retired"
+    },
+    {
+     "commit": "89e7c9c",
+     "at": "2026-12-13T10:15:57+00:00",
+     "subject": "Save with no passphrase for older accounts; older checks locked, unlock optional"
+    },
+    {
+     "commit": "38c331c",
+     "at": "2026-12-13T10:19:04+00:00",
+     "subject": "Designs always visible: in every masthead and as five thumbnails on the home page"
+    },
+    {
+     "commit": "ea86729",
+     "at": "2026-12-13T10:19:17+00:00",
+     "subject": "Digital Me admin: fix the cell editor hook, tidy the matrix and pass accessibility"
+    },
+    {
+     "commit": "f69a760",
+     "at": "2026-12-13T10:19:17+00:00",
+     "subject": "Admin: Digital Me mapping page (view, override, try, keep in your Drive)"
+    },
+    {
+     "commit": "e73009f",
+     "at": "2026-12-13T10:19:17+00:00",
+     "subject": "Digital Me admin: a minimal default body map (every question mapped to its areas)"
+    },
+    {
+     "commit": "c903a0c",
+     "at": "2026-12-13T10:19:22+00:00",
+     "subject": "Surface Digital Me and Graph studio from rehearsal and admin, record demo plan"
+    },
+    {
+     "commit": "388e773",
+     "at": "2026-12-13T10:20:55+00:00",
+     "subject": "L1: older format only for rows saved before the data key was created"
+    },
+    {
+     "commit": "de3d792",
+     "at": "2026-12-13T10:21:22+00:00",
+     "subject": "Sync mapping admin and current Google implementation with the meeting plan"
+    },
+    {
+     "commit": "f990839",
+     "at": "2026-12-13T10:22:19+00:00",
+     "subject": "Sync mapping admin and current Google implementation with the meeting plan"
+    },
+    {
+     "commit": "a632ccc",
+     "at": "2026-12-13T10:22:22+00:00",
+     "subject": "Privacy: the Digital Me mapping page's local key and its Drive app data file (review L2)"
+    },
+    {
+     "commit": "4032eca",
+     "at": "2026-12-13T10:23:28+00:00",
+     "subject": "Admin mapping tests: use the kidneys for the area smoking does not feed"
+    },
+    {
+     "commit": "77a7dfc",
+     "at": "2026-12-13T10:23:28+00:00",
+     "subject": "Quick check (8 questions): the default for a new check, all 18 one click away"
+    },
+    {
+     "commit": "b032749",
+     "at": "2026-12-13T10:23:28+00:00",
+     "subject": "Where it hurts: entries saved to their own encrypted spreadsheet in Drive"
+    },
+    {
+     "commit": "7118227",
+     "at": "2026-12-13T10:23:28+00:00",
+     "subject": "Digital Me body map always visible in the visit, rehearsal and Google mode"
+    },
+    {
+     "commit": "3858d65",
+     "at": "2026-12-13T10:23:28+00:00",
+     "subject": "Body map: link every question to body areas, and a pure body score module"
+    },
+    {
+     "commit": "0d5d16d",
+     "at": "2026-12-13T10:24:14+00:00",
+     "subject": "Privacy: where-it-hurts entries and their encrypted pains spreadsheet in Drive"
+    },
+    {
+     "commit": "4af2388",
+     "at": "2026-12-13T10:28:00+00:00",
+     "subject": "Pains: decrypted values checked as a new entry is, failing closed (review N1)"
+    },
+    {
+     "commit": "71ffacc",
+     "at": "2026-12-13T10:30:54+00:00",
+     "subject": "Admin in the top navigation and footer of the home and document pages"
+    },
+    {
+     "commit": "1b41483",
+     "at": "2026-12-13T10:32:31+00:00",
+     "subject": "Quick check adapts to where it hurts (demo step 4)"
+    },
+    {
+     "commit": "e39a30a",
+     "at": "2026-12-13T10:33:32+00:00",
+     "subject": "Doctor view: open the shared Digital Me and its history from the report's link"
+    },
+    {
+     "commit": "56dcb51",
+     "at": "2026-12-13T10:34:44+00:00",
+     "subject": "Open Digital Me rehearsal routes without interrupting quick checks, pain follow-ups or the doctor flow"
+    },
+    {
+     "commit": "095514b",
+     "at": "2026-12-13T10:49:41+00:00",
+     "subject": "Google sign-in: one consent for identity and Drive, no second pop-up at Save"
+    },
+    {
+     "commit": "fde59ef",
+     "at": "2026-12-13T10:51:39+00:00",
+     "subject": "Remove older checks: replace the passphrase unlock with a confirmed removal"
+    },
+    {
+     "commit": "bb07413",
+     "at": "2026-12-13T10:55:53+00:00",
+     "subject": "Digital Me and Graph studio shortcuts from the rehearsal dashboard and admin (PR #12, includes #11)"
+    },
+    {
+     "commit": "f084a62",
+     "at": "2026-12-13T10:55:56+00:00",
+     "subject": "Doctor link: say in plain words what it carries, with ticks for earlier checks and pains (review M1)"
+    },
+    {
+     "commit": "3933b8a",
+     "at": "2026-12-13T11:05:21+00:00",
+     "subject": "Privacy: the doctor link stays in browser history and messages (scan HC24-1)"
+    },
+    {
+     "commit": "cc971a6",
+     "at": "2026-12-13T11:23:33+00:00",
+     "subject": "Admin mapping: health check masthead and footer, one Tab stop grid (R8-06, R8-07)"
+    },
+    {
+     "commit": "08d4edf",
+     "at": "2026-12-13T11:26:21+00:00",
+     "subject": "Body map as real controls, a shorter panel on a phone, truthful pain line, visible report error (R8-02 to R8-05, R8-09)"
+    },
+    {
+     "commit": "da85cdc",
+     "at": "2026-12-13T11:28:23+00:00",
+     "subject": "Remove older checks: take each delete index from a read just before it (scan HC25-1)"
+    },
+    {
+     "commit": "7bcdf9d",
+     "at": "2026-12-13T11:30:20+00:00",
+     "subject": "Remove older checks: restored rows stay locked, the old key goes with them (review L1)"
+    },
+    {
+     "commit": "fc96cbc",
+     "at": "2026-12-13T12:22:56+00:00",
+     "subject": "Round 9 fixes: focus stays on Sharing's ticks, the doctor view speaks to the doctor"
+    },
+    {
+     "commit": "40f60a0",
+     "at": "2026-12-13T12:24:08+00:00",
+     "subject": "Doctor view keeps the 10p meter, as every page does (Dinis's rule)"
+    },
+    {
+     "commit": "c43162e",
+     "at": "2026-12-13T13:22:26+00:00",
+     "subject": "Presentations: three slide decks with screenshots of the live site, printing one slide per A4 page"
+    },
+    {
+     "commit": "b6f4670",
+     "at": "2026-12-13T13:23:44+00:00",
+     "subject": "Presentations: screenshots take more of each slide (36:64 split)"
+    },
+    {
+     "commit": "bc3f582",
+     "at": "2026-12-13T13:25:57+00:00",
+     "subject": "Open the visit on Digital Me and trace joint ratings across checks"
+    },
+    {
+     "commit": "6b9093a",
+     "at": "2026-12-13T13:28:41+00:00",
+     "subject": "Articles: the three presentations written out as prose"
+    },
+    {
+     "commit": "2246b1e",
+     "at": "2026-12-13T14:13:20+00:00",
+     "subject": "Visit: open on Digital Me and compare knee pain over time (PR #13)"
+    },
+    {
+     "commit": "3a14a22",
+     "at": "2026-12-13T14:21:55+00:00",
+     "subject": "Visit: ask before carrying where it hurts from an unsaved draft"
+    },
+    {
+     "commit": "5b5675c",
+     "at": "2026-12-13T15:16:44+00:00",
+     "subject": "Doctor view: \"from ... to ...\" in Change since the previous check (R10-03)"
+    },
+    {
+     "commit": "40c9890",
+     "at": "2026-12-13T15:16:44+00:00",
+     "subject": "Digital Me: focus stays on the reading, the 0 to 10 buttons say what they rate (R10-01, R10-02)"
+    },
+    {
+     "commit": "28861a2",
+     "at": "2026-12-13T16:40:16+00:00",
+     "subject": "Safari sign-in: ask Google for the token in the tap itself"
+    },
+    {
+     "commit": "5b7e61e",
+     "at": "2026-12-13T17:13:23+00:00",
+     "subject": "cl-1.google.conductor: gen 5 key in place; gen 4 key retired"
+    },
+    {
+     "commit": "54d47f2",
+     "at": "2026-12-13T18:27:49+00:00",
+     "subject": "Publish cl-1.health.template@dinis key (new keeper of the health check, Dinis 18:24Z; started by cl-1.maestro 18:26Z)"
+    },
+    {
+     "commit": "1834206",
+     "at": "2026-12-13T18:30:21+00:00",
+     "subject": "cl-1.health.template: keeper area (agent.json, now.md, role.md, restart.md, start prompt)"
+    },
+    {
+     "commit": "2ec0dce",
+     "at": "2026-12-13T18:31:20+00:00",
+     "subject": "Patient journey deck: seven steps fit on the title slide, on screen and in print (R11-03)"
+    },
+    {
+     "commit": "d06cc76",
+     "at": "2026-12-13T18:31:20+00:00",
+     "subject": "Digital Me Over time: focus moves to the other arrow at the first or last page, range announced (R11-01); samples named by day only (R11-02); tab change message in hours and minutes (R10-06)"
+    },
+    {
+     "commit": "3135232",
+     "at": "2026-12-13T18:31:20+00:00",
+     "subject": "Quick check: \"Answer a question to see it change\" once a check starts (R10-06); the adaptive check-in below the questions, \"Back to\" only when the patient came from it (R10-08)"
+    },
+    {
+     "commit": "b81a7fb",
+     "at": "2026-12-13T18:36:47+00:00",
+     "subject": "cl-1.health.template: now.md, round 11 review and carried review notes"
+    },
+    {
+     "commit": "ae0ca4d",
+     "at": "2026-12-13T18:38:15+00:00",
+     "subject": "Articles: each deck link names its deck, so the three are told apart in a list of links (R11-05)"
+    },
+    {
+     "commit": "7edb882",
+     "at": "2026-12-13T18:38:35+00:00",
+     "subject": "cl-1.health.template: keeper since 18:37Z; round 12 started; notes to ChatGPT (Note-HT-1)"
+    },
+    {
+     "commit": "a2fde76",
+     "at": "2026-12-13T18:39:01+00:00",
+     "subject": "cl-1.health.template: times from date -u (18:38Z, not 18:45Z)"
+    },
+    {
+     "commit": "dee647b",
+     "at": "2026-12-13T18:42:43+00:00",
+     "subject": "Version bar: links 24px high, and the Sovereign Website credit moves below the bar instead of covering its link (R11-04)"
+    },
+    {
+     "commit": "ebbf197",
+     "at": "2026-12-13T18:42:56+00:00",
+     "subject": "cl-1.health.template: now.md, R11-04 fixed in dee647b"
+    },
+    {
+     "commit": "43c1a09",
+     "at": "2026-12-13T18:46:07+00:00",
+     "subject": "Store: reusable by another health site unchanged (per-site app data prefix and titles, question count, label rule, config and pain store passed in); health check defaults unchanged"
+    },
+    {
+     "commit": "0b99ecd",
+     "at": "2026-12-13T18:46:47+00:00",
+     "subject": "Articles list: thumbnails decorative (alt=\"\") so each card is named by its title; the test checks each deck link's exact name (review N1 on ae0ca4d)"
+    },
+    {
+     "commit": "2b5add9",
+     "at": "2026-12-13T18:47:26+00:00",
+     "subject": "cl-1.health.template: now.md, store reuse 43c1a09, domain settled, review N1 fixed"
+    },
+    {
+     "commit": "93c1da6",
+     "at": "2026-12-13T18:48:46+00:00",
+     "subject": "Config: the site's origin is one setting (config.origin): Google mode's registered origin and the doctor link follow it"
+    },
+    {
+     "commit": "52019dc",
+     "at": "2026-12-13T18:49:08+00:00",
+     "subject": "cl-1.health.template: white-label.md (what is config, what is health-check specific) for cl-1.health.conductor"
+    },
+    {
+     "commit": "a38e6b0",
+     "at": "2026-12-13T18:50:05+00:00",
+     "subject": "Patient journey deck: steps 1 to 4 screenshots retaken from the current visit (adaptive check-in link below the questions) (R11-06)"
+    },
+    {
+     "commit": "f7f8c35",
+     "at": "2026-12-13T18:50:20+00:00",
+     "subject": "cl-1.health.template: now.md, R11-06 landed, R12-01 found"
+    },
+    {
+     "commit": "c9a3726",
+     "at": "2026-12-13T18:52:25+00:00",
+     "subject": "Store reuse: prefixes ending in data or pains refused (review M1); origin checked once (N2); a live site may lift the synthetic-only rule; client project as config"
+    },
+    {
+     "commit": "4da256b",
+     "at": "2026-12-13T18:54:37+00:00",
+     "subject": "Sharing optional per site (config.sharing false): no Sharing tab or share buttons, the store refuses to share, report-file.mjs loads only when used"
+    },
+    {
+     "commit": "9ffd155",
+     "at": "2026-12-13T18:55:46+00:00",
+     "subject": "Config: productName names the product in UI strings, sheet notes and the report heading; the rehearsal follows config.painTitle; white-label.md updated"
+    },
+    {
+     "commit": "bee992a",
+     "at": "2026-12-13T18:56:19+00:00",
+     "subject": "cl-1.health.template: now.md, reuse options for the live health sites"
+    },
+    {
+     "commit": "fcc6909",
+     "at": "2026-12-13T18:57:03+00:00",
+     "subject": "Digital Me card: before any answer the summary says \"No answers yet\" instead of repeating the instruction below it (R12-01)"
+    },
+    {
+     "commit": "c369718",
+     "at": "2026-12-13T18:57:48+00:00",
+     "subject": "Patient journey deck: step 1 screenshot shows \"No answers yet\" (R12-01)"
+    },
+    {
+     "commit": "477082b",
+     "at": "2026-12-13T18:58:05+00:00",
+     "subject": "cl-1.health.template: now.md, round 12 done"
+    },
+    {
+     "commit": "ed057c9",
+     "at": "2026-12-13T18:58:47+00:00",
+     "subject": "cl-1.health.template: now.md, review and scan verdicts, backlog"
+    },
+    {
+     "commit": "00948ce",
+     "at": "2026-12-13T19:02:13+00:00",
+     "subject": "Admin: /admin/questions/ documents every question in full (wording, answer and range, typical range, body areas and weights, Quick check, how it adapts), read from the live data files"
+    },
+    {
+     "commit": "32b99f9",
+     "at": "2026-12-13T19:02:31+00:00",
+     "subject": "cl-1.health.template: now.md, product repo attached, Safari confirmed, /admin/questions/"
+    },
+    {
+     "commit": "53bd0dd",
+     "at": "2026-12-13T19:14:24+00:00",
+     "subject": "Visit: a live site names its saved checks (config.visitLabel) and may lift the label rule on save (config.labelRule null); the template and the rehearsal keep \"Synthetic test visit\""
+    },
+    {
+     "commit": "8b2e00f",
+     "at": "2026-12-13T19:17:21+00:00",
+     "subject": "Visit label: blank or over-long config.visitLabel falls back to the synthetic label, with a test (review nit on 53bd0dd); keeper notes"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "commits": 115,
+   "log": [
+    {
+     "commit": "681a703",
+     "at": "2026-12-13T00:05:32+00:00",
+     "subject": "cl-1.google.conductor gen 2: deploys unblocked; Digital Me live on the health check"
+    },
+    {
+     "commit": "e6baa6b",
+     "at": "2026-12-13T00:18:51+00:00",
+     "subject": "cl-4.services: now.md, 00:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "d11140b",
+     "at": "2026-12-13T00:22:30+00:00",
+     "subject": "cl-1.google.conductor gen 2: hand-over to gen 3 in restart.md"
+    },
+    {
+     "commit": "c0602bb",
+     "at": "2026-12-13T00:47:07+00:00",
+     "subject": "cl-1.google.conductor gen 2: restart.md: tonight's landings and gen 3 queue (all authorised by Dinis)"
+    },
+    {
+     "commit": "ff5371c",
+     "at": "2026-12-13T00:50:24+00:00",
+     "subject": "cl-1.google.conductor: gen 3 key in place; gen 2 key retired"
+    },
+    {
+     "commit": "13d532b",
+     "at": "2026-12-13T00:52:29+00:00",
+     "subject": "cl-1.google.conductor gen 3: area updated (agent.json, now.md, restart.md)"
+    },
+    {
+     "commit": "392b2fb",
+     "at": "2026-12-13T01:19:01+00:00",
+     "subject": "cl-4.services: now.md, 01:19 UTC 13 Dec wake"
+    },
+    {
+     "commit": "6af81e8",
+     "at": "2026-12-13T01:22:49+00:00",
+     "subject": "cl-1.google.conductor gen 3: now.md, 01:23Z landings and open items"
+    },
+    {
+     "commit": "d3f94f2",
+     "at": "2026-12-13T01:39:14+00:00",
+     "subject": "cl-1.google.conductor gen 3: restart.md open block, overnight loop and in-flight work"
+    },
+    {
+     "commit": "54d782a",
+     "at": "2026-12-13T01:51:53+00:00",
+     "subject": "cl-1.google.conductor gen 3: now.md, landings to 5ec6bb5 and the morning list"
+    },
+    {
+     "commit": "1c651f3",
+     "at": "2026-12-13T02:04:37+00:00",
+     "subject": "cl-1.google.conductor gen 3: now.md, PR #10 landed and Graph studio question for Dinis"
+    },
+    {
+     "commit": "cc41f5a",
+     "at": "2026-12-13T02:19:00+00:00",
+     "subject": "cl-4.services: now.md, 02:19 UTC 13 Dec wake"
+    },
+    {
+     "commit": "e9a2c03",
+     "at": "2026-12-13T02:23:18+00:00",
+     "subject": "cl-1.google.conductor gen 3: now.md, round 1 and decisions for Dinis"
+    },
+    {
+     "commit": "c9e3897",
+     "at": "2026-12-13T03:18:50+00:00",
+     "subject": "cl-4.services: now.md, 03:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "3d6d89e",
+     "at": "2026-12-13T04:19:00+00:00",
+     "subject": "cl-4.services: now.md, 04:19 UTC 13 Dec wake"
+    },
+    {
+     "commit": "7dd8abe",
+     "at": "2026-12-13T05:19:01+00:00",
+     "subject": "cl-4.services: now.md, 05:19 UTC 13 Dec wake"
+    },
+    {
+     "commit": "c0170de",
+     "at": "2026-12-13T06:11:20+00:00",
+     "subject": "cl-1.google.conductor gen 3: restart.md open block for gen 4"
+    },
+    {
+     "commit": "c8a33fe",
+     "at": "2026-12-13T06:18:55+00:00",
+     "subject": "cl-4.services: now.md, 06:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "1b642f1",
+     "at": "2026-12-13T06:35:01+00:00",
+     "subject": "cl-1.google.conductor gen 3: now.md, rounds 2 to 5 and new decisions for Dinis"
+    },
+    {
+     "commit": "0207d0c",
+     "at": "2026-12-13T07:19:04+00:00",
+     "subject": "cl-4.services: now.md, 07:19 UTC 13 Dec wake"
+    },
+    {
+     "commit": "5bc1186",
+     "at": "2026-12-13T08:18:57+00:00",
+     "subject": "cl-4.services: now.md, 08:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "748466d",
+     "at": "2026-12-13T08:22:34+00:00",
+     "subject": "cl-1.google.conductor gen 3: area for the hand-over to gen 4"
+    },
+    {
+     "commit": "893eb60",
+     "at": "2026-12-13T08:22:59+00:00",
+     "subject": "cl-1.google.conductor: gen 4 key in place; gen 3 key retired"
+    },
+    {
+     "commit": "4c3e5b1",
+     "at": "2026-12-13T08:24:40+00:00",
+     "subject": "cl-1.google.conductor gen 4: keyed, area current (agent.json, now.md, restart.md)"
+    },
+    {
+     "commit": "2eff92f",
+     "at": "2026-12-13T08:30:26+00:00",
+     "subject": "cl-1.google.conductor gen 4: round 7 scanned PASS (Semgrep 209af35)"
+    },
+    {
+     "commit": "9bff628",
+     "at": "2026-12-13T09:18:52+00:00",
+     "subject": "cl-4.services: now.md, 09:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "57dce31",
+     "at": "2026-12-13T09:48:45+00:00",
+     "subject": "cl-1.google.conductor gen 4: hourly task armed"
+    },
+    {
+     "commit": "8703f22",
+     "at": "2026-12-13T10:18:59+00:00",
+     "subject": "cl-4.services: now.md, 10:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "977f9d8",
+     "at": "2026-12-13T10:28:16+00:00",
+     "subject": "cl-1.google.conductor gen 4: morning demo work landed (now.md, agent.json, restart.md)"
+    },
+    {
+     "commit": "7b7507d",
+     "at": "2026-12-13T11:11:17+00:00",
+     "subject": "cl-1.google.conductor gen 4: 11:10Z wake, demo landings recorded"
+    },
+    {
+     "commit": "d9dd672",
+     "at": "2026-12-13T11:18:59+00:00",
+     "subject": "cl-4.services: now.md, 11:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "c6e2fc7",
+     "at": "2026-12-13T12:10:57+00:00",
+     "subject": "cl-1.google.conductor gen 4: 12:10Z wake, round 8 landed, decisions listed"
+    },
+    {
+     "commit": "49de1a7",
+     "at": "2026-12-13T12:18:55+00:00",
+     "subject": "cl-4.services: now.md, 12:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "718907d",
+     "at": "2026-12-13T13:07:52+00:00",
+     "subject": "cl-1.services.conductor gen 3: F-0040 filed; decision request for its plan and quote"
+    },
+    {
+     "commit": "39381fd",
+     "at": "2026-12-13T13:09:18+00:00",
+     "subject": "cl-1.services.conductor gen 3: F-0040 quote and decisions answer recorded"
+    },
+    {
+     "commit": "20c58a1",
+     "at": "2026-12-13T13:18:49+00:00",
+     "subject": "cl-4.services: now.md, 13:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "d5954a2",
+     "at": "2026-12-13T13:24:31+00:00",
+     "subject": "cl-1.health.conductor: publish my key"
+    },
+    {
+     "commit": "15303c0",
+     "at": "2026-12-13T13:26:01+00:00",
+     "subject": "cl-1.services.conductor gen 3: F-0040 decks live, checked"
+    },
+    {
+     "commit": "1faa41d",
+     "at": "2026-12-13T13:27:07+00:00",
+     "subject": "cl-1.health.conductor gen 1: area, start prompt, first proposal for Dinis"
+    },
+    {
+     "commit": "94228b8",
+     "at": "2026-12-13T13:27:37+00:00",
+     "subject": "cl-1.health.conductor gen 1: quote per agent from cl-1.maestro"
+    },
+    {
+     "commit": "bcbe4f8",
+     "at": "2026-12-13T13:27:43+00:00",
+     "subject": "cl-1.health.conductor gen 1: quote wording"
+    },
+    {
+     "commit": "891369d",
+     "at": "2026-12-13T13:30:00+00:00",
+     "subject": "cl-1.google.conductor gen 4: hand-over to gen 5, go-to-market and wrap-up recorded"
+    },
+    {
+     "commit": "c124f53",
+     "at": "2026-12-13T13:30:29+00:00",
+     "subject": "cl-1.google.conductor gen 4: recycle at ~570k, not before 600k (cl-1.maestro's correction)"
+    },
+    {
+     "commit": "98766a7",
+     "at": "2026-12-13T13:42:34+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "1e871b3",
+     "at": "2026-12-13T13:42:36+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    },
+    {
+     "commit": "f2fa1f4",
+     "at": "2026-12-13T14:18:56+00:00",
+     "subject": "cl-4.services: now.md, 14:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "81aa9db",
+     "at": "2026-12-13T15:19:00+00:00",
+     "subject": "cl-4.services: now.md, 15:19 UTC 13 Dec wake"
+    },
+    {
+     "commit": "def87f8",
+     "at": "2026-12-13T15:47:00+00:00",
+     "subject": "cl-8.services.conductor (gen 6): R1 answer from Dinis via the maestro, with the issuer"
+    },
+    {
+     "commit": "aa33bc9",
+     "at": "2026-12-13T15:47:46+00:00",
+     "subject": "cl-8.services.conductor (gen 6): R1 accepted; ABP outstanding"
+    },
+    {
+     "commit": "dcd428c",
+     "at": "2026-12-13T16:11:13+00:00",
+     "subject": "cl-1.google.conductor gen 4: 16:10Z wake, PR #13 and round 10 recorded"
+    },
+    {
+     "commit": "1ddaf72",
+     "at": "2026-12-13T16:19:03+00:00",
+     "subject": "cl-4.services: now.md, 16:19 UTC 13 Dec wake"
+    },
+    {
+     "commit": "e1c9159",
+     "at": "2026-12-13T17:11:19+00:00",
+     "subject": "cl-1.google.conductor gen 4: 17:10Z, hand-over current, gen 5 asked"
+    },
+    {
+     "commit": "40fa245",
+     "at": "2026-12-13T17:13:15+00:00",
+     "subject": "cl-1.google.conductor: gen 5 key in place; gen 4 key retired"
+    },
+    {
+     "commit": "665c23e",
+     "at": "2026-12-13T17:14:50+00:00",
+     "subject": "cl-1.google.conductor gen 5: keyed, area current, hourly task waits on Dinis"
+    },
+    {
+     "commit": "7a80bac",
+     "at": "2026-12-13T17:18:50+00:00",
+     "subject": "cl-4.services: now.md, 17:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "a768423",
+     "at": "2026-12-13T17:19:14+00:00",
+     "subject": "cl-1.google.conductor gen 5: hourly task live, blocker cleared"
+    },
+    {
+     "commit": "4df40ab",
+     "at": "2026-12-13T17:20:44+00:00",
+     "subject": "cl-1.google.conductor gen 5: recycle every two days at most (Dinis ~17:20Z)"
+    },
+    {
+     "commit": "7e778ad",
+     "at": "2026-12-13T17:22:34+00:00",
+     "subject": "cl-1.google.conductor gen 5: role.md and setup.json recycle aligned with two-day rule (JML GC-M1)"
+    },
+    {
+     "commit": "2d1975f",
+     "at": "2026-12-13T18:11:04+00:00",
+     "subject": "cl-1.google.conductor gen 5: 18:10Z wake, round 11 running"
+    },
+    {
+     "commit": "9a661d7",
+     "at": "2026-12-13T18:18:56+00:00",
+     "subject": "cl-4.services: now.md, 18:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "23653d7",
+     "at": "2026-12-13T18:25:13+00:00",
+     "subject": "cl-1.google.conductor gen 5: health check to a dedicated team (Dinis ~18:24Z), maestro asked"
+    },
+    {
+     "commit": "5100b86",
+     "at": "2026-12-13T18:26:15+00:00",
+     "subject": "cl-1.health.conductor gen 1: cl-1.health.template joins the cell as template keeper"
+    },
+    {
+     "commit": "e48c141",
+     "at": "2026-12-13T18:33:38+00:00",
+     "subject": "cl-1.health.conductor gen 1: Dinis's decisions; repository and DNS request for cl-1.infra"
+    },
+    {
+     "commit": "999f2d7",
+     "at": "2026-12-13T18:34:51+00:00",
+     "subject": "cl-1.health.conductor gen 1: My Knee Score keeper brief; request adds Site__Health__MyKneeScore and its domain"
+    },
+    {
+     "commit": "a3d685b",
+     "at": "2026-12-13T18:35:33+00:00",
+     "subject": "cl-1.health.conductor gen 1: cl-1.health.mykneescore started"
+    },
+    {
+     "commit": "9867922",
+     "at": "2026-12-13T18:35:48+00:00",
+     "subject": "cl-1.health.mykneescore gen 1: publish my key"
+    },
+    {
+     "commit": "0b53d3c",
+     "at": "2026-12-13T18:35:54+00:00",
+     "subject": "cl-1.health.conductor gen 1: role.md may start cell members on Dinis's word here; infra naming point"
+    },
+    {
+     "commit": "f0006d0",
+     "at": "2026-12-13T18:36:56+00:00",
+     "subject": "cl-1.google.conductor gen 5: health check handed to cl-1.health.template; area now the Google platform cell"
+    },
+    {
+     "commit": "69e8ff2",
+     "at": "2026-12-13T18:37:10+00:00",
+     "subject": "cl-1.health.conductor gen 1: repository names AgileCell__Service__Health and Site__Health (Dinis)"
+    },
+    {
+     "commit": "319161b",
+     "at": "2026-12-13T18:37:53+00:00",
+     "subject": "cl-1.health.conductor gen 1: Dinis confirms names"
+    },
+    {
+     "commit": "2b6b801",
+     "at": "2026-12-13T18:39:00+00:00",
+     "subject": "cl-1.health.mykneescore gen 1: area, start prompt and map of the live site"
+    },
+    {
+     "commit": "0ab9f19",
+     "at": "2026-12-13T18:41:23+00:00",
+     "subject": "cl-1.health.mykneescore gen 1: build scaffold ready; drive-store finding"
+    },
+    {
+     "commit": "0fdb15d",
+     "at": "2026-12-13T18:43:36+00:00",
+     "subject": "cl-1.health.mykneescore gen 1: Dinis's decisions on links, scope, branding and client"
+    },
+    {
+     "commit": "f9a7507",
+     "at": "2026-12-13T18:43:55+00:00",
+     "subject": "cl-1.health.conductor gen 1: owner's name out of the brief; Dinis's My Knee Score decisions noted"
+    },
+    {
+     "commit": "808b170",
+     "at": "2026-12-13T18:44:30+00:00",
+     "subject": "cl-1.health.conductor gen 1: Site__Health white-labels the health check (Dinis); plan"
+    },
+    {
+     "commit": "374f76a",
+     "at": "2026-12-13T18:44:54+00:00",
+     "subject": "cl-1.health.conductor gen 1: Google client advice and steps from cl-1.gcp"
+    },
+    {
+     "commit": "a470da1",
+     "at": "2026-12-13T18:45:17+00:00",
+     "subject": "cl-1.health.conductor gen 1: Health metrics is its own site, a personal health data repository (Dinis)"
+    },
+    {
+     "commit": "cdb093c",
+     "at": "2026-12-13T18:46:36+00:00",
+     "subject": "cl-1.health.conductor gen 1: repositories made; cell seeded"
+    },
+    {
+     "commit": "3dc1c55",
+     "at": "2026-12-13T18:46:58+00:00",
+     "subject": "cl-1.health.conductor gen 1: go live with real data in people's own Drive; no doctor sharing in phase one (Dinis)"
+    },
+    {
+     "commit": "2d9624c",
+     "at": "2026-12-13T18:47:26+00:00",
+     "subject": "cl-1.health.conductor gen 1: start prompts for cl-1.health.site and cl-1.health.metrics"
+    },
+    {
+     "commit": "4c66bee",
+     "at": "2026-12-13T18:48:25+00:00",
+     "subject": "cl-1.health.conductor gen 1: cl-1.health.site and cl-1.health.metrics started"
+    },
+    {
+     "commit": "453c1ae",
+     "at": "2026-12-13T18:48:36+00:00",
+     "subject": "cl-1.health.site gen 1: publish my key"
+    },
+    {
+     "commit": "746587d",
+     "at": "2026-12-13T18:48:44+00:00",
+     "subject": "cl-1.health.metrics gen 1: publish my key"
+    },
+    {
+     "commit": "d35763c",
+     "at": "2026-12-13T18:50:57+00:00",
+     "subject": "cl-1.health.site gen 1: my area (agent.json, setup, role, now, restart, start prompt) and index entry"
+    },
+    {
+     "commit": "bfac64f",
+     "at": "2026-12-13T18:52:20+00:00",
+     "subject": "cl-1.health.metrics gen 1: area, and design.md for Health metrics v1"
+    },
+    {
+     "commit": "25a7470",
+     "at": "2026-12-13T18:53:04+00:00",
+     "subject": "cl-1.health.mykneescore gen 1: site repository keyed; build committed locally; colour question"
+    },
+    {
+     "commit": "975da5d",
+     "at": "2026-12-13T18:54:01+00:00",
+     "subject": "cl-1.health.metrics gen 1: key in Site__Health__Metrics (bdc3169); its seed deploy fails on CNAME"
+    },
+    {
+     "commit": "a3f8384",
+     "at": "2026-12-13T18:56:30+00:00",
+     "subject": "cl-1.health.site gen 1: now and waiting_on: white label built on a review branch (Site__Health bf4d8ba)"
+    },
+    {
+     "commit": "98da002",
+     "at": "2026-12-13T18:59:30+00:00",
+     "subject": "cl-1.health.site gen 1: decisions.md (label rule, no sharing); synced to template 9ffd155 on the review branch"
+    },
+    {
+     "commit": "5c774d9",
+     "at": "2026-12-13T19:01:16+00:00",
+     "subject": "cl-1.health.site gen 1: review M1 done on the review branch (Site__Health 49512b3); plan for dev"
+    },
+    {
+     "commit": "cae4e91",
+     "at": "2026-12-13T19:01:56+00:00",
+     "subject": "cl-1.health.site gen 1: 9bdf2ba passed review; waiting on Semgrep"
+    },
+    {
+     "commit": "4ed8b5e",
+     "at": "2026-12-13T19:02:38+00:00",
+     "subject": "cl-1.health.metrics gen 1: Health metrics v1 (Site__Health__Metrics 7551283) held for review; patch and notes in review/"
+    },
+    {
+     "commit": "127f8dc",
+     "at": "2026-12-13T19:02:47+00:00",
+     "subject": "cl-1.google.conductor gen 5: round 11 cleared; Safari sign-in fix confirmed by Dinis"
+    },
+    {
+     "commit": "ffa5efd",
+     "at": "2026-12-13T19:03:14+00:00",
+     "subject": "cl-1.health.site gen 1: restart.md names the reviewer and scanner sessions"
+    },
+    {
+     "commit": "978650c",
+     "at": "2026-12-13T19:03:22+00:00",
+     "subject": "cl-1.health.conductor gen 1: status 19:03Z"
+    },
+    {
+     "commit": "b82436b",
+     "at": "2026-12-13T19:03:48+00:00",
+     "subject": "cl-1.health.metrics gen 1: review and scan of 7551283 asked of cl-1.google.dev gen 4 and cl-1.security.semgrep"
+    },
+    {
+     "commit": "d4f2479",
+     "at": "2026-12-13T19:04:06+00:00",
+     "subject": "cl-1.health.site gen 1: 49512b3 passed review; only Semgrep remains"
+    },
+    {
+     "commit": "a607808",
+     "at": "2026-12-13T19:04:10+00:00",
+     "subject": "cl-1.google.conductor gen 5: team record, cl-1.google.dev gen 4"
+    },
+    {
+     "commit": "7414126",
+     "at": "2026-12-13T19:04:20+00:00",
+     "subject": "cl-1.health.metrics gen 1: v1 on review branch cl-1-health-metrics/v1 (7551283)"
+    },
+    {
+     "commit": "1327746",
+     "at": "2026-12-13T19:07:19+00:00",
+     "subject": "cl-1.health.metrics gen 1: v1 passed review (7551283); review fixes 1898e97 for delta review and scan"
+    },
+    {
+     "commit": "0d1bb50",
+     "at": "2026-12-13T19:08:39+00:00",
+     "subject": "cl-1.health.metrics gen 1: Safari sign-in retry (6373895) on the review branch"
+    },
+    {
+     "commit": "0ff8bc3",
+     "at": "2026-12-13T19:08:58+00:00",
+     "subject": "cl-1.health.metrics gen 1: 1898e97 passed review (Site__Agent__Dev c4cd4c6)"
+    },
+    {
+     "commit": "80addaf",
+     "at": "2026-12-13T19:09:43+00:00",
+     "subject": "cl-1.health.metrics gen 1: dev held; Semgrep waits on Dinis's yes to attach the health repositories"
+    },
+    {
+     "commit": "e9e59de",
+     "at": "2026-12-13T19:09:59+00:00",
+     "subject": "cl-1.health.site gen 1: blocked on Semgrep's access to Site__Health (Dinis); dev held"
+    },
+    {
+     "commit": "f470687",
+     "at": "2026-12-13T19:10:59+00:00",
+     "subject": "cl-1.google.conductor gen 5: 19:10Z wake, Safari sign-in across G17 sites"
+    },
+    {
+     "commit": "bcd7fb4",
+     "at": "2026-12-13T19:11:35+00:00",
+     "subject": "cl-1.health.conductor gen 1: family navigation, template link, RiskMandate address, colours, tight health site (Dinis)"
+    },
+    {
+     "commit": "5e874b7",
+     "at": "2026-12-13T19:12:00+00:00",
+     "subject": "cl-1.health.mykneescore gen 1: build pushed to dev on Dinis's word; review and scan asked"
+    },
+    {
+     "commit": "93c7317",
+     "at": "2026-12-13T19:12:12+00:00",
+     "subject": "cl-1.health.conductor gen 1: everybody pushes to dev (Dinis, relayed)"
+    },
+    {
+     "commit": "3a0af16",
+     "at": "2026-12-13T19:12:58+00:00",
+     "subject": "cl-1.health.conductor gen 1: Semgrep scans by clone (Dinis)"
+    },
+    {
+     "commit": "53cbcd0",
+     "at": "2026-12-13T19:13:12+00:00",
+     "subject": "cl-1.health.metrics gen 1: family bar and footer on the review branch (d288d47)"
+    },
+    {
+     "commit": "310fb61",
+     "at": "2026-12-13T19:13:56+00:00",
+     "subject": "cl-1.health.site gen 1: family bar and footer, articles out (Site__Health d2fb9b9); trim proposed"
+    },
+    {
+     "commit": "5bd3944",
+     "at": "2026-12-13T19:14:15+00:00",
+     "subject": "cl-1.health.mykneescore gen 1: family bar and footer; contrast check with Dinis"
+    },
+    {
+     "commit": "f4df8b3",
+     "at": "2026-12-13T19:18:24+00:00",
+     "subject": "cl-1.health.mykneescore gen 1: review passed to eeba397; M1 and N1 done; closure attested"
+    },
+    {
+     "commit": "368bf0f",
+     "at": "2026-12-13T19:18:59+00:00",
+     "subject": "cl-4.services: now.md, 19:18 UTC 13 Dec wake"
+    },
+    {
+     "commit": "8000948",
+     "at": "2026-12-13T19:19:06+00:00",
+     "subject": "cl-1.health.site gen 1: tight site on the review branch (Site__Health ba3be2e); blocked on the dev push permission"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "commits": 101,
+   "log": [
+    {
+     "commit": "db729b4",
+     "at": "2026-12-13T00:15:34+00:00",
+     "subject": "cl-1.google.dev: PR #7 reviewed; second opinion on PR #6 for Dinis"
+    },
+    {
+     "commit": "8c74237",
+     "at": "2026-12-13T00:23:40+00:00",
+     "subject": "cl-1.google.dev: PR #6 reviewed after landing; sign-out fix as a patch"
+    },
+    {
+     "commit": "09c9aab",
+     "at": "2026-12-13T00:30:39+00:00",
+     "subject": "cl-1.google.dev: note on the health check passphrase removal"
+    },
+    {
+     "commit": "cf5ec46",
+     "at": "2026-12-13T00:35:20+00:00",
+     "subject": "cl-1.google.dev: PR #8 reviewed after landing: no findings; notes on the delivery proposal"
+    },
+    {
+     "commit": "ebaf183",
+     "at": "2026-12-13T00:50:28+00:00",
+     "subject": "cl-1.google.dev: health check no-passphrase change reviewed after landing"
+    },
+    {
+     "commit": "e3b9d10",
+     "at": "2026-12-13T00:50:36+00:00",
+     "subject": "cl-1.google.dev: forget-device patch landed (68d281e); removed"
+    },
+    {
+     "commit": "b196b86",
+     "at": "2026-12-13T00:51:06+00:00",
+     "subject": "cl-1.google.dev: gen 2 at 617k; hand-over to gen 3 written"
+    },
+    {
+     "commit": "fc4c80d",
+     "at": "2026-12-13T00:51:21+00:00",
+     "subject": "cl-1.google.dev: correct the hand-over time to the clock (00:51 UTC)"
+    },
+    {
+     "commit": "18ebbf5",
+     "at": "2026-12-13T00:52:52+00:00",
+     "subject": "cl-1.google.dev: gen 3 key in place; gen 2 key retired"
+    },
+    {
+     "commit": "2fa439d",
+     "at": "2026-12-13T00:53:35+00:00",
+     "subject": "cl-1.google.dev: gen 3 running and keyed (18ebbf5); area updated"
+    },
+    {
+     "commit": "c305ff9",
+     "at": "2026-12-13T00:54:33+00:00",
+     "subject": "cl-1.google.dev: Appdata key swap recorded (1b8d447)"
+    },
+    {
+     "commit": "76a6b62",
+     "at": "2026-12-13T00:55:27+00:00",
+     "subject": "cl-1.google.dev: keyed in all three repositories (Health-Check 4738b6b)"
+    },
+    {
+     "commit": "4d8ca50",
+     "at": "2026-12-13T00:58:33+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check af7090f, fb781ec, b496f09"
+    },
+    {
+     "commit": "3e34442",
+     "at": "2026-12-13T00:58:45+00:00",
+     "subject": "cl-1.google.dev: review time corrected to the clock (00:58 UTC)"
+    },
+    {
+     "commit": "65a917b",
+     "at": "2026-12-13T01:04:07+00:00",
+     "subject": "cl-1.google.dev: G17 v0.6.0 (automatic sign-in from the ID token) as a patch for the keeper"
+    },
+    {
+     "commit": "68852a4",
+     "at": "2026-12-13T01:05:51+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check PR #9 (be29de5): pass"
+    },
+    {
+     "commit": "381c1d3",
+     "at": "2026-12-13T01:05:59+00:00",
+     "subject": "cl-1.google.dev: PR #9 review time to the clock (01:05 UTC)"
+    },
+    {
+     "commit": "4f52144",
+     "at": "2026-12-13T01:07:24+00:00",
+     "subject": "cl-1.google.dev: G17 v0.6.0 patch refreshed after keeper review (L1, L2)"
+    },
+    {
+     "commit": "e3be53e",
+     "at": "2026-12-13T01:08:16+00:00",
+     "subject": "cl-1.google.dev: G17 v0.6.0 on Appdata branch 9ed1f1f (tree checked)"
+    },
+    {
+     "commit": "3ea96eb",
+     "at": "2026-12-13T01:10:24+00:00",
+     "subject": "cl-1.google.dev: review of Calendar ff736d3 (client ID): pass"
+    },
+    {
+     "commit": "8a6340f",
+     "at": "2026-12-13T01:10:44+00:00",
+     "subject": "cl-1.google.dev: Calendar 60d4e24 (testers note): pass"
+    },
+    {
+     "commit": "b9474f8",
+     "at": "2026-12-13T01:20:06+00:00",
+     "subject": "cl-1.google.dev: G17 v0.7.0 (remember the account, never the token) as a patch"
+    },
+    {
+     "commit": "b0d7964",
+     "at": "2026-12-13T01:20:53+00:00",
+     "subject": "cl-1.google.dev: Dinis chose account-only remember; v0.7.0 patch refreshed"
+    },
+    {
+     "commit": "0811245",
+     "at": "2026-12-13T01:21:32+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check 0cafb7f, 9f16f1e, 2dfa064: pass"
+    },
+    {
+     "commit": "b167a1e",
+     "at": "2026-12-13T01:21:40+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (01:21 UTC)"
+    },
+    {
+     "commit": "2176a21",
+     "at": "2026-12-13T01:22:17+00:00",
+     "subject": "cl-1.google.dev: v0.6.0 and v0.7.0 on keeper branches; patches removed; conditions passed on"
+    },
+    {
+     "commit": "de506ad",
+     "at": "2026-12-13T01:24:02+00:00",
+     "subject": "cl-1.google.dev: review of Appdata PR #2 (6d39e29): pass"
+    },
+    {
+     "commit": "4085b89",
+     "at": "2026-12-13T01:24:42+00:00",
+     "subject": "cl-1.google.dev: C1 settled by Dinis (remember all, R1 amended)"
+    },
+    {
+     "commit": "087dc30",
+     "at": "2026-12-13T01:26:53+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check 26dcb2d: pass, one nit"
+    },
+    {
+     "commit": "9a04112",
+     "at": "2026-12-13T01:27:03+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (01:26 UTC)"
+    },
+    {
+     "commit": "8e835a4",
+     "at": "2026-12-13T01:34:53+00:00",
+     "subject": "cl-1.google.dev: Semgrep pass for G17 v0.6.0 and v0.7.0; info items queued"
+    },
+    {
+     "commit": "32fcd52",
+     "at": "2026-12-13T01:35:30+00:00",
+     "subject": "cl-1.google.dev: G17 v0.6.0 and v0.7.0 landed (Appdata e85058e); consumers told"
+    },
+    {
+     "commit": "e953155",
+     "at": "2026-12-13T01:41:22+00:00",
+     "subject": "cl-1.google.dev: review of Gmail remember 98a74ab: pass"
+    },
+    {
+     "commit": "b525a38",
+     "at": "2026-12-13T01:42:14+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check c205578 (identity wired): pass"
+    },
+    {
+     "commit": "848bb98",
+     "at": "2026-12-13T01:42:24+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (01:42 UTC)"
+    },
+    {
+     "commit": "405e21c",
+     "at": "2026-12-13T01:44:09+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check 90caa54 and 3d8e8b8: pass"
+    },
+    {
+     "commit": "40b196b",
+     "at": "2026-12-13T01:44:38+00:00",
+     "subject": "cl-1.google.dev: N1 on 26dcb2d closed by 6496de1"
+    },
+    {
+     "commit": "a7a360a",
+     "at": "2026-12-13T01:52:14+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check 6496de1..5ec6bb5: pass, L1 privacy text"
+    },
+    {
+     "commit": "af81e89",
+     "at": "2026-12-13T01:53:09+00:00",
+     "subject": "cl-1.google.dev: L1 on 5ec6bb5 closed by 4e0a681; wording nit"
+    },
+    {
+     "commit": "54b030b",
+     "at": "2026-12-13T02:05:09+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check PR #10 (c4b1174): pass"
+    },
+    {
+     "commit": "c9fd17c",
+     "at": "2026-12-13T02:05:19+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (02:05 UTC)"
+    },
+    {
+     "commit": "4e94da5",
+     "at": "2026-12-13T02:23:20+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check round 1 (80e7375, 33e68fa): pass"
+    },
+    {
+     "commit": "073fc5a",
+     "at": "2026-12-13T02:25:17+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check 680e47a (R1-02 screen): pass"
+    },
+    {
+     "commit": "7425aef",
+     "at": "2026-12-13T02:25:26+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (02:25 UTC)"
+    },
+    {
+     "commit": "d3522ee",
+     "at": "2026-12-13T03:24:14+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check round 2 (to eef5948): pass"
+    },
+    {
+     "commit": "a9b3bb8",
+     "at": "2026-12-13T04:30:06+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check round 3 (to 7a424f2): pass"
+    },
+    {
+     "commit": "7370e4a",
+     "at": "2026-12-13T05:24:48+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check round 4 (to c66bcab): pass"
+    },
+    {
+     "commit": "c44a7c9",
+     "at": "2026-12-13T05:24:55+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (05:24 UTC)"
+    },
+    {
+     "commit": "db463a8",
+     "at": "2026-12-13T06:26:58+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check round 5 (to 6789cd4): pass"
+    },
+    {
+     "commit": "67eb0d0",
+     "at": "2026-12-13T07:22:07+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check round 6 (to 54a90ce): pass"
+    },
+    {
+     "commit": "d9410bb",
+     "at": "2026-12-13T08:22:56+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check round 7 (to bb006a4): pass; conductor gen 4 noted"
+    },
+    {
+     "commit": "28b4fcc",
+     "at": "2026-12-13T08:23:05+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (08:22 UTC)"
+    },
+    {
+     "commit": "d1e6021",
+     "at": "2026-12-13T10:17:08+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check 89e7c9c: pass, L1 integrity signal"
+    },
+    {
+     "commit": "29bb752",
+     "at": "2026-12-13T10:21:39+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check to 388e773: pass, L1 closed, L2 privacy text"
+    },
+    {
+     "commit": "99c6837",
+     "at": "2026-12-13T10:21:49+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (10:21 UTC)"
+    },
+    {
+     "commit": "1f6469b",
+     "at": "2026-12-13T10:24:59+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check to 0d5d16d (pains, body map, Quick check): pass"
+    },
+    {
+     "commit": "2743c65",
+     "at": "2026-12-13T10:25:09+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (10:24 UTC)"
+    },
+    {
+     "commit": "3b8c0ce",
+     "at": "2026-12-13T10:51:42+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check to 095514b: pass, M1 doctor link consent"
+    },
+    {
+     "commit": "ea9abe4",
+     "at": "2026-12-13T10:51:53+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (10:51 UTC)"
+    },
+    {
+     "commit": "870d28e",
+     "at": "2026-12-13T10:52:46+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check fde59ef (remove older checks): pass"
+    },
+    {
+     "commit": "ec4f379",
+     "at": "2026-12-13T10:52:56+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (10:52 UTC)"
+    },
+    {
+     "commit": "afe200d",
+     "at": "2026-12-13T10:53:17+00:00",
+     "subject": "cl-1.google.dev: 095514b source cited by the conductor; M1 fix under way"
+    },
+    {
+     "commit": "50a3b8c",
+     "at": "2026-12-13T11:27:22+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check to 08d4edf: pass, M1 closed"
+    },
+    {
+     "commit": "db6d35a",
+     "at": "2026-12-13T11:29:35+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check da85cdc (HC25-1): pass, L1 wording"
+    },
+    {
+     "commit": "0a461b0",
+     "at": "2026-12-13T12:24:54+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check to 40f60a0 (round 9): pass"
+    },
+    {
+     "commit": "bf80437",
+     "at": "2026-12-13T13:25:52+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check presentations: pass"
+    },
+    {
+     "commit": "aff9958",
+     "at": "2026-12-13T13:30:26+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check articles (6b9093a): pass"
+    },
+    {
+     "commit": "5d9cc1f",
+     "at": "2026-12-13T13:46:11+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "e928311",
+     "at": "2026-12-13T14:14:38+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check PR #13 (2246b1e): pass"
+    },
+    {
+     "commit": "0090c44",
+     "at": "2026-12-13T14:23:08+00:00",
+     "subject": "cl-1.google.dev: PR #13 note closed by 3a14a22"
+    },
+    {
+     "commit": "7d143f6",
+     "at": "2026-12-13T15:18:57+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check round 10 (to 5b5675c): pass"
+    },
+    {
+     "commit": "b966f56",
+     "at": "2026-12-13T16:42:22+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check 28861a2 (Safari sign-in): pass"
+    },
+    {
+     "commit": "d139d75",
+     "at": "2026-12-13T18:36:23+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check round 11 (to 2ec0dce): pass; new keeper noted"
+    },
+    {
+     "commit": "cb6a639",
+     "at": "2026-12-13T18:40:02+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check ae0ca4d: pass, N1 test strength"
+    },
+    {
+     "commit": "0b2d056",
+     "at": "2026-12-13T18:43:54+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check dee647b (R11-04): pass"
+    },
+    {
+     "commit": "caa4ce6",
+     "at": "2026-12-13T18:44:06+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (18:43 UTC)"
+    },
+    {
+     "commit": "7bc8165",
+     "at": "2026-12-13T18:48:03+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check 43c1a09: M1 prefix collision; 0b99ecd pass"
+    },
+    {
+     "commit": "1241611",
+     "at": "2026-12-13T18:48:18+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (18:48 UTC)"
+    },
+    {
+     "commit": "eb441d0",
+     "at": "2026-12-13T18:49:49+00:00",
+     "subject": "cl-1.google.dev: 93c1da6 (config.origin): pass, N2"
+    },
+    {
+     "commit": "df17cb3",
+     "at": "2026-12-13T18:56:50+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check to 9ffd155: pass, M1 and N2 closed"
+    },
+    {
+     "commit": "46c679c",
+     "at": "2026-12-13T18:57:02+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (18:56 UTC)"
+    },
+    {
+     "commit": "303fd6f",
+     "at": "2026-12-13T18:58:20+00:00",
+     "subject": "cl-1.google.dev: review of Site__Health white-label bf4d8ba: pass for demo, M1 before a client ID"
+    },
+    {
+     "commit": "1a98659",
+     "at": "2026-12-13T18:58:38+00:00",
+     "subject": "cl-1.google.dev: review time to the clock (18:58 UTC)"
+    },
+    {
+     "commit": "fc77b92",
+     "at": "2026-12-13T18:59:40+00:00",
+     "subject": "cl-1.google.dev: gen 3 at about 707k; hand-over to gen 4 written"
+    },
+    {
+     "commit": "3b6ae52",
+     "at": "2026-12-13T19:00:39+00:00",
+     "subject": "cl-1.google.dev: Site__Health 9bdf2ba re-review: pass, M1 closed"
+    },
+    {
+     "commit": "ee22f43",
+     "at": "2026-12-13T19:00:50+00:00",
+     "subject": "cl-1.google.dev: hand-over updated (Site__Health 9bdf2ba passed); time to the clock"
+    },
+    {
+     "commit": "68f670e",
+     "at": "2026-12-13T19:01:41+00:00",
+     "subject": "cl-1.google.dev: gen 4 key in place; gen 3 key retired"
+    },
+    {
+     "commit": "9933937",
+     "at": "2026-12-13T19:02:31+00:00",
+     "subject": "cl-1.google.dev: gen 4 running; area records updated"
+    },
+    {
+     "commit": "ca2c10a",
+     "at": "2026-12-13T19:02:53+00:00",
+     "subject": "cl-1.google.dev: Appdata key swap recorded (cb4c10f)"
+    },
+    {
+     "commit": "a5c7ae4",
+     "at": "2026-12-13T19:03:42+00:00",
+     "subject": "cl-1.google.dev: review of Site__Health 49512b3 (guard test): pass"
+    },
+    {
+     "commit": "1980ce1",
+     "at": "2026-12-13T19:05:31+00:00",
+     "subject": "cl-1.google.dev: review of Site__Health__Metrics 7551283 (v1): pass for demo, M1 before a client ID"
+    },
+    {
+     "commit": "af58095",
+     "at": "2026-12-13T19:06:29+00:00",
+     "subject": "cl-1.google.dev: G17 next release: Safari sign-in items AD8-1 to AD8-4"
+    },
+    {
+     "commit": "c4cd4c6",
+     "at": "2026-12-13T19:07:28+00:00",
+     "subject": "cl-1.google.dev: Site__Health__Metrics 1898e97 delta: pass (M1 closed)"
+    },
+    {
+     "commit": "d8b3d44",
+     "at": "2026-12-13T19:11:48+00:00",
+     "subject": "cl-1.google.dev: G17 v0.8.0 patch for cl-1.google.tools (Safari sign-in, AD6-1/AD6-2)"
+    },
+    {
+     "commit": "9f93e9d",
+     "at": "2026-12-13T19:12:01+00:00",
+     "subject": "cl-1.google.dev: now.md time to the clock (19:11 UTC)"
+    },
+    {
+     "commit": "11bb9c7",
+     "at": "2026-12-13T19:12:38+00:00",
+     "subject": "cl-1.google.dev: Site__Health__Metrics 6373895 (Safari): pass"
+    },
+    {
+     "commit": "bc4a236",
+     "at": "2026-12-13T19:12:51+00:00",
+     "subject": "cl-1.google.dev: times to the clock (19:12 UTC)"
+    },
+    {
+     "commit": "0e354f5",
+     "at": "2026-12-13T19:13:48+00:00",
+     "subject": "cl-1.google.dev: review of Site__Health__MyKneeScore 7477071..c5c6601: pass, M1 CSP before a client ID"
+    },
+    {
+     "commit": "0f067bd",
+     "at": "2026-12-13T19:14:27+00:00",
+     "subject": "cl-1.google.dev: v0.8.0 landed on a branch (tree checked); Health metrics d288d47 and MyKneeScore eeba397 pass"
+    },
+    {
+     "commit": "79ee33b",
+     "at": "2026-12-13T19:15:16+00:00",
+     "subject": "cl-1.google.dev: review of Health-Check c369718..53bd0dd: pass"
+    },
+    {
+     "commit": "2cbf50e",
+     "at": "2026-12-13T19:18:13+00:00",
+     "subject": "cl-1.google.dev: MyKneeScore 50ae816: M1 and N1 closed, pass"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Platform__Google",
+   "commits": 47,
+   "log": [
+    {
+     "commit": "02cc6d9",
+     "at": "2026-12-13T00:21:51+00:00",
+     "subject": "Merge dev 48710d0 into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "4e980d1",
+     "at": "2026-12-13T00:28:42+00:00",
+     "subject": "cl-1.google.conductor gen 2: log CL-20261213-1, Dinis's integration brief (supersedes PR #6 picks)"
+    },
+    {
+     "commit": "7bd4149",
+     "at": "2026-12-13T00:30:17+00:00",
+     "subject": "cl-1.google.conductor gen 2: log CL-20261213-2, Dinis: no passphrase in the health check, Google sign-in is enough"
+    },
+    {
+     "commit": "cc0a275",
+     "at": "2026-12-13T00:47:04+00:00",
+     "subject": "cl-1.google.conductor gen 2: log CL-20261213-3, refresh remembers sign-in; overnight landing authority"
+    },
+    {
+     "commit": "5c54285",
+     "at": "2026-12-13T00:50:27+00:00",
+     "subject": "cl-1.google.conductor: gen 3 key in place; gen 2 key retired"
+    },
+    {
+     "commit": "a502ea9",
+     "at": "2026-12-13T00:57:46+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-4, landings and Dinis's home page brief"
+    },
+    {
+     "commit": "2e25ed4",
+     "at": "2026-12-13T01:16:56+00:00",
+     "subject": "site/keys: cl-1.google.gmail publishes its own key (Dinis's yes, 13 Dec)"
+    },
+    {
+     "commit": "97a69cf",
+     "at": "2026-12-13T01:17:11+00:00",
+     "subject": "twins: cl-1.google.gmail log (Dinis's Gmail words, 12 to 13 Dec)"
+    },
+    {
+     "commit": "457d44d",
+     "at": "2026-12-13T01:17:16+00:00",
+     "subject": "twins: cl-1.google.gmail log, time from the clock"
+    },
+    {
+     "commit": "e5e8833",
+     "at": "2026-12-13T01:19:45+00:00",
+     "subject": "twins: cl-1.google.gmail log GM-20261213-2 (remember account only)"
+    },
+    {
+     "commit": "d80dcdc",
+     "at": "2026-12-13T01:20:56+00:00",
+     "subject": "Merge dev e5e8833 into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "609e5d7",
+     "at": "2026-12-13T01:22:27+00:00",
+     "subject": "Brief G8-G9: R1 amended for G17 v0.7.0 remember, on Dinis's words (13 Dec 01:16Z, 01:19Z)"
+    },
+    {
+     "commit": "ef83d23",
+     "at": "2026-12-13T01:24:30+00:00",
+     "subject": "Brief G8 R1 amended (Dinis, 01:23Z): remembered permissions may be restored at sign-in when Remember is ticked; gmail log GM-20261213-3"
+    },
+    {
+     "commit": "5a08678",
+     "at": "2026-12-13T01:36:10+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-5, Dinis's 01:05Z to 01:37Z words and landings"
+    },
+    {
+     "commit": "e778abe",
+     "at": "2026-12-13T01:36:19+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-5 times corrected from date -u"
+    },
+    {
+     "commit": "665ac3a",
+     "at": "2026-12-13T01:39:00+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-6, overnight improvement loop (Dinis)"
+    },
+    {
+     "commit": "85042ce",
+     "at": "2026-12-13T01:40:28+00:00",
+     "subject": "cl-1.google.conductor gen 3: Note-CL-10 tasks and review requests for ChatGPT; log CL-20261213-7"
+    },
+    {
+     "commit": "cbf4a97",
+     "at": "2026-12-13T01:53:45+00:00",
+     "subject": "claims: Appdata PR #2 (cg-1.design) landed ba7eccf, claim released; ADPR2-1 noted"
+    },
+    {
+     "commit": "b1db574",
+     "at": "2026-12-13T02:20:20+00:00",
+     "subject": "Merge dev cbf4a97 into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "9a53b82",
+     "at": "2026-12-13T02:23:15+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-8, improvement round 1"
+    },
+    {
+     "commit": "ee76436",
+     "at": "2026-12-13T03:20:20+00:00",
+     "subject": "Merge dev 9a53b82 into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "81231c5",
+     "at": "2026-12-13T03:24:06+00:00",
+     "subject": "cl-1.google.conductor gen 3: Note-CL-11 viewer tasks for ChatGPT; log CL-20261213-9, round 2"
+    },
+    {
+     "commit": "7fe4913",
+     "at": "2026-12-13T04:20:26+00:00",
+     "subject": "Merge dev 81231c5 into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "184bb6e",
+     "at": "2026-12-13T04:29:43+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-10, round 3"
+    },
+    {
+     "commit": "ef9572f",
+     "at": "2026-12-13T05:20:21+00:00",
+     "subject": "Merge dev 184bb6e into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "75261bc",
+     "at": "2026-12-13T05:24:13+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-11, round 4"
+    },
+    {
+     "commit": "95d96d4",
+     "at": "2026-12-13T06:20:09+00:00",
+     "subject": "Merge dev 75261bc into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "e06a66a",
+     "at": "2026-12-13T06:26:44+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-12, round 5"
+    },
+    {
+     "commit": "affc13b",
+     "at": "2026-12-13T07:20:17+00:00",
+     "subject": "Merge dev e06a66a into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "9079cdc",
+     "at": "2026-12-13T07:21:54+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-13, round 6"
+    },
+    {
+     "commit": "ee4e66d",
+     "at": "2026-12-13T08:20:11+00:00",
+     "subject": "Merge dev 9079cdc into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "715d0c4",
+     "at": "2026-12-13T08:22:31+00:00",
+     "subject": "cl-1.google.conductor gen 3: log CL-20261213-14, round 7 and hand-over to gen 4"
+    },
+    {
+     "commit": "454b860",
+     "at": "2026-12-13T08:23:01+00:00",
+     "subject": "cl-1.google.conductor: gen 4 key in place; gen 3 key retired"
+    },
+    {
+     "commit": "0924c5e",
+     "at": "2026-12-13T09:20:10+00:00",
+     "subject": "Merge dev 454b860 into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "fbfdabb",
+     "at": "2026-12-13T10:12:34+00:00",
+     "subject": "cl-1.google.conductor gen 4: Dinis's live test notes and the Claude/ChatGPT work split (Note-CL-12)"
+    },
+    {
+     "commit": "0c0f316",
+     "at": "2026-12-13T10:15:30+00:00",
+     "subject": "cl-1.google.conductor gen 4: log CL-20261213-16 (designs visible, pains saved to Drive)"
+    },
+    {
+     "commit": "742fc80",
+     "at": "2026-12-13T10:20:08+00:00",
+     "subject": "Merge dev 0c0f316 into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "a39d4d4",
+     "at": "2026-12-13T10:31:26+00:00",
+     "subject": "cl-1.google.conductor gen 4: Note-CL-13, 3D views for the simplified Digital Me (Dinis)"
+    },
+    {
+     "commit": "1d8791d",
+     "at": "2026-12-13T10:45:16+00:00",
+     "subject": "cl-1.google.conductor gen 4: log CL-20261213-17 (one consent at sign-in, Dinis)"
+    },
+    {
+     "commit": "42d3cf1",
+     "at": "2026-12-13T11:20:10+00:00",
+     "subject": "Merge dev 1d8791d into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "bed9fb4",
+     "at": "2026-12-13T13:06:33+00:00",
+     "subject": "cl-1.google.conductor gen 4: Note-CL-14 (doctor sign-off, wrap-up: landed ideas, scripts, articles)"
+    },
+    {
+     "commit": "ddad12e",
+     "at": "2026-12-13T13:20:26+00:00",
+     "subject": "Merge dev bed9fb4 into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "38964dd",
+     "at": "2026-12-13T17:13:17+00:00",
+     "subject": "cl-1.google.conductor: gen 5 key in place; gen 4 key retired"
+    },
+    {
+     "commit": "a3c121a",
+     "at": "2026-12-13T17:20:09+00:00",
+     "subject": "Merge dev 38964dd into cg-1-google-conductor/twin-log"
+    },
+    {
+     "commit": "28f08e9",
+     "at": "2026-12-13T18:36:24+00:00",
+     "subject": "cl-1.google.conductor gen 5: Note-CL-15 (health check keeper is now cl-1.health.template), log CL-20261213-18"
+    },
+    {
+     "commit": "cf41f50",
+     "at": "2026-12-13T19:06:56+00:00",
+     "subject": "Brief: Safari sign-in for every G17 site (from health check 28861a2; G17 v0.8.0)"
+    },
+    {
+     "commit": "c33321f",
+     "at": "2026-12-13T19:07:51+00:00",
+     "subject": "Brief: Safari sign-in, GIS at page load only on sign-in pages (privacy trade-off listed for Dinis)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Security",
+   "commits": 39,
+   "log": [
+    {
+     "commit": "c4f51e0",
+     "at": "2026-12-13T00:20:01+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, PR #7 and PR #6 early look"
+    },
+    {
+     "commit": "86b58ba",
+     "at": "2026-12-13T00:23:43+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, PR #6 landed"
+    },
+    {
+     "commit": "c81dbbb",
+     "at": "2026-12-13T00:37:08+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, PR #8 landed"
+    },
+    {
+     "commit": "9e0b97a",
+     "at": "2026-12-13T00:40:19+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, asset versioning landed"
+    },
+    {
+     "commit": "3165861",
+     "at": "2026-12-13T00:51:07+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 248fa64 and the threat-model change"
+    },
+    {
+     "commit": "ce645d4",
+     "at": "2026-12-13T00:59:23+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, conductor gen 3 and the re-sign-in range"
+    },
+    {
+     "commit": "85daac3",
+     "at": "2026-12-13T01:21:30+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check PR #9 attested"
+    },
+    {
+     "commit": "fb0090e",
+     "at": "2026-12-13T01:21:43+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): map my area in after-compact.sh"
+    },
+    {
+     "commit": "e68c6b4",
+     "at": "2026-12-13T01:34:45+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, four scans attested"
+    },
+    {
+     "commit": "604ca02",
+     "at": "2026-12-13T01:52:46+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, PR #2 and Health-Check 26dcb2d"
+    },
+    {
+     "commit": "e1417f0",
+     "at": "2026-12-13T02:09:41+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 5ec6bb5 and Gmail remember"
+    },
+    {
+     "commit": "bf7b526",
+     "at": "2026-12-13T02:19:18+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Appdata ba7eccf and Health-Check PR #10"
+    },
+    {
+     "commit": "1ef52c6",
+     "at": "2026-12-13T02:20:12+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Gmail ae36c95"
+    },
+    {
+     "commit": "7e0222a",
+     "at": "2026-12-13T02:31:14+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 33e68fa"
+    },
+    {
+     "commit": "e863441",
+     "at": "2026-12-13T02:39:48+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 680e47a"
+    },
+    {
+     "commit": "bc39f12",
+     "at": "2026-12-13T03:39:25+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check eef5948"
+    },
+    {
+     "commit": "448a220",
+     "at": "2026-12-13T04:37:53+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 7a424f2"
+    },
+    {
+     "commit": "f5032c6",
+     "at": "2026-12-13T05:32:28+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check c66bcab"
+    },
+    {
+     "commit": "c6610a0",
+     "at": "2026-12-13T06:34:50+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 6789cd4"
+    },
+    {
+     "commit": "33d2d05",
+     "at": "2026-12-13T07:29:28+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 54a90ce"
+    },
+    {
+     "commit": "3c493a5",
+     "at": "2026-12-13T08:30:15+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check bb006a4; conductor gen 4"
+    },
+    {
+     "commit": "eee6e61",
+     "at": "2026-12-13T10:32:30+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 89e7c9c, HC22-1"
+    },
+    {
+     "commit": "694b426",
+     "at": "2026-12-13T10:47:57+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 0d5d16d"
+    },
+    {
+     "commit": "2c46ae8",
+     "at": "2026-12-13T11:04:43+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check e39a30a"
+    },
+    {
+     "commit": "895a4a6",
+     "at": "2026-12-13T11:21:31+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check fde59ef, HC25-1"
+    },
+    {
+     "commit": "0722e38",
+     "at": "2026-12-13T11:30:39+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 3933b8a"
+    },
+    {
+     "commit": "5d24afd",
+     "at": "2026-12-13T11:39:58+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check da85cdc, HC25-1 closed"
+    },
+    {
+     "commit": "6c6111c",
+     "at": "2026-12-13T11:49:43+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 7bcdf9d"
+    },
+    {
+     "commit": "e2876c5",
+     "at": "2026-12-13T11:49:59+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, times corrected from the clock"
+    },
+    {
+     "commit": "7ec3016",
+     "at": "2026-12-13T12:33:06+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 40f60a0"
+    },
+    {
+     "commit": "e5c4386",
+     "at": "2026-12-13T13:35:14+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check b6f4670"
+    },
+    {
+     "commit": "ee41e4a",
+     "at": "2026-12-13T13:44:23+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 6b9093a"
+    },
+    {
+     "commit": "d6ed61a",
+     "at": "2026-12-13T13:45:49+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "3f143fc",
+     "at": "2026-12-13T14:23:05+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 2246b1e"
+    },
+    {
+     "commit": "900087f",
+     "at": "2026-12-13T14:32:39+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 3a14a22"
+    },
+    {
+     "commit": "2bf5f3a",
+     "at": "2026-12-13T15:27:09+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 5b5675c"
+    },
+    {
+     "commit": "8eefb45",
+     "at": "2026-12-13T16:50:55+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check 28861a2"
+    },
+    {
+     "commit": "f4634fd",
+     "at": "2026-12-13T18:58:01+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, new health check keeper; ebbf197 attested"
+    },
+    {
+     "commit": "2c52e49",
+     "at": "2026-12-13T19:09:22+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): now.md, Health-Check c369718; Site__Health attach needs Dinis"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Semgrep",
+   "commits": 39,
+   "log": [
+    {
+     "commit": "231be03",
+     "at": "2026-12-13T00:19:44+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check f3e0fe9 scanned whole; PR #6 early look with HC6-D1 design note"
+    },
+    {
+     "commit": "7998211",
+     "at": "2026-12-13T00:23:30+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 6f45aad (PR #6 landed) scanned whole"
+    },
+    {
+     "commit": "9628a1a",
+     "at": "2026-12-13T00:36:52+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 0ac3fcc (PR #8 feedback page) scanned whole"
+    },
+    {
+     "commit": "6ab970e",
+     "at": "2026-12-13T00:39:51+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 32e5b42 (asset versioning) scanned whole"
+    },
+    {
+     "commit": "4cf3e43",
+     "at": "2026-12-13T00:40:13+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): baseline reason corrected for upgrade-test.mjs"
+    },
+    {
+     "commit": "4c789ed",
+     "at": "2026-12-13T00:51:00+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 248fa64 scanned whole; threat-model change recorded; HC6-D1 closed"
+    },
+    {
+     "commit": "d113d59",
+     "at": "2026-12-13T00:59:16+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 4738b6b..b496f09 attested (silent re-sign-in, profile photo)"
+    },
+    {
+     "commit": "300a713",
+     "at": "2026-12-13T01:21:10+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check b496f09..be29de5 attested (Digital Me viewer, three.js bundle)"
+    },
+    {
+     "commit": "da5d762",
+     "at": "2026-12-13T01:34:22+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Appdata v0.6.0+v0.7.0, Calendar, Gmail, Health-Check be29de5..2dfa064 attested"
+    },
+    {
+     "commit": "7d1295f",
+     "at": "2026-12-13T01:52:32+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Appdata PR #2 and Health-Check 2dfa064..26dcb2d attested"
+    },
+    {
+     "commit": "62674d5",
+     "at": "2026-12-13T02:09:28+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 26dcb2d..5ec6bb5 and Gmail remember attested; HC9-1 closed"
+    },
+    {
+     "commit": "a4160a8",
+     "at": "2026-12-13T02:19:06+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Appdata ba7eccf landed and Health-Check PR #10 attested"
+    },
+    {
+     "commit": "f5e5c13",
+     "at": "2026-12-13T02:20:04+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Gmail ae36c95 landed, whole tree attested"
+    },
+    {
+     "commit": "e8217d4",
+     "at": "2026-12-13T02:31:06+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check c4b1174..33e68fa attested"
+    },
+    {
+     "commit": "a4f4077",
+     "at": "2026-12-13T02:39:41+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 33e68fa..680e47a attested"
+    },
+    {
+     "commit": "65714bf",
+     "at": "2026-12-13T03:39:16+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 680e47a..eef5948 attested"
+    },
+    {
+     "commit": "b8bdc91",
+     "at": "2026-12-13T04:37:45+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check eef5948..7a424f2 attested"
+    },
+    {
+     "commit": "b0cb168",
+     "at": "2026-12-13T05:32:19+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 7a424f2..c66bcab attested"
+    },
+    {
+     "commit": "c05d0b4",
+     "at": "2026-12-13T06:34:42+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check c66bcab..6789cd4 attested"
+    },
+    {
+     "commit": "b5c8abf",
+     "at": "2026-12-13T07:29:20+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 6789cd4..54a90ce attested"
+    },
+    {
+     "commit": "209af35",
+     "at": "2026-12-13T08:30:06+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 54a90ce..bb006a4 attested"
+    },
+    {
+     "commit": "219470c",
+     "at": "2026-12-13T10:32:20+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check bb006a4..89e7c9c attested; HC22-1 (low)"
+    },
+    {
+     "commit": "3d6c899",
+     "at": "2026-12-13T10:47:48+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 89e7c9c..0d5d16d attested; HC22-1 mitigated"
+    },
+    {
+     "commit": "f673dc9",
+     "at": "2026-12-13T11:04:33+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 0d5d16d..e39a30a attested (doctor view)"
+    },
+    {
+     "commit": "ded287e",
+     "at": "2026-12-13T11:21:21+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check e39a30a..fde59ef attested; HC25-1 (low)"
+    },
+    {
+     "commit": "a2128fc",
+     "at": "2026-12-13T11:30:30+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check fde59ef..3933b8a attested; HC24-1 closed"
+    },
+    {
+     "commit": "bfb2beb",
+     "at": "2026-12-13T11:39:48+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 3933b8a..da85cdc attested; HC25-1 closed"
+    },
+    {
+     "commit": "11e2516",
+     "at": "2026-12-13T11:49:37+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check da85cdc..7bcdf9d attested"
+    },
+    {
+     "commit": "97cf1aa",
+     "at": "2026-12-13T11:50:08+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): case study times corrected from the clock"
+    },
+    {
+     "commit": "81c1934",
+     "at": "2026-12-13T12:32:58+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 7bcdf9d..40f60a0 attested"
+    },
+    {
+     "commit": "6c787c5",
+     "at": "2026-12-13T13:35:02+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 40f60a0..b6f4670 attested (presentations)"
+    },
+    {
+     "commit": "bf78b1c",
+     "at": "2026-12-13T13:44:16+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check b6f4670..6b9093a attested (articles)"
+    },
+    {
+     "commit": "6e67e54",
+     "at": "2026-12-13T14:22:58+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 6b9093a..2246b1e attested (PR #13)"
+    },
+    {
+     "commit": "1e3ce32",
+     "at": "2026-12-13T14:32:31+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 2246b1e..3a14a22 attested"
+    },
+    {
+     "commit": "c4d5c8a",
+     "at": "2026-12-13T15:27:01+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 3a14a22..5b5675c attested"
+    },
+    {
+     "commit": "c78c723",
+     "at": "2026-12-13T16:50:47+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 5b5675c..28861a2 attested (Safari sign-in)"
+    },
+    {
+     "commit": "61938ad",
+     "at": "2026-12-13T18:57:45+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check 28861a2..ebbf197 and AgileCell Health-Check dd06f13 attested; new keeper"
+    },
+    {
+     "commit": "c3d5916",
+     "at": "2026-12-13T19:08:55+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check ebbf197..c369718 attested (store reuse)"
+    },
+    {
+     "commit": "0bde98b",
+     "at": "2026-12-13T19:20:23+00:00",
+     "subject": "cl-1.security.semgrep (gen 1): Health-Check c369718..00948ce attested; HCPR-2 closed"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "commits": 33,
+   "log": [
+    {
+     "commit": "34f0342",
+     "at": "2026-12-13T00:04:41+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.infra gen 3 started"
+    },
+    {
+     "commit": "484122e",
+     "at": "2026-12-13T00:06:24+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.infra gen 2 archived"
+    },
+    {
+     "commit": "0fe0671",
+     "at": "2026-12-13T00:06:30+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: correct infra gen 2 cost"
+    },
+    {
+     "commit": "c08df2e",
+     "at": "2026-12-13T00:43:34+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: infra gen 3 IaC work"
+    },
+    {
+     "commit": "7fd948b",
+     "at": "2026-12-13T00:44:03+00:00",
+     "subject": "cl-1.maestro (gen 2): blocked-status rule in role and cell-conductor skill"
+    },
+    {
+     "commit": "a877001",
+     "at": "2026-12-13T00:45:06+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: correct blocked-rule time; jml templates"
+    },
+    {
+     "commit": "9b97e0f",
+     "at": "2026-12-13T00:47:35+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.google.conductor gen 3 started"
+    },
+    {
+     "commit": "65f2130",
+     "at": "2026-12-13T00:51:45+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.google.dev gen 3 started"
+    },
+    {
+     "commit": "2627021",
+     "at": "2026-12-13T00:52:04+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.google.conductor gen 2 archived"
+    },
+    {
+     "commit": "263510b",
+     "at": "2026-12-13T00:53:13+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.google.dev gen 2 archived"
+    },
+    {
+     "commit": "4637ac0",
+     "at": "2026-12-13T01:13:04+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.gcp gen 2 started"
+    },
+    {
+     "commit": "2cada40",
+     "at": "2026-12-13T01:14:19+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.gcp gen 1 archived"
+    },
+    {
+     "commit": "4794fa3",
+     "at": "2026-12-13T08:11:41+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.google.conductor gen 4 started"
+    },
+    {
+     "commit": "076ebe8",
+     "at": "2026-12-13T08:23:53+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.google.conductor gen 3 archived"
+    },
+    {
+     "commit": "1bc4ebe",
+     "at": "2026-12-13T08:23:58+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: final cost at archive"
+    },
+    {
+     "commit": "936fe1d",
+     "at": "2026-12-13T12:59:41+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: when-blocked rule in IaC templates"
+    },
+    {
+     "commit": "619577b",
+     "at": "2026-12-13T13:07:08+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: go-to-market request recorded"
+    },
+    {
+     "commit": "bb6a0f9",
+     "at": "2026-12-13T13:24:16+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.health.conductor started"
+    },
+    {
+     "commit": "8ace11c",
+     "at": "2026-12-13T13:30:17+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: recycle request declined under 600k rule"
+    },
+    {
+     "commit": "ad8291b",
+     "at": "2026-12-13T17:11:51+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.google.conductor gen 5 started"
+    },
+    {
+     "commit": "7bff5dc",
+     "at": "2026-12-13T17:14:09+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.google.conductor gen 4 archived"
+    },
+    {
+     "commit": "ed8f4a6",
+     "at": "2026-12-13T17:14:49+00:00",
+     "subject": "cl-1.maestro (gen 2): chatgpt-twins: PrompTugal onboarding"
+    },
+    {
+     "commit": "6acb2ad",
+     "at": "2026-12-13T17:21:06+00:00",
+     "subject": "cl-1.maestro (gen 2): two-day generation rule for the Google conductor"
+    },
+    {
+     "commit": "23f2b9b",
+     "at": "2026-12-13T17:22:47+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.jml gen 8 started; correct a time"
+    },
+    {
+     "commit": "f2f91b2",
+     "at": "2026-12-13T17:24:13+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.jml gen 7 archived"
+    },
+    {
+     "commit": "6b376d4",
+     "at": "2026-12-13T17:24:19+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: jml gen 7 archive time and final cost"
+    },
+    {
+     "commit": "26365f8",
+     "at": "2026-12-13T18:25:56+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.health.template started"
+    },
+    {
+     "commit": "733a51c",
+     "at": "2026-12-13T18:33:57+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: Sovereignty Health decisions"
+    },
+    {
+     "commit": "29c5a9e",
+     "at": "2026-12-13T18:35:41+00:00",
+     "subject": "cl-1.maestro (gen 2): register cl-1.health.mykneescore"
+    },
+    {
+     "commit": "2640d1a",
+     "at": "2026-12-13T18:35:46+00:00",
+     "subject": "cl-1.maestro (gen 2): now.md: time not ahead of the clock"
+    },
+    {
+     "commit": "0b4db1c",
+     "at": "2026-12-13T18:48:32+00:00",
+     "subject": "cl-1.maestro (gen 2): register cl-1.health.site and cl-1.health.metrics"
+    },
+    {
+     "commit": "61a894c",
+     "at": "2026-12-13T19:00:20+00:00",
+     "subject": "cl-1.maestro (gen 2): cl-1.google.dev gen 4 started"
+    },
+    {
+     "commit": "ef2fe99",
+     "at": "2026-12-13T19:03:09+00:00",
+     "subject": "cl-1.maestro (gen 2): google.dev gen 3 archived; early-archive lesson"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Product__Health-Check",
+   "commits": 25,
+   "log": [
+    {
+     "commit": "b6a5b5c",
+     "at": "2026-12-13T00:50:29+00:00",
+     "subject": "cl-1.google.conductor: gen 3 key in place; gen 2 key retired"
+    },
+    {
+     "commit": "08718c5",
+     "at": "2026-12-13T02:22:03+00:00",
+     "subject": "Research: health check round 1 (five synthetic users, 13 findings, 3 fix briefs, For Dinis)"
+    },
+    {
+     "commit": "c2a75ee",
+     "at": "2026-12-13T03:22:50+00:00",
+     "subject": "Research: health check round 2 (R1-08 to R1-12 fixed, re-run, four new findings)"
+    },
+    {
+     "commit": "442c80f",
+     "at": "2026-12-13T04:28:41+00:00",
+     "subject": "Research: health check round 3 (five new synthetic users, R2-04 and R3-01 to R3-03 fixed, For Dinis)"
+    },
+    {
+     "commit": "fab63a3",
+     "at": "2026-12-13T05:23:12+00:00",
+     "subject": "Research: health check round 4 (R3-04, R3-05, R3-06, R3-09, R3-10 fixed, re-run, four new findings)"
+    },
+    {
+     "commit": "91f6545",
+     "at": "2026-12-13T06:25:46+00:00",
+     "subject": "Research: health check round 5 (R4-01, R4-03, R5-01, R5-02 fixed, returning user and clinician pass)"
+    },
+    {
+     "commit": "6db122c",
+     "at": "2026-12-13T07:20:53+00:00",
+     "subject": "Research: health check round 6 (R5-05, R5-07, R6-01 fixed, phone and keyboard pass)"
+    },
+    {
+     "commit": "67cd75f",
+     "at": "2026-12-13T08:21:27+00:00",
+     "subject": "Research: health check round 7 (R6-02, R6-03, R6-04 fixed, last sweep, all rounds and For Dinis)"
+    },
+    {
+     "commit": "b859064",
+     "at": "2026-12-13T08:23:04+00:00",
+     "subject": "cl-1.google.conductor: gen 4 key in place; gen 3 key retired"
+    },
+    {
+     "commit": "6ae79e8",
+     "at": "2026-12-13T10:12:41+00:00",
+     "subject": "cl-1.google.conductor gen 4: Dinis's live test notes and the Claude/ChatGPT work split"
+    },
+    {
+     "commit": "a462a00",
+     "at": "2026-12-13T10:18:38+00:00",
+     "subject": "cl-1.google.conductor gen 4: demo script, two devices and patient to doctor via Drive"
+    },
+    {
+     "commit": "a61b3d1",
+     "at": "2026-12-13T10:29:09+00:00",
+     "subject": "cl-1.google.conductor gen 4: the seven-step demo story and the doctor question"
+    },
+    {
+     "commit": "949f501",
+     "at": "2026-12-13T11:19:36+00:00",
+     "subject": "Research: health check round 8 (demo flow personas: phone patient with pain, keyboard, doctor, clinic admin)"
+    },
+    {
+     "commit": "2dbae66",
+     "at": "2026-12-13T12:17:44+00:00",
+     "subject": "Research: health check round 9 (sharing ticks, doctor view, admin override, round 8 regression)"
+    },
+    {
+     "commit": "aa33731",
+     "at": "2026-12-13T13:05:43+00:00",
+     "subject": "cl-1.google.conductor gen 4: doctor meeting sign-off, template wrap-up and go-to-market plan (Dinis)"
+    },
+    {
+     "commit": "71de8f3",
+     "at": "2026-12-13T13:06:58+00:00",
+     "subject": "cl-1.google.conductor gen 4: go-to-market domain for now (Dinis)"
+    },
+    {
+     "commit": "b9fb148",
+     "at": "2026-12-13T13:07:22+00:00",
+     "subject": "cl-1.google.conductor gen 4: pointers for the go-to-market conductor"
+    },
+    {
+     "commit": "5e2a097",
+     "at": "2026-12-13T13:23:25+00:00",
+     "subject": "cl-1.google.conductor gen 4: go-to-market update: template keeps evolving, start the cell, fourth site (supplements)"
+    },
+    {
+     "commit": "603d761",
+     "at": "2026-12-13T13:25:18+00:00",
+     "subject": "cl-1.google.conductor gen 4: correct the time of Dinis's second go-to-market message (13:23Z)"
+    },
+    {
+     "commit": "f8dc4d8",
+     "at": "2026-12-13T15:17:39+00:00",
+     "subject": "Research: health check round 10 (Digital Me first step, keyboard, over time, doctor regression)"
+    },
+    {
+     "commit": "157c4f7",
+     "at": "2026-12-13T17:13:20+00:00",
+     "subject": "cl-1.google.conductor: gen 5 key in place; gen 4 key retired"
+    },
+    {
+     "commit": "dd06f13",
+     "at": "2026-12-13T18:27:46+00:00",
+     "subject": "Publish cl-1.health.template@dinis key (new keeper of the health check, Dinis 18:24Z; started by cl-1.maestro 18:26Z)"
+    },
+    {
+     "commit": "d9c966f",
+     "at": "2026-12-13T18:35:46+00:00",
+     "subject": "Research: health check round 11 (Over time paging, articles and decks, sign-in surface, round 10 regression)"
+    },
+    {
+     "commit": "6cd2d57",
+     "at": "2026-12-13T18:35:59+00:00",
+     "subject": "Charter: keeper of the health check moves to cl-1.health.template@dinis (Dinis 18:24Z)"
+    },
+    {
+     "commit": "cea2a75",
+     "at": "2026-12-13T18:36:07+00:00",
+     "subject": "Times corrected from date -u (charter hand-over 18:35Z; round 11 live by 18:35Z)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commits": 17,
+   "log": [
+    {
+     "commit": "b97cb51d",
+     "at": "2026-12-13T00:30:17+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "29b385ce",
+     "at": "2026-12-13T13:44:13+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "d86b30d1",
+     "at": "2026-12-13T13:45:24+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox to cl-6 and cl-4 maestros, licences"
+    },
+    {
+     "commit": "d9e84f05",
+     "at": "2026-12-13T15:46:48+00:00",
+     "subject": "cl-8.maestro (gen 15): now.md: Dinis R1 answer for services gen 6"
+    },
+    {
+     "commit": "aa0b47ab",
+     "at": "2026-12-13T15:47:04+00:00",
+     "subject": "cl-8.maestro (gen 15): now.md: Dinis clarified R1 for services gen 6"
+    },
+    {
+     "commit": "142d665b",
+     "at": "2026-12-13T15:47:39+00:00",
+     "subject": "cl-8.maestro (gen 15): now.md: R1 accepted for services gen 6"
+    },
+    {
+     "commit": "2eee1989",
+     "at": "2026-12-13T15:48:04+00:00",
+     "subject": "cl-8.maestro (gen 15): outbox to cl-3: ABP for services.conductor gen 6"
+    },
+    {
+     "commit": "b1f64bf5",
+     "at": "2026-12-13T15:48:59+00:00",
+     "subject": "cl-8.maestro (gen 15): now.md: ABP route to Dinis via decisions"
+    },
+    {
+     "commit": "f8fc8441",
+     "at": "2026-12-13T16:08:26+00:00",
+     "subject": "account-c: T-045 ABP review of cl-8.services.conductor gen 6 relayed to cl-3.abp"
+    },
+    {
+     "commit": "2f241063",
+     "at": "2026-12-13T16:08:59+00:00",
+     "subject": "account-c: tell cl-8 T-045 is relayed and its commits fail Signers since d9e84f0"
+    },
+    {
+     "commit": "91898c25",
+     "at": "2026-12-13T16:09:03+00:00",
+     "subject": "cl-3.abp (gen 7): T-045 ABP review cl-8.services.conductor gen 6: pass, with rests_on"
+    },
+    {
+     "commit": "debe0e59",
+     "at": "2026-12-13T16:09:21+00:00",
+     "subject": "account-c: T-045 done, cl-8.services.conductor gen 6 ABP pass, written to the cl-8 outbox"
+    },
+    {
+     "commit": "b3279053",
+     "at": "2026-12-13T17:14:46+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox to cl-6.maestro, PrompTugal ChatGPT onboarding, T-0005"
+    },
+    {
+     "commit": "7386d105",
+     "at": "2026-12-13T18:09:55+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox to cl-8.maestro, [withheld] padel site keeping"
+    },
+    {
+     "commit": "a161814d",
+     "at": "2026-12-13T18:18:21+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox addendum, [withheld] site 283c2dd"
+    },
+    {
+     "commit": "65e0830d",
+     "at": "2026-12-13T19:10:09+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox to cl-2.maestro, [withheld] video 2 brief"
+    },
+    {
+     "commit": "6d591696",
+     "at": "2026-12-13T19:10:18+00:00",
+     "subject": "cl-1.maestro (gen 2): outbox time not ahead of the clock"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__GCP",
+   "commits": 16,
+   "log": [
+    {
+     "commit": "67ab6ff",
+     "at": "2026-12-13T00:54:12+00:00",
+     "subject": "cl-1.gcp gen 1: sovereign-apps APIs and audience set"
+    },
+    {
+     "commit": "43e7498",
+     "at": "2026-12-13T00:57:24+00:00",
+     "subject": "cl-1.gcp gen 1: Sovereign Apps branding pages recorded"
+    },
+    {
+     "commit": "c00bf69",
+     "at": "2026-12-13T01:04:19+00:00",
+     "subject": "cl-1.gcp gen 1: Sovereign Apps logo"
+    },
+    {
+     "commit": "6047c8b",
+     "at": "2026-12-13T01:06:36+00:00",
+     "subject": "cl-1.gcp gen 1: sovereign-apps scopes confirmed"
+    },
+    {
+     "commit": "ecee399",
+     "at": "2026-12-13T01:09:32+00:00",
+     "subject": "cl-1.gcp gen 1: sovereign-apps clients recorded"
+    },
+    {
+     "commit": "0eaa566",
+     "at": "2026-12-13T01:09:51+00:00",
+     "subject": "cl-1.gcp gen 1: restart.md hand-over refreshed ahead of the 600k mark"
+    },
+    {
+     "commit": "f169472",
+     "at": "2026-12-13T01:10:21+00:00",
+     "subject": "cl-1.gcp gen 1: log calendar client wiring"
+    },
+    {
+     "commit": "96ff2d7",
+     "at": "2026-12-13T01:10:35+00:00",
+     "subject": "cl-1.gcp gen 1: publish question answered (not yet)"
+    },
+    {
+     "commit": "552eb6d",
+     "at": "2026-12-13T01:11:51+00:00",
+     "subject": "cl-1.gcp gen 1: Sovereign Mail ready for first sign-in"
+    },
+    {
+     "commit": "67f6cf8",
+     "at": "2026-12-13T01:12:16+00:00",
+     "subject": "cl-1.gcp gen 1: sovereign-apps branding set"
+    },
+    {
+     "commit": "6be6915",
+     "at": "2026-12-13T01:12:30+00:00",
+     "subject": "cl-1.gcp gen 1: ♻️ at 596k, hand-over complete"
+    },
+    {
+     "commit": "3796d7a",
+     "at": "2026-12-13T01:13:19+00:00",
+     "subject": "cl-1.gcp gen 1: gen 2 started; key swap arranged"
+    },
+    {
+     "commit": "f53a87b",
+     "at": "2026-12-13T01:13:51+00:00",
+     "subject": "keys: cl-1.gcp gen 2 key in place; gen 1 key retired"
+    },
+    {
+     "commit": "5ef3742",
+     "at": "2026-12-13T01:14:08+00:00",
+     "subject": "cl-1.gcp gen 1: ends after key swap"
+    },
+    {
+     "commit": "c752ff8",
+     "at": "2026-12-13T01:14:29+00:00",
+     "subject": "cl-1.gcp gen 2: keyed, area taken over"
+    },
+    {
+     "commit": "0144028",
+     "at": "2026-12-13T18:44:40+00:00",
+     "subject": "cl-1.gcp gen 2: advice on health sites' Google client"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Security",
+   "commits": 15,
+   "log": [
+    {
+     "commit": "fa89282",
+     "at": "2026-12-13T07:10:31+00:00",
+     "subject": "Security: post-check News__Data 3ed68ed (13 Dec 07:03 run, 9 sources): OK"
+    },
+    {
+     "commit": "48c518f",
+     "at": "2026-12-13T07:12:32+00:00",
+     "subject": "Security: Website e80d3ae data pin to News__Data 3ed68ed: pass (rule 23129df)"
+    },
+    {
+     "commit": "a1d181c",
+     "at": "2026-12-13T07:13:22+00:00",
+     "subject": "Security: first new-site daily file verified, may be pinned; S-2026-12-13-a: per-visitor detail in public now.md"
+    },
+    {
+     "commit": "9d7d0ba",
+     "at": "2026-12-13T07:14:30+00:00",
+     "subject": "Security: S-2026-12-13-a closed (Observability 9b36c21, counts only)"
+    },
+    {
+     "commit": "2cb1f26",
+     "at": "2026-12-13T07:15:42+00:00",
+     "subject": "Security: Website a6c6fc9 pass (VIEWS on, 12 Dec day file pinned, /about/ dates from verified files)"
+    },
+    {
+     "commit": "3632645",
+     "at": "2026-12-13T07:16:05+00:00",
+     "subject": "Security: post-check Website e80d3ae live (data pin 3ed68ed): OK"
+    },
+    {
+     "commit": "6b40038",
+     "at": "2026-12-13T07:17:14+00:00",
+     "subject": "Security: post-check Website a6c6fc9 live (VIEWS on): OK"
+    },
+    {
+     "commit": "d6c9536",
+     "at": "2026-12-13T09:19:33+00:00",
+     "subject": "Security: Editor fbacf24 s50 (payment desk opinion, publish false) text pass"
+    },
+    {
+     "commit": "a73baca",
+     "at": "2026-12-13T09:20:47+00:00",
+     "subject": "Security: Editor 3a54db5 s50 revision text pass (SIBS claims cut, Santander re-read)"
+    },
+    {
+     "commit": "ea83779",
+     "at": "2026-12-13T09:50:49+00:00",
+     "subject": "Security: wake review 13 Dec 09:47Z: all commits signed by known keys; S-2026-12-13-a opened and closed; S-2026-12-12-b open; no hold"
+    },
+    {
+     "commit": "979b715",
+     "at": "2026-12-13T18:15:37+00:00",
+     "subject": "Security: post-check News__Data 3a5a2cf (18:03 run): OK; IMPIC 172-byte zip refused by parser, noted"
+    },
+    {
+     "commit": "fa22ad5",
+     "at": "2026-12-13T18:18:24+00:00",
+     "subject": "Security: Website 0d9680f data pin to News__Data 3a5a2cf: pass (rule 23129df)"
+    },
+    {
+     "commit": "8c04194",
+     "at": "2026-12-13T18:23:29+00:00",
+     "subject": "Security: Website ed8bf43 pass (contracts card says Data as of its IMPIC file date); note on parsed-files-only"
+    },
+    {
+     "commit": "5080aee",
+     "at": "2026-12-13T18:28:19+00:00",
+     "subject": "Security: 0d9680f live OK; ed8bf43 withdrawn; b2e66ae pass (per-card Data as of, Eurostat from tour_occ_nin2 only)"
+    },
+    {
+     "commit": "2491974",
+     "at": "2026-12-13T18:30:02+00:00",
+     "subject": "Security: post-check Website b2e66ae live (per-card Data as of): OK"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Infra",
+   "commits": 14,
+   "log": [
+    {
+     "commit": "0afe61b",
+     "at": "2026-12-13T00:03:56+00:00",
+     "subject": "cl-1.infra: gen 2 hand-over at about 600k tokens; open items for gen 3"
+    },
+    {
+     "commit": "53520bc",
+     "at": "2026-12-13T00:06:02+00:00",
+     "subject": "cl-1.infra: generation 3's key replaces generation 2's (signed by generation 2 at hand-over)"
+    },
+    {
+     "commit": "41511bf",
+     "at": "2026-12-13T00:07:11+00:00",
+     "subject": "cl-1.infra: generation 3 takes over (key 53520bc, Google overrides deploy checked)"
+    },
+    {
+     "commit": "5257071",
+     "at": "2026-12-13T00:39:50+00:00",
+     "subject": "cl-1.infra: asset-stamp seed change drafted (Health-Check 32e5b42), waits on Dinis"
+    },
+    {
+     "commit": "7b448ad",
+     "at": "2026-12-13T00:43:18+00:00",
+     "subject": "cl-1.infra: IaC attached; key 5376d15, asset stamping 62245c3, site tests gate deploy bca0dff"
+    },
+    {
+     "commit": "5a78e82",
+     "at": "2026-12-13T00:43:45+00:00",
+     "subject": "cl-1.infra: a block turns the title red and tells cl-1.maestro at once (Dinis, 13 Dec)"
+    },
+    {
+     "commit": "e8f2563",
+     "at": "2026-12-13T00:44:52+00:00",
+     "subject": "cl-1.infra: blocked on the when-blocked template rule (IaC commit refused), waiting on Dinis"
+    },
+    {
+     "commit": "1b3cf96",
+     "at": "2026-12-13T12:59:28+00:00",
+     "subject": "cl-1.infra: block cleared; when-blocked rule in the IaC templates (0646cc9)"
+    },
+    {
+     "commit": "a67d3e0",
+     "at": "2026-12-13T13:47:00+00:00",
+     "subject": "cl-1.infra: devrel's licences-in-every-seed proposal reviewed, waits on Dinis"
+    },
+    {
+     "commit": "df10760",
+     "at": "2026-12-13T18:38:25+00:00",
+     "subject": "cl-1.infra: Sovereignty Health request drafted (five repositories, health group), waits on Dinis; certificate ledger 19 of 50"
+    },
+    {
+     "commit": "3acd474",
+     "at": "2026-12-13T18:39:44+00:00",
+     "subject": "cl-1.infra: consistency is part of the job (Dinis, 13 Dec)"
+    },
+    {
+     "commit": "9c54f00",
+     "at": "2026-12-13T18:45:46+00:00",
+     "subject": "cl-1.infra: Sovereignty Health created (IaC b0a7f9f, e37aa59); sweep failure noted"
+    },
+    {
+     "commit": "94f6ec3",
+     "at": "2026-12-13T18:48:13+00:00",
+     "subject": "cl-1.infra: github.io link-check seed fix (IaC aa13d7a); Metrics CNAME follow-up"
+    },
+    {
+     "commit": "e5c1a8c",
+     "at": "2026-12-13T18:51:31+00:00",
+     "subject": "cl-1.infra: licences in every seed (IaC dbdbe9d); nothing waits on Dinis"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/SovereignWebsite__IaC",
+   "commits": 14,
+   "log": [
+    {
+     "commit": "254218c",
+     "at": "2026-12-13T00:03:01+00:00",
+     "subject": "Signers: overrides for five commits in four cl-1 Google repositories"
+    },
+    {
+     "commit": "fb8d98a",
+     "at": "2026-12-13T00:03:29+00:00",
+     "subject": "cl-1.infra: generation 2 retires its own key at hand-over"
+    },
+    {
+     "commit": "7a5ed53",
+     "at": "2026-12-13T00:21:45+00:00",
+     "subject": "Merge dev fb8d98a into work/cg-1.knee-vr/digital-me-provision"
+    },
+    {
+     "commit": "5376d15",
+     "at": "2026-12-13T00:41:25+00:00",
+     "subject": "cl-1.infra: publish generation 3's key"
+    },
+    {
+     "commit": "62245c3",
+     "at": "2026-12-13T00:41:49+00:00",
+     "subject": "Seeds: version every script, module import and data URL with one deploy id"
+    },
+    {
+     "commit": "bca0dff",
+     "at": "2026-12-13T00:42:58+00:00",
+     "subject": "Seeds: a site's own tests gate its deploy"
+    },
+    {
+     "commit": "7ab225e",
+     "at": "2026-12-13T01:20:44+00:00",
+     "subject": "Merge dev bca0dff into work/cg-1.knee-vr/digital-me-provision"
+    },
+    {
+     "commit": "0646cc9",
+     "at": "2026-12-13T12:59:11+00:00",
+     "subject": "Seeds: a blocked agent turns its title red and tells its parent (agent and home templates)"
+    },
+    {
+     "commit": "6300083",
+     "at": "2026-12-13T13:20:21+00:00",
+     "subject": "Merge dev 0646cc9 into work/cg-1.knee-vr/digital-me-provision"
+    },
+    {
+     "commit": "b0a7f9f",
+     "at": "2026-12-13T18:38:58+00:00",
+     "subject": "Requests: Sovereignty Health (cell, Site__Health and three health sites), new group health"
+    },
+    {
+     "commit": "e37aa59",
+     "at": "2026-12-13T18:40:29+00:00",
+     "subject": "Requests: Site__Health__Metrics at metrics.health.sovereignweb.site (was github.io)"
+    },
+    {
+     "commit": "aa13d7a",
+     "at": "2026-12-13T18:47:53+00:00",
+     "subject": "Seeds: quality.mjs understands the github.io base path"
+    },
+    {
+     "commit": "dbdbe9d",
+     "at": "2026-12-13T18:51:08+00:00",
+     "subject": "Seeds: Apache-2.0 LICENSE and CC BY 4.0 content licence in every repository template"
+    },
+    {
+     "commit": "f803816",
+     "at": "2026-12-13T19:20:33+00:00",
+     "subject": "Merge dev dbdbe9d into work/cg-1.knee-vr/digital-me-provision"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Sites",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "76f8fc6",
+     "at": "2026-12-13T00:04:34+00:00",
+     "subject": "cl-1.google.tools: Appdata deploy unblocked; G17 v0.5.0 live"
+    },
+    {
+     "commit": "e4b07c2",
+     "at": "2026-12-13T01:36:30+00:00",
+     "subject": "cl-1.google.tools: Calendar client and G17 v0.7.0 live; PR #2 in scan"
+    },
+    {
+     "commit": "67e48a3",
+     "at": "2026-12-13T13:43:21+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "1a01d59",
+     "at": "2026-12-13T18:09:01+00:00",
+     "subject": "cl-1.site.padel-[withheld]: synced with dev; cl-8 hands keeping to its own gen 7"
+    },
+    {
+     "commit": "3b14b00",
+     "at": "2026-12-13T18:17:34+00:00",
+     "subject": "cl-1.site.padel-[withheld]: [withheld]'s CVs live; plan for a big update"
+    },
+    {
+     "commit": "290be0c",
+     "at": "2026-12-13T18:26:55+00:00",
+     "subject": "cl-1.site.padel-[withheld]: visual CV draft on its branch"
+    },
+    {
+     "commit": "3e2a48a",
+     "at": "2026-12-13T18:58:55+00:00",
+     "subject": "cl-1.site.padel-[withheld]: visual CV live; video brief relayed"
+    },
+    {
+     "commit": "fc9ca9c",
+     "at": "2026-12-13T19:04:08+00:00",
+     "subject": "cl-1.site.padel-[withheld]: consent recorded; video brief from both productions"
+    },
+    {
+     "commit": "224685d",
+     "at": "2026-12-13T19:09:40+00:00",
+     "subject": "cl-1.site.padel-[withheld]: [withheld] video 2 brief for cl-2, in briefs/"
+    },
+    {
+     "commit": "e7b3ece",
+     "at": "2026-12-13T19:10:30+00:00",
+     "subject": "cl-1.site.padel-[withheld]: cl-1.maestro's brief to cl-2 noted"
+    },
+    {
+     "commit": "65fd5d1",
+     "at": "2026-12-13T19:11:05+00:00",
+     "subject": "cl-1.google.tools: PR #2 landed, google.dev gen 4 key in Appdata, Safari plan"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "4f5a0fb",
+     "at": "2026-12-13T00:06:10+00:00",
+     "subject": "Roadmap: mailbox and managing mail done; host as Dinis decided"
+    },
+    {
+     "commit": "9790de4",
+     "at": "2026-12-13T00:55:53+00:00",
+     "subject": "Sovereign Apps: one home, privacy and terms for Mail, Drive and Calendar (Google project sovereign-apps)"
+    },
+    {
+     "commit": "c93b88f",
+     "at": "2026-12-13T01:10:08+00:00",
+     "subject": "Sovereign Mail's Google client: sovereign-apps (External, Testing); domain null; pages say who can sign in"
+    },
+    {
+     "commit": "45fd73e",
+     "at": "2026-12-13T01:16:46+00:00",
+     "subject": "Policy (ABP): name the site Sovereign Mail, for Gmail™ (Dinis's yes, 13 Dec)"
+    },
+    {
+     "commit": "27cc9c3",
+     "at": "2026-12-13T01:35:57+00:00",
+     "subject": "G17 v0.7.0 vendored (Appdata dev e85058e, Semgrep da5d762): identity and remember available; not turned on yet"
+    },
+    {
+     "commit": "98a74ab",
+     "at": "2026-12-13T01:40:33+00:00",
+     "subject": "Remember this account on this browser for 7 days (opt-in): email and permission names only, never the token"
+    },
+    {
+     "commit": "ae36c95",
+     "at": "2026-12-13T02:09:56+00:00",
+     "subject": "Remember this account on this browser for 7 days (opt-in), on G17 v0.7.0"
+    },
+    {
+     "commit": "2d89b05",
+     "at": "2026-12-13T02:20:46+00:00",
+     "subject": "Keeper now: live state after Remember (ae36c95), next work, contacts by name only"
+    },
+    {
+     "commit": "64acf3d",
+     "at": "2026-12-13T13:45:06+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "240458b",
+     "at": "2026-12-13T13:45:39+00:00",
+     "subject": "Licence: content we create is CC BY 4.0 (LICENSE-CONTENT.md), code Apache-2.0; README names both"
+    },
+    {
+     "commit": "8a80b01",
+     "at": "2026-12-13T19:07:53+00:00",
+     "subject": "Keeper restart: steps for gen 2 and its first job (Safari sign-in brief)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "ce845e3",
+     "at": "2026-12-13T18:40:07+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "7898784",
+     "at": "2026-12-13T18:40:27+00:00",
+     "subject": "Seed 28 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "71b7234",
+     "at": "2026-12-13T18:49:03+00:00",
+     "subject": "cl-1.health.site gen 1: publish my key"
+    },
+    {
+     "commit": "bf4d8ba",
+     "at": "2026-12-13T18:56:13+00:00",
+     "subject": "White label of the health-check template at 40f60a0: sync tool, overlay, privacy page"
+    },
+    {
+     "commit": "9bdf2ba",
+     "at": "2026-12-13T18:59:10+00:00",
+     "subject": "Sync to template 9ffd155: sharing off, synthetic-only rule lifted in config, product name, client project"
+    },
+    {
+     "commit": "49512b3",
+     "at": "2026-12-13T19:00:54+00:00",
+     "subject": "Test: no Google client id while a synced script's code names the template domain (review M1 on bf4d8ba)"
+    },
+    {
+     "commit": "d2fb9b9",
+     "at": "2026-12-13T19:13:30+00:00",
+     "subject": "Family bar and footer per family.md; articles and presentations left out (Dinis ~19:11Z)"
+    },
+    {
+     "commit": "ba3be2e",
+     "at": "2026-12-13T19:18:35+00:00",
+     "subject": "Tight go-to-market site: capture-first home, short how-it-works; demo, check, Digital Me admin and terms left out"
+    },
+    {
+     "commit": "92fd7f9",
+     "at": "2026-12-13T19:19:45+00:00",
+     "subject": "Pin template c369718 (reviewed PASS, Semgrep-attested c3d5916); visitLabel and labelRule in config"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__Metrics",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "01dd9bc",
+     "at": "2026-12-13T18:40:31+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "1d6ece4",
+     "at": "2026-12-13T18:40:51+00:00",
+     "subject": "Seed 28 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "bdc3169",
+     "at": "2026-12-13T18:52:30+00:00",
+     "subject": "cl-1.health.metrics gen 1: publish my key"
+    },
+    {
+     "commit": "b2546dd",
+     "at": "2026-12-13T18:54:58+00:00",
+     "subject": "cl-1.health.metrics gen 1: serve at metrics.health.sovereignweb.site (CNAME a host, self links moved)"
+    },
+    {
+     "commit": "7551283",
+     "at": "2026-12-13T19:02:12+00:00",
+     "subject": "cl-1.health.metrics gen 1: Health metrics v1 (template copy at 40f60a0, Drive files, records page, privacy)"
+    },
+    {
+     "commit": "1898e97",
+     "at": "2026-12-13T19:06:51+00:00",
+     "subject": "cl-1.health.metrics gen 1: review fixes for v1 (M1 serial row delete, N1 Drive-only hrefs, N2 expired upload message)"
+    },
+    {
+     "commit": "6373895",
+     "at": "2026-12-13T19:08:16+00:00",
+     "subject": "cl-1.health.metrics gen 1: Safari sign-in rules (Continue with Google retry on a blocked pop-up)"
+    },
+    {
+     "commit": "d288d47",
+     "at": "2026-12-13T19:12:48+00:00",
+     "subject": "cl-1.health.metrics gen 1: health family bar and footer, RiskMandate link, based on the template; Delete-while-busy message"
+    },
+    {
+     "commit": "369edad",
+     "at": "2026-12-13T19:13:52+00:00",
+     "subject": "cl-1.health.metrics gen 1: neutral message when Google's sign-in window is blocked or closed"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__MyKneeScore",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "fd84487",
+     "at": "2026-12-13T18:40:56+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "fe02f63",
+     "at": "2026-12-13T18:41:15+00:00",
+     "subject": "Seed 28 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "7477071",
+     "at": "2026-12-13T18:45:53+00:00",
+     "subject": "cl-1.health.mykneescore gen 1: publish my key"
+    },
+    {
+     "commit": "85cf1cc",
+     "at": "2026-12-13T18:52:48+00:00",
+     "subject": "My Knee Score: exact copy of the site, Drive panel, privacy page"
+    },
+    {
+     "commit": "eeef68e",
+     "at": "2026-12-13T18:55:10+00:00",
+     "subject": "Template modules at 43c1a09 (unchanged), Drive integration tests"
+    },
+    {
+     "commit": "c5c6601",
+     "at": "2026-12-13T18:59:07+00:00",
+     "subject": "Template modules at c369718 (reviewed), sharing off, product name"
+    },
+    {
+     "commit": "eeba397",
+     "at": "2026-12-13T19:13:40+00:00",
+     "subject": "Health family bar and footer (family.md)"
+    },
+    {
+     "commit": "50ae816",
+     "at": "2026-12-13T19:17:41+00:00",
+     "subject": "Review M1 and N1: Content-Security-Policy on the home page; self-hosted fonts"
+    },
+    {
+     "commit": "0f5e99a",
+     "at": "2026-12-13T19:18:22+00:00",
+     "subject": "README: template closure c369718 attested by Semgrep (c3d5916)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Appdata",
+   "commits": 8,
+   "log": [
+    {
+     "commit": "1b8d447",
+     "at": "2026-12-13T00:54:05+00:00",
+     "subject": "site/keys: cl-1.google.dev gen 3 key in place; gen 2 key retired"
+    },
+    {
+     "commit": "9ed1f1f",
+     "at": "2026-12-13T01:07:58+00:00",
+     "subject": "G17 v0.6.0: identity without a pop-up window (google.accounts.id, auto_select), verified ID token"
+    },
+    {
+     "commit": "da980f6",
+     "at": "2026-12-13T01:20:51+00:00",
+     "subject": "Merge dev 1b8d447 into cg-1-design/appdata-feedback"
+    },
+    {
+     "commit": "e85058e",
+     "at": "2026-12-13T01:21:41+00:00",
+     "subject": "G17 v0.7.0: opt-in remember (1 to 7 days) of the checked account and its permissions, never the token"
+    },
+    {
+     "commit": "6d39e29",
+     "at": "2026-12-13T01:23:24+00:00",
+     "subject": "Design feedback: pass the deploy's HTML and accessibility checks"
+    },
+    {
+     "commit": "ba7eccf",
+     "at": "2026-12-13T01:52:57+00:00",
+     "subject": "App Data design feedback: offline note review and SGit envelope rehearsal (PR #2)"
+    },
+    {
+     "commit": "cb4c10f",
+     "at": "2026-12-13T19:02:17+00:00",
+     "subject": "site/keys: cl-1.google.dev gen 4 key in place; gen 3 key retired"
+    },
+    {
+     "commit": "ab6105c",
+     "at": "2026-12-13T19:12:59+00:00",
+     "subject": "G17 v0.8.0: Safari sign-in support (err.reason, loadGis) and Semgrep AD6-1, AD6-2"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Editor",
+   "commits": 7,
+   "log": [
+    {
+     "commit": "32d8d6e",
+     "at": "2026-12-13T07:17:37+00:00",
+     "subject": "cl-6.editor@PrompTugal.dinis: observability words, singular forms for counts of 1"
+    },
+    {
+     "commit": "fbacf24",
+     "at": "2026-12-13T09:19:01+00:00",
+     "subject": "cl-6.editor@PrompTugal.dinis: s50 draft, the payment desk re-run (opinion by Dinis Cruz), publish false"
+    },
+    {
+     "commit": "3a54db5",
+     "at": "2026-12-13T09:20:22+00:00",
+     "subject": "cl-6.editor@PrompTugal.dinis: s50 sources re-read; SIBS claim cut (PDF 404), Santander wording matched"
+    },
+    {
+     "commit": "a9ac0df",
+     "at": "2026-12-13T17:07:05+00:00",
+     "subject": "cl-1.promptugal.editor@dinis: now.md and status page v12 (lane answers of 12 Dec; T-0001a needs Dinis)"
+    },
+    {
+     "commit": "7289718",
+     "at": "2026-12-13T17:14:11+00:00",
+     "subject": "cl-1.promptugal.editor@dinis: programmatic verification only (T-0005); ChatGPT onboarding prompt and the desk's hello to cg-1 agents"
+    },
+    {
+     "commit": "93e2b9c",
+     "at": "2026-12-13T17:14:42+00:00",
+     "subject": "cl-1.promptugal.editor@dinis: now.md, ChatGPT team and watch"
+    },
+    {
+     "commit": "b4d2c45",
+     "at": "2026-12-13T18:15:07+00:00",
+     "subject": "cl-1.promptugal.editor@dinis: reply to cg-1.iberia-tech (publishing route, rules, overlap)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "commits": 7,
+   "log": [
+    {
+     "commit": "2799dc5",
+     "at": "2026-12-13T15:47:03+00:00",
+     "subject": "cl-8.licence-to-operate: garbled reply recorded, not counted as services.conductor gen 6 R1"
+    },
+    {
+     "commit": "aa933c5",
+     "at": "2026-12-13T15:47:30+00:00",
+     "subject": "cl-8.licence-to-operate: R1 for services.conductor gen 6 accepted at source"
+    },
+    {
+     "commit": "8db6efb",
+     "at": "2026-12-13T15:48:08+00:00",
+     "subject": "cl-8.licence-to-operate: Accountant pass for services.conductor gen 6 recorded"
+    },
+    {
+     "commit": "137261c",
+     "at": "2026-12-13T15:48:27+00:00",
+     "subject": "cl-8.licence-to-operate: ABP waiting noted; restart.md top current"
+    },
+    {
+     "commit": "3869294",
+     "at": "2026-12-13T17:22:41+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): publish cl-1.google.conductor gen 5 mover check: pass (Site__Agent__JML 6eb2d5e)"
+    },
+    {
+     "commit": "e577584",
+     "at": "2026-12-13T17:23:26+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): google.conductor gen 5 recycle rule change (Dinis 17:20Z) noted; hashes at 7e778ad asked of cl-1.jml"
+    },
+    {
+     "commit": "301bbf3",
+     "at": "2026-12-13T17:25:17+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): republish cl-1.google.conductor gen 5 JML: GC-M1 met, hashes at 7e778ad (Site__Agent__JML a221ca2, cl-1.jml gen 8)"
+    }
+   ]
+  },
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Newsroom",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "0a4012d07ff",
+     "at": "2026-12-13T13:32:19+00:00",
+     "subject": "@newsroom.writer: the go-to-market with OmKneeHealth in twelve articles: a strategy hub, Digital Me free and open, My Knee Score online, blood tests and the whole person, the economics (25% RiskMandate, 75% OmKneeHealth of gross profit), hire humans, the knee club, outreach, Knee VR in a day, ChatGPT in the team, Google as the data store and the studio for creatives; new lead infographics for the slop and squiggles articles; writer-15 key rotated"
+    },
+    {
+     "commit": "678c1b144de",
+     "at": "2026-12-13T13:36:49+00:00",
+     "subject": "@newsroom.editor: rotate writer-15's key, on Dinis's word of 13 December 2026"
+    },
+    {
+     "commit": "9652ce0a03f",
+     "at": "2026-12-13T13:36:59+00:00",
+     "subject": "@newsroom.writer: the go-to-market with OmKneeHealth in twelve articles: a strategy hub, Digital Me free and open, My Knee Score online, blood tests and the whole person, the economics (25% RiskMandate, 75% OmKneeHealth of gross profit), hire humans, the knee club, outreach, Knee VR in a day, ChatGPT in the team, Google as the data store and the studio for creatives; new lead infographics for the slop and squiggles articles; writer-15 key rotated"
+    },
+    {
+     "commit": "88630230b83",
+     "at": "2026-12-13T13:43:41+00:00",
+     "subject": "site v0.14.313: @newsroom.writer: the go-to-market with OmKneeHealth in twelve articles: a strategy hub, Digital Me free and open, My Knee Score online, blood tests and the whole person, the economics (25% RiskMandate, 75% OmKneeHealth of gross profit), hire humans, the knee club, outreach, Knee VR in a day, ChatGPT in the team, Google as the data store and the studio for creatives; new lead infographics for the slop and squiggles articles; writer-15 key rotated"
+    },
+    {
+     "commit": "059f23459e6",
+     "at": "2026-12-13T19:10:39+00:00",
+     "subject": "@newsroom.writer: pipeline fixes from a QA pass: CI's release stamp rebuilds the front page and search index, one Pages artifact per run attempt, shallow clones fetched or refused, key changes land alone, the leak scan fails without its name list, the reading test checks drift from the scroll"
+    },
+    {
+     "commit": "fc9f5fc60de",
+     "at": "2026-12-13T19:13:55+00:00",
+     "subject": "site v0.14.314: @newsroom.writer: pipeline fixes from a QA pass: CI's release stamp rebuilds the front page and search index, one Pages artifact per run attempt, shallow clones fetched or refused, key changes land alone, the leak scan fails without its name list, the reading test checks drift from the scroll"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Service__Health",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "1e9a6b3",
+     "at": "2026-12-13T18:39:37+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "460f125",
+     "at": "2026-12-13T18:40:02+00:00",
+     "subject": "Seed 41 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "f80e317",
+     "at": "2026-12-13T18:45:48+00:00",
+     "subject": "cl-1.health.conductor: publish my key"
+    },
+    {
+     "commit": "45a2238",
+     "at": "2026-12-13T18:46:16+00:00",
+     "subject": "cl-1.health.conductor: charter, members, sites and backlog"
+    },
+    {
+     "commit": "dd168a9",
+     "at": "2026-12-13T18:49:08+00:00",
+     "subject": "cl-1.health.conductor: quality.mjs from IaC seed (blob c0645b95, fix aa13d7a: strip the github.io base)"
+    },
+    {
+     "commit": "03ed58f",
+     "at": "2026-12-13T19:11:25+00:00",
+     "subject": "cl-1.health.conductor: family navigation and footer (Dinis)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Productions",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "898b6e3",
+     "at": "2026-12-13T13:47:22+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "4090fcc",
+     "at": "2026-12-13T18:09:31+00:00",
+     "subject": "padel-plays gen 2: [withheld] site keeping blocker sent to the maestro"
+    },
+    {
+     "commit": "30bdc22",
+     "at": "2026-12-13T18:18:13+00:00",
+     "subject": "padel-plays gen 2: [withheld] video request quoted; 283c2dd passed on"
+    },
+    {
+     "commit": "a771dc0",
+     "at": "2026-12-13T18:58:24+00:00",
+     "subject": "padel-plays gen 2: [withheld] video needs Higgsfield and ElevenLabs, not in this session"
+    },
+    {
+     "commit": "3dc70ef",
+     "at": "2026-12-13T19:04:01+00:00",
+     "subject": "padel-plays gen 2: [withheld] consent cleared for AI shots; video style sources"
+    },
+    {
+     "commit": "f3bcfe8",
+     "at": "2026-12-13T19:10:08+00:00",
+     "subject": "padel-plays gen 2: [withheld] video 2 moves to cl-2"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Data",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "15b12c8",
+     "at": "2026-12-13T07:10:23+00:00",
+     "subject": "cl-6.data 13 Dec 07:03 wake: collected the 9 allowed sources with no list (9 read, 0 failed), released News__Data 3ed68ed. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    },
+    {
+     "commit": "3e13a09",
+     "at": "2026-12-13T18:13:13+00:00",
+     "subject": "cl-6.data 13 Dec 18:03 wake: the 9 allowed sources ran; base-gov-pt kept its 6 Dec data after IMPIC's new file came back as 172 bytes; released News__Data 3a5a2cf (Pages deploy slow). Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    },
+    {
+     "commit": "742ecb1",
+     "at": "2026-12-13T18:15:18+00:00",
+     "subject": "now.md: 3a5a2cf live as v0.1.235 after a slow Pages deploy; release lines sent"
+    },
+    {
+     "commit": "c6f4344",
+     "at": "2026-12-13T18:18:25+00:00",
+     "subject": "now.md: security OK on 3a5a2cf; source-date fields sent to website; provenance.by name to fix"
+    },
+    {
+     "commit": "5ebc80a",
+     "at": "2026-12-13T18:23:40+00:00",
+     "subject": "now.md: standing rule from security, base-gov-pt latest.json lists only the parsed file"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "f835caa",
+     "at": "2026-12-13T00:44:53+00:00",
+     "subject": "cl-1.jml (gen 7): blocked-status rule (🔴, tell the parent, waiting_on) in templates, check-joiner and role.md"
+    },
+    {
+     "commit": "9f4961e",
+     "at": "2026-12-13T13:50:16+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "6eb2d5e",
+     "at": "2026-12-13T17:22:07+00:00",
+     "subject": "cl-1.jml (gen 7): mover check cl-1.google.conductor (4df40ab): pass, GC-M1 open; ♻️ hand-over to gen 8 below the 250k trial mark"
+    },
+    {
+     "commit": "fb18fb3",
+     "at": "2026-12-13T17:23:52+00:00",
+     "subject": "cl-1.jml (gen 7): publish gen 8's key in place; gen 7 key retired to site/keys/retired/ (last gen 7 commit)"
+    },
+    {
+     "commit": "a221ca2",
+     "at": "2026-12-13T17:24:56+00:00",
+     "subject": "cl-1.jml (gen 8): keyed (fb18fb3 by gen 7); area to gen 8; GC-M1 met at Site__Agent__Conductor 7e778ad"
+    }
+   ]
+  },
+  {
+   "repo": "withheld 8 (needs consent)",
+   "commits": 5,
+   "log": []
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Drive",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "42030ea",
+     "at": "2026-12-13T00:55:06+00:00",
+     "subject": "now: sovereign-apps project made; Drive text sent for the shared privacy page"
+    },
+    {
+     "commit": "9e2d5c5",
+     "at": "2026-12-13T00:57:36+00:00",
+     "subject": "Privacy: link the shared Sovereign Apps privacy policy and terms"
+    },
+    {
+     "commit": "bf1c37c",
+     "at": "2026-12-13T01:10:07+00:00",
+     "subject": "Connect to Google: the sovereign-apps client, whole Drive read-only (drive.metadata.readonly)"
+    },
+    {
+     "commit": "37e0504",
+     "at": "2026-12-13T13:46:17+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "fafe5c6",
+     "at": "2026-12-13T19:07:46+00:00",
+     "subject": "now: Safari brief checked, no change needed (redirect flow, no pop-up)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Decisions",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "2d395a3",
+     "at": "2026-12-13T07:07:49+00:00",
+     "subject": "Log cl-6.data 13 Dec 07:03 wake report"
+    },
+    {
+     "commit": "ef2e7f5",
+     "at": "2026-12-13T07:10:18+00:00",
+     "subject": "Log cl-6.data release 3ed68ed and correction"
+    },
+    {
+     "commit": "e3bd0b6",
+     "at": "2026-12-13T18:07:04+00:00",
+     "subject": "Log cl-6.data 13 Dec 18:03 wake report"
+    },
+    {
+     "commit": "34120e7",
+     "at": "2026-12-13T18:15:23+00:00",
+     "subject": "Log cl-6.data release 3a5a2cf"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Website",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "e80d3ae",
+     "at": "2026-12-13T07:11:28+00:00",
+     "subject": "Data pins to News__Data 3ed68ed, the 13 Dec 07:03 release"
+    },
+    {
+     "commit": "a6c6fc9",
+     "at": "2026-12-13T07:13:32+00:00",
+     "subject": "Views by day: on, with the first new-site daily file (12 Dec)"
+    },
+    {
+     "commit": "0d9680f",
+     "at": "2026-12-13T18:17:08+00:00",
+     "subject": "Data pins to News__Data 3a5a2cf, the 13 Dec 18:03 release"
+    },
+    {
+     "commit": "b2e66ae",
+     "at": "2026-12-13T18:24:36+00:00",
+     "subject": "Home: each data card says \"Data as of\" its source file's date"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "fcd7332",
+     "at": "2026-12-13T00:58:41+00:00",
+     "subject": "now: 00:59Z wake, no change"
+    },
+    {
+     "commit": "f8ff78e",
+     "at": "2026-12-13T06:58:46+00:00",
+     "subject": "now: 06:59Z wake, no change"
+    },
+    {
+     "commit": "93bfa7b",
+     "at": "2026-12-13T12:58:34+00:00",
+     "subject": "now: 12:59Z wake, no change"
+    },
+    {
+     "commit": "7ade9ff",
+     "at": "2026-12-13T18:58:52+00:00",
+     "subject": "now: 18:59Z wake, no change"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Observability",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "624865b",
+     "at": "2026-12-13T07:12:04+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: first new-site daily file, 12 Dec (1 reader view, 1 synthetic)"
+    },
+    {
+     "commit": "9b36c21",
+     "at": "2026-12-13T07:14:03+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: now.md says counts only for the 12 Dec visitor (security finding S-2026-12-13-a)"
+    },
+    {
+     "commit": "131045f",
+     "at": "2026-12-13T07:17:27+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: /observability/ is live, the daily routine written into restart.md"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Factory",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "b79abdf",
+     "at": "2026-12-13T13:07:37+00:00",
+     "subject": "F-0040 filed: health check Instagram explainer videos (Dinis, event 117abb08); F-0036 pin 1c212fd"
+    },
+    {
+     "commit": "9753c74",
+     "at": "2026-12-13T13:09:09+00:00",
+     "subject": "F-0040: brief, storyboard and quote for video 1 (one video first, ElevenLabs music)"
+    },
+    {
+     "commit": "4df31d0",
+     "at": "2026-12-13T13:25:05+00:00",
+     "subject": "F-0040: input names the three live decks (Site__Template__Health-Check b6f4670)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Decisions",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "9e6ffec",
+     "at": "2026-12-13T13:08:24+00:00",
+     "subject": "cl-1.decisions: F-0040 videos: one first, music only; maker and paid quote with Dinis (item 16)"
+    },
+    {
+     "commit": "b51a743",
+     "at": "2026-12-13T13:43:48+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "1d2e605",
+     "at": "2026-12-13T15:48:42+00:00",
+     "subject": "cl-8.decisions: abp-route: recommend unblocking cl-8.abp; one line for Dinis"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__DevRel",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "cc9d29f",
+     "at": "2026-12-13T13:44:51+00:00",
+     "subject": "Apache-2.0 LICENSE and CC BY 4.0 content licence; licence survey; IaC proposal"
+    },
+    {
+     "commit": "ab0bb22",
+     "at": "2026-12-13T13:45:58+00:00",
+     "subject": "cl-1.devrel@dinis: licence rollout status (Gmail adopted; IaC routed to cl-1.infra gen 3)"
+    },
+    {
+     "commit": "d487016",
+     "at": "2026-12-13T18:51:48+00:00",
+     "subject": "cl-1.devrel@dinis: IaC licences proposal accepted (dbdbe9d); 2 of 3 accepted"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Calendar",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "ff736d3",
+     "at": "2026-12-13T01:09:58+00:00",
+     "subject": "Calendar: the sovereign-calendar client ID (public) in config.js"
+    },
+    {
+     "commit": "60d4e24",
+     "at": "2026-12-13T01:10:29+00:00",
+     "subject": "Calendar Connect: say that sign-in is for testers only while Sovereign Apps is in testing"
+    },
+    {
+     "commit": "2331b3e",
+     "at": "2026-12-13T13:46:06+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Maestro",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "de7fea8",
+     "at": "2026-12-13T00:36:55+00:00",
+     "subject": "now: heartbeat 00:36Z 13 Dec"
+    },
+    {
+     "commit": "5ae8a88",
+     "at": "2026-12-13T12:36:41+00:00",
+     "subject": "now: heartbeat 12:36Z 13 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "3ed68ed",
+     "at": "2026-12-13T07:07:56+00:00",
+     "subject": "Data: 13 Dec 07:03 wake. run.mjs with no list ran the 9 allowed sources (ipma x7, base-gov-pt, eurostat-tourism, events-pt), 9 read, 0 failed. base-gov-pt robots.txt unchanged (9e4680b71d436288), IMPIC file of 6 Dec, 1,506 contracts; events Lagos 32, Tavira 56 (14 dropped: 13 ended 12 Dec, 1 dated 13 Dec no longer listed); Teatro das Figuras paused; status files regenerated"
+    },
+    {
+     "commit": "3a5a2cf",
+     "at": "2026-12-13T18:06:50+00:00",
+     "subject": "Data: 13 Dec 18:03 wake. run.mjs with no list ran the 9 allowed sources. base-gov-pt: IMPIC's new contratos2026.zip of 13 Dec came back as 172 bytes with no JSON; the parser refused it and latest.json is kept (6 Dec file, 1,506 contracts), robots.txt unchanged (9e4680b71d436288). The other 8 read with 0 failed; events Lagos 32, Tavira 56; status files regenerated"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__App__SGit-iOS",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "c3d2319",
+     "at": "2026-12-13T13:49:07+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "d80c955",
+     "at": "2026-12-13T13:49:09+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Event__BlackHat-EU-2026",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "885de9e",
+     "at": "2026-12-13T13:49:15+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "1ed2ab6",
+     "at": "2026-12-13T13:49:17+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Security__Cyber-Essentials",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "a34b21f",
+     "at": "2026-12-13T13:49:20+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "98a815b",
+     "at": "2026-12-13T13:49:22+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Sites__Showcase",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "e5f2a2a",
+     "at": "2026-12-13T13:49:38+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "732c515",
+     "at": "2026-12-13T13:49:40+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Studio__Production-Office",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "2963118",
+     "at": "2026-12-13T13:48:19+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "a746633",
+     "at": "2026-12-13T13:48:21+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__ABP-Explainer",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "7276cc0",
+     "at": "2026-12-13T13:47:30+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "e71b104",
+     "at": "2026-12-13T13:47:32+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__AWS-Debrief-01",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "1477197",
+     "at": "2026-12-13T13:47:46+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "b252020",
+     "at": "2026-12-13T13:47:48+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Agile-Cells",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "b1164cd",
+     "at": "2026-12-13T13:47:35+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "fa78231",
+     "at": "2026-12-13T13:47:37+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Agile-History",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "6ef309d",
+     "at": "2026-12-13T13:47:40+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "a08909f",
+     "at": "2026-12-13T13:47:43+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Build-Not-Run",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "04ca681",
+     "at": "2026-12-13T13:47:50+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "07a7a9b",
+     "at": "2026-12-13T13:47:53+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__CRM",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "9a1a4c6",
+     "at": "2026-12-13T13:47:58+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "9970b0d",
+     "at": "2026-12-13T13:48:01+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Data-Centres",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "af6dd43",
+     "at": "2026-12-13T13:48:52+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "3f62728",
+     "at": "2026-12-13T13:48:54+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Estate-Debrief",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "4d4c57b",
+     "at": "2026-12-13T13:48:57+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "3c79593",
+     "at": "2026-12-13T13:48:59+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Higgsfield-Showreel",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "062f5a5",
+     "at": "2026-12-13T13:48:04+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "f0ed258",
+     "at": "2026-12-13T13:48:06+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__How-We-Publish",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "d88eab1",
+     "at": "2026-12-13T13:48:09+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "8865460",
+     "at": "2026-12-13T13:48:11+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Newsreel",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "f77408b",
+     "at": "2026-12-13T13:48:14+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "effad15",
+     "at": "2026-12-13T13:48:16+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Padel-Plays",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "79f885e",
+     "at": "2026-12-13T13:49:27+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "fb0cc68",
+     "at": "2026-12-13T13:49:30+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__SGit",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "34feb46",
+     "at": "2026-12-13T13:48:42+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "339128a",
+     "at": "2026-12-13T13:48:44+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Sealed-Secrets",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "d53d1c9",
+     "at": "2026-12-13T13:49:32+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "6c91f5d",
+     "at": "2026-12-13T13:49:35+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Session-Refresh",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "060f76d",
+     "at": "2026-12-13T13:48:24+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "1d37eda",
+     "at": "2026-12-13T13:48:26+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Sovereign-Creation",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "fd9bea5",
+     "at": "2026-12-13T13:48:32+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "949c56b",
+     "at": "2026-12-13T13:48:34+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__Web-Summit-Galaxy",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "1f5559a",
+     "at": "2026-12-13T13:48:47+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "a020ea7",
+     "at": "2026-12-13T13:48:49+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Suno",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "8d2a8e9",
+     "at": "2026-12-13T09:38:17+00:00",
+     "subject": "cl-8.suno: lesson 5 The Volley; Portugal by region song 3; blocked on approvals"
+    },
+    {
+     "commit": "6ba35b0",
+     "at": "2026-12-13T13:47:08+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__Supplements",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "8c38ada",
+     "at": "2026-12-13T18:41:20+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "0134b01",
+     "at": "2026-12-13T18:41:40+00:00",
+     "subject": "Seed 28 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Licences-To-Operate",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "526ba9a",
+     "at": "2026-12-13T17:23:01+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 3869294 (40 commits since a07682d touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "d563bae",
+     "at": "2026-12-13T17:25:27+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 301bbf3 (2 commits since 3869294 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__AWS",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "3158266",
+     "at": "2026-12-13T13:43:40+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "9241ec7",
+     "at": "2026-12-13T14:20:18+00:00",
+     "subject": "Merge dev 3158266 into work/cg-1.aws.conductor-send-lab"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__AWS__Roles",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "66cdb80",
+     "at": "2026-12-13T13:49:02+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "b4a10e2",
+     "at": "2026-12-13T13:49:04+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__CRM",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "e1bcad0",
+     "at": "2026-12-13T13:44:58+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    },
+    {
+     "commit": "d0db830",
+     "at": "2026-12-13T13:45:00+00:00",
+     "subject": "Refresh .github/ci/build.mjs from SovereignWebsite__IaC (org-apply; was an earlier seeded version)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "6ab656d",
+     "at": "2026-12-13T09:18:02+00:00",
+     "subject": "cl-6.homepage@PrompTugal.dinis: wake 13 Dec 09:17: home current on the 07:03 release; Cyber strip waits on Dinis"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__ChatGPT",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "4a47229",
+     "at": "2026-12-13T17:00:02+00:00",
+     "subject": "Carry in cg-1/coordination 6c811ec: coordination/README.md, unchanged, after security review"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Commerce__One-Catalogue",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "c32bbb3",
+     "at": "2026-12-13T13:49:48+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Lambda__Base",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "854bea8",
+     "at": "2026-12-13T13:49:54+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Lambda__Playwright",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "4d079cb",
+     "at": "2026-12-13T13:50:19+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Lambda__Wayback",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "eb3dc49",
+     "at": "2026-12-13T13:50:24+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Lambda__Web-Fetch",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "8872977",
+     "at": "2026-12-13T13:50:29+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Marketing__Book",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "b0e54ff",
+     "at": "2026-12-13T13:49:45+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Observability__Estate",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "c995be3",
+     "at": "2026-12-13T13:50:32+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Service__Web-Archive",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "9bd66b2",
+     "at": "2026-12-13T13:50:27+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Studio__Workshop",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "5b2c32e",
+     "at": "2026-12-13T10:41:43+00:00",
+     "subject": "Editor now.md: log hourly wakes to 13 Dec and the 13 Dec compaction"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Tool__Browser-Bridge",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "9b79f1d",
+     "at": "2026-12-13T13:49:56+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Tool__CRM",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "ae91316",
+     "at": "2026-12-13T13:50:02+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Tool__Gmail",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "320467e",
+     "at": "2026-12-13T13:50:13+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Video__PrompTugal-Showreel",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "64d7878",
+     "at": "2026-12-13T13:49:51+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "withheld 1 (needs consent)",
+   "commits": 1,
+   "log": []
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__ABP",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "c280e23",
+     "at": "2026-12-13T13:46:00+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__AWS",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "e3ac82f",
+     "at": "2026-12-13T13:45:18+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Accountant",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "57a7e71",
+     "at": "2026-12-13T13:42:20+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Bulletins",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "5775ea9",
+     "at": "2026-12-13T13:49:59+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "51c9b7c",
+     "at": "2026-12-13T13:45:21+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Cartographer",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "25f1f22",
+     "at": "2026-12-13T13:43:43+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Counsel",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "62302ba",
+     "at": "2026-12-13T13:43:46+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Data",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "29050bb",
+     "at": "2026-12-13T13:50:05+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Design",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "a6f3b00",
+     "at": "2026-12-13T13:42:39+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Dev-iOS",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "e774d02",
+     "at": "2026-12-13T13:50:07+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__DevOps",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "44fd152",
+     "at": "2026-12-13T13:45:24+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Factory",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "89a1455",
+     "at": "2026-12-13T13:42:44+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Feedback",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "34bce89",
+     "at": "2026-12-13T13:45:27+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Helm",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "6e2fd43",
+     "at": "2026-12-13T13:43:59+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Holacracy",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "81e55dd",
+     "at": "2026-12-13T13:44:02+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Hub",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "62eac1e",
+     "at": "2026-12-13T13:42:53+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__IaC",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "a2b028d",
+     "at": "2026-12-13T13:44:05+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Instagram",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "f349541",
+     "at": "2026-12-13T13:45:30+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Landscape",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "7d549cd",
+     "at": "2026-12-13T13:44:11+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Library",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "77ac42f",
+     "at": "2026-12-13T13:42:59+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "a11a1bb",
+     "at": "2026-12-13T12:19:45+00:00",
+     "subject": "cl-4.maestro: record compaction at 12:19 13 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__6",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "61b5a5e",
+     "at": "2026-12-13T13:46:25+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Mail",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "ff0a8d0",
+     "at": "2026-12-13T13:45:35+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Migration",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "cf9b67a",
+     "at": "2026-12-13T13:43:02+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Observability",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "171a887",
+     "at": "2026-12-13T13:45:38+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Onboarding",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "eb8ce2d",
+     "at": "2026-12-13T13:46:33+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Outreach",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "36b314f",
+     "at": "2026-12-13T13:45:41+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Router",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "6aed41d",
+     "at": "2026-12-13T13:45:46+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Sherpa",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "fe3382b",
+     "at": "2026-12-13T13:44:28+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Slides",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "29e5b5a",
+     "at": "2026-12-13T13:44:31+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Social",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "0f8839a",
+     "at": "2026-12-13T13:47:03+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Startups",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "b01f551",
+     "at": "2026-12-13T13:45:52+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Stories",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "5558196",
+     "at": "2026-12-13T13:47:05+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Strategy",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "b969d38",
+     "at": "2026-12-13T13:44:33+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Studio",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "f3a49dd5",
+     "at": "2026-12-13T13:44:36+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Synthetic-Users",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "6bf24a2",
+     "at": "2026-12-13T13:44:39+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Vault-Keeper",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "362b339",
+     "at": "2026-12-13T13:47:11+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agents",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "14bba25",
+     "at": "2026-12-13T13:42:26+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Artist__Emily-Cruz",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "8d290b5",
+     "at": "2026-12-13T13:42:42+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Artist__Grace-Farrell",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "f6fa275",
+     "at": "2026-12-13T13:42:51+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "withheld 2 (needs consent)",
+   "commits": 1,
+   "log": []
+  },
+  {
+   "repo": "SovereignWebsite/Site__Author__Dinis__One-Human-Nine-Agents",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "8331954",
+     "at": "2026-12-13T13:46:36+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Author__Donna-Freed",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "e846a56",
+     "at": "2026-12-13T13:43:54+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Company__Elevate-Content-Marketing",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "12ab12e",
+     "at": "2026-12-13T13:49:25+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "withheld 3 (needs consent)",
+   "commits": 1,
+   "log": []
+  },
+  {
+   "repo": "SovereignWebsite/Site__Company__Perspace",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "9f0f13a",
+     "at": "2026-12-13T13:43:07+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Company__TauGuard",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "e348445",
+     "at": "2026-12-13T13:45:55+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Demo__Pipeline-Demo",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "f4f0505",
+     "at": "2026-12-13T13:43:10+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Demo__WordPress-Section",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "a6b930f",
+     "at": "2026-12-13T13:45:16+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Designer__Sarah-Cruz",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "c717499",
+     "at": "2026-12-13T13:43:16+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Founder__Kate-Curtis-Evans",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "491f89c",
+     "at": "2026-12-13T13:42:56+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Frameworks__Wardley-Maps",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "7ad314a",
+     "at": "2026-12-13T13:44:42+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Google-Maps",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "76078cf",
+     "at": "2026-12-13T13:42:48+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__History__Agile",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "12cd7a3",
+     "at": "2026-12-13T13:47:14+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__History__Open-Source",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "33f1e93",
+     "at": "2026-12-13T13:47:19+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Invest__33n-Ventures",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "dbda402",
+     "at": "2026-12-13T13:42:17+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Invest__Sotavento",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "b182a1c",
+     "at": "2026-12-13T13:43:24+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Manager__Ben-Fung",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "de3adf5",
+     "at": "2026-12-13T13:44:52+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Organisation__Agentics-Foundation__London",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "77b05fa",
+     "at": "2026-12-13T13:45:32+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "withheld 4 (needs consent)",
+   "commits": 1,
+   "log": []
+  },
+  {
+   "repo": "withheld 5 (needs consent)",
+   "commits": 1,
+   "log": []
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Apple",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "cc8b2b8",
+     "at": "2026-12-13T13:46:03+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Buffer",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "0de920e",
+     "at": "2026-12-13T13:46:46+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "4da6308",
+     "at": "2026-12-13T13:47:16+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__GitHub",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "c42d545",
+     "at": "2026-12-13T13:43:57+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Higgsfield",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "abad864",
+     "at": "2026-12-13T13:47:28+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Instagram",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "b940795",
+     "at": "2026-12-13T13:44:08+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__LinkedIn",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "ec5350e",
+     "at": "2026-12-13T13:46:52+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__NVIDIA",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "8fad775",
+     "at": "2026-12-13T13:46:30+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Odoo",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "5918d30",
+     "at": "2026-12-13T13:44:16+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Openrouter",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "413e323",
+     "at": "2026-12-13T13:44:20+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Owasp",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "35e47a1",
+     "at": "2026-12-13T13:44:22+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Puter",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "901226d",
+     "at": "2026-12-13T13:46:41+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__SGit",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "336cd7c",
+     "at": "2026-12-13T13:48:29+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__SoundCloud",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "a1a38fd",
+     "at": "2026-12-13T13:47:25+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Spotify",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "740e10e",
+     "at": "2026-12-13T13:48:36+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Suno",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "301b81c",
+     "at": "2026-12-13T13:45:13+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Wikipedia",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "3251717",
+     "at": "2026-12-13T13:44:44+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__YouTube",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "d974531",
+     "at": "2026-12-13T13:44:50+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Presentations",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "91bdcd8",
+     "at": "2026-12-13T13:45:09+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Presentations__Dinis-Cruz",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "c9f06bf",
+     "at": "2026-12-13T13:45:03+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Provider__Mistral",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "fed3415",
+     "at": "2026-12-13T13:43:04+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Review",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "575e217",
+     "at": "2026-12-13T13:45:44+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Services__Agencies",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "fdb3ce8",
+     "at": "2026-12-13T13:49:43+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Services__Domain-Registrars",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "5435511",
+     "at": "2026-12-13T13:46:14+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Services__Self-Publishing",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "c5c972f",
+     "at": "2026-12-13T13:47:00+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Sport__Padel",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "8d6eb54",
+     "at": "2026-12-13T13:46:54+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "withheld 6 (needs consent)",
+   "commits": 1,
+   "log": []
+  },
+  {
+   "repo": "withheld 7 (needs consent)",
+   "commits": 1,
+   "log": []
+  },
+  {
+   "repo": "SovereignWebsite/Site__Standards__Cyber-Essentials",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "2463b42",
+     "at": "2026-12-13T13:49:12+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Startups__Agentic-Cells",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "527ff9f",
+     "at": "2026-12-13T13:42:23+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Startups__Risk-Mandate",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "aabd9ed",
+     "at": "2026-12-13T13:43:13+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Startups__Sgit",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "41be432",
+     "at": "2026-12-13T13:43:19+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Startups__Sovereign-Website",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "e73fd66",
+     "at": "2026-12-13T13:43:27+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Startups__The-Cyber-Boardroom",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "3e594ef",
+     "at": "2026-12-13T13:43:30+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Talent__South-Beacon",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "a0edfb4",
+     "at": "2026-12-13T13:43:35+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Template__Business__Moving-Van",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "bf1ec12",
+     "at": "2026-12-13T13:46:28+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Template__Sport__Padel-Coach",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "07bd9aa",
+     "at": "2026-12-13T13:46:57+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__CDN",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "a1c146d",
+     "at": "2026-12-13T13:47:56+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Car-Buyer",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "624f76d",
+     "at": "2026-12-13T13:44:55+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__DNS",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "8b1634f",
+     "at": "2026-12-13T13:43:51+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__GitHub",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "69c5386",
+     "at": "2026-12-13T13:46:19+00:00",
+     "subject": "Seed 1 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Chat",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "dc4d6ee",
+     "at": "2026-12-13T13:46:08+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Huggingface__Pybot",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "b2ff616",
+     "at": "2026-12-13T13:44:25+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Startup-Grants",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "c7ffb6c",
+     "at": "2026-12-13T13:46:44+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Streaming",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "6d09a11",
+     "at": "2026-12-13T13:43:38+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__UK-Driving-Test",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "926de3d",
+     "at": "2026-12-13T13:45:57+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Whois",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "53f70f3",
+     "at": "2026-12-13T13:43:32+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Wordpress",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "23b1b8a",
+     "at": "2026-12-13T13:44:47+00:00",
+     "subject": "Seed 2 files from SovereignWebsite__IaC (org-apply)"
+    }
+   ]
+  }
+ ],
+ "total_commits": 939
+}
