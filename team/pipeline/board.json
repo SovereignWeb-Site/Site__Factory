@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-12T01:11Z",
+  "updated": "2026-12-13T13:08Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -2062,9 +2062,9 @@
       "cracks": false,
       "made": "Package live at https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ (577a30e), vault rendered in CI; text only in Git.",
       "missing": "Dinis's sign-off.",
-      "next": "Dinis signs off 2a8e393",
+      "next": "Dinis signs off 1c212fd",
       "next_who": "Dinis",
-      "needs_dinis": "sign-off of https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ at 2a8e393",
+      "needs_dinis": "sign-off of https://sovereignweb-site.github.io/Site__Delivery__F-0036__Predictions-2027/ at 1c212fd (both design passes; quotes kept)",
       "phase": 6,
       "phase_name": "Sign-off",
       "phase_note": "",
@@ -2111,6 +2111,41 @@
       ],
       "feedback": [],
       "phase_entered": "2026-12-11T21:26Z"
+    },
+    {
+      "id": "health-check-videos",
+      "group": "productions",
+      "request": "F-0040",
+      "title": "Health check: a set of Instagram explainer videos of its features",
+      "asked": "Dinis: \"can you ask the production team here, the services team, to create a number of videos that explain and walk us through all these features?\" (cl-1.google.conductor's session, event 117abb08, 13:05 UTC 13 Dec, read at source)",
+      "source": "requests/F-0040/request.json",
+      "asked_by": "Dinis Cruz",
+      "owner": "to be proposed",
+      "owner_session": "",
+      "conductor": "cl-1.services.conductor@dinis",
+      "state": "requested",
+      "cracks": false,
+      "made": "Filed; plan and quote in scope.md.",
+      "missing": "Dinis's yes to the plan, the maker and the ElevenLabs quote.",
+      "next": "Dinis answers the scope's questions",
+      "next_who": "Dinis",
+      "needs_dinis": "yes to the plan and quote in requests/F-0040/scope.md",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "",
+      "done_means": "the videos, prompts and replicate.md in the delivery repository, media in a vault, the site live with the banner, signed off on that commit",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-13T13:08Z",
+          "by": "cl-1.services.conductor@dinis gen 3",
+          "evidence": "request filed"
+        }
+      ],
+      "feedback": "",
+      "phase_entered": ""
     }
   ],
   "phases": [

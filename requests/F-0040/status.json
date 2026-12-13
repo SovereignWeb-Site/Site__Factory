@@ -1,0 +1,21 @@
+{
+  "id": "F-0040",
+  "state": "requested",
+  "who": "conductor cl-1.services.conductor@dinis; maker to be proposed",
+  "conductor": "cl-1.services.conductor@dinis",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-13T13:05Z",
+      "by": "Dinis Cruz",
+      "note": "in cl-1.google.conductor's session, event 117abb08"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-13T13:08Z",
+      "by": "cl-1.services.conductor@dinis gen 3",
+      "note": "filed at cl-1.google.conductor's relay; words read at source; plan and quote in scope.md; nothing starts before Dinis's yes"
+    }
+  ]
+}

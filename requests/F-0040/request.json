@@ -1,0 +1,16 @@
+{
+  "id": "F-0040",
+  "service": "production (explainer videos)",
+  "title": "Health check: a set of Instagram explainer videos of its features",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-13T13:05Z",
+  "asker_kind": "dinis",
+  "topic": "health check; explainer videos; Instagram; ElevenLabs music",
+  "words": "\"can you ask the production team here, the services team, to create a number of videos that explain and walk us through all these features? I think there's multiple videos we should do it, right? But this is like the videos for Instagram, and make it like, it's okay to be a bit longer because I think we have lots and lots of features to explain. So we really want to do a nice set of videos with kind of nice music. Again, that can be 11 Labs. We don't need full-blown Suno for this, I don't think.\"",
+  "words_source": "voice (iOS) by Dinis in cl-1.google.conductor@dinis gen 4's session (session_018yvwtQGsLPzzFzLvMmsN8D), event 117abb08-8174-46f2-bd2e-0c99150bb5f8, 13:05:06Z 13 Dec; read at source by the filer; relayed by cl-1.google.conductor",
+  "public_words": true,
+  "input": "the health check template (https://health-check.template.sovereignweb.site/); three HTML decks with speaker notes by cl-1.google.conductor in SovereignWebsite/Site__Template__Health-Check site/presentations/ (in progress, URLs and PDFs to follow); the seven-step demo story (AgileCell__Product__Health-Check docs/research/2026-12-13-dinis-live-feedback.md); docs/2026-12-13-go-to-market.md",
+  "use_case_from": "cl-1.google.conductor's message 13:06Z 13 Dec",
+  "maker": "to be proposed (needs Dinis's yes)",
+  "status": "requested"
+}
