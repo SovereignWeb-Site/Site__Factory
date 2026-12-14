@@ -1,0 +1,17 @@
+{
+  "id": "F-0041",
+  "service": "video",
+  "title": "Healthcare and go-to-market videos: Dinis's recordings made into training, demonstration and explanation videos",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-14T13:14Z",
+  "asker_kind": "dinis",
+  "topic": "healthcare and go-to-market videos",
+  "words": "\"yes, open the delivery as Healthcare-GTM-Videos\"",
+  "words_source": "typed by Dinis in cl-2.services.video@dinis gen 1's session (session_01Kw9UwE3vPQFiDAPJfh2xyb), ~13:14 UTC 14 Dec 2026, relayed verbatim by it; not read at source by the filer",
+  "context_words": "Same session, ~13:00 UTC: \"I want to record a whole bunch of videos about a lot of great work that we're doing, especially on the healthcare and the go-to-market that we now have ... package them up as kind of training / demonstration / explanation of what's happening, and then we just push them to our multiple environments, social media\"; \"everything I'm going to give you is public\". Earlier, in b.maestro gen 14's session ~12:56 UTC: \"what is the agent here for me to give a number of raw video recordings to convert into videos (i.e. guided tours the multiple projects I'm working on)\".",
+  "public_words": true,
+  "input": "Dinis's raw recordings, by a public vault or SG/Send (never Git)",
+  "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos (asked of infra via b.maestro, R14; not yet made)",
+  "related": [],
+  "status": "requested"
+}
