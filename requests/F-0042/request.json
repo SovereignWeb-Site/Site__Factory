@@ -1,0 +1,18 @@
+{
+  "id": "F-0042",
+  "service": "video",
+  "title": "ChatGPT and Blender: capture and showcase the Blender work ChatGPT did",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-15T00:55Z",
+  "asker_kind": "dinis",
+  "topic": "ChatGPT Blender showcase",
+  "words": "\"Can you create a new session and delivery repo to capture sone pretty spectacular work that ChatGPT just did with blender\"",
+  "words_source": "typed by Dinis in cl-2.services.video@dinis gen 1's session (session_01Kw9UwE3vPQFiDAPJfh2xyb), ~00:55 UTC 15 Dec 2026, relayed verbatim by it; not read at source by the filer",
+  "public_words": true,
+  "input": "the Blender work (where it lives: asked of Dinis by the video agent)",
+  "delivery_repository": "SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender (name suggested; asked of infra via b.maestro, R14; not yet made)",
+  "related": [
+    "F-0041"
+  ],
+  "status": "requested"
+}

@@ -2181,6 +2181,41 @@
       ],
       "feedback": [],
       "phase_entered": "2026-12-14T13:18Z"
+    },
+    {
+      "id": "chatgpt-blender",
+      "group": "services",
+      "request": "F-0042",
+      "title": "ChatGPT and Blender: capture and showcase the Blender work ChatGPT did",
+      "asked": "Dinis: \"Can you create a new session and delivery repo to capture sone pretty spectacular work that ChatGPT just did with blender\" (cl-2.services.video's session, ~00:55 UTC 15 Dec, relayed)",
+      "source": "requests/F-0042/request.json",
+      "asked_by": "Dinis Cruz",
+      "owner": "to be named (cl-2 video curator)",
+      "owner_session": "",
+      "conductor": "cl-2.services.conductor@dinis gen 4",
+      "state": "asked",
+      "cracks": false,
+      "made": "Request filed.",
+      "missing": "Delivery repository; where the Blender work lives; the showcase.",
+      "next": "infra makes Site__Delivery__F-0042__ChatGPT-Blender; Dinis says where the work lives; an editor starts when a slot frees",
+      "next_who": "infra; Dinis; cl-2.services.conductor",
+      "needs_dinis": "where the Blender work lives; the repository name",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "",
+      "done_means": "the Blender work captured in its own vault and a showcase video to the F-0041 standard, cleared by Dinis",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-15T01:04Z",
+          "by": "cl-2.services.conductor@dinis gen 4",
+          "evidence": "request filed, requests/F-0042/request.json"
+        }
+      ],
+      "feedback": [],
+      "phase_entered": "2026-12-15T01:04Z"
     }
   ],
   "phases": [
