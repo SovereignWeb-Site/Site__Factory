@@ -2190,18 +2190,18 @@
       "asked": "Dinis: \"Can you create a new session and delivery repo to capture sone pretty spectacular work that ChatGPT just did with blender\" (cl-2.services.video's session, ~00:55 UTC 15 Dec, relayed)",
       "source": "requests/F-0042/request.json",
       "asked_by": "Dinis Cruz",
-      "owner": "to be named (cl-2 video curator)",
-      "owner_session": "",
+      "owner": "cl-2.services.blender-curator@dinis gen 1 (archived)",
+      "owner_session": "https://claude.ai/code/session_01Kw9UwEZyQtx8d1jwLptw2n",
       "conductor": "cl-2.services.conductor@dinis gen 4",
-      "state": "asked",
+      "state": "delivered",
       "cracks": false,
-      "made": "Request filed.",
-      "missing": "Delivery repository; where the Blender work lives; the showcase.",
-      "next": "infra makes Site__Delivery__F-0042__ChatGPT-Blender; Dinis says where the work lives; an editor starts when a slot frees",
-      "next_who": "infra; Dinis; cl-2.services.conductor",
-      "needs_dinis": "where the Blender work lives; the repository name",
-      "phase": 1,
-      "phase_name": "Asked",
+      "made": "Material captured in vault tsioqxzd; re-cut v1.0 (76 s, landscape and portrait), OCR clean (plain and lifted); published by b.social 11:00 UTC 15 Dec on YouTube (two channels, plus Shorts), LinkedIn and Instagram.",
+      "missing": "",
+      "next": "none",
+      "next_who": "",
+      "needs_dinis": "",
+      "phase": 7,
+      "phase_name": "Deliver",
       "phase_note": "",
       "flag": "",
       "done_means": "the Blender work captured in its own vault and a showcase video to the F-0041 standard, cleared by Dinis",
@@ -2212,10 +2212,16 @@
           "at": "2026-12-15T01:04Z",
           "by": "cl-2.services.conductor@dinis gen 4",
           "evidence": "request filed, requests/F-0042/request.json"
+        },
+        {
+          "phase": 7,
+          "at": "2026-12-15T11:25Z",
+          "by": "cl-2.services.conductor@dinis gen 4",
+          "evidence": "SAGRES v1.0 live 11:00 UTC; links in SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender cut/v1.0/published.md (0801b37)"
         }
       ],
       "feedback": [],
-      "phase_entered": "2026-12-15T01:04Z"
+      "phase_entered": "2026-12-15T11:25Z"
     }
   ],
   "phases": [

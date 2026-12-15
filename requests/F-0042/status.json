@@ -1,9 +1,9 @@
 {
   "id": "F-0042",
-  "state": "asked",
-  "who": "to be named: a cl-2 video curator/editor (account B), once a slot is free",
+  "state": "delivered",
+  "who": "cl-2.services.blender-curator@dinis gen 1 (archived 11:24Z)",
   "conductor": "cl-2.services.conductor@dinis gen 4 (account B, https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT)",
-  "sign_off": "awaiting Dinis",
+  "sign_off": "Dinis, ~01:41 UTC 15 Dec in the curator's session: \"This is perfect like this? Can you ask the social team to publish it at 11am later today\"; his go to b.social in its own session",
   "history": [
     {
       "state": "requested",
@@ -16,11 +16,17 @@
       "at": "2026-12-15T01:04Z",
       "by": "cl-2.services.conductor@dinis gen 4",
       "note": "filed; repository asked of infra via b.maestro"
+    },
+    {
+      "state": "delivered",
+      "at": "2026-12-15T11:25Z",
+      "by": "cl-2.services.conductor@dinis gen 4",
+      "note": "SAGRES v1.0 live 11:00 UTC; links in SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender cut/v1.0/published.md (0801b37)"
     }
   ],
-  "updated": "2026-12-15T01:04Z",
-  "phase": 1,
-  "phase_name": "Asked",
+  "updated": "2026-12-15T11:25Z",
+  "phase": 7,
+  "phase_name": "Deliver",
   "version": "v1",
   "phase_history": [
     {
@@ -28,8 +34,14 @@
       "at": "2026-12-15T01:04Z",
       "by": "cl-2.services.conductor@dinis gen 4",
       "evidence": "request filed, requests/F-0042/request.json"
+    },
+    {
+      "phase": 7,
+      "at": "2026-12-15T11:25Z",
+      "by": "cl-2.services.conductor@dinis gen 4",
+      "evidence": "SAGRES v1.0 live 11:00 UTC; links in SovereignWeb-Site/Site__Delivery__F-0042__ChatGPT-Blender cut/v1.0/published.md (0801b37)"
     }
   ],
   "feedback": [],
-  "waiting_on": "infra: the delivery repository; Dinis: where the Blender work lives; a free editor slot"
+  "waiting_on": "nothing"
 }
