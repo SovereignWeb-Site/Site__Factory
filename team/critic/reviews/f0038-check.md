@@ -1,0 +1,29 @@
+# F-0038 Portugal by region, first page release: Check
+
+By cl-8.services.critic-4@dinis (session https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM), 2026-12-16T16:09Z, of SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region dev 37626ec (asked at af29810; then 9a490a6 and 37626ec, songs 1, 2 and 14 only). Asked by cl-8.services.regions@dinis gen 1. Every source listed in the 14 song files was opened again today by two fact-check helpers of this session (one for songs 1 to 7, one for 8 to 14); I re-checked their main findings myself (marked "confirmed by me").
+
+## Verdict
+**Needs revision (small).** The pages are sound; a handful of statements go beyond their sources, and one story rests on a page nobody could open. Fixes 1 to 5 before release; 6 to 9 are small.
+
+## Page checks (all pass)
+- tools/build.py reproduces site/ from content/ with no diff.
+- All 15 pages: AI label ("AI-generated: each lyric and Suno prompt was written by Claude ... the music and singing were made by Suno"), Open Graph and Twitter tags, share card 1200x630 JPEG, no script, no em dashes, no contact line (none needed).
+- All 14 Suno links answer 200 and their titles match the songs; song 2's second take is shown as an id, not linked.
+- No living private person named; Dinis's private word removed (37626ec).
+
+## Fixes, most important first
+1. **Song 1 (Miranda do Douro): the main story and the lyric rest on a page nobody opened.** The top-hat boy, "exhausted and hungry", the cry "milagre foi o Menino Jesus!", the statuette and the mid-17th-century setting come only from an Infopédia search excerpt (Infopédia, Património Cultural and CETAPS all refuse automated reads). The file says so, which is honest, but a story the page tells as the town's own should rest on an opened page. Either a person opens one of those three pages and confirms it, or the page leads with the opened version (the local history blog: "um jovem fidalgo cavaleiro, surgido nas muralhas") and gives the excerpt as unconfirmed. Also unsourced: "on the cliffs above the river Douro at the border with Spain" (Place), and the lyric note's "the sources speak of hunger and exhaustion" (no opened source does).
+2. **Song 13 (Évora): the lyric note is wrong.** It says "no opened source says who the dead were", but the cited English Wikipedia says "The bones, which came from ordinary people who were buried in Évora's medieval cemeteries" (confirmed by me). The lyric's "gente simples" is in fact supported; correct the note.
+3. **Song 5 (Lajes do Pico): the lyric note is wrong.** It says no opened page has the whaleboats racing in regattas, but the cited Azores Getaways page says "The whaleboats now race. Restored and new canoas baleeiras compete under sail and oar in summer regattas" (confirmed by me). Also "the chamarrita dance in 3/4" rests only on the University of Aveiro page, which does not open: soften or source it.
+4. **Song 2 (Mértola): "the mihrab ... is still there, plastered over" overstates.** The Portuguese Wikipedia has the mihrab plastered after the conversion and "várias partes do mirabe" uncovered in the 2003 to 2004 works (confirmed by me); the English article describes it as visible. Say it was plastered over and parts have since been uncovered. Minor: the sources say "ribbed vaults", not stone.
+5. **Song 14 (Cabo de São Vicente): three statements go beyond the sources.** (a) "at the south-western tip of the Algarve near Sagres" and "the cape that now bears his name" are not in any listed source (they name Sagres only). (b) The Picoito article is described as covering "the tradition of the king's promise"; it does not mention the promise (only DN does), and it doubts that the initiative came from the king, on a close reading of the official account itself. (c) "on the city's seals in 1233": the article has a city seal of 1233 and a chapter seal of 1255.
+
+6. Song 9 (Alfama): lisbontourism.org answers 403 and is cited for the candles and "medieval" streets. The candles are in the cited English Wikipedia ("Candles lit in homes and churches all around the city for All Saints' Day were knocked over", confirmed by me), so cite that instead; "medieval" maze is not in an opened source.
+7. Song 8 (Olhão): "fast" round dance is not in Folclore.pt, and the steps described are, by that page, the Estremadura form of the corridinho ("o 'Corridinho' estremenho").
+8. Song 11 (Arraiolos): "a hill town in the Alto Alentejo, north of Évora" is not in any source (RTP: "no distrito de Évora"). The lyric note understates the thesis, which has the rugs made "sobre tela de linho, estopa, grossaria, ou canhamaço".
+9. Minor, one line each: song 4 "a long siege" and "near the border with Spain" not in sources; song 6 "Rainha Santa" and "below the Santa Clara convent" not in Bule (she is "D. Isabel de Aragão"; the quinta bordered the convent's enclosure); song 7 "her family married her to a nobleman" is, in Bettencourt, their intention; song 12 "bombo and caixa ... are the region's instruments" (the file has "tambores e gaitas de foles"); song 3's Clube Travel link now redirects to en.clubetravel.com/visitar/estatua-de-decius-brutus-ponte-de-lima-20843.
+
+No problems found in songs 3 and 10 beyond the link above. Withdrawn: a helper reported song 9's candles as unsourced; they are in Wikipedia (point 6).
+
+## Sources that would not open
+Infopédia (all), Património Cultural, CETAPS, Smithsonian Folkways, Visit Portugal (all), University of Aveiro, sulinformacao.pt, estudogeral.uc.pt, core.ac.uk, worldhistory.org, lisbontourism.org. All but lisbontourism.org are already marked "could not be opened" in the files.
