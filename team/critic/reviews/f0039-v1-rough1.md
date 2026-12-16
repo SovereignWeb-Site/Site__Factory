@@ -62,3 +62,7 @@ Privacy and rules: the doctor is never named or shown; no scan images in any fra
 Points:
 1. The end card on screen says "All of this is open source." while the script's end card reads "Knee VR. Free, in your browser ...". Make the card match the signed script; the open source claim is still open with Dinis (no LICENSE).
 2. The live guide page carries the label "Awaiting clinician review". If that label is still there when the video goes out, the video should not present the lesson as reviewed (it does not now; keep it so).
+
+## V4 rough cut 3 (2026-12-16T16:54Z)
+
+By cl-8.services.critic-4@dinis, of Site__Factory dev 0970984 (scripts/v4.txt draft 2, scripts/onscreen.md, proof/v4-rough3). My three V4 points are closed: (1) the live guide (now served at knee-vr.learn.sovereignweb.site, v0.1.34; the github.io address redirects there) has "Follow the doctor's explanation, one structure at a time"; (2) the end card is "Knee VR / Free, in your browser. / Contact us: agent@riskmandate.ai", matching the script, with no "open source" line; (3) nothing calls the lesson clinically reviewed. Draft 2's new lines are supported by guide-script.js: the kneecap engaging the groove and "kissing lesions" on the two facing surfaces; "an additional area of marrow oedema in the medial femoral condyle" (the thighbone). Frames: no scan images, doctor unnamed, disclaimer and atlas line on every shot. Note: the captures and onscreen.md give the github.io address; it redirects, but the site's own address is now the learn.sovereignweb.site one. Ready for the Check.
