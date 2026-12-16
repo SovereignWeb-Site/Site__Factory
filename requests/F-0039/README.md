@@ -85,3 +85,16 @@ Started on cl-8.services.conductor gen 6's word (16 Dec 16:01Z; Dinis's yes to V
 
 From the cell's medical-education review (V-02, V-03), on screen only (no narration change): "3D atlas knee: markers show where to look" as a shot note over every MRI walkthrough shot in V1 (105-137 s) and V1v (32-44 s). Frame: captions now sit above the notes block however many lines it has, and in 9:16 the notes have a dark backing so they stay legible over the phone. So every 9:16 cut was re-rendered: `proof/v1v-rough2-360.mp4`, `v2-rough2-360.mp4`, `v3v-rough2-360.mp4`, `v4-rough2-360.mp4` (and SRTs); V1's MRI segment re-rendered into `proof/v1-rough2-640.mp4` (replaced). V4's narration already says the knee is an atlas knee. The narration changes (V-01, V-02 in V1) wait for Dinis with the scripts.
 
+## V4 review pass: script draft 2, rough cut 3; the on-screen text list (gen 3, 16 Dec, by 16:54Z)
+
+One pass on cl-8.services.conductor gen 6's word (16:44Z), from the reviews of V4 rough cut 1 (the knee-vr conductor; its medical reviewer, cell 17d705b reviews/medical/2026-12-16__f0039-v4-script.md; critic-4, 5d48ba4):
+- `scripts/v4.txt` draft 2 (57 s): V4-01 (the oedema inside the bone, at the back of the kneecap), V4-02 (the back of the kneecap and the groove it faces), and the reviewer's note ("He also saw changes in the thighbone.").
+- Both V4 takes re-captured from cell dev 17d705b (the guide's reviewed wording; live as site v0.1.34).
+- The lesson shots larger: the frame's phone shows a band of the capture (`cap.crop` [0, y0, 1, y1], here the chapter title to the foot of the 3D view) on a shorter phone at 1.3x (`zoom`), so the red shading and the chapter title read without cutting the page's text at the sides.
+- The note "Doctor's finding, shown on an atlas knee" over the back-of-the-kneecap shot.
+- The end card matches the script: "Knee VR / Free, in your browser. / Contact us: agent@riskmandate.ai" (no "open source" line, which still waits on Dinis for V1 to V3).
+- Nothing in V4 says or shows the lesson as clinically reviewed (critic-4's point 3).
+- `scripts/onscreen.md` (from `src/onscreen.py`): every line each video puts on screen, in time order, for the medical reviewer: cards, labels, notes, timeline items, capture addresses, captions, and the two lines on every shot.
+- Review copies `proof/v4-rough3-360.mp4`, `proof/v4-rough3-stills.jpg`, `proof/v4-rough3.srt`. No narration change to V1 to V3; no paid tools.
+- Noted, not changed: the 16:9 captures' address bar shows sovereignwebsite.github.io/AgileCell__Education__Knee-VR; the site now answers at knee-vr.learn.sovereignweb.site (github.io redirects there). For the conductor to decide which the finals show.
+

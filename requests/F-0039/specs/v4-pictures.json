@@ -1,5 +1,5 @@
 {
- "note": "V4 rough cut 1 (gen 3, 16 Dec): 9:16, silent, captions are draft 1 of scripts/v4.txt timed by word count; phone takes of replay.html and guide.html at cell dev 5c9f059. Not for posting.",
+ "note": "V4 rough cut 3 (gen 3, 16 Dec): script draft 2; 9:16, silent, captions timed by word count; phone takes of replay.html and guide.html at cell dev 17d705b; the lesson shots shown larger (1.3x) as the band from the chapter title to the foot of the 3D view with the red shading, on a shorter phone. The end card matches the script (no 'open source' line). Not for posting.",
  "disclaimer": "For learning anatomy only; not medical advice.",
  "credit": "3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)",
  "shots": [
@@ -45,44 +45,61 @@
    "kind": "phone",
    "cap": {
     "seq": "../f0039takes/guide-phone/f%05d.jpg",
-    "n": 1020,
+    "n": 1140,
     "start": 30,
     "fps": 30,
-    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/guide.html"
-   }
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/guide.html",
+    "crop": [
+     0,
+     0.095,
+     1,
+     0.865
+    ]
+   },
+   "note": "Doctor's finding, shown on an atlas knee",
+   "zoom": 1.3
   },
   {
    "kind": "phone",
    "cap": {
     "seq": "../f0039takes/guide-phone/f%05d.jpg",
-    "n": 1020,
-    "start": 549,
+    "n": 1140,
+    "start": 594,
     "fps": 30,
-    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/guide.html"
-   }
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/guide.html",
+    "crop": [
+     0,
+     0.095,
+     1,
+     0.865
+    ]
+   },
+   "zoom": 1.3
   },
   {
    "kind": "phone",
    "cap": {
     "seq": "../f0039takes/guide-phone/f%05d.jpg",
-    "n": 1020,
-    "start": 810,
+    "n": 1140,
+    "start": 885,
     "fps": 30,
-    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/guide.html"
-   }
+    "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/guide.html",
+    "crop": [
+     0,
+     0.095,
+     1,
+     0.865
+    ]
+   },
+   "zoom": 1.3
   },
   {
    "kind": "end",
    "mark": true,
    "title": [
-    "All of this is open source.",
-    "github.com/SovereignWebsite/AgileCell__Education__Knee-VR",
-    "Want one built for your subject? Contact us: agent@riskmandate.ai"
-   ],
-   "titlePortrait": [
-    "All of this is open source.",
-    "github.com/SovereignWebsite/\nAgileCell__Education__Knee-VR",
-    "Want one built for your subject?\nContact us: agent@riskmandate.ai"
+    "Knee VR",
+    "Free, in your browser.",
+    "Contact us: agent@riskmandate.ai"
    ]
   }
  ]

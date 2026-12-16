@@ -1,0 +1,68 @@
+1
+00:00:00,300 --> 00:00:04,700
+This is a real knee MRI, explained on a 3D knee.
+
+2
+00:00:05,300 --> 00:00:09,176
+Dinis Cruz shared his own right-knee scan as a teaching example.
+
+3
+00:00:09,176 --> 00:00:12,700
+A doctor, not named, explained it in eight short chapters.
+
+4
+00:00:13,300 --> 00:00:17,161
+The 3D knee is a left knee from an open anatomy atlas,
+
+5
+00:00:17,161 --> 00:00:20,700
+so the markers show where to look, not the scan itself.
+
+6
+00:00:21,300 --> 00:00:24,120
+A narrated lesson goes one structure at a time.
+
+7
+00:00:24,120 --> 00:00:26,000
+At the back of the kneecap,
+
+8
+00:00:26,000 --> 00:00:30,700
+the doctor saw marrow oedema inside the bone and a small split in its cartilage.
+
+9
+00:00:31,300 --> 00:00:35,150
+Watch the back of the kneecap and the groove it faces,
+
+10
+00:00:35,150 --> 00:00:37,950
+which the doctor called "kissing lesions", come together.
+
+11
+00:00:37,950 --> 00:00:39,700
+The animation shows movement only.
+
+12
+00:00:40,300 --> 00:00:43,347
+He also saw changes in the thighbone.
+
+13
+00:00:43,347 --> 00:00:47,700
+He said both menisci and both crossing ligaments looked fine.
+
+14
+00:00:48,300 --> 00:00:49,420
+Knee VR.
+
+15
+00:00:49,420 --> 00:00:51,660
+Free, in your browser.
+
+16
+00:00:51,660 --> 00:00:55,580
+For learning anatomy only; not medical advice.
+
+17
+00:00:55,580 --> 00:00:56,700
+Contact us.
+

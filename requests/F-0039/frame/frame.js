@@ -145,6 +145,7 @@ function overlay(t, s) {
   Object.assign(cap.style, PORTRAIT ? {bottom: px(Math.max(520, 405 + no.offsetHeight + 16)), top: ''} : {bottom: px(Math.max(110, 28 + no.offsetHeight + 16)), top: ''})  // above the notes, however many lines (gen 3); cap.style.opacity = c ? Math.min(ease((t - c.from) / .15), ease((c.to - t) / .15)) : 0
 }
 
+// cap.crop [x0, y0, x1, y1] (fractions, from the top left; keep the screen's aspect) gives a closer look (gen 3)
 // ---- one frame
 window.__render = async t => {
   const [s, l] = layoutAt(t)
@@ -156,10 +157,14 @@ window.__render = async t => {
   browser.position.set(l.bx, l.by + Math.sin(t * .6) * 6, 0); browser.scale.setScalar(l.bs)
   browser.rotation.set(Math.sin(t * .4) * .012, PORTRAIT ? 0 : .10 + Math.sin(t * .3) * .015, 0)
   browser.visible = l.bo > .01 || s.kind === 'screen' || s.kind === 'wide'
-  phone.position.set(l.px, l.py + Math.sin(t * .6) * 6, 0); phone.scale.setScalar(l.ps); phone.rotation.set(0, Math.sin(t * .3) * .03, 0)
+  // a phone shot with cap.crop [0, y0, 1, y1] and s.zoom shows that band of the capture on a shorter, larger phone, its top
+  // where the phone's top always is (gen 3): a closer look without cutting the page's text at the sides
+  const pc = s.kind === 'phone' && s.cap && s.cap.crop, band = pc ? pc[3] - pc[1] : 1, zs = pc ? (s.zoom || 1) * l.ps : l.ps
+  phone.position.set(l.px, (pc ? l.py + (PH + 2 * BZ) * (l.ps - zs * band) / 2 : l.py) + Math.sin(t * .6) * 6, 0); phone.scale.set(zs, zs * band, zs); phone.rotation.set(0, Math.sin(t * .3) * .03, 0)
   phone.visible = l.py > -2400
   if (s.cap) { const c = s.cap, url = c.seq ? c.seq.replace('%05d', String(Math.min(c.n - 1, Math.floor((t - s.from) * (c.fps || 30)) + (c.start || 0))).padStart(5, '0')) : c.img
-    const m = s.kind === 'phone' ? phoneMat : screenMat; m.map = await texture(url); m.needsUpdate = true; setAddress(c.address || 'sovereignwebsite.github.io/AgileCell__Education__Knee-VR') }
+    const m = s.kind === 'phone' ? phoneMat : screenMat; m.map = await texture(url); m.needsUpdate = true;
+    { const k = c.crop || [0, 0, 1, 1]; m.map.repeat.set(k[2] - k[0], k[3] - k[1]); m.map.offset.set(k[0], 1 - k[3]) } setAddress(c.address || 'sovereignwebsite.github.io/AgileCell__Education__Knee-VR') }
   overlay(t, s)
   renderer.render(scene, camera)
 }
