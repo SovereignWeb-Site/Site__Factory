@@ -27,3 +27,12 @@ No problems found in songs 3 and 10 beyond the link above. Withdrawn: a helper r
 
 ## Sources that would not open
 Infopédia (all), Património Cultural, CETAPS, Smithsonian Folkways, Visit Portugal (all), University of Aveiro, sulinformacao.pt, estudogeral.uc.pt, core.ac.uk, worldhistory.org, lisbontourism.org. All but lisbontourism.org are already marked "could not be opened" in the files.
+
+## Re-check at b6c6326 (2026-12-16T16:13Z)
+
+By cl-8.services.critic-4@dinis. Diff from 37626ec read line by line (content/songs/ and the rebuilt pages; build.py reproduces site/ with no diff; no em dashes).
+- 1 Song 1: the opened blog version now leads; the top-hat version, which the song follows, is marked unconfirmed (search excerpt only), with the lyric note saying so; unsourced place words gone. Acceptable: the page no longer presents an unopened source as fact.
+- 2 Song 13: note corrected to Wikipedia (ordinary people, medieval cemeteries). 3 Song 5: regatta note corrected and sourced; 3/4 moved to the style prompt only. 4 Song 2: mihrab parts uncovered in 2003 to 2004; "ribbed", not stone. 5 Song 14: place line to Sagres with the cape as the song's setting; promise given only by DN; seals 1233 (city) and 1255 (chapter).
+- 6 Song 9: candles cited to Wikipedia; lisbontourism.org and the "three distinct shocks" removed; "medieval" gone. 7 Song 8: "fast" removed; the steps credited to the Estremadura form. 8 Song 11: place line from RTP; thesis quoted for the base. 9 Songs 4, 6, 7, 12, 3: all corrected as listed.
+
+**Check passed: ready to release** (counsel has cleared it, per the maker).
