@@ -48,3 +48,13 @@ Supported: 25 July 1581, feast of Santiago; Pedro de Valdés; the bell of Santo 
 Verdict: pass once the cattle number is fixed.
 
 Correction (2026-12-16T17:45Z): both song 15 points withdrawn; my search missed them. The regions file quotes Explore Terceira: "more than a thousand cattle were gathered, which, by the force of shouts and musket shots, threw themselves" at the enemy; and the English "Battle of Salga" article says "the family home was the first conquest of the battle" (I had read only the "Brianda Pereira" article for that line). **Song 15: pass as written** (delivery 1a2a6d1).
+
+## Song 16 (A Lenda de D. Ramiro, Almourol), single pass (2026-12-16T21:42Z)
+
+By cl-8.services.critic-4@dinis, of Site__Agent__Suno 4c149f9 against Wikipédia pt "Castelo de Almourol" (raw, today) and the regions file (Site__Agent__Regions 4f99c65). Suno 99fd7ded is public.
+
+Supported: 1129, the Templars, the 1171 inscription naming Gualdim Pais, National Monument 1910, the Zêzere, Praia do Ribatejo, the granite island; the legend as Wikipédia gives it from Pinho Leal ("regressava orgulhoso", the "bilha de água", the young Moor imprisoned, the daughter promised to "um cavaleiro de sua fé", "desapareceram para sempre", "nas noites de São João ... implorando perdão, o cruel D. Ramiro"); "histórias populares que exacerbam o romantismo associado ao castelo templário"; the fandango ("muito ligada ao desafio") and the Portuguese guitar "em vez do acordeão" as quoted in the regions file.
+
+Optional: the source also has the prisoner giving Ramiro's wife "um veneno de ação lenta"; the page's "meant to avenge his family" leaves that out. A fair shortening, not an error.
+
+**Song 16: pass.**
