@@ -52,6 +52,7 @@
     "fps": 30.0,
     "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html"
    },
+   "note": "3D atlas knee: markers show where to look",
    "from": 32.0,
    "to": 44.0,
    "script": "MRI walkthrough: chapter, marker, bend"

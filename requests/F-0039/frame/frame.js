@@ -122,6 +122,7 @@ function overlay(t, s) {
   // is on screen, the atlas credit (SPEC.credit); a shot can add its own (s.note). Small but legible, in every shape.
   const notes = [s.note, SPEC.disclaimer, SPEC.credit].filter(Boolean), no = $('note'); no.textContent = [...new Set(notes)].join('\n')
   no.style.whiteSpace = 'pre-line'; no.style.fontSize = px(PORTRAIT ? 30 : 24)
+  Object.assign(no.style, PORTRAIT ? {background: 'rgba(10,19,23,.82)', borderRadius: '.4em', padding: '.25em .6em'} : {})  // legible over a capture (gen 3)
   Object.assign(no.style, PORTRAIT ? {left: px(60), right: px(60), bottom: px(405), top: '', textAlign: 'center'} : {left: px(80), bottom: px(28), top: ''}); no.style.opacity = notes.length ? Math.min(1, ease((t - SPEC.shots[0].from) / .4)) : 0
   const mk = $('mark'); mk.style.fontSize = px(PORTRAIT ? 52 : 40); Object.assign(mk.style, PORTRAIT ? {right: px(60), top: px(260)} : {right: px(70), top: px(56)})
   mk.style.opacity = s.mark ? fade(t, s) : 0
@@ -141,7 +142,7 @@ function overlay(t, s) {
   const c = (SPEC.captions || []).find(c => t >= c.from && t < c.to), cap = $('cap')
   cap.textContent = c ? c.text : ''; cap.style.fontSize = px(PORTRAIT ? 50 : 44); cap.style.maxWidth = px(PORTRAIT ? 940 : 1500)
   // 9:16: clear of the top 250 px and the bottom 400 px (the brief, section 4)
-  Object.assign(cap.style, PORTRAIT ? {bottom: px(520), top: ''} : {bottom: px(110), top: ''}); cap.style.opacity = c ? Math.min(ease((t - c.from) / .15), ease((c.to - t) / .15)) : 0
+  Object.assign(cap.style, PORTRAIT ? {bottom: px(Math.max(520, 405 + no.offsetHeight + 16)), top: ''} : {bottom: px(Math.max(110, 28 + no.offsetHeight + 16)), top: ''})  // above the notes, however many lines (gen 3); cap.style.opacity = c ? Math.min(ease((t - c.from) / .15), ease((c.to - t) / .15)) : 0
 }
 
 // ---- one frame

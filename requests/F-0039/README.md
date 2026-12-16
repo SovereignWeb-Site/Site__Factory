@@ -81,3 +81,7 @@ Started on cl-8.services.conductor gen 6's word (16 Dec 16:01Z; Dinis's yes to V
 - Takes (phone, 390x844 at 2x): `replay-phone.json` (the 3D view, the chapter list, chapter 2's marker), `guide-phone.json` (the narrated lesson with Voice off: two findings behind the kneecap; the kissing-lesions contact view; both menisci; choosing a chapter pauses the lesson, so Play is pressed again).
 - `specs/v4-pictures.json` to `specs/v4.json`; review copies `proof/v4-rough1-360.mp4`, `proof/v4-rough1-stills.jpg`, `proof/v4-rough1.srt`; cover `specs/cover-v4.json`, `proof/cover-v4-draft1.jpg`. Silent; draft captions; not for posting.
 
+## On-screen atlas note; 9:16 rough cut 2 (gen 3, 16 Dec, by 16:43Z)
+
+From the cell's medical-education review (V-02, V-03), on screen only (no narration change): "3D atlas knee: markers show where to look" as a shot note over every MRI walkthrough shot in V1 (105-137 s) and V1v (32-44 s). Frame: captions now sit above the notes block however many lines it has, and in 9:16 the notes have a dark backing so they stay legible over the phone. So every 9:16 cut was re-rendered: `proof/v1v-rough2-360.mp4`, `v2-rough2-360.mp4`, `v3v-rough2-360.mp4`, `v4-rough2-360.mp4` (and SRTs); V1's MRI segment re-rendered into `proof/v1-rough2-640.mp4` (replaced). V4's narration already says the knee is an atlas knee. The narration changes (V-01, V-02 in V1) wait for Dinis with the scripts.
+

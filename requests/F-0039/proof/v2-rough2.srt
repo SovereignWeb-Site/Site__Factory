@@ -1,0 +1,48 @@
+1
+00:00:00,300 --> 00:00:04,700
+Imagine a teaching room with a human knee floating above the table.
+
+2
+00:00:05,300 --> 00:00:07,700
+Turn it in your hand.
+
+3
+00:00:08,300 --> 00:00:10,700
+Walk around it.
+
+4
+00:00:11,300 --> 00:00:16,700
+Peel back the layers: bones, cartilage, menisci, ligaments, tendons.
+
+5
+00:00:17,300 --> 00:00:19,700
+Touch any part to name it.
+
+6
+00:00:20,300 --> 00:00:25,700
+Pull the joint apart, then bend it and watch everything move together.
+
+7
+00:00:26,300 --> 00:00:30,700
+And in a VR headset, you are standing in the room.
+
+8
+00:00:31,300 --> 00:00:32,372
+Knee VR.
+
+9
+00:00:32,372 --> 00:00:34,516
+Free, in your browser.
+
+10
+00:00:34,516 --> 00:00:37,732
+For learning anatomy, not medical advice.
+
+11
+00:00:37,732 --> 00:00:43,628
+Open source, and if you want one built for your subject,
+
+12
+00:00:43,628 --> 00:00:44,700
+contact us.
+

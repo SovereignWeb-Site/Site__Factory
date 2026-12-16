@@ -1,0 +1,60 @@
+1
+00:00:00,300 --> 00:00:02,500
+This is a human knee.
+
+2
+00:00:02,500 --> 00:00:04,700
+And you can hold it.
+
+3
+00:00:05,300 --> 00:00:11,700
+Knee VR is a free website that teaches the anatomy of the knee in three dimensions.
+
+4
+00:00:12,300 --> 00:00:14,833
+Select any structure to name it.
+
+5
+00:00:14,833 --> 00:00:18,633
+Take it apart to see each piece in place,
+
+6
+00:00:18,633 --> 00:00:23,700
+then bend the joint and watch the kneecap ride in its groove.
+
+7
+00:00:24,300 --> 00:00:28,925
+And the slice view cuts the knee in three directions,
+
+8
+00:00:28,925 --> 00:00:31,700
+the same planes a scanner uses.
+
+9
+00:00:32,300 --> 00:00:36,500
+A doctor explained a real knee MRI.
+
+10
+00:00:36,500 --> 00:00:43,700
+That explanation became eight short chapters, each shown on the 3D knee.
+
+11
+00:00:44,300 --> 00:00:48,279
+It runs in any web browser, on a laptop,
+
+12
+00:00:48,279 --> 00:00:52,700
+a phone or a VR headset, with nothing to install.
+
+13
+00:00:53,300 --> 00:00:55,953
+All of this is open source.
+
+14
+00:00:55,953 --> 00:01:00,816
+Want an agile cell to build one of these for you?
+
+15
+00:01:00,816 --> 00:01:01,700
+Contact us.
+

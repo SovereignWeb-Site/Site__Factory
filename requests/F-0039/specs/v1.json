@@ -139,6 +139,7 @@
     "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html"
    },
    "lower": "MRI walkthrough",
+   "note": "3D atlas knee: markers show where to look",
    "from": 105.0,
    "to": 117.0,
    "script": "MRI walkthrough: chapter list"
@@ -153,6 +154,7 @@
     "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html"
    },
    "lower": "MRI walkthrough",
+   "note": "3D atlas knee: markers show where to look",
    "from": 117.0,
    "to": 127.0,
    "script": "MRI walkthrough: chapter 2 marker"
@@ -167,6 +169,7 @@
     "address": "sovereignwebsite.github.io/AgileCell__Education__Knee-VR/classroom/replay.html"
    },
    "lower": "MRI walkthrough",
+   "note": "3D atlas knee: markers show where to look",
    "from": 127.0,
    "to": 137.0,
    "script": "MRI walkthrough: chapter 6, the bend slider"
