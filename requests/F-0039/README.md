@@ -74,3 +74,10 @@ Phone takes of three records (`card-cell-phone`, `card-check-phone`, `card-commi
 
 The knee-vr conductor's two picture notes, on the conductor's word (13:33Z): a new layout `wide` (16:9: the capture at full scale, a little right so the section label clears it, the side knee away; 9:16: the screen layout without the knee) for every capture that already shows the knee large (V1: classroom, explorer, guided tour, slice view, MRI walkthrough; V3: the classroom and explorer shots); the side knee stays for home, articles, record cards and cards. V1's credits card adds "Narration: ElevenLabs". Review copies `proof/v1-rough2-640.mp4`, `proof/v3-rough2-640.mp4`, their stills and SRTs. The added narration line for the narrated lesson waits for Dinis with the scripts.
 
+## V4: script draft 1 and rough cut 1 (gen 3, 16 Dec, by 16:11Z)
+
+Started on cl-8.services.conductor gen 6's word (16 Dec 16:01Z; Dinis's yes to V4, 12 Dec 11:38:12Z, d242a146). Quote: agent usage only, about 5 to 10 USD; this session read US$15.05 at the start.
+- `scripts/v4.txt`, draft 1 (52 s, about 110 words): every fact from the site at cell dev 5c9f059 (replay.html, guide.html after the medical review's wording, bbfaf75), written to the medical review's rules (cell reviews/medical/2026-12-16__f0039-video-scripts.md: the right knee scanned, a left atlas knee shown, markers show where to look, the animation shows movement only). For Dinis's sign-off and the cell's medical-education reviewer.
+- Takes (phone, 390x844 at 2x): `replay-phone.json` (the 3D view, the chapter list, chapter 2's marker), `guide-phone.json` (the narrated lesson with Voice off: two findings behind the kneecap; the kissing-lesions contact view; both menisci; choosing a chapter pauses the lesson, so Play is pressed again).
+- `specs/v4-pictures.json` to `specs/v4.json`; review copies `proof/v4-rough1-360.mp4`, `proof/v4-rough1-stills.jpg`, `proof/v4-rough1.srt`; cover `specs/cover-v4.json`, `proof/cover-v4-draft1.jpg`. Silent; draft captions; not for posting.
+

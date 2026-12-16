@@ -1,0 +1,37 @@
+{
+ "note": "V4 (9:16): the MRI walkthrough (classroom/replay.html, cell dev 5c9f059) at a phone's viewport (390x844 at 2x): the 3D view, then the eight chapters (0-8 s); chapter 2 and its marker (8-16 s). Taps do not scroll the page.",
+ "page": "classroom/replay.html",
+ "w": 390,
+ "h": 844,
+ "dpr": 2,
+ "secs": 16,
+ "settle": 5000,
+ "actions": [
+  {
+   "at": 0,
+   "do": "scroll",
+   "from": 0,
+   "to": 330,
+   "dur": 0.1
+  },
+  {
+   "at": 2,
+   "do": "scroll",
+   "from": 330,
+   "to": 760,
+   "dur": 2
+  },
+  {
+   "at": 8.3,
+   "do": "tap",
+   "sel": "#chapterList button:nth-child(2)"
+  },
+  {
+   "at": 9,
+   "do": "scroll",
+   "from": 760,
+   "to": 330,
+   "dur": 1.5
+  }
+ ]
+}

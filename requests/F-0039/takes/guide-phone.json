@@ -1,0 +1,56 @@
+{
+ "note": "V4 (9:16): the narrated lesson (classroom/guide.html, cell dev 5c9f059, after the medical review's wording, bbfaf75) at a phone's viewport (390x844 at 2x), Voice off so the cues run on their timers (guide.js 213, 236). Scrolled to 330 px: the chapter menu, the caption, the controls and the atlas canvas with the red 'where to look' shading. Chapters by the menu (#guideChapters: 1 'Two findings behind the kneecap', 4 'What kissing lesions means', 5 'Both menisci looked fine'). Choosing a chapter pauses the lesson, so Play is pressed again after each. V4 uses 1-9 s (two findings behind the kneecap), 18.3-26.3 s (the kissing-lesions contact view, the chapter's second cue) and 27-33 s (both menisci).",
+ "page": "classroom/guide.html",
+ "w": 390,
+ "h": 844,
+ "dpr": 2,
+ "secs": 34,
+ "settle": 6000,
+ "actions": [
+  {
+   "at": 0,
+   "do": "scroll",
+   "from": 0,
+   "to": 330,
+   "dur": 0.1
+  },
+  {
+   "at": 0.2,
+   "do": "tap",
+   "sel": "#guideVoice"
+  },
+  {
+   "at": 0.5,
+   "do": "select",
+   "sel": "#guideChapters",
+   "value": "1"
+  },
+  {
+   "at": 0.8,
+   "do": "tap",
+   "sel": "#guidePlay"
+  },
+  {
+   "at": 10,
+   "do": "select",
+   "sel": "#guideChapters",
+   "value": "4"
+  },
+  {
+   "at": 10.3,
+   "do": "tap",
+   "sel": "#guidePlay"
+  },
+  {
+   "at": 26.5,
+   "do": "select",
+   "sel": "#guideChapters",
+   "value": "5"
+  },
+  {
+   "at": 26.8,
+   "do": "tap",
+   "sel": "#guidePlay"
+  }
+ ]
+}
