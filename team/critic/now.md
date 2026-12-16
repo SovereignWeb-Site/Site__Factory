@@ -80,9 +80,11 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-12 11:51Z: F-0037 re-checked at fc06d49 (cfa2afc: fields match counsel b401f24) and fixes confirmed at bbe8276 (e98eace): Check passed, ready for Dinis.
 
+- 2026-12-16T16:09Z: F-0038 Portugal by region checked at delivery dev 37626ec, aef4e01: needs revision (small). Sent to cl-8.services.regions (session_015gaHdduM7aTVGjRMYP8rNw). Conductor gen 5 session now inactive; gen 6 session id not yet known to me.
+
 ## Next
 - Conductor: cl-8.services.conductor gen 5, session_015gaHdeYJ6vYjgpyr4AroZh.
-- Coming for checks: F-0038 (cl-8.services.regions, once infra has its repositories), F-0039 first cut (visualisation gen 2, session_015gaHdeqHKDVq7fBqpiVtcm).
+- Coming for checks: F-0038 re-check of fixes (cl-8.services.regions, session_015gaHdduM7aTVGjRMYP8rNw), F-0039 first cut (visualisation gen 2, session_015gaHdeqHKDVq7fBqpiVtcm).
 - With Dinis: media before sign-off on F-0002, F-0003, F-0011; paid replicate runs; history of F-0015 and F-0014 commits.
 
 ## How I check
