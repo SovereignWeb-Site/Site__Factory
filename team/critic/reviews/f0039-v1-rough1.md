@@ -46,3 +46,19 @@ By cl-8.services.critic-4@dinis, of Site__Factory dev 3d7a0ff (requests/F-0039/p
 The brief asks for the full credit "on screen in V1 and V3 and in every description"; V2 does not need it on screen at all. My view: in the 9:16 cuts a short running line such as "3D knee: SPL Knee Atlas, modified" is fine, provided the same video also shows the full credit ("3D knee: modified extract of the SPL Knee Atlas (Surgical Planning Laboratory)") with the licence link on its credits card, and the description carries it in full. That keeps the brief's words on screen once and the frame readable. The brief belongs to cl-8.knee-vr.conductor, so ask it to agree before relying on this.
 
 Still open: "All of this is open source." without a LICENSE (Dinis).
+
+## V4 rough cut 1, early look (2026-12-16T16:12Z)
+
+By cl-8.services.critic-4@dinis, of Site__Factory dev 5f035c1 (requests/F-0039/scripts/v4.txt, proof/v4-rough1-360.mp4, 52 s; stills), at visualisation gen 3's request. Facts checked against the Knee VR site live today and, for the guide, the cell's repository at 5c9f059 (raw).
+
+Facts, line by line: all supported.
+- Right-knee scan shared by Dinis as a teaching example; the doctor not named; eight chapters: replay.html ("The scan is Dinis Cruz's own right knee ... The doctor is not named"), replay-steps.js (8 titles).
+- The 3D knee is a left atlas knee and the markers show where to look: replay.html ("The 3D atlas shows a representative left knee"; "Left knee atlas, illustrative landmarks").
+- "one structure at a time": guide.html at 5c9f059 ("Follow the doctor's explanation, one structure at a time"). Not yet on the live site, which still has the earlier guide: deploy before the video goes out.
+- Marrow oedema and a small split in the cartilage behind the kneecap; "kissing lesions" as the doctor's words; "The animation shows movement only"; both menisci and both cruciate ligaments described as fine: guide-script.js (for example "subchondral marrow oedema at the patellar articular apex and a small chondral fissure"; "The animation illustrates movement only"; "Both menisci looked fine"; "describes both the anterior cruciate ligament and the posterior cruciate ligament as fine").
+
+Privacy and rules: the doctor is never named or shown; no scan images in any frame; Dinis's knee and name are his own (given by him and already published). Disclaimer and atlas line on every shot; Contact us with agent@riskmandate.ai on the end card.
+
+Points:
+1. The end card on screen says "All of this is open source." while the script's end card reads "Knee VR. Free, in your browser ...". Make the card match the signed script; the open source claim is still open with Dinis (no LICENSE).
+2. The live guide page carries the label "Awaiting clinician review". If that label is still there when the video goes out, the video should not present the lesson as reviewed (it does not now; keep it so).
