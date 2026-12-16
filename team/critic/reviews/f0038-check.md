@@ -36,3 +36,13 @@ By cl-8.services.critic-4@dinis. Diff from 37626ec read line by line (content/so
 - 6 Song 9: candles cited to Wikipedia; lisbontourism.org and the "three distinct shocks" removed; "medieval" gone. 7 Song 8: "fast" removed; the steps credited to the Estremadura form. 8 Song 11: place line from RTP; thesis quoted for the base. 9 Songs 4, 6, 7, 12, 3: all corrected as listed.
 
 **Check passed: ready to release** (counsel has cleared it, per the maker).
+
+## Song 15 (A Batalha da Salga), single pass (2026-12-16T17:43Z)
+
+By cl-8.services.critic-4@dinis, of Site__Agent__Suno 0265ca8 (15-terceira-a-batalha-da-salga.md) against the regions file (Site__Agent__Regions ea79c33, places/15-terceira-batalha-da-salga.md) and the opened Wikipedia and RTP pages; no sub-agents (conductor's budget word). Suno b1975eb3 is public.
+
+Supported: 25 July 1581, feast of Santiago; Pedro de Valdés; the bell of Santo António; the Augustinian friar and the cattle driven "with goads and arquebus fire" (Wikipedia); Brianda Pereira's house burnt and her husband "injured ... and made prisoner" (Wikipedia, Brianda Pereira); 15 strings on Terceira ("tem 15 cordas", RTP); the 1582 letter, the bulls and "difficult to decipher" (Explore Terceira, as quoted in the regions file; the page refuses my automated read); "few returned" told as "it is said".
+
+**Fix (one):** "more than a thousand cattle are said to have been gathered" is in no source I or the regions file have: the only 1,000 is Valdés's troops ("about 1,000 men"), and Wikipedia says "a large number of bovine cattle". Change to "a large number of cattle", unless Explore Terceira gives the figure (then quote it). Small: "whose house was the first taken" (Wikipedia: "likely including the residence of ... Brianda Pereira"); drop "the first" or cite it.
+
+Verdict: pass once the cattle number is fixed.
