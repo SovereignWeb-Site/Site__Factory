@@ -46,3 +46,5 @@ Supported: 25 July 1581, feast of Santiago; Pedro de Valdés; the bell of Santo 
 **Fix (one):** "more than a thousand cattle are said to have been gathered" is in no source I or the regions file have: the only 1,000 is Valdés's troops ("about 1,000 men"), and Wikipedia says "a large number of bovine cattle". Change to "a large number of cattle", unless Explore Terceira gives the figure (then quote it). Small: "whose house was the first taken" (Wikipedia: "likely including the residence of ... Brianda Pereira"); drop "the first" or cite it.
 
 Verdict: pass once the cattle number is fixed.
+
+Correction (2026-12-16T17:45Z): both song 15 points withdrawn; my search missed them. The regions file quotes Explore Terceira: "more than a thousand cattle were gathered, which, by the force of shouts and musket shots, threw themselves" at the enemy; and the English "Battle of Salga" article says "the family home was the first conquest of the battle" (I had read only the "Brianda Pereira" article for that line). **Song 15: pass as written** (delivery 1a2a6d1).
