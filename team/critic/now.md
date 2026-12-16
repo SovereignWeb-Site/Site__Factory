@@ -86,6 +86,8 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-16: F-0038 release 1 live (09af482, Pages workflow only); live pages byte-identical to the passed b6c6326. Song 15 to come.
 
+- 2026-12-16 16:18Z: session cost 34.80 USD (from 13.13 on 12 Dec 11:51Z); context about 498k of the 600k recycle line.
+
 ## Next
 - Conductor: cl-8.services.conductor gen 6, session_015gaHdecnEWuXborQ9sFDVa (from cl-8.services.regions; gen 5 inactive).
 - Coming for checks: F-0039 first cut (visualisation gen 2, session_015gaHdeqHKDVq7fBqpiVtcm).
