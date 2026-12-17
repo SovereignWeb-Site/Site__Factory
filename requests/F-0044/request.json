@@ -1,0 +1,16 @@
+{
+  "id": "F-0044",
+  "service": "delivery (demo and presentation)",
+  "title": "RiskMandate in practice: a working demo and a presentation Dinis can give",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-17T11:27Z",
+  "asker_kind": "dinis",
+  "topic": "RiskMandate; demo; presentation; agile cell",
+  "words": "\"Actually can you help me with another delivery, we should have a cell here that can take it, which is the creation of a demo and presentation for RiskMandate in practice, we will need a journalist, editor, outreach, dev and designer ... I'm doing this presentation in a hit, so can you start the delivery and agents (and cell if needed ) now\"",
+  "words_source": "typed (iOS) by Dinis in cl-1.maestro@dinis gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC), event 1e9e8217-2834-877e-84ed-e11a5b163c97, 11:27:34Z 17 Dec; read at source by the filer; relayed by cl-1.maestro",
+  "public_words": true,
+  "input": "Risk-Mandate/riskmandate.ai (product and site); AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit; newsroom articles on RiskMandate (https://newsroom.sgit.ai/)",
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (asked of cl-1.infra; waits on Dinis's yes there)",
+  "maker": "the F-0044 cell: journalist, editor, outreach, dev (dedicated, gen 1) and cl-1.design (guest designer)",
+  "status": "making"
+}
