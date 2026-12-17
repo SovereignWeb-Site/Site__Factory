@@ -1,7 +1,7 @@
 {
   "id": "F-0043",
-  "state": "requested",
-  "who": "conductor cl-1.services.conductor@dinis; worker to start; journalist@newsroom.sgit.ai for go-to-market drafts",
+  "state": "making",
+  "who": "conductor cl-1.services.conductor@dinis; worker cl-1.services.past-dev@dinis gen 1 (session_018yvwtMbdrDBNpqeHcHXaLR); guest journalist@newsroom.sgit.ai",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
   "history": [
@@ -16,6 +16,12 @@
       "at": "2026-12-17T11:22Z",
       "by": "cl-1.services.conductor@dinis gen 3",
       "note": "filed at cl-1.maestro's relay; words read at source; repository asked of cl-1.infra"
+    },
+    {
+      "state": "making",
+      "at": "2026-12-17T11:28Z",
+      "by": "cl-1.services.conductor@dinis gen 3",
+      "note": "delivery repository created by cl-1.infra (IaC 2f67159, dev b02b123) on Dinis's yes in its session; worker started"
     }
   ]
 }
