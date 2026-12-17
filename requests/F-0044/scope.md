@@ -16,8 +16,8 @@ Dinis asked (cl-1.maestro's session, 11:27:34Z 17 Dec, event 1e9e8217) for a dem
 2. What "in practice" should show: one public template walked through (e.g. the Gmail connector), a fictional customer story, or our own agents' policies?
 3. May the partner be named, or stay riskmandate-indy? And his role (partner, customer, co-founder), so the drafts describe him correctly without naming him.
 4. A live or a recorded demo?
-6. riskmandate.ai's llms.txt still leads with "the insurability layer" and a 0 to 100 Index, while about.md calls the Index "in design" and the home page leads "We can control your agents": the cell follows the home page and about.md unless he says otherwise (editor, 11:33Z).
 5. Use the film "Know the Reach" (3:39) in full, a clip, or not at all?
+6. riskmandate.ai's llms.txt still leads with "the insurability layer" and a 0 to 100 Index, while about.md calls the Index "in design" and the home page leads "We can control your agents": the cell follows the home page and about.md unless he says otherwise (editor, 11:33Z).
 
 ## Progress
 - 2026-12-17T11:32Z: journalist v0.1 (story, 12-minute talk track, 8-step demo) at Site__Agent__Conductor 1e07ff1, with the editor; cl-1.design building the slide kit in riskmandate.ai's own look.
