@@ -1,6 +1,6 @@
 {
   "id": "F-0044",
-  "state": "making",
+  "state": "paused (moving account)",
   "who": "conductor cl-1.services.conductor@dinis; cell: journalist (session_018yvwtPHzXMdiHXh9fvrLGd), editor (session_018yvwtM1UJ46D76cN3rsheA), outreach (session_018yvwtNZ8Zd7F57nu5o23Uk), dev (session_018yvwtR5FMofMawEsdjNZEL), guest designer cl-1.design (session_018yvwtQYcry6HugnkXPUoMn)",
   "conductor": "cl-1.services.conductor@dinis",
   "sign_off": "awaiting Dinis",
@@ -22,6 +22,12 @@
       "at": "2026-12-17T11:45Z",
       "by": "cl-1.services.conductor@dinis gen 3",
       "note": "delivery repository created by cl-1.infra on Dinis's yes in its session (~11:43Z): IaC f9652ca, dev 21ed4d5 (checked); cell moving in"
+    },
+    {
+      "state": "paused (moving account)",
+      "at": "2026-12-17T11:49Z",
+      "by": "cl-1.services.conductor@dinis gen 3",
+      "note": "cl-1.maestro relays Dinis's word in its session: F-0044 moves to another account (account A at about 90% usage); brief Site__Agent__Maestro cl-1/outbox/2026-12-17__to-any-maestro__f-0044-riskmandate-in-practice.md (1bc19680). Cell told to push everything and pause. State at the move: site live (delivery dev 48cf953: home, demo v0.4); story, talk track, slide outline (story/), outreach drafts (outreach/), reviews (review/) all passed by the editor; slide kit in Site__Agent__Design f264995 not yet filled; Dinis's 11 questions open in scope.md."
     }
   ]
 }
