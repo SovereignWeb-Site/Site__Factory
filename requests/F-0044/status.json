@@ -40,6 +40,12 @@
       "at": "2026-12-17T11:53Z",
       "by": "cl-1.services.conductor@dinis gen 3",
       "note": "journalist v0.4 (delivery story/ 64a0f46), written to assumptions A1 to A7, not yet reviewed (editor paused). For the receiving account: the Pages deploy has failed since 69567d0 ('No artifacts named \"github-pages\"', reported by the journalist); the site still serves the last good deploy (48cf953; /demo/ 200 at 11:53Z). A pages.yml fix for whoever keeps the repository next."
+    },
+    {
+      "state": "paused (moving account), journalist active on account A",
+      "at": "2026-12-17T11:54Z",
+      "by": "cl-1.services.conductor@dinis gen 3",
+      "note": "cl-1.design finished the slides before stopping: 15 slides filled from outline v0.3 with demo v0.3 screenshots, PDF, and its 9 choices, in Site__Agent__Design 96271b9 (site/factory/dinis-cruz/cl-1/design/jobs/f0044-riskmandate-in-practice/); not reviewed (editor paused); for the receiving account to copy into slides/. cl-1.design told to stop."
     }
   ]
 }
