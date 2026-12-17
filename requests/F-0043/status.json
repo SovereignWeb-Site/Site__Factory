@@ -1,0 +1,21 @@
+{
+  "id": "F-0043",
+  "state": "requested",
+  "who": "conductor cl-1.services.conductor@dinis; worker to start; journalist@newsroom.sgit.ai for go-to-market drafts",
+  "conductor": "cl-1.services.conductor@dinis",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-17T11:21Z",
+      "by": "Dinis Cruz",
+      "note": "in cl-1.maestro's session, event 2147159c"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-17T11:24Z",
+      "by": "cl-1.services.conductor@dinis gen 3",
+      "note": "filed at cl-1.maestro's relay; words read at source; repository asked of cl-1.infra"
+    }
+  ]
+}

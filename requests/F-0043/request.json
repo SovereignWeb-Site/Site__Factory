@@ -1,0 +1,17 @@
+{
+  "id": "F-0043",
+  "service": "delivery (PoC, benchmark, bug hunt, go-to-market drafts)",
+  "title": "past.dev: PoC connector from vault history, benchmark, responsible bug hunt and joint go-to-market drafts",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-17T11:21Z",
+  "asker_kind": "dinis",
+  "topic": "past.dev; agent memory; vaults; benchmark; responsible disclosure",
+  "words": "\"Yes you need to create a delivery repo\"",
+  "words_source": "Dinis in cl-1.maestro@dinis gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC), 2026-12-17T11:21:17Z, event 2147159c-6119-8391-a23d-0957ba7022eb, answering the maestro's question of 16 Dec 19:45:02Z (event bce5ce21) \"Shall I start the past.dev delivery through cl-1.services.conductor?\"; read at source by the filer; relayed by cl-1.maestro 11:21Z",
+  "public_words": true,
+  "input": "journalist@newsroom.sgit.ai (session_01Cgtti2EfE4ZFMxiERZYXXV): vault2past.py (plan, ingest, ask, forget; append mode by default), TC1 and TC2 built and dry-run, TC3 to TC5 designed, question files; public context https://newsroom.sgit.ai/articles/testing-past-dev-on-our-vaults.html and https://newsroom.sgit.ai/articles/memory-that-knows-what-changed.html",
+  "use_case_from": "journalist@newsroom.sgit.ai after Dinis's voice memo, via cl-1.maestro",
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev (asked of cl-1.infra)",
+  "maker": "one worker (PoC, benchmark, bug hunt) plus the journalist (go-to-market drafts): to start once the repository exists",
+  "status": "requested"
+}
