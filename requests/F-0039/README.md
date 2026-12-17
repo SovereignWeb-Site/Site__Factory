@@ -98,3 +98,7 @@ One pass on cl-8.services.conductor gen 6's word (16:44Z), from the reviews of V
 - Review copies `proof/v4-rough3-360.mp4`, `proof/v4-rough3-stills.jpg`, `proof/v4-rough3.srt`. No narration change to V1 to V3; no paid tools.
 - Noted, not changed: the 16:9 captures' address bar shows sovereignwebsite.github.io/AgileCell__Education__Knee-VR; the site now answers at knee-vr.learn.sovereignweb.site (github.io redirects there). For the conductor to decide which the finals show.
 
+
+## Site address for the finals (noted 17 Dec 15:54Z)
+
+The knee-vr conductor (17 Dec 15:53Z): the site is now https://knee-vr.learn.sovereignweb.site/ (HTTPS live; github.io redirects). The finals use it in the end cards, descriptions and every browser-bar shot (the frame's `cap.address`); the repository link stays github.com/SovereignWebsite/AgileCell__Education__Knee-VR. Not applied to the rough cuts: held with the rest until the conductor's word.
