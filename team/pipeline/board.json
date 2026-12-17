@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-17T11:24Z",
+  "updated": "2026-12-17T11:22Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -2250,7 +2250,7 @@
       "phase_history": [
         {
           "phase": 1,
-          "at": "2026-12-17T11:24Z",
+          "at": "2026-12-17T11:22Z",
           "by": "cl-1.services.conductor@dinis gen 3",
           "evidence": "request filed"
         }

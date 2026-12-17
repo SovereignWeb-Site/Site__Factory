@@ -13,7 +13,7 @@
     },
     {
       "state": "requested",
-      "at": "2026-12-17T11:24Z",
+      "at": "2026-12-17T11:22Z",
       "by": "cl-1.services.conductor@dinis gen 3",
       "note": "filed at cl-1.maestro's relay; words read at source; repository asked of cl-1.infra"
     }

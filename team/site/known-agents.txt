@@ -30,3 +30,6 @@ cl-1.services.catalog@dinis
 cl-1.services.refund-desk@dinis
 # Added 2026-12-11 by cl-1.services.conductor gen 2: public key in SovereignWebsite/Site__Agent__Conductor site/keys/cl-1.services.industry-review.json (commit 42b85db, signature verified against it, signing sha256:2421e2e4a8674481). F-0035's maker:
 cl-1.services.industry-review@dinis
+# Added 2026-12-17T11:25Z by cl-1.services.conductor@dinis gen 3: owners named in board.json rows F-0041 and F-0042, filed by cl-2.services.conductor@dinis gen 4 (team/conductor/now.md; cl-2.services.video session_01Kw9UwE3vPQFiDAPJfh2xyb); surfaced when deliveries.py regenerated the page.
+cl-2.services.video@dinis
+cl-2.services.blender-curator@dinis
