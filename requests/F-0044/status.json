@@ -19,7 +19,7 @@
     },
     {
       "state": "making",
-      "at": "2026-12-17T11:46Z",
+      "at": "2026-12-17T11:45Z",
       "by": "cl-1.services.conductor@dinis gen 3",
       "note": "delivery repository created by cl-1.infra on Dinis's yes in its session (~11:43Z): IaC f9652ca, dev 21ed4d5 (checked); cell moving in"
     }
