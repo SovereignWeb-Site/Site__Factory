@@ -25,3 +25,4 @@ Dinis asked (cl-1.maestro's session, 11:27:34Z 17 Dec, event 1e9e8217) for a dem
 - 2026-12-17T11:34Z: editor pass 1 on v0.1: ready with fixes (8) (Site__Agent__Conductor 424dc7e); dev drafting the offline demo page; outreach and designer working.
 - 2026-12-17T11:35Z: outreach draft 1 (9 kinds of audience, 6 message drafts) at 047c554.
 - 2026-12-17T11:35Z: outreach draft 2 (d0e4db7) follows the journalist's story and the editor's fact register.
+- 2026-12-17T11:36Z: dev demo draft (Site__Agent__Conductor 4a5e763, services.riskmandate.dev/demo/index.html): seven steps, offline, a fictional company with Claude and the Gmail connector, the public template rows quoted, live delta, barriers, a Licence to Operate stamped DEMO FICTIONAL NOT ISSUED; html-validate and axe pass. Steps 1 to 6 match the journalist's outline; the estate view is not built.
