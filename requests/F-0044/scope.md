@@ -18,7 +18,9 @@ Dinis asked (cl-1.maestro's session, 11:27:34Z 17 Dec, event 1e9e8217) for a dem
 4. A live or a recorded demo?
 5. Use the film "Know the Reach" (3:39) in full, a clip, or not at all?
 6. riskmandate.ai's llms.txt still leads with "the insurability layer" and a 0 to 100 Index, while about.md calls the Index "in design" and the home page leads "We can control your agents": the cell follows the home page and about.md unless he says otherwise (editor, 11:33Z).
+7. Outreach (draft 1, Site__Agent__Conductor 047c554): who first (buyers, insurance, partners, mixed)? Which follow-up ask (free examples, the £500 level, a partner call, a meeting)? Which channels (email, LinkedIn, a post)? Will he pick the named recipients from his own list (no agent holds one)?
 
 ## Progress
 - 2026-12-17T11:32Z: journalist v0.1 (story, 12-minute talk track, 8-step demo) at Site__Agent__Conductor 1e07ff1, with the editor; cl-1.design building the slide kit in riskmandate.ai's own look.
 - 2026-12-17T11:34Z: editor pass 1 on v0.1: ready with fixes (8) (Site__Agent__Conductor 424dc7e); dev drafting the offline demo page; outreach and designer working.
+- 2026-12-17T11:35Z: outreach draft 1 (9 kinds of audience, 6 message drafts) at 047c554.
