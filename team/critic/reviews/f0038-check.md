@@ -58,3 +58,10 @@ Supported: 1129, the Templars, the 1171 inscription naming Gualdim Pais, Nationa
 Optional: the source also has the prisoner giving Ramiro's wife "um veneno de ação lenta"; the page's "meant to avenge his family" leaves that out. A fair shortening, not an error.
 
 **Song 16: pass.**
+
+## Songs 17 and 18 (release 4), single pass (2026-12-17T05:42Z)
+
+By cl-8.services.critic-4@dinis, of Site__Agent__Suno b40a014, against Wikipédia pt "Siglas poveiras", Wikipedia "Espanca script" and "Castro Verde" (raw, today) and the regions files (36de310, a204822).
+
+- **Song 17 (Póvoa de Varzim, the siglas): pass.** Largest fishing beach, thousands of fishermen, the piques ("o filho mais velho tem um pique, o segundo dois"), the youngest as heir who "tome conta dos seus pais", the middle-aged man giving "o lugar na lancha ao filho mais novo", the shopkeepers' books, the "lousa tumular", the divisa, the 287 street plates, the Viking thesis as a thesis, Santos Graça 1952; cavaquinho and viola braguesa (Vila Verde). ("Lousa" is a tombstone slab; "slate" is a fair rendering.)
+- **Song 18 (Castro Verde, the Espanca slate): pass.** Neves-Corvo, Santa Bárbara de Padrões, "the first signary (alphabetical sequence) known of the Paleohispanic scripts", 48 x 28 x 2 cm, 27 letters twice, the better hand and the teaching exercise, the Tartessian link, "The first 13 letters match letters of the 22-letter Phoenician alphabet"; Campo Branco; the baldão (from the mid-1960s in Castro Verde and Ourique, three quadras, at a table) and the viola campaniça played "apenas com o polegar", as quoted in the regions file; no date given, rightly.
