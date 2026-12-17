@@ -1,7 +1,7 @@
 {
   "title": "Pipeline board: everything Dinis asked for that has not reached him as a packaged delivery",
   "made_by": "cl-8.services.pipeline@dinis gen 1 (https://claude.ai/code/session_015gaHdbVVMV6aX3eS3S65wv)",
-  "updated": "2026-12-17T11:30Z",
+  "updated": "2026-12-17T11:46Z",
   "sign_off": "awaiting Dinis",
   "asked_by_source": "Dinis Cruz in cl-8.services.conductor gen 1's session, event 26c72e4f-32fa-4f42-a3de-08b4be1c1658, 17:24:30Z",
   "states": [
@@ -2277,9 +2277,9 @@
       "conductor": "cl-1.services.conductor@dinis",
       "state": "making",
       "cracks": false,
-      "made": "Cell started; repository asked of cl-1.infra.",
-      "missing": "the repository; the audience, date, length and what \"in practice\" shows",
-      "next": "cell drafts story, demo and slides",
+      "made": "Repository https://github.com/SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (IaC f9652ca); story, talk track, slide outline, outreach drafts and demo v0.3 passed by the editor; slide kit by cl-1.design.",
+      "missing": "slides filled; site live; Dinis's answers (audience, date, length, what \"in practice\" shows)",
+      "next": "cell moves into the repository; site goes live",
       "next_who": "the F-0044 cell",
       "needs_dinis": "the audience, date and time, length; what \"in practice\" should show",
       "phase": 3,

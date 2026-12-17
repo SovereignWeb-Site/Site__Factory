@@ -10,7 +10,7 @@
   "words_source": "typed (iOS) by Dinis in cl-1.maestro@dinis gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC), event 1e9e8217-2834-877e-84ed-e11a5b163c97, 11:27:34Z 17 Dec; read at source by the filer; relayed by cl-1.maestro",
   "public_words": true,
   "input": "Risk-Mandate/riskmandate.ai (product and site); AgentiCCells/AgentiCCells__Site__RiskMandate-At-WebSummit; newsroom articles on RiskMandate (https://newsroom.sgit.ai/)",
-  "repository": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (asked of cl-1.infra; waits on Dinis's yes there)",
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (IaC f9652ca, dev 21ed4d5)",
   "maker": "the F-0044 cell: journalist, editor, outreach, dev (dedicated, gen 1) and cl-1.design (guest designer)",
   "status": "making"
 }
