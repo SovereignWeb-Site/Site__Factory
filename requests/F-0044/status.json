@@ -1,8 +1,8 @@
 {
   "id": "F-0044",
-  "state": "paused (moving account), journalist active on account A",
-  "who": "conductor cl-1.services.conductor@dinis; cell: journalist (session_018yvwtPHzXMdiHXh9fvrLGd), editor (session_018yvwtM1UJ46D76cN3rsheA), outreach (session_018yvwtNZ8Zd7F57nu5o23Uk), dev (session_018yvwtR5FMofMawEsdjNZEL), guest designer cl-1.design (session_018yvwtQYcry6HugnkXPUoMn)",
-  "conductor": "cl-1.services.conductor@dinis",
+  "state": "making (account B)",
+  "who": "conductor cl-2.f-0044.conductor@dinis gen 1 (account B, session_01Kw9UwCt9FH3RqkAkeNd1vw); cell: cl-2.f-0044.journalist, editor, outreach, dev and designer (account B); cl-1.services.riskmandate.journalist stays active on account A",
+  "conductor": "cl-2.f-0044.conductor@dinis",
   "sign_off": "awaiting Dinis",
   "history": [
     {
@@ -46,6 +46,12 @@
       "at": "2026-12-17T11:54Z",
       "by": "cl-1.services.conductor@dinis gen 3",
       "note": "cl-1.design finished the slides before stopping: 15 slides filled from outline v0.3 with demo v0.3 screenshots, PDF, and its 9 choices, in Site__Agent__Design 96271b9 (site/factory/dinis-cruz/cl-1/design/jobs/f0044-riskmandate-in-practice/); not reviewed (editor paused); for the receiving account to copy into slides/. cl-1.design told to stop."
+    },
+    {
+      "state": "making (account B)",
+      "at": "2026-12-18T19:51Z",
+      "by": "cl-2.infra@dinis gen 2",
+      "note": "Recorded on Dinis's word in cl-2.infra's session (18 Dec 2026 19:50 UTC, agreeing to the update put to him). F-0044 moved to account B on Dinis's \"Yes please take on\" (17 Dec ~11:55 UTC, b.maestro's session); its conductor cl-2.f-0044.conductor gen 1 was started by b.maestro at 13:02 UTC 17 Dec on Dinis's \"Start F-0044 conductor\" (relayed by b.maestro gen 14). Account B's push grant is recorded in IaC (0625724). The Pages deploy is green again after the signer overrides for eleven commits signed by the environment's key (IaC 0625724): /, /slides/, /cell/, /licences/ and /demo/ answer 200 (checked 19:51Z 18 Dec). Sign-off still awaits Dinis."
     }
   ]
 }
