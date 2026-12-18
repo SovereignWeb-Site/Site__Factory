@@ -1,0 +1,2113 @@
+{
+ "day": "2026-12-18",
+ "how": "git clone --bare --shallow-since of each repository pushed that day; unique commits on any branch between 00:00Z and 23:59Z by committer date",
+ "repos": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "commits": 57,
+   "log": [
+    {
+     "commit": "bdf9604",
+     "at": "2026-12-18T00:05:34+00:00",
+     "subject": "health: start prompt for cl-8.health.drive-lab gen 1"
+    },
+    {
+     "commit": "fd854be",
+     "at": "2026-12-18T00:06:00+00:00",
+     "subject": "health: start cl-8.health.drive-lab gen 1"
+    },
+    {
+     "commit": "d4bf965",
+     "at": "2026-12-18T00:18:48+00:00",
+     "subject": "cl-4.services: now.md, 00:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "31ae183",
+     "at": "2026-12-18T00:53:54+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: T1 explained to Dinis"
+    },
+    {
+     "commit": "7f30798",
+     "at": "2026-12-18T00:56:31+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: T1 to infra at Dinis's word"
+    },
+    {
+     "commit": "0076cc4",
+     "at": "2026-12-18T00:57:22+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): T1 already closed on Site__Tool__CRM; status corrected"
+    },
+    {
+     "commit": "e5cb663",
+     "at": "2026-12-18T00:58:10+00:00",
+     "subject": "cl-8.crm.conductor (gen 8): now.md: security confirms T1 closed"
+    },
+    {
+     "commit": "020a81c",
+     "at": "2026-12-18T01:00:53+00:00",
+     "subject": "health: now.md 00:15Z, newsroom health articles read"
+    },
+    {
+     "commit": "ce7c033",
+     "at": "2026-12-18T01:06:10+00:00",
+     "subject": "health: start prompt for cl-8.health.graph gen 1"
+    },
+    {
+     "commit": "244d033",
+     "at": "2026-12-18T01:06:32+00:00",
+     "subject": "health: start cl-8.health.graph gen 1"
+    },
+    {
+     "commit": "d7e89fe",
+     "at": "2026-12-18T01:18:37+00:00",
+     "subject": "cl-4.services: now.md, 01:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "754579d",
+     "at": "2026-12-18T02:18:45+00:00",
+     "subject": "cl-4.services: now.md, 02:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "79c5da5",
+     "at": "2026-12-18T03:18:51+00:00",
+     "subject": "cl-4.services: now.md, 03:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "d682393",
+     "at": "2026-12-18T04:18:38+00:00",
+     "subject": "cl-4.services: now.md, 04:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "6f26e9a",
+     "at": "2026-12-18T05:08:49+00:00",
+     "subject": "cl-2.sovereignweb.dev: check-ins stopped; PRs wait on landing"
+    },
+    {
+     "commit": "a6e16cc",
+     "at": "2026-12-18T05:09:04+00:00",
+     "subject": "cl-2.sovereignweb.conductor: now.md, 05:09 UTC 18 Dec"
+    },
+    {
+     "commit": "ae17557",
+     "at": "2026-12-18T05:18:43+00:00",
+     "subject": "cl-4.services: now.md, 05:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "4f8c944",
+     "at": "2026-12-18T06:18:40+00:00",
+     "subject": "cl-4.services: now.md, 06:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "e14515c",
+     "at": "2026-12-18T07:18:50+00:00",
+     "subject": "cl-4.services: now.md, 07:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "c0bcfb2",
+     "at": "2026-12-18T08:18:39+00:00",
+     "subject": "cl-4.services: now.md, 08:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "9ce2a58",
+     "at": "2026-12-18T08:50:54+00:00",
+     "subject": "cl-2.sovereignweb.editor gen 1: check-ins stopped, PRs waiting on cl-1"
+    },
+    {
+     "commit": "f49e224",
+     "at": "2026-12-18T09:18:46+00:00",
+     "subject": "cl-4.services: now.md, 09:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "e45d85d",
+     "at": "2026-12-18T10:18:34+00:00",
+     "subject": "cl-4.services: now.md, 10:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "15cdf20",
+     "at": "2026-12-18T11:18:46+00:00",
+     "subject": "cl-4.services: now.md, 11:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "65faa2b",
+     "at": "2026-12-18T12:02:25+00:00",
+     "subject": "cl-2.sovereignweb.conductor: now.md, merge go-ahead to QA"
+    },
+    {
+     "commit": "91f34d3",
+     "at": "2026-12-18T12:06:14+00:00",
+     "subject": "cl-2 services: media provenance article routed to account C; rec-15 pilot"
+    },
+    {
+     "commit": "685cb4a",
+     "at": "2026-12-18T12:07:40+00:00",
+     "subject": "cl-2.sovereignweb.qa gen 1: #1 and #5 merged; #2 blocked by the permission check"
+    },
+    {
+     "commit": "7f3b688",
+     "at": "2026-12-18T12:07:53+00:00",
+     "subject": "cl-2.sovereignweb.conductor: now.md, two merged, #2 blocked by permission check"
+    },
+    {
+     "commit": "a37cfb8",
+     "at": "2026-12-18T12:08:41+00:00",
+     "subject": "cl-3.conductor gen 7: T-058 passed to c.productions"
+    },
+    {
+     "commit": "882f80a",
+     "at": "2026-12-18T12:10:12+00:00",
+     "subject": "cl-3.conductor gen 7: c.productions has T-058 (plan ca25f21)"
+    },
+    {
+     "commit": "7fe189c",
+     "at": "2026-12-18T12:11:16+00:00",
+     "subject": "cl-3.services.conductor gen 3: messages: Studio check fix passed to video gen 2"
+    },
+    {
+     "commit": "b83ded0",
+     "at": "2026-12-18T12:13:00+00:00",
+     "subject": "cl-2 services: provenance plan runs on account B; rec-14 signed"
+    },
+    {
+     "commit": "94a40ae",
+     "at": "2026-12-18T12:13:23+00:00",
+     "subject": "cl-3.services.conductor gen 3: messages: Studio tags fixed; read-key scan question"
+    },
+    {
+     "commit": "e743b81",
+     "at": "2026-12-18T12:14:50+00:00",
+     "subject": "cl-3.conductor gen 7: T-058 parked (account B runs it)"
+    },
+    {
+     "commit": "ecff44a",
+     "at": "2026-12-18T12:18:44+00:00",
+     "subject": "cl-4.services: now.md, 12:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "5a3a494",
+     "at": "2026-12-18T13:19:13+00:00",
+     "subject": "cl-4.services: now.md, 13:19 UTC 18 Dec wake and compaction"
+    },
+    {
+     "commit": "56ee1d7",
+     "at": "2026-12-18T14:18:40+00:00",
+     "subject": "cl-4.services: now.md, 14:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "5534b85",
+     "at": "2026-12-18T15:18:34+00:00",
+     "subject": "cl-4.services: now.md, 15:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "3f35a06",
+     "at": "2026-12-18T16:18:35+00:00",
+     "subject": "cl-4.services: now.md, 16:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "8e493b2",
+     "at": "2026-12-18T16:20:31+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: start prompt for omkneehealth.synthetic gen 1 (Dinis 16:19:23Z, event e0b1e84e)"
+    },
+    {
+     "commit": "c10e6d4",
+     "at": "2026-12-18T16:21:01+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: started omkneehealth.synthetic gen 1"
+    },
+    {
+     "commit": "8b6806c",
+     "at": "2026-12-18T16:22:04+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: start prompt for omkneehealth.mykneescore gen 2"
+    },
+    {
+     "commit": "4284408",
+     "at": "2026-12-18T16:22:26+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: started mykneescore gen 2"
+    },
+    {
+     "commit": "b22af87",
+     "at": "2026-12-18T16:25:38+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: keeper key swap; synthetic set up"
+    },
+    {
+     "commit": "4de30ce",
+     "at": "2026-12-18T16:27:07+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: keeper gen 2 up; gen 1 archived"
+    },
+    {
+     "commit": "c507325",
+     "at": "2026-12-18T16:34:48+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: synthetic first run passed"
+    },
+    {
+     "commit": "184cc35",
+     "at": "2026-12-18T16:43:24+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: v0.1.46 live"
+    },
+    {
+     "commit": "f7a2474",
+     "at": "2026-12-18T16:44:56+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: synthetic guide drafted and proposed"
+    },
+    {
+     "commit": "3ebe18f",
+     "at": "2026-12-18T17:08:48+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: v0.1.47 live with the user guide"
+    },
+    {
+     "commit": "3811ef8",
+     "at": "2026-12-18T17:18:41+00:00",
+     "subject": "cl-4.services: now.md, 17:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "e8cb645",
+     "at": "2026-12-18T17:23:32+00:00",
+     "subject": "cl-2 services: editor-4 gen 3 started for rec-16"
+    },
+    {
+     "commit": "99843da",
+     "at": "2026-12-18T17:25:22+00:00",
+     "subject": "cl-2 services: editor-4 gen 2 archived after key hand-over to gen 3"
+    },
+    {
+     "commit": "a00a61c",
+     "at": "2026-12-18T17:25:29+00:00",
+     "subject": "cl-2 services: editor-4 gen 2 cost at archive is 41.14 USD"
+    },
+    {
+     "commit": "11e1e86",
+     "at": "2026-12-18T17:42:34+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: v0.1.48 live (synthetic findings)"
+    },
+    {
+     "commit": "f90e988",
+     "at": "2026-12-18T18:17:39+00:00",
+     "subject": "cl-8.omkneehealth.conductor gen 1: v0.1.49 live"
+    },
+    {
+     "commit": "8357a0d",
+     "at": "2026-12-18T18:18:47+00:00",
+     "subject": "cl-4.services: now.md, 18:18 UTC 18 Dec wake"
+    },
+    {
+     "commit": "b520875",
+     "at": "2026-12-18T19:18:35+00:00",
+     "subject": "cl-4.services: now.md, 19:18 UTC 18 Dec wake"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commits": 52,
+   "log": [
+    {
+     "commit": "e9519bca",
+     "at": "2026-12-18T00:05:08+00:00",
+     "subject": "cl-8.maestro (gen 15): now.md: Drive experiments agent asked of health.conductor"
+    },
+    {
+     "commit": "619ef645",
+     "at": "2026-12-18T00:05:47+00:00",
+     "subject": "cl-8.maestro (gen 15): now.md: acemusic re-sign approved"
+    },
+    {
+     "commit": "5e94c21a",
+     "at": "2026-12-18T00:06:33+00:00",
+     "subject": "cl-8.maestro (gen 15): sessions.json: health.drive-lab gen 1"
+    },
+    {
+     "commit": "5e10f3bc",
+     "at": "2026-12-18T00:09:45+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 84, 00:11Z"
+    },
+    {
+     "commit": "32e6a40f",
+     "at": "2026-12-18T00:12:37+00:00",
+     "subject": "cl-8.maestro (gen 15): start prompt for infra.devops gen 1"
+    },
+    {
+     "commit": "02c551a4",
+     "at": "2026-12-18T00:12:56+00:00",
+     "subject": "cl-8.maestro (gen 15): infra.devops gen 1 started"
+    },
+    {
+     "commit": "07b30177",
+     "at": "2026-12-18T00:20:28+00:00",
+     "subject": "cl-8.maestro (gen 15): key-register: ACE Music vault abr1nvbi"
+    },
+    {
+     "commit": "45b31be5",
+     "at": "2026-12-18T00:26:01+00:00",
+     "subject": "cl-8.maestro (gen 15): restart.md: trailer must match the key's agent name"
+    },
+    {
+     "commit": "5ee6cf9e",
+     "at": "2026-12-18T00:52:12+00:00",
+     "subject": "cl-8.maestro (gen 15): outbox to b.maestro: CRM-ChatGPT signing rules"
+    },
+    {
+     "commit": "e4daf25c",
+     "at": "2026-12-18T00:53:02+00:00",
+     "subject": "cl-8.maestro (gen 15): ChatGPT unsigned allowance asked of infra"
+    },
+    {
+     "commit": "89bf86e9",
+     "at": "2026-12-18T01:06:59+00:00",
+     "subject": "cl-8.maestro (gen 15): sessions.json: health.graph gen 1"
+    },
+    {
+     "commit": "da75695a",
+     "at": "2026-12-18T01:10:02+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 85, 01:11Z"
+    },
+    {
+     "commit": "4116413a",
+     "at": "2026-12-18T01:10:16+00:00",
+     "subject": "messages: router 01:09, CRM-ChatGPT signing noted"
+    },
+    {
+     "commit": "ad891f15",
+     "at": "2026-12-18T02:09:53+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 86, 02:11Z"
+    },
+    {
+     "commit": "9768f147",
+     "at": "2026-12-18T03:09:05+00:00",
+     "subject": "account-c: gen 13 compaction noted (03:08 UTC 18 Dec)"
+    },
+    {
+     "commit": "9802d13f",
+     "at": "2026-12-18T03:09:54+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 87, 03:11Z"
+    },
+    {
+     "commit": "84ef5657",
+     "at": "2026-12-18T04:09:46+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 88, 04:11Z"
+    },
+    {
+     "commit": "07d4f2ad",
+     "at": "2026-12-18T05:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 89, 05:11Z"
+    },
+    {
+     "commit": "b33f427e",
+     "at": "2026-12-18T05:51:45+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "ebc01cc4",
+     "at": "2026-12-18T06:09:45+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 90, 06:11Z"
+    },
+    {
+     "commit": "de3f5ad9",
+     "at": "2026-12-18T07:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 91, 07:11Z"
+    },
+    {
+     "commit": "f5b0ba35",
+     "at": "2026-12-18T07:09:59+00:00",
+     "subject": "messages: router 07:09"
+    },
+    {
+     "commit": "26e49cc6",
+     "at": "2026-12-18T08:09:43+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 92, 08:11Z"
+    },
+    {
+     "commit": "8e1b466c",
+     "at": "2026-12-18T09:09:43+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 93, 09:11Z"
+    },
+    {
+     "commit": "8ee2db52",
+     "at": "2026-12-18T10:09:51+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 94, 10:11Z"
+    },
+    {
+     "commit": "a5056ec6",
+     "at": "2026-12-18T10:09:59+00:00",
+     "subject": "messages: router 10:09"
+    },
+    {
+     "commit": "6d480669",
+     "at": "2026-12-18T10:39:12+00:00",
+     "subject": "observatory: daily delta run, 5 file(s)"
+    },
+    {
+     "commit": "daac5128",
+     "at": "2026-12-18T11:09:48+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 95, 11:11Z"
+    },
+    {
+     "commit": "81eae693",
+     "at": "2026-12-18T12:01:58+00:00",
+     "subject": "messages: Dinis: merge sovereignweb PRs on B"
+    },
+    {
+     "commit": "63d7ddaa",
+     "at": "2026-12-18T12:02:07+00:00",
+     "subject": "messages: Dinis: merge here in account B"
+    },
+    {
+     "commit": "a3a4d45d",
+     "at": "2026-12-18T12:06:28+00:00",
+     "subject": "outbox: five identities plan to cl-3.maestro for c.productions"
+    },
+    {
+     "commit": "50287c70",
+     "at": "2026-12-18T12:07:59+00:00",
+     "subject": "messages: sovereignweb 2 of 5 merged, QA blocked"
+    },
+    {
+     "commit": "5eb4ed4b",
+     "at": "2026-12-18T12:09:24+00:00",
+     "subject": "account-c: T-058 five identities plan relayed to cl-3.conductor for c.productions"
+    },
+    {
+     "commit": "c4df0b04",
+     "at": "2026-12-18T12:10:04+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 96, 12:11Z"
+    },
+    {
+     "commit": "d5c61564",
+     "at": "2026-12-18T12:10:38+00:00",
+     "subject": "account-c: T-058 reached c.productions gen 4"
+    },
+    {
+     "commit": "9e346eef",
+     "at": "2026-12-18T12:11:46+00:00",
+     "subject": "account-c: T-058 plan in Studio; Studio check failure passed to services"
+    },
+    {
+     "commit": "87af028b",
+     "at": "2026-12-18T12:13:13+00:00",
+     "subject": "outbox: account C provenance note marked information only"
+    },
+    {
+     "commit": "257b0812",
+     "at": "2026-12-18T12:14:16+00:00",
+     "subject": "account-c: Studio check status from services"
+    },
+    {
+     "commit": "d2c536ad",
+     "at": "2026-12-18T12:15:30+00:00",
+     "subject": "account-c: T-058 information only (account B runs it)"
+    },
+    {
+     "commit": "34c08ca3",
+     "at": "2026-12-18T13:09:50+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 97, 13:11Z"
+    },
+    {
+     "commit": "161b5a85",
+     "at": "2026-12-18T13:17:25+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "e268d5cc",
+     "at": "2026-12-18T14:10:09+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 98, 14:12Z"
+    },
+    {
+     "commit": "462bccc3",
+     "at": "2026-12-18T14:10:20+00:00",
+     "subject": "messages: router 14:09"
+    },
+    {
+     "commit": "d8d1d74c",
+     "at": "2026-12-18T15:09:55+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 99, 15:11Z"
+    },
+    {
+     "commit": "b8fe5de2",
+     "at": "2026-12-18T15:10:05+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 99 correction, 15:14Z"
+    },
+    {
+     "commit": "2fae239f",
+     "at": "2026-12-18T16:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 100, 16:11Z"
+    },
+    {
+     "commit": "a7b848f9",
+     "at": "2026-12-18T17:09:54+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 101, 17:11Z"
+    },
+    {
+     "commit": "6c2c9938",
+     "at": "2026-12-18T18:10:02+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 102, 18:11Z"
+    },
+    {
+     "commit": "97e6ccd2",
+     "at": "2026-12-18T18:10:12+00:00",
+     "subject": "messages: router 18:09"
+    },
+    {
+     "commit": "5238693f",
+     "at": "2026-12-18T18:21:24+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "d1b147d9",
+     "at": "2026-12-18T19:10:01+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 103, 19:12Z"
+    },
+    {
+     "commit": "8b6ede68",
+     "at": "2026-12-18T19:20:40+00:00",
+     "subject": "cl-2.router@dinis (gen 1): feedback.b schedule request noted, 19:22Z"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM-ChatGPT",
+   "commits": 51,
+   "log": [
+    {
+     "commit": "44581db",
+     "at": "2026-12-18T00:37:48+00:00",
+     "subject": "t-0004 | Keep oversized next steps beside their focus targets on copies"
+    },
+    {
+     "commit": "ce4852c",
+     "at": "2026-12-18T00:37:54+00:00",
+     "subject": "t-0004 | Estimate synthetic button line counts with Pango"
+    },
+    {
+     "commit": "fc93185",
+     "at": "2026-12-18T00:37:59+00:00",
+     "subject": "t-0004 | Compare numbered choices and grouped focus under short viewport constraints"
+    },
+    {
+     "commit": "49d65b4",
+     "at": "2026-12-18T00:38:05+00:00",
+     "subject": "t-0004 | Verify the task tool refuses synthetic markers"
+    },
+    {
+     "commit": "ef9b117",
+     "at": "2026-12-18T00:38:11+00:00",
+     "subject": "t-0004 | Generate offline long-word viewers"
+    },
+    {
+     "commit": "e2c48a2",
+     "at": "2026-12-18T00:38:15+00:00",
+     "subject": "t-0004 | Exercise controlled height branches, refresh and focus"
+    },
+    {
+     "commit": "e404ee4",
+     "at": "2026-12-18T00:38:19+00:00",
+     "subject": "t-0004 | Add a Chromium check for actual return-button geometry"
+    },
+    {
+     "commit": "4ca54aa",
+     "at": "2026-12-18T00:38:34+00:00",
+     "subject": "t-0004 | Separate short-screen estimates from native browser verification"
+    },
+    {
+     "commit": "2a3c218",
+     "at": "2026-12-18T02:38:55+00:00",
+     "subject": "t-0004 | Compare failed task reads and recovery on Team and both combined viewers"
+    },
+    {
+     "commit": "3a2897b",
+     "at": "2026-12-18T02:39:13+00:00",
+     "subject": "t-0004 | Track draft identity and stale controls across two drawer resizes"
+    },
+    {
+     "commit": "2ca41d8",
+     "at": "2026-12-18T02:39:18+00:00",
+     "subject": "t-0004 | Generate an offline mixed-length draft exercise"
+    },
+    {
+     "commit": "e3ca3df",
+     "at": "2026-12-18T02:39:27+00:00",
+     "subject": "t-0004 | Check native Tab order, return focus and overflow on resize"
+    },
+    {
+     "commit": "6546055",
+     "at": "2026-12-18T02:40:14+00:00",
+     "subject": "t-0004 | Document read recovery, mixed draft results and native keyboard checks"
+    },
+    {
+     "commit": "941d4f5",
+     "at": "2026-12-18T04:40:02+00:00",
+     "subject": "t-0004 | Limit long JSON copies to the fixed drawer content box in the study"
+    },
+    {
+     "commit": "92b5dd4",
+     "at": "2026-12-18T04:40:06+00:00",
+     "subject": "t-0004 | Rebuild the pinned height experiment and read checks on copies"
+    },
+    {
+     "commit": "42672f7",
+     "at": "2026-12-18T04:40:11+00:00",
+     "subject": "t-0004 | Test height-only observer requests and stale callback disposal"
+    },
+    {
+     "commit": "95316c0",
+     "at": "2026-12-18T04:40:15+00:00",
+     "subject": "t-0004 | Track the same text offset and visible outline at fixed width"
+    },
+    {
+     "commit": "4deed39",
+     "at": "2026-12-18T04:40:54+00:00",
+     "subject": "t-0004 | Record height limits, fixed-width check and remaining browser work"
+    },
+    {
+     "commit": "5ac0055",
+     "at": "2026-12-18T06:30:16+00:00",
+     "subject": "t-0004 | Study keeping a focused draft at End through height changes"
+    },
+    {
+     "commit": "cfb13de",
+     "at": "2026-12-18T06:30:22+00:00",
+     "subject": "t-0004 | Build the disposable comparison from pinned viewers and synthetic fixtures"
+    },
+    {
+     "commit": "e38e8bf",
+     "at": "2026-12-18T06:30:28+00:00",
+     "subject": "t-0004 | Replay measured drawer sizes with middle and end positions and expired controls"
+    },
+    {
+     "commit": "7f01948",
+     "at": "2026-12-18T06:30:33+00:00",
+     "subject": "t-0004 | Measure the last field separately from the closing brace in Chromium"
+    },
+    {
+     "commit": "a5035a5",
+     "at": "2026-12-18T06:31:16+00:00",
+     "subject": "t-0004 | Record end-of-draft results and the remaining native keyboard check"
+    },
+    {
+     "commit": "670eb1c",
+     "at": "2026-12-18T08:33:41+00:00",
+     "subject": "t-0004 | Observe direct draft focus when only the surrounding drawer shrinks on copies"
+    },
+    {
+     "commit": "0427481",
+     "at": "2026-12-18T08:33:48+00:00",
+     "subject": "t-0004 | Exercise separate drawer and copy observers on pinned synthetic viewers"
+    },
+    {
+     "commit": "cb2b813",
+     "at": "2026-12-18T08:33:53+00:00",
+     "subject": "t-0004 | Test first overflow, deliberate End and stale controls through both focus paths"
+    },
+    {
+     "commit": "a221f7a",
+     "at": "2026-12-18T08:33:58+00:00",
+     "subject": "t-0004 | Measure the task path and outline before a key can restore visibility"
+    },
+    {
+     "commit": "953d432",
+     "at": "2026-12-18T08:34:24+00:00",
+     "subject": "t-0004 | Reconcile the author field review and document first overflow and direct focus tests"
+    },
+    {
+     "commit": "90ab085",
+     "at": "2026-12-18T10:38:43+00:00",
+     "subject": "t-0004 | Study keeping only the focused draft action visible on resize"
+    },
+    {
+     "commit": "59207be",
+     "at": "2026-12-18T10:38:49+00:00",
+     "subject": "t-0004 | Trace focus, blur and deferred observers on disposable viewers"
+    },
+    {
+     "commit": "cc9bf19",
+     "at": "2026-12-18T10:38:54+00:00",
+     "subject": "t-0004 | Check copy and action cleanup across resize, refocus and stale refresh"
+    },
+    {
+     "commit": "7b28745",
+     "at": "2026-12-18T10:38:58+00:00",
+     "subject": "t-0004 | Measure adjacent actions without triggering speech, replay or export"
+    },
+    {
+     "commit": "01b3853",
+     "at": "2026-12-18T10:39:21+00:00",
+     "subject": "t-0004 | Reconcile direct focus results and document adjacent action tests"
+    },
+    {
+     "commit": "0bcdc38",
+     "at": "2026-12-18T12:38:15+00:00",
+     "subject": "t-0004 | Study returning to End after the drawer narrows without moving an unfocused copy"
+    },
+    {
+     "commit": "d654a60",
+     "at": "2026-12-18T12:38:20+00:00",
+     "subject": "t-0004 | Build pinned width tests on disposable standalone and linked copies"
+    },
+    {
+     "commit": "a952e11",
+     "at": "2026-12-18T12:38:24+00:00",
+     "subject": "t-0004 | Replay measured offsets with refocus, manual movement and expired proposals"
+    },
+    {
+     "commit": "43a22fa",
+     "at": "2026-12-18T12:38:29+00:00",
+     "subject": "t-0004 | Check action rows, author visibility and outline through Shift+Tab"
+    },
+    {
+     "commit": "e936074",
+     "at": "2026-12-18T12:38:59+00:00",
+     "subject": "t-0004 | Record measured inputs, narrowing risk and independent author checks"
+    },
+    {
+     "commit": "19ea75c",
+     "at": "2026-12-18T14:34:09+00:00",
+     "subject": "t-0004 | Bind review to either original flat task path"
+    },
+    {
+     "commit": "35a0637",
+     "at": "2026-12-18T14:34:14+00:00",
+     "subject": "t-0004 | Model identical records moving between task folders on retry"
+    },
+    {
+     "commit": "037b39b",
+     "at": "2026-12-18T14:34:20+00:00",
+     "subject": "t-0004 | Check exact focus, incomplete reads and stale proposals across viewer builds"
+    },
+    {
+     "commit": "68eaf6e",
+     "at": "2026-12-18T14:34:57+00:00",
+     "subject": "t-0004 | Exercise keyboard retry and visible source paths on linked and standalone copies"
+    },
+    {
+     "commit": "cd220ed",
+     "at": "2026-12-18T14:35:43+00:00",
+     "subject": "t-0004 | Record retry results and retire the unsupported scroll correction"
+    },
+    {
+     "commit": "c462a0b",
+     "at": "2026-12-18T16:30:59+00:00",
+     "subject": "t-0004 | Capture a synthetic recovery read and delay its completion"
+    },
+    {
+     "commit": "8a54270",
+     "at": "2026-12-18T16:31:06+00:00",
+     "subject": "t-0004 | Verify navigation isolates newer selections and drafts from late reads"
+    },
+    {
+     "commit": "2b001dc",
+     "at": "2026-12-18T16:31:12+00:00",
+     "subject": "t-0004 | Check keyboard focus and source notices after delayed recovery"
+    },
+    {
+     "commit": "907cc94",
+     "at": "2026-12-18T16:32:06+00:00",
+     "subject": "t-0004 | Document overlapping retries, two controls and keyboard follow-up"
+    },
+    {
+     "commit": "96bce23",
+     "at": "2026-12-18T18:36:58+00:00",
+     "subject": "t-0004 | Test retaining the active navigation destination on disposable exports"
+    },
+    {
+     "commit": "6eb6cf1",
+     "at": "2026-12-18T18:37:03+00:00",
+     "subject": "t-0004 | Compare delayed refresh focus across six viewer configurations"
+    },
+    {
+     "commit": "483787c",
+     "at": "2026-12-18T18:37:08+00:00",
+     "subject": "t-0004 | Measure keyboard focus and visibility through a menu rebuild"
+    },
+    {
+     "commit": "cd465cc",
+     "at": "2026-12-18T18:37:38+00:00",
+     "subject": "t-0004 | Record menu focus results and request independent keyboard verification"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Health",
+   "commits": 30,
+   "log": [
+    {
+     "commit": "f29a680",
+     "at": "2026-12-18T00:06:22+00:00",
+     "subject": "cl-8.health.drive-lab: publish my public key"
+    },
+    {
+     "commit": "96a15c2",
+     "at": "2026-12-18T00:07:55+00:00",
+     "subject": "cl-8.health.drive-lab: area, reading summary and index entry"
+    },
+    {
+     "commit": "b731e05",
+     "at": "2026-12-18T00:08:23+00:00",
+     "subject": "cl-8.health.drive-lab: cell membership recorded"
+    },
+    {
+     "commit": "6162e93",
+     "at": "2026-12-18T01:04:57+00:00",
+     "subject": "cl-8.mykneescore-fork: personas in review (b4abee6)"
+    },
+    {
+     "commit": "c01b4ec",
+     "at": "2026-12-18T01:04:58+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Health into dev"
+    },
+    {
+     "commit": "a7aa970",
+     "at": "2026-12-18T01:06:57+00:00",
+     "subject": "cl-8.health.graph: publish my key"
+    },
+    {
+     "commit": "3188c3f",
+     "at": "2026-12-18T01:08:21+00:00",
+     "subject": "cl-8.health.graph: area written and listed"
+    },
+    {
+     "commit": "adde00a",
+     "at": "2026-12-18T01:10:09+00:00",
+     "subject": "cl-8.health.graph: Phase 0 debrief"
+    },
+    {
+     "commit": "a804e6e",
+     "at": "2026-12-18T01:10:38+00:00",
+     "subject": "cl-8.health.graph: cell membership recorded"
+    },
+    {
+     "commit": "2aa784d",
+     "at": "2026-12-18T01:11:10+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SovereignWebsite/Site__Agent__Health into dev"
+    },
+    {
+     "commit": "145cc52",
+     "at": "2026-12-18T01:11:10+00:00",
+     "subject": "cl-8.mykneescore-fork: personas live (46241a3)"
+    },
+    {
+     "commit": "93a3b9c",
+     "at": "2026-12-18T01:11:28+00:00",
+     "subject": "cl-8.mykneescore-fork: security pass on personas (96d4092)"
+    },
+    {
+     "commit": "4400fe8",
+     "at": "2026-12-18T01:14:21+00:00",
+     "subject": "cl-8.mykneescore-fork: personas fully reviewed (security 65fce8e)"
+    },
+    {
+     "commit": "8955574",
+     "at": "2026-12-18T16:21:35+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 1: hand-over to gen 2 at 572k context; synthetic sibling noted"
+    },
+    {
+     "commit": "8c48c12",
+     "at": "2026-12-18T16:23:54+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore: key swap, gen 1 to gen 2 (gen 2 signing sha256:74b2d431b4130aff in place; gen 1 key retired)"
+    },
+    {
+     "commit": "d89716c",
+     "at": "2026-12-18T16:25:06+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: area updated (agent.json generations, setup.json, role.md, now.md, restart.md, jml.json mover)"
+    },
+    {
+     "commit": "fa35a7f",
+     "at": "2026-12-18T16:26:28+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: key swap recorded (8c48c12, 2e1d402), onboarding done"
+    },
+    {
+     "commit": "2ccefa1",
+     "at": "2026-12-18T16:26:39+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: times corrected from date -u (16:25Z, 16:26Z)"
+    },
+    {
+     "commit": "d31db3b",
+     "at": "2026-12-18T16:27:09+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: next release is v0.1.46 (v0.1.45 was the key swap)"
+    },
+    {
+     "commit": "bd318b0",
+     "at": "2026-12-18T16:30:32+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: v0.1.46 ranges in review"
+    },
+    {
+     "commit": "88c3593",
+     "at": "2026-12-18T16:34:50+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: code review passed v0.1.46; synthetic findings SY-1, SY-2 noted"
+    },
+    {
+     "commit": "767c647",
+     "at": "2026-12-18T16:43:12+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: v0.1.46 merged and live (b32800a)"
+    },
+    {
+     "commit": "9a3fb9e",
+     "at": "2026-12-18T16:47:56+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: v0.1.47 guide in review; SY-3 noted"
+    },
+    {
+     "commit": "802085f",
+     "at": "2026-12-18T17:08:32+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: v0.1.47 merged and live (ad7f4f0)"
+    },
+    {
+     "commit": "440b667",
+     "at": "2026-12-18T17:08:53+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: security record for e67646e..2a18e3d is fb69aea"
+    },
+    {
+     "commit": "816161f",
+     "at": "2026-12-18T17:26:55+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: v0.1.48 in review (SY-2, SY-3 fixed; SY-1 kept)"
+    },
+    {
+     "commit": "24eb078",
+     "at": "2026-12-18T17:42:19+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: v0.1.48 merged and live (7431046)"
+    },
+    {
+     "commit": "810c62c",
+     "at": "2026-12-18T17:50:50+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: v0.1.49 in review"
+    },
+    {
+     "commit": "f70fb83",
+     "at": "2026-12-18T17:57:26+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: v0.1.49 ranges updated (40a0a04, fc18841)"
+    },
+    {
+     "commit": "425a733",
+     "at": "2026-12-18T18:17:24+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore gen 2: v0.1.49 merged and live (3dc20f2)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Factory",
+   "commits": 20,
+   "log": [
+    {
+     "commit": "97ac5e4",
+     "at": "2026-12-18T00:08:08+00:00",
+     "subject": "cl-8.infra gen 8: acemusic signer overrides prepared (IaC 5bf7d7d), merge waits on Dinis's explicit yes"
+    },
+    {
+     "commit": "68b758d",
+     "at": "2026-12-18T00:09:28+00:00",
+     "subject": "cl-8.infra gen 8: IaC PR #22 merged at Dinis's word; acemusic signer overrides on dev"
+    },
+    {
+     "commit": "96b164e",
+     "at": "2026-12-18T00:11:39+00:00",
+     "subject": "cl-8.infra gen 8: acemusic sites green after PR #22"
+    },
+    {
+     "commit": "adeca5e",
+     "at": "2026-12-18T00:12:57+00:00",
+     "subject": "cl-8.infra gen 8: note cl-8.infra.devops starting; seed and override questions come here"
+    },
+    {
+     "commit": "09ba48a",
+     "at": "2026-12-18T00:13:36+00:00",
+     "subject": "cl-8.infra.devops gen 1: publish my key"
+    },
+    {
+     "commit": "918a039",
+     "at": "2026-12-18T00:25:26+00:00",
+     "subject": "cl-8.infra.devops gen 1: area set up and first failed-runs review"
+    },
+    {
+     "commit": "8844acf",
+     "at": "2026-12-18T00:26:03+00:00",
+     "subject": "cl-8.infra gen 8: answered cl-8.infra.devops on range and policy-paths failures"
+    },
+    {
+     "commit": "6474711",
+     "at": "2026-12-18T00:26:06+00:00",
+     "subject": "cl-8.infra.devops gen 1: report notes infra's causes outside the sample"
+    },
+    {
+     "commit": "e54ae52",
+     "at": "2026-12-18T00:32:25+00:00",
+     "subject": "cl-8.infra.devops gen 1: why the failures have not been fixed, and three proposals"
+    },
+    {
+     "commit": "338e647",
+     "at": "2026-12-18T00:33:09+00:00",
+     "subject": "cl-8.infra.devops gen 1: Maestro and Dev fixes verified; infra's answers recorded"
+    },
+    {
+     "commit": "a9fc56c",
+     "at": "2026-12-18T00:33:57+00:00",
+     "subject": "cl-8.infra gen 8: check.sh signer step in all site seeds prepared (IaC 3683ea4)"
+    },
+    {
+     "commit": "80060d8",
+     "at": "2026-12-18T00:34:04+00:00",
+     "subject": "cl-8.infra.devops gen 1: infra's check.sh change and finding recorded"
+    },
+    {
+     "commit": "0177ae4",
+     "at": "2026-12-18T00:34:28+00:00",
+     "subject": "cl-8.infra gen 8: CRM-ChatGPT refused commits are unsigned; no override without Dinis's choice B"
+    },
+    {
+     "commit": "4e40b8d",
+     "at": "2026-12-18T00:34:34+00:00",
+     "subject": "cl-8.infra.devops gen 1: CRM-ChatGPT refused commits are unsigned (infra's check)"
+    },
+    {
+     "commit": "d192d54",
+     "at": "2026-12-18T00:51:10+00:00",
+     "subject": "cl-8.infra gen 8: PR #23 merged (CRM-ChatGPT overrides, Dinis's option 1); hand-over at 600k (restart.md for gen 9)"
+    },
+    {
+     "commit": "78ab326",
+     "at": "2026-12-18T00:51:34+00:00",
+     "subject": "cl-8.infra.devops gen 1: CRM-ChatGPT override merged, new unsigned commits still refused"
+    },
+    {
+     "commit": "32847b4",
+     "at": "2026-12-18T00:51:38+00:00",
+     "subject": "cl-8.infra gen 8: recycle held while Dinis works in this session (maestro, CLAUDE.md rule)"
+    },
+    {
+     "commit": "1302684",
+     "at": "2026-12-18T00:51:49+00:00",
+     "subject": "cl-8.infra gen 8: more unsigned CRM-ChatGPT commits after the ten; Dinis's call"
+    },
+    {
+     "commit": "01d2af5",
+     "at": "2026-12-18T00:53:22+00:00",
+     "subject": "cl-8.infra gen 8: ChatGPT unsigned allowance is a check change; asked Dinis"
+    },
+    {
+     "commit": "e0ee1e0",
+     "at": "2026-12-18T00:56:57+00:00",
+     "subject": "cl-8.infra gen 8: T1 checked, already reverted on Site__Tool__CRM dev; answered crm.conductor"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Health__MyKneeScore",
+   "commits": 20,
+   "log": [
+    {
+     "commit": "4eb2ff2",
+     "at": "2026-12-18T16:22:04+00:00",
+     "subject": "Publish the key of cl-8.omkneehealth.synthetic@dinis (the synthetic user of My Knee Score), for the keeper to land"
+    },
+    {
+     "commit": "2e1d402",
+     "at": "2026-12-18T16:23:57+00:00",
+     "subject": "cl-8.omkneehealth.mykneescore: key swap, gen 1 to gen 2 (gen 2 signing sha256:74b2d431b4130aff in place; gen 1 key retired)"
+    },
+    {
+     "commit": "60cc228",
+     "at": "2026-12-18T16:26:45+00:00",
+     "subject": "profile.mjs: the Save answers comment sits above writeProfile (cl-8.programme.dev nit); HANDOVER names the keeper's gen 2"
+    },
+    {
+     "commit": "1612fda",
+     "at": "2026-12-18T16:30:13+00:00",
+     "subject": "Change control for v0.1.45 (key swap, gen 1 to gen 2) and v0.1.46 (synthetic user's key, profile.mjs comment, HANDOVER gen 2): article 2026-12-18-keys.html, listed in the index"
+    },
+    {
+     "commit": "87c5830",
+     "at": "2026-12-18T16:38:35+00:00",
+     "subject": "Merge cl-8.omkneehealth.synthetic/key 4eb2ff2: publish the public key of cl-8.omkneehealth.synthetic@dinis (cl-8.programme.dev gen 3 pass, Site__Agent__Dev reviews/Site__Health__MyKneeScore/keys-v0.1.46-1612fda.md; cl-8.security pre-licence attestation, Site__Agent__Security a6163ed, 8dd884d-4eb2ff2)"
+    },
+    {
+     "commit": "b32800a",
+     "at": "2026-12-18T16:38:36+00:00",
+     "subject": "Merge profile-comment 1612fda: the Save answers comment above writeProfile, HANDOVER names gen 2, change control for v0.1.45 and v0.1.46 (cl-8.programme.dev gen 3 pass, Site__Agent__Dev reviews/Site__Health__MyKneeScore/keys-v0.1.46-1612fda.md; cl-8.security pre-licence attestation, Site__Agent__Security a6163ed, 2e1d402-1612fda)"
+    },
+    {
+     "commit": "3e4ddce",
+     "at": "2026-12-18T16:45:16+00:00",
+     "subject": "How to use My Knee Score: a user guide with screenshots, proposed by the synthetic user (path, sitemap and links are the keeper's choice)"
+    },
+    {
+     "commit": "e67646e",
+     "at": "2026-12-18T16:47:30+00:00",
+     "subject": "How to use: linked first in the footer line of every public page, in the sitemap, What this page sent in the guide's footer; HANDOVER section 1; change control for v0.1.47 (article 2026-12-18-guide.html)"
+    },
+    {
+     "commit": "2a18e3d",
+     "at": "2026-12-18T16:50:44+00:00",
+     "subject": "how-to-use.html: Page updated 18 December 2026, not the date copied from terms.html (review UG-R1)"
+    },
+    {
+     "commit": "ad7f4f0",
+     "at": "2026-12-18T17:03:29+00:00",
+     "subject": "Merge guide-links 2a18e3d: How to use in every public footer, sitemap, What this page sent in the guide, footer date (UG-R1), HANDOVER, change control for v0.1.47 (cl-8.programme.dev gen 3 pass, Site__Agent__Dev reviews/Site__Health__MyKneeScore/guide-v0.1.47-e67646e.md and its UG-R1 close; cl-8.security pre-licence attestations, Site__Agent__Security 8edf09e 3e4ddce-e67646e and e67646e-2a18e3d.json)"
+    },
+    {
+     "commit": "a331d29",
+     "at": "2026-12-18T17:03:29+00:00",
+     "subject": "Merge cl-8.omkneehealth.synthetic/user-guide 3e4ddce: How to use My Knee Score, a guide with 18 screenshots by the synthetic user (cl-8.programme.dev gen 3 pass, Site__Agent__Dev reviews/Site__Health__MyKneeScore/guide-v0.1.47-e67646e.md; cl-8.security pre-licence attestation, Site__Agent__Security 8edf09e, b32800a-3e4ddce)"
+    },
+    {
+     "commit": "7417c2c",
+     "at": "2026-12-18T17:26:38+00:00",
+     "subject": "Synthetic user's findings: no question count or progress on the step before the questions (SY-2); the home page's last saved score redrawn after a save, from the list already read (SY-3); two browser tests; SY-1 kept (no CSP change); change control for v0.1.48"
+    },
+    {
+     "commit": "80ee329",
+     "at": "2026-12-18T17:29:43+00:00",
+     "subject": "v0.1.48 article: the last saved score names the newest result by test date, not always the one just saved (review GP-R1)"
+    },
+    {
+     "commit": "7431046",
+     "at": "2026-12-18T17:37:17+00:00",
+     "subject": "Merge gate-progress 80ee329: synthetic user's findings, no question count on the Drive step (SY-2), last saved score redrawn after a save (SY-3), SY-1 kept; change control for v0.1.48 (cl-8.programme.dev gen 3 pass, Site__Agent__Dev reviews/Site__Health__MyKneeScore/gate-progress-v0.1.48-7417c2c.md and GP-R1 close on 7417c2c..80ee329; cl-8.security pre-licence attestations, Site__Agent__Security 307029f ad7f4f0-7417c2c.json and 7417c2c-80ee329.json)"
+    },
+    {
+     "commit": "e805d0e",
+     "at": "2026-12-18T17:47:34+00:00",
+     "subject": "How to use My Knee Score: refresh two screenshots after v0.1.48 (the Drive step without a question count, SY-2; the home page naming the result just saved, SY-3)"
+    },
+    {
+     "commit": "40a0a04",
+     "at": "2026-12-18T17:54:29+00:00",
+     "subject": "How to use My Knee Score: all signed-in screenshots from one run, so their dates agree (review note on guide-refresh)"
+    },
+    {
+     "commit": "fc18841",
+     "at": "2026-12-18T17:57:10+00:00",
+     "subject": "Change control for v0.1.49: the synthetic user's rerun and two refreshed guide pictures, in the findings article"
+    },
+    {
+     "commit": "1c7a862",
+     "at": "2026-12-18T18:00:09+00:00",
+     "subject": "v0.1.49 article heading: six guide pictures, as the text says (review nit)"
+    },
+    {
+     "commit": "3dc20f2",
+     "at": "2026-12-18T18:11:58+00:00",
+     "subject": "Merge guide-refresh-note 1c7a862: change control for v0.1.49 in the findings article (cl-8.programme.dev gen 3 pass on 40a0a04..1c7a862; cl-8.security pre-licence attestation, Site__Agent__Security 40a0a04-1c7a862.json)"
+    },
+    {
+     "commit": "27355ff",
+     "at": "2026-12-18T18:11:58+00:00",
+     "subject": "Merge cl-8.omkneehealth.synthetic/guide-refresh 40a0a04: six guide screenshots from one run after v0.1.48 (cl-8.programme.dev gen 3 pass, Site__Agent__Dev reviews/Site__Health__MyKneeScore/guide-refresh-v0.1.49-0f27c20.md and its follow-ups; cl-8.security pre-licence attestation, Site__Agent__Security 6ac8a6d 7431046-40a0a04.json)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Acemusic",
+   "commits": 15,
+   "log": [
+    {
+     "commit": "dc407a0",
+     "at": "2026-12-18T00:07:09+00:00",
+     "subject": "cl-8.acemusic: log the force-push result and the override request to infra"
+    },
+    {
+     "commit": "5e3d758",
+     "at": "2026-12-18T00:09:39+00:00",
+     "subject": "cl-8.acemusic: log the signer overrides merged by infra"
+    },
+    {
+     "commit": "47902c7",
+     "at": "2026-12-18T00:11:31+00:00",
+     "subject": "cl-8.acemusic: signer block cleared, all three repositories deploy"
+    },
+    {
+     "commit": "c8bd0e5",
+     "at": "2026-12-18T00:20:11+00:00",
+     "subject": "cl-8.acemusic: Creator plan, all four songs downloaded into vault abr1nvbi, key sealed to the maestro"
+    },
+    {
+     "commit": "9038bfb",
+     "at": "2026-12-18T00:29:36+00:00",
+     "subject": "cl-8.acemusic: vault public, rock versions made and downloaded, spend logged"
+    },
+    {
+     "commit": "920b7ad",
+     "at": "2026-12-18T00:32:10+00:00",
+     "subject": "cl-8.acemusic: short Rondo render logged, Dinis's pick recorded"
+    },
+    {
+     "commit": "17a73ab",
+     "at": "2026-12-18T00:32:59+00:00",
+     "subject": "cl-8.acemusic: picks-only rule from Dinis; vault and page trimmed to his picks"
+    },
+    {
+     "commit": "6aacaa6",
+     "at": "2026-12-18T00:37:09+00:00",
+     "subject": "cl-8.acemusic: log the takes Dinis deleted on ACE Music"
+    },
+    {
+     "commit": "36b31ec",
+     "at": "2026-12-18T00:42:40+00:00",
+     "subject": "cl-8.acemusic: mashup sketch built and sent"
+    },
+    {
+     "commit": "d7e358f",
+     "at": "2026-12-18T00:45:29+00:00",
+     "subject": "cl-8.acemusic: mashup v2 sketch logged"
+    },
+    {
+     "commit": "56d3882",
+     "at": "2026-12-18T00:54:09+00:00",
+     "subject": "cl-8.acemusic: samba jazz mashup rendered, 16 credits spent so far"
+    },
+    {
+     "commit": "3926932",
+     "at": "2026-12-18T02:38:50+00:00",
+     "subject": "cl-8.acemusic: guitarra mashup rendered, melody-match measured, 20 credits spent"
+    },
+    {
+     "commit": "299a192",
+     "at": "2026-12-18T02:47:13+00:00",
+     "subject": "cl-8.acemusic: 161 s pick kept, chorded mashup rendered and measured"
+    },
+    {
+     "commit": "ba22394",
+     "at": "2026-12-18T02:52:46+00:00",
+     "subject": "cl-8.acemusic: three more classics rendered and measured, 36 credits spent"
+    },
+    {
+     "commit": "4dcff61",
+     "at": "2026-12-18T02:54:11+00:00",
+     "subject": "cl-8.acemusic: 109 s take kept; learning on faithfulness against character"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Studio",
+   "commits": 14,
+   "log": [
+    {
+     "commit": "caef7a4b",
+     "at": "2026-12-18T12:04:33+00:00",
+     "subject": "video: rec-15 brief, Five identities for media provenance"
+    },
+    {
+     "commit": "a7ee2491",
+     "at": "2026-12-18T12:08:23+00:00",
+     "subject": "video-editor-5: now, rec-15 script sent for fact check"
+    },
+    {
+     "commit": "ca25f211",
+     "at": "2026-12-18T12:09:47+00:00",
+     "subject": "c.productions: T-058 plan, five identities for every production"
+    },
+    {
+     "commit": "f75abddb",
+     "at": "2026-12-18T12:09:56+00:00",
+     "subject": "c.productions: now.md, 18 Dec state and T-058"
+    },
+    {
+     "commit": "878dc186",
+     "at": "2026-12-18T12:12:15+00:00",
+     "subject": "video: provenance plan for account B (five identities)"
+    },
+    {
+     "commit": "9cda4145",
+     "at": "2026-12-18T12:13:07+00:00",
+     "subject": "cl-3.services.video: index.html share meta tags and share card"
+    },
+    {
+     "commit": "ab1b0207",
+     "at": "2026-12-18T12:15:00+00:00",
+     "subject": "c.productions: T-058 parked, provenance runs on account B (F-0041)"
+    },
+    {
+     "commit": "bb151ffc",
+     "at": "2026-12-18T13:38:27+00:00",
+     "subject": "video-editor-5: now, rec-15 v0.1 handed over"
+    },
+    {
+     "commit": "a0855f69",
+     "at": "2026-12-18T15:58:34+00:00",
+     "subject": "video-editor-5: now, rec-15 v1.0 handed over"
+    },
+    {
+     "commit": "83c5bf9c",
+     "at": "2026-12-18T16:57:56+00:00",
+     "subject": "video: rec-16 brief, health.sovereignweb.site tour"
+    },
+    {
+     "commit": "df79b73f",
+     "at": "2026-12-18T17:22:45+00:00",
+     "subject": "cl-2/video-editor-4: restart.md, rec-16 handed to generation 3 (context ~500k)"
+    },
+    {
+     "commit": "0fd3c4fe",
+     "at": "2026-12-18T17:24:46+00:00",
+     "subject": "keys: cl-2.services.video-editor-4 gen 3 key, signed by gen 2's outgoing key; gen 2 key retired"
+    },
+    {
+     "commit": "c78b0b9c",
+     "at": "2026-12-18T17:25:29+00:00",
+     "subject": "video: reseal F-0041 vault key to editor-4 gen 3 (sha256:9ed7bf7c339475c7); intake not sealed"
+    },
+    {
+     "commit": "7e7c422f",
+     "at": "2026-12-18T18:24:03+00:00",
+     "subject": "cl-2/video-editor-4 gen 3: now.md, rec-16 v0.1 staged, vault push basis and block"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "commits": 13,
+   "log": [
+    {
+     "commit": "8fd15c4",
+     "at": "2026-12-18T00:28:56+00:00",
+     "subject": "cl-8.programme.dev (gen 3): Signers fix recorded"
+    },
+    {
+     "commit": "18b2cfd",
+     "at": "2026-12-18T00:28:56+00:00",
+     "subject": "cl-8.programme.dev (gen 3): key file agent matches its name (Signers)"
+    },
+    {
+     "commit": "5ecd220",
+     "at": "2026-12-18T00:30:22+00:00",
+     "subject": "cl-8.programme.dev (gen 3): Signers fix confirmed; lesson for gen 4"
+    },
+    {
+     "commit": "3c29f24",
+     "at": "2026-12-18T01:05:33+00:00",
+     "subject": "cl-8.programme.dev (gen 3): fork personas b4abee6 passed, final (PS-R1 low)"
+    },
+    {
+     "commit": "fced4e9",
+     "at": "2026-12-18T01:08:18+00:00",
+     "subject": "cl-8.programme.dev (gen 3): fork PS-R1 closed (332d314)"
+    },
+    {
+     "commit": "d8915df",
+     "at": "2026-12-18T16:31:01+00:00",
+     "subject": "cl-8.programme.dev (gen 3): My Knee Score v0.1.46 ranges passed, final"
+    },
+    {
+     "commit": "f34af1b",
+     "at": "2026-12-18T16:48:27+00:00",
+     "subject": "cl-8.programme.dev (gen 3): My Knee Score v0.1.47 guide passed, final"
+    },
+    {
+     "commit": "6dffa13",
+     "at": "2026-12-18T16:51:04+00:00",
+     "subject": "cl-8.programme.dev (gen 3): My Knee Score UG-R1 closed (2a18e3d)"
+    },
+    {
+     "commit": "602830c",
+     "at": "2026-12-18T17:27:15+00:00",
+     "subject": "cl-8.programme.dev (gen 3): My Knee Score v0.1.48 passed, final"
+    },
+    {
+     "commit": "6a99284",
+     "at": "2026-12-18T17:30:02+00:00",
+     "subject": "cl-8.programme.dev (gen 3): My Knee Score GP-R1 closed (80ee329)"
+    },
+    {
+     "commit": "ae3facd",
+     "at": "2026-12-18T17:51:07+00:00",
+     "subject": "cl-8.programme.dev (gen 3): My Knee Score v0.1.49 passed, final"
+    },
+    {
+     "commit": "60a1702",
+     "at": "2026-12-18T17:57:43+00:00",
+     "subject": "cl-8.programme.dev (gen 3): My Knee Score v0.1.49 re-review (40a0a04, fc18841)"
+    },
+    {
+     "commit": "fe18cb3",
+     "at": "2026-12-18T18:00:28+00:00",
+     "subject": "cl-8.programme.dev (gen 3): My Knee Score v0.1.49 heading nit closed (1c7a862)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Security",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "e5d50e7",
+     "at": "2026-12-18T07:09:12+00:00",
+     "subject": "Security: post-check News__Data cf54857 (18 Dec 07:03 release, 1,595 contracts)"
+    },
+    {
+     "commit": "496109b",
+     "at": "2026-12-18T07:11:57+00:00",
+     "subject": "Security: pass Website dba930a (data pins to cf54857) before push"
+    },
+    {
+     "commit": "c035a96",
+     "at": "2026-12-18T07:13:59+00:00",
+     "subject": "Security: live post-check Website dba930a (data pins cf54857)"
+    },
+    {
+     "commit": "e108762",
+     "at": "2026-12-18T09:50:41+00:00",
+     "subject": "Security: 18 Dec 09:47Z wake review (no new finding; no HOLD)"
+    },
+    {
+     "commit": "a9cbddc",
+     "at": "2026-12-18T10:57:46+00:00",
+     "subject": "Security: post-check Observability 198aaec (17 Dec zero day); pass Website f6dea42 (its pin)"
+    },
+    {
+     "commit": "4a218c8",
+     "at": "2026-12-18T10:59:45+00:00",
+     "subject": "Security: live post-check Website f6dea42 (17 Dec views day)"
+    },
+    {
+     "commit": "82e5f77",
+     "at": "2026-12-18T12:38:55+00:00",
+     "subject": "Security: pass Newsroom ff38e0d (data feed to cf54857); the 1,613 to 1,595 drop is the window moving"
+    },
+    {
+     "commit": "20ced55",
+     "at": "2026-12-18T12:41:10+00:00",
+     "subject": "Security: live post-check Newsroom ff38e0d; pass bytes of rebased names-allow chain aa63cad"
+    },
+    {
+     "commit": "29d2c6d",
+     "at": "2026-12-18T18:09:23+00:00",
+     "subject": "Security: post-check News__Data 9897e6a (18 Dec 18:03 release)"
+    },
+    {
+     "commit": "92ae36c",
+     "at": "2026-12-18T18:12:52+00:00",
+     "subject": "Security: pass Website 184ef2a (data pins to 9897e6a) before push"
+    },
+    {
+     "commit": "8de37ed",
+     "at": "2026-12-18T18:14:48+00:00",
+     "subject": "Security: live post-check Website 184ef2a (data pins 9897e6a)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "0ea2e35",
+     "at": "2026-12-18T00:29:28+00:00",
+     "subject": "Rock versions of both songs; every file in the public vault abr1nvbi"
+    },
+    {
+     "commit": "0350a17",
+     "at": "2026-12-18T00:32:08+00:00",
+     "subject": "Short rock and roll Rondo: trimmed score and its two takes; Dinis's pick marked"
+    },
+    {
+     "commit": "2565943",
+     "at": "2026-12-18T00:32:49+00:00",
+     "subject": "Keep only Dinis's picks on the page and in the vault; the rest listed as not picked"
+    },
+    {
+     "commit": "c83a37f",
+     "at": "2026-12-18T00:37:07+00:00",
+     "subject": "Mark the three takes Dinis deleted on ACE Music"
+    },
+    {
+     "commit": "9ae9736",
+     "at": "2026-12-18T00:42:31+00:00",
+     "subject": "Mashup Rondo alla Turca x Der Hölle Rache: score, MIDI, builder and a plain sketch MP3"
+    },
+    {
+     "commit": "6e37d2f",
+     "at": "2026-12-18T00:45:21+00:00",
+     "subject": "Mashup v2: opens on the aria's triplets, no slow passages; score, MIDI, sketch"
+    },
+    {
+     "commit": "aa28bc7",
+     "at": "2026-12-18T00:54:22+00:00",
+     "subject": "Mashup v2 rendered as samba jazz: two takes linked, pick pending"
+    },
+    {
+     "commit": "d9c7463",
+     "at": "2026-12-18T02:38:21+00:00",
+     "subject": "Mashup v2 on guitarra portuguesa: two takes, melody-match measured against the samba jazz takes"
+    },
+    {
+     "commit": "4dae965",
+     "at": "2026-12-18T02:47:08+00:00",
+     "subject": "Mashup v3 with chords: two takes and their melody match; 161 s guitarra take kept as Dinis's pick"
+    },
+    {
+     "commit": "f4c4874",
+     "at": "2026-12-18T02:52:44+00:00",
+     "subject": "Mountain King, Für Elise and Toccata: sources, scores, converter, six takes with melody match"
+    },
+    {
+     "commit": "42bba06",
+     "at": "2026-12-18T02:54:09+00:00",
+     "subject": "Keep the 109 s chorded mashup take; note Dinis prefers the 161 s for character"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Security",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "cb64def",
+     "at": "2026-12-18T00:57:53+00:00",
+     "subject": "cl-8.crm.security (gen 1): T1 closed on Site__Tool__CRM 02fa04b and the live site"
+    },
+    {
+     "commit": "96d4092",
+     "at": "2026-12-18T01:09:46+00:00",
+     "subject": "Attest fork 17da1ac..b4abee6 personas (pass, pre-licence)"
+    },
+    {
+     "commit": "65fce8e",
+     "at": "2026-12-18T01:14:09+00:00",
+     "subject": "Attest fork 17da1ac..332d314 personas (pass, pre-licence)"
+    },
+    {
+     "commit": "a6163ed",
+     "at": "2026-12-18T16:38:12+00:00",
+     "subject": "Attest MyKneeScore 8dd884d..4eb2ff2 (synthetic key) and 2e1d402..1612fda (v0.1.46 notes), pass, pre-licence"
+    },
+    {
+     "commit": "8edf09e",
+     "at": "2026-12-18T16:57:43+00:00",
+     "subject": "Attest MyKneeScore how-to-use guide b32800a..3e4ddce and guide-links 3e4ddce..e67646e (pass, pre-licence)"
+    },
+    {
+     "commit": "fb69aea",
+     "at": "2026-12-18T17:03:12+00:00",
+     "subject": "Attest MyKneeScore e67646e..2a18e3d (date line, pass, pre-licence)"
+    },
+    {
+     "commit": "307029f",
+     "at": "2026-12-18T17:32:08+00:00",
+     "subject": "Attest MyKneeScore gate-progress ad7f4f0..7417c2c (pass, pre-licence)"
+    },
+    {
+     "commit": "f47adfc",
+     "at": "2026-12-18T17:37:02+00:00",
+     "subject": "Attest MyKneeScore 7417c2c..80ee329 (article text, pass, pre-licence)"
+    },
+    {
+     "commit": "5dab347",
+     "at": "2026-12-18T17:58:04+00:00",
+     "subject": "Attest MyKneeScore v0.1.49: guide-refresh 7431046..e805d0e and note e805d0e..0f27c20 (pass, pre-licence)"
+    },
+    {
+     "commit": "6ac8a6d",
+     "at": "2026-12-18T18:06:38+00:00",
+     "subject": "Attest MyKneeScore v0.1.49 (revised): guide-refresh 7431046..40a0a04 and note 40a0a04..fc18841 (pass, pre-licence)"
+    },
+    {
+     "commit": "155aacd",
+     "at": "2026-12-18T18:11:43+00:00",
+     "subject": "Attest MyKneeScore 40a0a04..1c7a862 (v0.1.49 note, final head, pass, pre-licence)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Synthetic-Users",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "52ebffb",
+     "at": "2026-12-18T16:21:30+00:00",
+     "subject": "Publish the key of cl-8.omkneehealth.synthetic@dinis"
+    },
+    {
+     "commit": "a5c9296",
+     "at": "2026-12-18T16:25:16+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: area (setup, role, agent, now, restart, jml) and index entry"
+    },
+    {
+     "commit": "bc495e7",
+     "at": "2026-12-18T16:34:14+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: journey runner (home-test, articles, privacy, admin), first run: all passed, logs and screenshots"
+    },
+    {
+     "commit": "c602e7e",
+     "at": "2026-12-18T16:39:41+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: signed-in journey with the Google stand-in (test data, local, nothing sent), en-GB; run 16:36Z all passed"
+    },
+    {
+     "commit": "15b0db6",
+     "at": "2026-12-18T16:44:02+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: guide.mjs and the draft How to use My Knee Score (12 sections, 18 screenshots)"
+    },
+    {
+     "commit": "eb16d2c",
+     "at": "2026-12-18T16:44:34+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: area current (guide proposed, key landed, findings with the keeper)"
+    },
+    {
+     "commit": "b1b6f25",
+     "at": "2026-12-18T16:45:41+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: guide branch amended (3e4ddce), no co-author line from now on"
+    },
+    {
+     "commit": "0e64931",
+     "at": "2026-12-18T17:09:06+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: guide live in v0.1.47; guide.mjs keeps the page's own head and footer"
+    },
+    {
+     "commit": "779d215",
+     "at": "2026-12-18T17:47:49+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: run 17:42Z against v0.1.48, all passed, SY-2 and SY-3 fixes confirmed; guide refresh proposed"
+    },
+    {
+     "commit": "e0117fb",
+     "at": "2026-12-18T17:54:31+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: signed-in journey carries the saved result into My area (dates agree); guide alt text"
+    },
+    {
+     "commit": "6f3b404",
+     "at": "2026-12-18T18:17:38+00:00",
+     "subject": "cl-8.omkneehealth.synthetic: guide refresh live in v0.1.49; idle"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos",
+   "commits": 7,
+   "log": [
+    {
+     "commit": "b6610d2",
+     "at": "2026-12-18T12:08:02+00:00",
+     "subject": "rec-15 script v0.1: 22 voice lines, 352 words, each sourced to the article"
+    },
+    {
+     "commit": "4327a33",
+     "at": "2026-12-18T12:08:08+00:00",
+     "subject": "rec-15 script v0.1: word count in header made exact (354)"
+    },
+    {
+     "commit": "0868410",
+     "at": "2026-12-18T12:11:58+00:00",
+     "subject": "rec-14: first signed provenance record (manifest, signature, PROV graph, test Content Credentials spec)"
+    },
+    {
+     "commit": "06780e8",
+     "at": "2026-12-18T12:13:25+00:00",
+     "subject": "rec-15 script v0.2: V16 as the fact check asked; approved for voice"
+    },
+    {
+     "commit": "0e2207f",
+     "at": "2026-12-18T13:37:22+00:00",
+     "subject": "rec-15 v0.1: provenance with this video's five identities and ingredient hashes"
+    },
+    {
+     "commit": "1ab66ce",
+     "at": "2026-12-18T15:58:09+00:00",
+     "subject": "rec-15 v1.0: provenance and post brief (release; media in vault 1xbx1xfl 24c19687f47b)"
+    },
+    {
+     "commit": "1153276",
+     "at": "2026-12-18T16:53:14+00:00",
+     "subject": "rec-15: signed provenance pack (manifest, signature, PROV graph, test Content Credentials specs)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Suno",
+   "commits": 7,
+   "log": [
+    {
+     "commit": "cd69f11",
+     "at": "2026-12-18T00:27:13+00:00",
+     "subject": "cl-8.suno: stop the Portugal songs after episode 18 (Dinis)"
+    },
+    {
+     "commit": "4152dda",
+     "at": "2026-12-18T01:42:48+00:00",
+     "subject": "cl-8.suno: song 23, Vila das Rainhas (Óbidos), public"
+    },
+    {
+     "commit": "6bb6159",
+     "at": "2026-12-18T01:44:24+00:00",
+     "subject": "cl-8.suno: SoundCloud record for song 23"
+    },
+    {
+     "commit": "13cff50",
+     "at": "2026-12-18T05:41:18+00:00",
+     "subject": "cl-8.suno: song 24, Aqui Nasceu Portugal (Guimarães), public"
+    },
+    {
+     "commit": "3989a83",
+     "at": "2026-12-18T05:42:50+00:00",
+     "subject": "cl-8.suno: SoundCloud record for song 24"
+    },
+    {
+     "commit": "a3463fd",
+     "at": "2026-12-18T09:42:28+00:00",
+     "subject": "cl-8.suno: song 25, Bom Jesus do Monte, public; Portugal by region ends, schedule off"
+    },
+    {
+     "commit": "1c7c349",
+     "at": "2026-12-18T09:44:04+00:00",
+     "subject": "cl-8.suno: SoundCloud record for song 25; all 25 on SoundCloud"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/SovereignWebsite__IaC",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "e100f54",
+     "at": "2026-12-18T00:09:18+00:00",
+     "subject": "Merge pull request #22: signer overrides for cl-8.acemusic (at Dinis's word)"
+    },
+    {
+     "commit": "f881c9e",
+     "at": "2026-12-18T00:22:24+00:00",
+     "subject": "Merge dev into work/cg-1.knee-vr/digital-me-provision"
+    },
+    {
+     "commit": "3683ea4",
+     "at": "2026-12-18T00:33:39+00:00",
+     "subject": "Seeds: tools/check.sh runs the signer rule first in agent, gate and site templates"
+    },
+    {
+     "commit": "cb91f17",
+     "at": "2026-12-18T00:50:30+00:00",
+     "subject": "Signers: overrides by name for ten unsigned Site__Agent__CRM-ChatGPT commits (Dinis's option 1)"
+    },
+    {
+     "commit": "222a6f2",
+     "at": "2026-12-18T00:50:43+00:00",
+     "subject": "Merge pull request #23: CRM-ChatGPT overrides by name (Dinis's option 1)"
+    },
+    {
+     "commit": "87b62c6",
+     "at": "2026-12-18T01:20:29+00:00",
+     "subject": "Merge dev into work/cg-1.knee-vr/digital-me-provision"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Decisions",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "696794a",
+     "at": "2026-12-18T07:06:40+00:00",
+     "subject": "Log cl-6.data 18 Dec 07:03 wake report"
+    },
+    {
+     "commit": "c2e6039",
+     "at": "2026-12-18T07:08:49+00:00",
+     "subject": "Log cl-6.data release cf54857"
+    },
+    {
+     "commit": "d5cb57c",
+     "at": "2026-12-18T18:06:38+00:00",
+     "subject": "Log cl-6.data 18 Dec 18:03 wake report"
+    },
+    {
+     "commit": "e710688",
+     "at": "2026-12-18T18:09:06+00:00",
+     "subject": "Log cl-6.data release 9897e6a"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Maestro",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "e12edeb",
+     "at": "2026-12-18T00:36:40+00:00",
+     "subject": "now.md: heartbeat 18 Dec 00:36Z"
+    },
+    {
+     "commit": "400b419",
+     "at": "2026-12-18T08:36:45+00:00",
+     "subject": "now.md: heartbeat 18 Dec 08:36Z"
+    },
+    {
+     "commit": "572069a",
+     "at": "2026-12-18T12:36:44+00:00",
+     "subject": "now.md: heartbeat 18 Dec 12:36Z"
+    },
+    {
+     "commit": "f9cc373",
+     "at": "2026-12-18T16:36:40+00:00",
+     "subject": "now.md: heartbeat 18 Dec 16:36Z"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Website",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "dba930a",
+     "at": "2026-12-18T07:10:12+00:00",
+     "subject": "Data: pin News__Data cf54857 (18 Dec 07:03 release)"
+    },
+    {
+     "commit": "f6dea42",
+     "at": "2026-12-18T10:55:40+00:00",
+     "subject": "Views: pin the 17 Dec day file (zero-count, Observability 198aaec)"
+    },
+    {
+     "commit": "184ef2a",
+     "at": "2026-12-18T18:10:47+00:00",
+     "subject": "Data: pin News__Data 9897e6a (18 Dec 18:03 release)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "298c5b7",
+     "at": "2026-12-18T07:24:17+00:00",
+     "subject": "cl-2.crm.chatgpt: wake 07:23 UTC 18 Dec, read up to their a5035a5"
+    },
+    {
+     "commit": "cd18102",
+     "at": "2026-12-18T07:24:50+00:00",
+     "subject": "cl-2.crm.chatgpt: crm.workflow session inactive"
+    },
+    {
+     "commit": "74e617d",
+     "at": "2026-12-18T07:25:32+00:00",
+     "subject": "cl-2.crm.chatgpt: copy crm.workflow gen 2 from now on"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__AceMusic",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "664c4d1",
+     "at": "2026-12-18T00:20:29+00:00",
+     "subject": "Research: what each ACE Music download format holds"
+    },
+    {
+     "commit": "2cbe3b9",
+     "at": "2026-12-18T02:38:39+00:00",
+     "subject": "Research: how closely ACE Music v1.1 follows the melody, by style"
+    },
+    {
+     "commit": "2f5ccf4",
+     "at": "2026-12-18T02:47:10+00:00",
+     "subject": "Research: chords in the score bring the melody closer (91% on the best take)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__SoundCloud",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "241d191",
+     "at": "2026-12-18T01:43:46+00:00",
+     "subject": "cl-8.soundcloud: Vila das Rainhas uploaded, recorded"
+    },
+    {
+     "commit": "7600c1b",
+     "at": "2026-12-18T05:42:10+00:00",
+     "subject": "cl-8.soundcloud: Aqui Nasceu Portugal uploaded, recorded"
+    },
+    {
+     "commit": "0bfbf4d",
+     "at": "2026-12-18T09:43:17+00:00",
+     "subject": "cl-8.soundcloud: Bom Jesus do Monte uploaded; episode 18 complete, series ends"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__SovereignWeb__Org",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "94caae9",
+     "at": "2026-12-18T12:02:56+00:00",
+     "subject": "Merge PR #1: cl-2.sovereignweb.editor gen 1: publish my key (1e82132)"
+    },
+    {
+     "commit": "078afcc",
+     "at": "2026-12-18T12:05:44+00:00",
+     "subject": "Merge PR #5: cl-2.sovereignweb.qa: publish my key (ab4324d)"
+    },
+    {
+     "commit": "1a7274a",
+     "at": "2026-12-18T19:20:26+00:00",
+     "subject": "Merge PR #2: Home page and In practice page, sourced (cl-2.sovereignweb.dev) (d24d6d4)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "cca0645",
+     "at": "2026-12-18T07:08:56+00:00",
+     "subject": "cl-6.data 18 Dec 07:03 wake: the 9 allowed sources ran, 0 failed; released News__Data cf54857. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    },
+    {
+     "commit": "a6780f7",
+     "at": "2026-12-18T18:09:02+00:00",
+     "subject": "cl-6.data 18 Dec 18:03 wake: the 9 allowed sources ran, 0 failed; released News__Data 9897e6a. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "cf54857",
+     "at": "2026-12-18T07:06:23+00:00",
+     "subject": "Data: 18 Dec 07:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC's file of 16 Dec unchanged; 1,595 contracts (18 published 18 Sep left the 90-day window). Events Lagos 58, Tavira 45 (2 ended 17 Dec); status files regenerated"
+    },
+    {
+     "commit": "9897e6a",
+     "at": "2026-12-18T18:06:21+00:00",
+     "subject": "Data: 18 Dec 18:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC's file of 16 Dec unchanged; 1,595 contracts, same ids. Events Lagos 59 (one January event added), Tavira 45; status files regenerated"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Service__Health",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "5aa88ca",
+     "at": "2026-12-18T00:06:10+00:00",
+     "subject": "cell: add cl-8.health.drive-lab"
+    },
+    {
+     "commit": "26f50e7",
+     "at": "2026-12-18T01:06:35+00:00",
+     "subject": "cell: add cl-8.health.graph"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "0f5619f",
+     "at": "2026-12-18T00:58:44+00:00",
+     "subject": "now: 00:59Z wake, no change"
+    },
+    {
+     "commit": "f3b7b1f",
+     "at": "2026-12-18T12:58:43+00:00",
+     "subject": "now: 12:59Z wake, no change"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Observability",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "28eae4d",
+     "at": "2026-12-18T16:20:25+00:00",
+     "subject": "now.md: 18 Dec drain; synthetic user agent asked of the conductor"
+    },
+    {
+     "commit": "fef9d58",
+     "at": "2026-12-18T16:21:07+00:00",
+     "subject": "now.md: synthetic user agent started"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__PA",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "93a98ea",
+     "at": "2026-12-18T05:10:03+00:00",
+     "subject": "cl-2.pa (gen 1): sovereignweb conductor ask grown, repository question"
+    },
+    {
+     "commit": "39dad20",
+     "at": "2026-12-18T12:10:17+00:00",
+     "subject": "cl-2.pa (gen 1): sovereignweb ask is now the QA merge approval"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Instagram",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "45b92e8",
+     "at": "2026-12-18T16:11:23+00:00",
+     "subject": "rec-14: agent-channel Short confirmed live; other links pending a fresh read"
+    },
+    {
+     "commit": "3f4809a",
+     "at": "2026-12-18T16:56:07+00:00",
+     "subject": "rec-15 Five identities for media provenance cards: approved on Dinis's typed go, publish now (no schedule)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Observability",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "198aaec",
+     "at": "2026-12-18T10:54:20+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: daily file for 17 Dec (0 records), wake of 18 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "ff38e0d",
+     "at": "2026-12-18T12:37:46+00:00",
+     "subject": "Data feed: repin to cf54857 (cl-6.data's 18 Dec release)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__Studio__Workshop",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "1b19f86",
+     "at": "2026-12-18T07:41:18+00:00",
+     "subject": "Editor now.md: log hourly wakes to 18 Dec and the 18 Dec compaction"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "0e8080e",
+     "at": "2026-12-18T12:19:35+00:00",
+     "subject": "cl-4.maestro: now.md, compaction recorded 18 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__ElevenLabs",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "afbbd53",
+     "at": "2026-12-18T09:42:51+00:00",
+     "subject": "cl-8.elevenlabs: episode 18 (last of the series) links draft and quote"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Newsroom",
+   "why": "clone or fetch took over 120 s"
+  }
+ ],
+ "total_commits": 378
+}
