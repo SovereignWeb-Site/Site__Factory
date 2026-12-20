@@ -1,0 +1,1013 @@
+{
+ "day": "2026-12-20",
+ "how": "git clone --bare --shallow-since of each repository pushed that day; unique commits on any branch between 00:00Z and 23:59Z by committer date",
+ "repos": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM-ChatGPT",
+   "commits": 41,
+   "log": [
+    {
+     "commit": "0f8fa99",
+     "at": "2026-12-20T00:35:25+00:00",
+     "subject": "t-0004 | Reuse Tool stages in standalone owner tests"
+    },
+    {
+     "commit": "76146f0",
+     "at": "2026-12-20T00:35:32+00:00",
+     "subject": "t-0004 | Include the public Dev adapter for independent replay"
+    },
+    {
+     "commit": "09e15e2",
+     "at": "2026-12-20T00:35:38+00:00",
+     "subject": "t-0004 | Pin Design’s field comparison viewer and reads suite"
+    },
+    {
+     "commit": "5a232c7",
+     "at": "2026-12-20T00:35:44+00:00",
+     "subject": "t-0004 | Compare task fields across disk saves and reject stale drafts"
+    },
+    {
+     "commit": "d86d4a7",
+     "at": "2026-12-20T00:35:50+00:00",
+     "subject": "t-0004 | Distinguish a matching task from a history receipt"
+    },
+    {
+     "commit": "0854b21",
+     "at": "2026-12-20T00:35:54+00:00",
+     "subject": "t-0004 | Check both task folders from a fresh process"
+    },
+    {
+     "commit": "e77dc86",
+     "at": "2026-12-20T00:35:58+00:00",
+     "subject": "t-0004 | Document independent Design replay and remaining host checks"
+    },
+    {
+     "commit": "f6f2208",
+     "at": "2026-12-20T02:35:10+00:00",
+     "subject": "t-0004 | Pin the selected task outcome viewer and reads suite"
+    },
+    {
+     "commit": "68346e5",
+     "at": "2026-12-20T02:35:15+00:00",
+     "subject": "t-0004 | Check six task outcomes after incomplete reads and duplicate IDs"
+    },
+    {
+     "commit": "54e4b41",
+     "at": "2026-12-20T02:35:20+00:00",
+     "subject": "t-0004 | Reopen competing owner saves after interrupted acknowledgements"
+    },
+    {
+     "commit": "61feb7c",
+     "at": "2026-12-20T02:35:55+00:00",
+     "subject": "t-0004 | Document recovery after silent saves and interrupted task reads"
+    },
+    {
+     "commit": "d9c8b00",
+     "at": "2026-12-20T04:29:14+00:00",
+     "subject": "t-0004 | Pin Design’s read diagnostics and current browser checks"
+    },
+    {
+     "commit": "29fb9bc",
+     "at": "2026-12-20T04:29:21+00:00",
+     "subject": "t-0004 | Check received task and manifest text before model loading"
+    },
+    {
+     "commit": "4caf103",
+     "at": "2026-12-20T04:29:26+00:00",
+     "subject": "t-0004 | Reproduce stale listing sizes and verify mixed warning recovery"
+    },
+    {
+     "commit": "2793521",
+     "at": "2026-12-20T04:30:02+00:00",
+     "subject": "t-0004 | Document byte limits, mixed diagnostics and replay results"
+    },
+    {
+     "commit": "5c365fe",
+     "at": "2026-12-20T06:38:37+00:00",
+     "subject": "t-0004 | Pin the oversized file viewer and current browser suite"
+    },
+    {
+     "commit": "aaffc44",
+     "at": "2026-12-20T06:38:44+00:00",
+     "subject": "t-0004 | Check oversized task labels, Ask data and preview isolation"
+    },
+    {
+     "commit": "ba8e7bc",
+     "at": "2026-12-20T06:38:52+00:00",
+     "subject": "t-0004 | Distinguish local SGit commits, later edits and the default clone"
+    },
+    {
+     "commit": "acafb40",
+     "at": "2026-12-20T06:39:38+00:00",
+     "subject": "t-0004 | Document local SGit visibility and independent viewer checks"
+    },
+    {
+     "commit": "8143664",
+     "at": "2026-12-20T08:36:08+00:00",
+     "subject": "t-0004 | Pin the missing-selection viewer and keyboard suite"
+    },
+    {
+     "commit": "2a2216d",
+     "at": "2026-12-20T08:36:13+00:00",
+     "subject": "t-0004 | Pause conflicting task suggestions after an ID disappears"
+    },
+    {
+     "commit": "ded3171",
+     "at": "2026-12-20T08:36:18+00:00",
+     "subject": "t-0004 | Exercise disappearing task IDs across both layouts and routes"
+    },
+    {
+     "commit": "0a432d9",
+     "at": "2026-12-20T08:36:23+00:00",
+     "subject": "t-0004 | Check recovery after an occupied filename vanishes during retry"
+    },
+    {
+     "commit": "45a2e97",
+     "at": "2026-12-20T08:36:58+00:00",
+     "subject": "t-0004 | Document disappearing ID reproduction, tradeoffs and owner checks"
+    },
+    {
+     "commit": "20e0dc5",
+     "at": "2026-12-20T10:39:33+00:00",
+     "subject": "t-0004 | Pin the ID recovery viewer and keyboard suite"
+    },
+    {
+     "commit": "be57398",
+     "at": "2026-12-20T10:39:37+00:00",
+     "subject": "t-0004 | Carry the highest displayed draft ID across page refresh actions"
+    },
+    {
+     "commit": "d5364c6",
+     "at": "2026-12-20T10:39:43+00:00",
+     "subject": "t-0004 | Compare displayed, cancelled and interrupted drafts across layouts"
+    },
+    {
+     "commit": "83cdf15",
+     "at": "2026-12-20T10:39:47+00:00",
+     "subject": "t-0004 | Replay folder recovery with the upstream missing ID check"
+    },
+    {
+     "commit": "c4ab5c3",
+     "at": "2026-12-20T10:40:17+00:00",
+     "subject": "t-0004 | Document copy ID reuse, recovery controls and replay commands"
+    },
+    {
+     "commit": "315028a",
+     "at": "2026-12-20T12:32:10+00:00",
+     "subject": "t-0004 | Pin the compatibility study to Design 787e68d"
+    },
+    {
+     "commit": "e3d6218",
+     "at": "2026-12-20T12:32:16+00:00",
+     "subject": "t-0004 | Remember task IDs before a later folder stalls on copies"
+    },
+    {
+     "commit": "194c78c",
+     "at": "2026-12-20T12:32:20+00:00",
+     "subject": "t-0004 | Replay interrupted listings and overlapping checks in both viewers"
+    },
+    {
+     "commit": "0188e07",
+     "at": "2026-12-20T12:32:24+00:00",
+     "subject": "t-0004 | Check displayed IDs and Restore on the latest Design build"
+    },
+    {
+     "commit": "d4331c8",
+     "at": "2026-12-20T12:32:29+00:00",
+     "subject": "t-0004 | Document 24 conflicting drafts and 24 unrelated controls per build"
+    },
+    {
+     "commit": "e42739b",
+     "at": "2026-12-20T14:30:16+00:00",
+     "subject": "t-0004 | Pin the compatibility study to Design 4f221a3"
+    },
+    {
+     "commit": "e97bc99",
+     "at": "2026-12-20T14:30:21+00:00",
+     "subject": "t-0004 | Exclude linked UI paths from recursive listing detection on copies"
+    },
+    {
+     "commit": "7468485",
+     "at": "2026-12-20T14:30:26+00:00",
+     "subject": "t-0004 | Replay child-first failures and mixed directory listings from original fixtures"
+    },
+    {
+     "commit": "01df245",
+     "at": "2026-12-20T14:30:31+00:00",
+     "subject": "t-0004 | Check count-only listing diagnostics on synthetic hosts"
+    },
+    {
+     "commit": "a365b7c",
+     "at": "2026-12-20T14:30:37+00:00",
+     "subject": "t-0004 | Document the mixed root reproduction and hosted verification limits"
+    },
+    {
+     "commit": "bd2d355",
+     "at": "2026-12-20T16:37:33+00:00",
+     "subject": "t-0004 | Compare task folders on copies and replay partial listings at confirmation"
+    },
+    {
+     "commit": "da71128",
+     "at": "2026-12-20T18:31:08+00:00",
+     "subject": "t-0004 | Check draft versions across reads and replay local SGit restores on copies"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commits": 38,
+   "log": [
+    {
+     "commit": "0a71d41d",
+     "at": "2026-12-20T00:10:38+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 132, 00:09Z"
+    },
+    {
+     "commit": "56ba6bb2",
+     "at": "2026-12-20T01:09:55+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 133, 01:09Z"
+    },
+    {
+     "commit": "ec218727",
+     "at": "2026-12-20T01:48:23+00:00",
+     "subject": "messages: Instagram reconnected, held Reels live"
+    },
+    {
+     "commit": "ec993fce",
+     "at": "2026-12-20T02:09:41+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 134, 02:09Z"
+    },
+    {
+     "commit": "4366ac58",
+     "at": "2026-12-20T03:09:54+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 135, 03:09Z"
+    },
+    {
+     "commit": "ef22a524",
+     "at": "2026-12-20T03:10:00+00:00",
+     "subject": "messages: router 03:09"
+    },
+    {
+     "commit": "07d3f6df",
+     "at": "2026-12-20T04:09:56+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 136, 04:09Z"
+    },
+    {
+     "commit": "0c5f905b",
+     "at": "2026-12-20T05:10:00+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 137, 05:09Z"
+    },
+    {
+     "commit": "28e9a134",
+     "at": "2026-12-20T05:35:41+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "3cb37253",
+     "at": "2026-12-20T06:10:04+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 138, 06:09Z"
+    },
+    {
+     "commit": "60d8ea46",
+     "at": "2026-12-20T07:10:02+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 139, 07:09Z"
+    },
+    {
+     "commit": "e6e5f916",
+     "at": "2026-12-20T08:09:47+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 140, 08:09Z"
+    },
+    {
+     "commit": "a6aacf93",
+     "at": "2026-12-20T09:09:41+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 141, 09:09Z"
+    },
+    {
+     "commit": "c0562579",
+     "at": "2026-12-20T10:09:56+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 142, 10:09Z"
+    },
+    {
+     "commit": "b11a0368",
+     "at": "2026-12-20T10:10:02+00:00",
+     "subject": "messages: router 10:09"
+    },
+    {
+     "commit": "34c07eec",
+     "at": "2026-12-20T10:14:28+00:00",
+     "subject": "observatory: daily delta run, 5 file(s)"
+    },
+    {
+     "commit": "15b21114",
+     "at": "2026-12-20T11:05:53+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "f7a28a1c",
+     "at": "2026-12-20T11:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 143, 11:09Z"
+    },
+    {
+     "commit": "f6cdea7a",
+     "at": "2026-12-20T12:10:00+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 144, 12:09Z"
+    },
+    {
+     "commit": "479e6f5e",
+     "at": "2026-12-20T13:05:10+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 GitHub Issues for SG/Send, brief and task"
+    },
+    {
+     "commit": "7faae684",
+     "at": "2026-12-20T13:07:33+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 draft 1 recorded"
+    },
+    {
+     "commit": "875fd490",
+     "at": "2026-12-20T13:08:22+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 draft 2 recorded"
+    },
+    {
+     "commit": "687e8de5",
+     "at": "2026-12-20T13:09:59+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 145, 13:09Z"
+    },
+    {
+     "commit": "6379f4cd",
+     "at": "2026-12-20T14:10:04+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 146, 14:09Z"
+    },
+    {
+     "commit": "d9fb9b5d",
+     "at": "2026-12-20T14:10:09+00:00",
+     "subject": "messages: router 14:09"
+    },
+    {
+     "commit": "01c93b7f",
+     "at": "2026-12-20T15:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 147, 15:09Z"
+    },
+    {
+     "commit": "d5d5383a",
+     "at": "2026-12-20T16:09:53+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 148, 16:09Z"
+    },
+    {
+     "commit": "bcc6d985",
+     "at": "2026-12-20T16:18:01+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "c7cfe35b",
+     "at": "2026-12-20T16:51:44+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 page, the Send GitHub Issues plan with a mock-up of the hub project"
+    },
+    {
+     "commit": "f89c5324",
+     "at": "2026-12-20T16:55:37+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 page from draft 3 (all public, product section)"
+    },
+    {
+     "commit": "bd183964",
+     "at": "2026-12-20T17:09:55+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 149, 17:09Z"
+    },
+    {
+     "commit": "39134138",
+     "at": "2026-12-20T18:05:59+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 approved by Dinis, recorded with what sessions can reach"
+    },
+    {
+     "commit": "2610e155",
+     "at": "2026-12-20T18:07:20+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 repository ready for Dinis's merge"
+    },
+    {
+     "commit": "b4ebc66c",
+     "at": "2026-12-20T18:08:22+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 page from draft 4 (accounts, platforms, runbook)"
+    },
+    {
+     "commit": "a05ed950",
+     "at": "2026-12-20T18:09:51+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 150, 18:09Z"
+    },
+    {
+     "commit": "0a90cd9e",
+     "at": "2026-12-20T18:09:56+00:00",
+     "subject": "messages: router 18:09"
+    },
+    {
+     "commit": "fe78adc3",
+     "at": "2026-12-20T18:10:50+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 implementation files ready, page re-rendered"
+    },
+    {
+     "commit": "a88038e0",
+     "at": "2026-12-20T19:09:55+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 151, 19:09Z"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "commits": 32,
+   "log": [
+    {
+     "commit": "bc2510c",
+     "at": "2026-12-20T00:18:45+00:00",
+     "subject": "cl-4.services: now.md, 00:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "a09625e",
+     "at": "2026-12-20T01:18:43+00:00",
+     "subject": "cl-4.services: now.md, 01:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "4e1d635",
+     "at": "2026-12-20T01:48:12+00:00",
+     "subject": "cl-2 services: Instagram reconnected; rec-16 to rec-18 Reels live"
+    },
+    {
+     "commit": "30486f3",
+     "at": "2026-12-20T02:18:45+00:00",
+     "subject": "cl-4.services: now.md, 02:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "d667757",
+     "at": "2026-12-20T03:07:00+00:00",
+     "subject": "cl-2 services: rec-20 v1.0 in vault"
+    },
+    {
+     "commit": "3bc4d6c",
+     "at": "2026-12-20T03:18:47+00:00",
+     "subject": "cl-4.services: now.md, 03:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "1a068ed",
+     "at": "2026-12-20T04:18:28+00:00",
+     "subject": "cl-4.services: now.md, 04:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "1903329",
+     "at": "2026-12-20T05:18:44+00:00",
+     "subject": "cl-4.services: now.md, 05:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "dc7444a",
+     "at": "2026-12-20T05:54:33+00:00",
+     "subject": "cl-2 services: editor-2 gen 2 ready to hand over; gen 3 held until promo is briefed"
+    },
+    {
+     "commit": "5f4dfd3",
+     "at": "2026-12-20T06:18:36+00:00",
+     "subject": "cl-4.services: now.md, 06:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "8cd37cc",
+     "at": "2026-12-20T07:18:34+00:00",
+     "subject": "cl-4.services: now.md, 07:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "5565adb",
+     "at": "2026-12-20T07:24:37+00:00",
+     "subject": "cl-2.crm: quiet days; bridge cost"
+    },
+    {
+     "commit": "19db824",
+     "at": "2026-12-20T08:18:39+00:00",
+     "subject": "cl-4.services: now.md, 08:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "1efdc3b",
+     "at": "2026-12-20T09:18:43+00:00",
+     "subject": "cl-4.services: now.md, 09:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "cf9ffec",
+     "at": "2026-12-20T10:18:46+00:00",
+     "subject": "cl-4.services: now.md, 10:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "e42709f",
+     "at": "2026-12-20T11:18:42+00:00",
+     "subject": "cl-4.services: now.md, 11:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "ceb7a25",
+     "at": "2026-12-20T12:18:49+00:00",
+     "subject": "cl-4.services: now.md, 12:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "710d22c",
+     "at": "2026-12-20T13:07:12+00:00",
+     "subject": "cl-3.send.conductor: T-060 GitHub Issues action plan, draft 1 (proposal)"
+    },
+    {
+     "commit": "499db61",
+     "at": "2026-12-20T13:07:58+00:00",
+     "subject": "cl-3.send.conductor: T-060 plan draft 2, with cl-3.send.pm's issue tree"
+    },
+    {
+     "commit": "c05cbda",
+     "at": "2026-12-20T13:08:48+00:00",
+     "subject": "cl-3.send.conductor: T-060 plan links issue-tree.md"
+    },
+    {
+     "commit": "4d9ec04",
+     "at": "2026-12-20T13:09:06+00:00",
+     "subject": "cl-3.send.conductor: T-060 plan, Send fields carried as labels for CI"
+    },
+    {
+     "commit": "89dd85a",
+     "at": "2026-12-20T13:18:41+00:00",
+     "subject": "cl-4.services: now.md, 13:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "57cd629",
+     "at": "2026-12-20T14:18:38+00:00",
+     "subject": "cl-4.services: now.md, 14:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "fb0e54c",
+     "at": "2026-12-20T15:18:33+00:00",
+     "subject": "cl-4.services: now.md, 15:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "f894a63",
+     "at": "2026-12-20T16:18:35+00:00",
+     "subject": "cl-4.services: now.md, 16:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "000500b",
+     "at": "2026-12-20T16:49:06+00:00",
+     "subject": "cl-3.send.conductor: T-060 plan draft 3 (all public; sealed items linked; product section)"
+    },
+    {
+     "commit": "005fba4",
+     "at": "2026-12-20T16:50:07+00:00",
+     "subject": "cl-3.send.conductor: T-060 plan points at pm's all-public update"
+    },
+    {
+     "commit": "49555b1",
+     "at": "2026-12-20T17:18:34+00:00",
+     "subject": "cl-4.services: now.md, 17:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "f26fe97",
+     "at": "2026-12-20T18:07:18+00:00",
+     "subject": "cl-3.send.conductor: T-060 draft 4 (platforms, runbook by who)"
+    },
+    {
+     "commit": "6b2f489",
+     "at": "2026-12-20T18:10:21+00:00",
+     "subject": "cl-3.send.conductor: T-060 plan links the prepared files (spot-checked)"
+    },
+    {
+     "commit": "ebbb0f9",
+     "at": "2026-12-20T18:18:38+00:00",
+     "subject": "cl-4.services: now.md, 18:18 UTC 20 Dec wake"
+    },
+    {
+     "commit": "2d1a724",
+     "at": "2026-12-20T19:18:42+00:00",
+     "subject": "cl-4.services: now.md, 19:18 UTC 20 Dec wake"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Instagram",
+   "commits": 13,
+   "log": [
+    {
+     "commit": "4f8bb60",
+     "at": "2026-12-20T01:07:31+00:00",
+     "subject": "rec-18 portrait: add Instagram now the channel is reconnected; rec-16 Instagram id recorded"
+    },
+    {
+     "commit": "d36d32d",
+     "at": "2026-12-20T01:07:57+00:00",
+     "subject": "rec-16: Instagram Reel re-sent and seen live by Dinis; link to be read back"
+    },
+    {
+     "commit": "7534f10",
+     "at": "2026-12-20T01:11:15+00:00",
+     "subject": "rec-17 and rec-18: Instagram sent after the reconnect, ids recorded"
+    },
+    {
+     "commit": "ace1f59",
+     "at": "2026-12-20T01:47:55+00:00",
+     "subject": "rec-16, rec-17, rec-18: Instagram links read back, all channels live; videos page rebuilt"
+    },
+    {
+     "commit": "8811875",
+     "at": "2026-12-20T03:50:21+00:00",
+     "subject": "rec-20 Health metrics cards: approved on Dinis's standing go, scheduled 10:00 UK today"
+    },
+    {
+     "commit": "594c108",
+     "at": "2026-12-20T03:55:18+00:00",
+     "subject": "rec-20 Health metrics: scheduled in Buffer for 10:00 UK on 20 Dec, ids recorded"
+    },
+    {
+     "commit": "67f896a",
+     "at": "2026-12-20T04:49:13+00:00",
+     "subject": "rec-22 Skeleton cards: approved on Dinis's standing go, scheduled 12:00 UK today"
+    },
+    {
+     "commit": "a87fff3",
+     "at": "2026-12-20T04:53:17+00:00",
+     "subject": "rec-22 Skeleton: scheduled in Buffer for 12:00 UK on 20 Dec, ids recorded"
+    },
+    {
+     "commit": "4e9898c",
+     "at": "2026-12-20T05:55:04+00:00",
+     "subject": "rec-19 Wellness cards: approved on Dinis's standing go, scheduled 14:00 UK today, provenance link in the post"
+    },
+    {
+     "commit": "0986a7f",
+     "at": "2026-12-20T05:59:35+00:00",
+     "subject": "rec-19 Wellness: scheduled in Buffer for 14:00 UK on 20 Dec, ids recorded"
+    },
+    {
+     "commit": "28e968e",
+     "at": "2026-12-20T10:33:07+00:00",
+     "subject": "rec-20 Health metrics: all six live links read back; videos page rebuilt"
+    },
+    {
+     "commit": "98ba208",
+     "at": "2026-12-20T12:33:16+00:00",
+     "subject": "rec-22 Skeleton: all six live links read back; videos page rebuilt"
+    },
+    {
+     "commit": "4446574",
+     "at": "2026-12-20T14:33:16+00:00",
+     "subject": "rec-19 Wellness: all six live links read back; videos page rebuilt"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "45d6d5b",
+     "at": "2026-12-20T01:48:12+00:00",
+     "subject": "README: Instagram Reels for rec-16, rec-17, rec-18"
+    },
+    {
+     "commit": "7fe0fc1",
+     "at": "2026-12-20T03:06:31+00:00",
+     "subject": "rec-20 v1.0 release: SRT, provenance, post brief (vault 1xbx1xfl 84733ad1272d)"
+    },
+    {
+     "commit": "89b5fd3",
+     "at": "2026-12-20T03:46:19+00:00",
+     "subject": "rec-20: signed provenance pack for v1.0"
+    },
+    {
+     "commit": "a1cd04d",
+     "at": "2026-12-20T04:45:46+00:00",
+     "subject": "rec-22: signed provenance pack for v1.0"
+    },
+    {
+     "commit": "736ec00",
+     "at": "2026-12-20T05:01:48+00:00",
+     "subject": "rec-19 v1.0 post brief: final cut (Dinis's yes), jitter fixed, OCR clean"
+    },
+    {
+     "commit": "1735cc0",
+     "at": "2026-12-20T05:52:07+00:00",
+     "subject": "rec-19: signed provenance pack for v1.0"
+    },
+    {
+     "commit": "decee63",
+     "at": "2026-12-20T10:33:30+00:00",
+     "subject": "README: rec-20 live links"
+    },
+    {
+     "commit": "66b10b4",
+     "at": "2026-12-20T12:33:36+00:00",
+     "subject": "README: rec-22 live links"
+    },
+    {
+     "commit": "87be2aa",
+     "at": "2026-12-20T14:33:36+00:00",
+     "subject": "README: rec-19 live links"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Security",
+   "commits": 8,
+   "log": [
+    {
+     "commit": "2cacccc",
+     "at": "2026-12-20T07:09:27+00:00",
+     "subject": "Security: post-check News__Data db71fd0 (20 Dec 07:03 release)"
+    },
+    {
+     "commit": "de0cb20",
+     "at": "2026-12-20T07:12:33+00:00",
+     "subject": "Security: pass Website 94d7f87 (data pins to db71fd0); 0d040c1 withdrawn"
+    },
+    {
+     "commit": "6390114",
+     "at": "2026-12-20T09:50:30+00:00",
+     "subject": "Security: 20 Dec 09:47Z wake review (no new finding; no HOLD)"
+    },
+    {
+     "commit": "c491e80",
+     "at": "2026-12-20T09:52:19+00:00",
+     "subject": "Security: pass Newsroom 77b98f4 (data feed to db71fd0) before push"
+    },
+    {
+     "commit": "68a7896",
+     "at": "2026-12-20T09:55:37+00:00",
+     "subject": "Security: post-check Newsroom 77b98f4 live; pass rebased names-allow chain bytes"
+    },
+    {
+     "commit": "eb0bff6",
+     "at": "2026-12-20T10:57:35+00:00",
+     "subject": "Security: post-check 19 Dec views day file; pass Website fbbf9ad pin bytes"
+    },
+    {
+     "commit": "8b08c14",
+     "at": "2026-12-20T18:10:48+00:00",
+     "subject": "Security: post-check News__Data 0a7381a (new IMPIC file, 1,713 contracts)"
+    },
+    {
+     "commit": "72d3b3a",
+     "at": "2026-12-20T18:15:40+00:00",
+     "subject": "Security: pass Website e67225a and 93c4eb7 bytes; 94d7f87 and fbbf9ad withdrawn"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "commits": 7,
+   "log": [
+    {
+     "commit": "562c55a",
+     "at": "2026-12-20T13:07:12+00:00",
+     "subject": "cl-3.send.pm: T-060 GitHub Issues proposal (issue and board side) and 47 draft issues, not filed"
+    },
+    {
+     "commit": "5e2ca9f",
+     "at": "2026-12-20T13:08:28+00:00",
+     "subject": "cl-3.send.pm: T-060 issue-tree.md by cell, fields on every draft issue, .issues mapping"
+    },
+    {
+     "commit": "40db7e8",
+     "at": "2026-12-20T13:08:58+00:00",
+     "subject": "cl-3.send.pm: now and messages, T-060 adopted by the conductor"
+    },
+    {
+     "commit": "153659a",
+     "at": "2026-12-20T16:49:54+00:00",
+     "subject": "cl-3.send.pm: T-060 all public; never-public items sealed in a vault and linked"
+    },
+    {
+     "commit": "1b229a9",
+     "at": "2026-12-20T18:09:46+00:00",
+     "subject": "cl-3.send.pm: T-060 implementation files (issue forms, labels, milestones, import, project and twin workflows), nothing filed"
+    },
+    {
+     "commit": "bad1674",
+     "at": "2026-12-20T18:09:55+00:00",
+     "subject": "cl-3.send.pm: drop a Python cache file from issues/impl; ignore __pycache__ in my area"
+    },
+    {
+     "commit": "c27bf2a",
+     "at": "2026-12-20T18:10:36+00:00",
+     "subject": "cl-3.send.pm: messages, hold on --apply"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Studio",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "6aa4a475",
+     "at": "2026-12-20T03:06:36+00:00",
+     "subject": "video-editor-3: rec-20 v1.0 release in vault"
+    },
+    {
+     "commit": "ac5af8e5",
+     "at": "2026-12-20T03:47:52+00:00",
+     "subject": "video-editor-3: rec-20 v1.0 checked, signed, with b.social"
+    },
+    {
+     "commit": "7941ec0a",
+     "at": "2026-12-20T04:03:59+00:00",
+     "subject": "cl-2/video-editor-4 gen 4: rec-22 v1.0 pushed (cleared), rec-23 v1.0 held; push-rule breach recorded"
+    },
+    {
+     "commit": "311c6cb2",
+     "at": "2026-12-20T05:02:09+00:00",
+     "subject": "video-editor-2: rec-19 v1.0 in vault, to social via the video agent"
+    },
+    {
+     "commit": "86bd1e1a",
+     "at": "2026-12-20T05:54:04+00:00",
+     "subject": "video-editor-2: rec-19 done; restart.md for generation 3 (recycle at ~530k)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Decisions",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "76ef06d",
+     "at": "2026-12-20T07:06:43+00:00",
+     "subject": "Log cl-6.data 20 Dec 07:03 wake report"
+    },
+    {
+     "commit": "c3388f9",
+     "at": "2026-12-20T07:09:13+00:00",
+     "subject": "Log cl-6.data release db71fd0"
+    },
+    {
+     "commit": "d3096b7",
+     "at": "2026-12-20T18:07:15+00:00",
+     "subject": "Log cl-6.data 20 Dec 18:03 wake report"
+    },
+    {
+     "commit": "32acfa1",
+     "at": "2026-12-20T18:10:09+00:00",
+     "subject": "Log cl-6.data release 0a7381a"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Maestro",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "4f8f655",
+     "at": "2026-12-20T00:36:49+00:00",
+     "subject": "now.md: heartbeat 20 Dec 00:36Z"
+    },
+    {
+     "commit": "33f5a5a",
+     "at": "2026-12-20T04:36:38+00:00",
+     "subject": "now.md: heartbeat 20 Dec 04:36Z"
+    },
+    {
+     "commit": "a614f8f",
+     "at": "2026-12-20T08:36:43+00:00",
+     "subject": "now.md: heartbeat 20 Dec 08:36Z"
+    },
+    {
+     "commit": "28a7ef7",
+     "at": "2026-12-20T12:36:36+00:00",
+     "subject": "now.md: heartbeat 20 Dec 12:36Z"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__ChatGPT",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "d8a40f0",
+     "at": "2026-12-20T00:37:38+00:00",
+     "subject": "Carry in cg-1/coordination 74dba9f and e1e2ac2: eurostat01 and eurostat02"
+    },
+    {
+     "commit": "3d68ecd",
+     "at": "2026-12-20T08:37:25+00:00",
+     "subject": "Carry in cg-1/coordination 6320232: tech-correspondent fct01 message"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "28dd150",
+     "at": "2026-12-20T07:09:09+00:00",
+     "subject": "cl-6.data 20 Dec 07:03 wake: the 9 allowed sources ran, 0 failed; released News__Data db71fd0. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    },
+    {
+     "commit": "bec6609",
+     "at": "2026-12-20T18:10:15+00:00",
+     "subject": "cl-6.data 20 Dec 18:03 wake: the 9 allowed sources ran, 0 failed; new IMPIC file (1,713 contracts); released News__Data 0a7381a. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "db71fd0",
+     "at": "2026-12-20T07:06:24+00:00",
+     "subject": "Data: 20 Dec 07:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC's file of 16 Dec unchanged; 1,593 contracts, same ids. Events Lagos 49, Tavira 31 (18 ended 19 Dec; one Tavira event dated 20 Dec no longer listed by the source); status files regenerated"
+    },
+    {
+     "commit": "0a7381a",
+     "at": "2026-12-20T18:06:59+00:00",
+     "subject": "Data: 20 Dec 18:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC published a new contratos2026.zip (20 Dec 10:58Z, 889d23d2bd619292), parsed: 1,713 contracts (120 added, published 16 to 19 Dec; none dropped; two kept contracts list their contractors in a new order), all object texts withheld. Events Lagos 49, Tavira 31; status files regenerated"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "cfa6b75",
+     "at": "2026-12-20T00:58:45+00:00",
+     "subject": "now: 00:59Z wake, no change"
+    },
+    {
+     "commit": "bb7a965",
+     "at": "2026-12-20T12:58:38+00:00",
+     "subject": "now: 12:59Z wake, no change"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Social",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "f7e8a57",
+     "at": "2026-12-20T01:56:39+00:00",
+     "subject": "now.md: Dinis's standing go for the wellness series, to publish on 21 Dec, two hours apart"
+    },
+    {
+     "commit": "e8bcb06",
+     "at": "2026-12-20T02:13:23+00:00",
+     "subject": "now.md: wellness series goes out today, Sunday 20 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "7f84506",
+     "at": "2026-12-20T09:20:45+00:00",
+     "subject": "cl-6.homepage@PrompTugal.dinis: wake 20 Dec 09:20: home missed two hand pin moves; asked cl-6.website"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Observability",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "7adc0b4",
+     "at": "2026-12-20T10:54:19+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: daily file for 19 Dec (no reader view), wake of 20 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "77b98f4",
+     "at": "2026-12-20T09:51:31+00:00",
+     "subject": "Data feed: repin to db71fd0 (cl-6.data's v0.1.249)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "d9fabbd",
+     "at": "2026-12-20T07:23:58+00:00",
+     "subject": "cl-2.crm.chatgpt: wake 07:23 UTC 20 Dec, read up to their acafb40"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__PA",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "535954b",
+     "at": "2026-12-20T03:10:25+00:00",
+     "subject": "cl-2.pa (gen 1): editor-4 gen 4 ask is now rec-23 publish"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Newsroom",
+   "why": "clone or fetch took over 120 s"
+  }
+ ],
+ "total_commits": 176
+}

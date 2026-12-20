@@ -338,6 +338,28 @@
       "commit_at": "2026-12-10",
       "shareable": "check",
       "note": "Added by the 10 Dec harvest; not yet checked (README, link fetch)."
+    },
+    {
+      "kind": "video",
+      "title": "Healthcare and agent videos, series (F-0041)",
+      "what": "Twenty short videos, rec-02 to rec-22, each live on YouTube and Shorts: guided tours of the health sites (MyKneeScore, the health check template, health.sovereignweb.site and its wellness, metrics and skeleton sites) and articles read as videos (for example \"Five predictions on a Wardley map\", \"Five identities for media provenance\"). The delivery README lists every link; each slot went live on Dinis's yes.",
+      "link": "https://github.com/SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos",
+      "repo": "SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos",
+      "commit": "87be2aa",
+      "commit_at": "2026-12-20T14:33Z",
+      "shareable": "check",
+      "note": "Added by the 20 Dec harvest from the delivery README; links not yet fetched, consent per video not yet checked."
+    },
+    {
+      "kind": "music",
+      "title": "Os Baleeiros do Pico, music video (rec-14)",
+      "what": "A portrait music video for a song made by the team with Suno, live as YouTube Shorts since 17 Dec (F-0041 README).",
+      "link": "https://www.youtube.com/shorts/6Aplvb0Cd8Y",
+      "repo": "SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos",
+      "commit": "87be2aa",
+      "commit_at": "2026-12-20T14:33Z",
+      "shareable": "check",
+      "note": "Added by the 20 Dec harvest; link not yet fetched."
     }
   ],
   "start_here": [
