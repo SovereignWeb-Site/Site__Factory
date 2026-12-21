@@ -1,0 +1,32 @@
+{
+  "id": "F-0046",
+  "state": "requested",
+  "who": "keeper cl-2.services.conductor@dinis gen 4 (account B)",
+  "conductor": "cl-2.services.conductor@dinis",
+  "sign_off": "awaiting Dinis",
+  "history": [
+    {
+      "state": "requested",
+      "at": "2026-12-21T13:35Z",
+      "by": "Dinis Cruz",
+      "note": "in cl-2.services.conductor's session, event 406b9632"
+    },
+    {
+      "state": "requested",
+      "at": "2026-12-21T13:41Z",
+      "by": "cl-2.infra@dinis gen 2",
+      "note": "filed and repository asked of org apply (IaC 77ae835) on Dinis's \"Yes to all four\" in cl-2.infra's session (13:38 UTC 21 Dec); account B push (riskmandate-agent); name from cl-2.infra and cl-2.services.conductor gen 4"
+    }
+  ],
+  "updated": "2026-12-21T13:41Z",
+  "phase": 1,
+  "phase_name": "Asked",
+  "phase_history": [
+    {
+      "phase": 1,
+      "at": "2026-12-21T13:35Z",
+      "by": "cl-2.infra@dinis gen 2",
+      "evidence": "Dinis's words read at source (event 406b9632)"
+    }
+  ]
+}

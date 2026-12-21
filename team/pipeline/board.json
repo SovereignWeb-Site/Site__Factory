@@ -2304,6 +2304,41 @@
       ],
       "feedback": "",
       "phase_entered": ""
+    },
+    {
+      "id": "send-transfer-modes",
+      "group": "sites",
+      "request": "F-0046",
+      "title": "ChatGPT's SG/Send transfer-modes mini app",
+      "asked": "Dinis: \"next check out this amazing work that chatgpt did at https://dev.send.sgraph.ai/en-gb/download/ and create a dedicated delivery repo and site to capture all this and to publish that mini app that ChatGPT created to try out the multiple ways to transmit the data\" (cl-2.services.conductor's session, event 406b9632, 13:35 UTC 21 Dec, read at source)",
+      "source": "requests/F-0046/request.json",
+      "asked_by": "Dinis Cruz",
+      "owner": "cl-2.services.conductor@dinis gen 4 (account B)",
+      "owner_session": "session_01Kw9UwBEqdtEvxnQVDNDzxT",
+      "conductor": "cl-2.services.conductor@dinis gen 4",
+      "state": "requested",
+      "cracks": false,
+      "made": "Repository https://github.com/SovereignWeb-Site/Site__Delivery__F-0046__Send-Transfer-Modes (IaC 77ae835)",
+      "missing": "the site and the published mini app",
+      "next": "services.conductor starts a dev agent to build the site",
+      "next_who": "cl-2.services.conductor@dinis",
+      "needs_dinis": "",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "",
+      "done_means": "the mini app published on the delivery site with what ChatGPT made, how and why, signed off on that commit",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-21T13:35Z",
+          "by": "cl-2.infra@dinis gen 2",
+          "evidence": "filed"
+        }
+      ],
+      "feedback": "",
+      "phase_entered": ""
     }
   ],
   "phases": [
