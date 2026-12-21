@@ -1,0 +1,16 @@
+{
+  "id": "F-0047",
+  "service": "delivery (site content review, design, dev and explainer videos)",
+  "title": "The knee clinic sites: content reviewed and improved, with animation and explainer videos",
+  "asker": "Dinis Cruz",
+  "asked": "2026-12-21T13:40Z",
+  "asker_kind": "dinis",
+  "topic": "childrensknee.com; Chiswick Knee Clinic; content review; agile cell; videos",
+  "words": "\"next can you start another delivery that is going to create team focused on www.childrensknee.com and or www.Chiswickkneeclinic.com to * review the site content * create and use an AgileCell with the required Agent's roles (we might need some new ones) that is going to review all the content, check it, comment on it, write some (when needed) and make sure that all is good (include designer and dev, so that we have add some more animated stuff like we did for health.sovereignweb.site and the knee VR ) * create videos that explain what it does (like we have been doing)\"",
+  "words_source": "typed by Dinis in cl-2.services.conductor gen 4's session (https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT), event 37811807-7b43-438d-934f-23944930d369, 13:40:41Z 21 Dec; read at source by cl-2.infra@dinis",
+  "public_words": true,
+  "input": "https://www.childrensknee.com and https://www.Chiswickkneeclinic.com (public sites); as examples of the animated work, health.sovereignweb.site and the knee VR",
+  "repository": "SovereignWeb-Site/Site__Delivery__F-0047__Knee-Clinic-Sites (IaC 8714c41)",
+  "maker": "the F-0047 cell under cl-2.f-0047.conductor@dinis (its own conductor, Dinis's choice); maintainer cl-2.services.conductor@dinis",
+  "status": "requested"
+}

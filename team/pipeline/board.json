@@ -2339,6 +2339,41 @@
       ],
       "feedback": "",
       "phase_entered": ""
+    },
+    {
+      "id": "knee-clinic-sites",
+      "group": "sites",
+      "request": "F-0047",
+      "title": "The knee clinic sites: content, animation and explainer videos",
+      "asked": "Dinis: \"next can you start another delivery that is going to create team focused on www.childrensknee.com and or www.Chiswickkneeclinic.com to * review the site content * create and use an AgileCell with the required Agent's roles (we might need some new ones) that is going to review all the content, check it, comment on it, write some (when needed) and make sure that all is good (include designer and dev, so that we have add some more animated stuff like we did for health.sovereignweb.site and the knee VR ) * create videos that explain what it does (like we have been doing)\" (cl-2.services.conductor's session, event 37811807, 13:40 UTC 21 Dec, read at source)",
+      "source": "requests/F-0047/request.json",
+      "asked_by": "Dinis Cruz",
+      "owner": "the F-0047 cell under cl-2.f-0047.conductor@dinis (account B)",
+      "owner_session": "",
+      "conductor": "cl-2.f-0047.conductor@dinis gen 1 (to be started by b.maestro)",
+      "state": "requested",
+      "cracks": false,
+      "made": "Repository https://github.com/SovereignWeb-Site/Site__Delivery__F-0047__Knee-Clinic-Sites (IaC 8714c41)",
+      "missing": "the content review, the cell's changes, the animated pieces and the explainer videos",
+      "next": "b.maestro starts cl-2.f-0047.conductor; it forms the cell",
+      "next_who": "b.maestro",
+      "needs_dinis": "",
+      "phase": 1,
+      "phase_name": "Asked",
+      "phase_note": "",
+      "flag": "",
+      "done_means": "the clinic sites' content reviewed and improved, animated pieces and explainer videos made, signed off on that commit",
+      "version": 1,
+      "phase_history": [
+        {
+          "phase": 1,
+          "at": "2026-12-21T13:40Z",
+          "by": "cl-2.infra@dinis gen 2",
+          "evidence": "filed"
+        }
+      ],
+      "feedback": "",
+      "phase_entered": ""
     }
   ],
   "phases": [
