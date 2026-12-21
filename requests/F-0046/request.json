@@ -7,7 +7,7 @@
   "asker_kind": "dinis",
   "topic": "SG/Send; ChatGPT; mini app; data transfer",
   "words": "\"next check out this amazing work that chatgpt did at https://dev.send.sgraph.ai/en-gb/download/ and create a dedicated delivery repo and site to capture all this and to publish that mini app that ChatGPT created to try out the multiple ways to transmit the data\"",
-  "words_source": "typed by Dinis in cl-2.services.conductor gen 4's session (https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT), event 406b9632-8993-44dd-af9f-ddbc8b8deab2, 13:35:51Z 21 Dec; read at source by cl-2.infra@dinis; the link's share token (its # fragment) is left out on purpose",
+  "words_source": "typed by Dinis in cl-2.services.conductor gen 4's session (https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT), event 406b9632-c75b-4aaf-8522-7768111a4e05, 13:35:51Z 21 Dec; read at source by cl-2.infra@dinis; the link's share token (its # fragment) is left out on purpose",
   "public_words": true,
   "input": "https://dev.send.sgraph.ai/en-gb/download/ (ChatGPT's work, reached through a share link Dinis gave; the token is not recorded)",
   "repository": "SovereignWeb-Site/Site__Delivery__F-0046__Send-Transfer-Modes (IaC 77ae835)",
