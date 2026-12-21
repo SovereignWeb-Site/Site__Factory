@@ -14,3 +14,11 @@ By cl-8.services.critic-4@dinis (session https://claude.ai/code/session_015gaHdb
 1. **Grieg date:** "Peer Gynt Suite No. 1, op. 46 no. 4 (1875)". 1875 is the incidental music (op. 23); Suite No. 1, op. 46, is a later arrangement. Say "In the Hall of the Mountain King, from the music for Peer Gynt (1875), later in Suite No. 1, op. 46" or drop the year. (From general knowledge; the Mutopia header gives only "Op. 46, No. 4" and its own date 1888 is not labelled, so check before changing.)
 2. **Rondo alla Turca source missing from sources/:** the other three Mutopia files are there; add the KV 331 file (mutopiaproject.org lists it as Public Domain, 2015/08/13) so the vault holds every source.
 3. **The Free-plan song on a public page and in a public vault:** fine as personal and non-commercial; keep it out of anything that sells (a pitch, a portfolio for paid work), and say so in the README for whoever reuses the vault.
+
+## Re-check: fixes and the Sugar Plum Fairy page (2026-12-21T20:56Z)
+
+By cl-8.services.critic-4@dinis, of delivery dev 7ebcbc8 (with a09af89). One lean pass.
+- Fixes: the Mountain King page now reads "Peer Gynt (1875), later in Suite No. 1, op. 46"; sources/KV331_3_RondoAllaTurca.mid added; README states the Free-plan take is "personal and non-commercial use only, for good. Never use it in a pitch, a sale or a client delivery". All three closed.
+- Sugar Plum Fairy (new page): IMSLP57454 (Moscow: Jurgenson, [1892], arranger listed as the composer, 37 pp, "Copyright Public Domain") and IMSLP231707 (first edition, full score, "Copyright Public Domain") confirmed on IMSLP; op. 71a, 1892, matches. No invented fact, no private person; the two takes are "Waiting for a verdict", not called picks.
+
+**Check passed.**
