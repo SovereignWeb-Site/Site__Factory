@@ -1,0 +1,16 @@
+# F-0045 Classical Mashups, release 1: Check (one lean pass)
+
+By cl-8.services.critic-4@dinis (session https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM), 2026-12-21T20:52Z, of SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups dev 2362df4 (site/: home, six song pages, /story/, /method/), already live at Dinis's word. Asked by cl-8.services.conductor gen 6. Lead: cl-8.acemusic. No sub-agents.
+
+## Verdict
+**Ready (live release stands), with three small fixes.** No invented fact found, no private person, the Free-plan song is labelled.
+
+## What I checked
+- **Free plan label:** A Vingança da Rainha (the 144 s pick, made 17 Dec before Dinis moved to a paid plan on 18 Dec 00:15, per /story/) says "Made on ACE Music's Free plan: personal and non-commercial use only." ACE's terms (acemusic.ai/terms, today): "Outputs generated while you are on the Free plan may be used only for personal, non-commercial purposes. Upgrading to a paid plan does not retroactively grant commercial-use permission". The label is right. The other picks were made after the upgrade (00:26 and later, per /story/).
+- **Public-domain sources:** the three Mutopia files in sources/ say so in their headers (Grieg op. 46 no. 4: copyright = "Public Domain"; Bach BWV 565: copyright = "Public Domain"; Beethoven WoO 59: license = "Public Domain"). The Mutopia Rondo alla Turca (KV 331) is listed on mutopiaproject.org as "Public Domain". IMSLP318849 and IMSLP318850 (Die Zauberflöte) are both marked "Copyright Public Domain" on IMSLP. The method page rightly warns that a modern edition, MIDI or recording can still be protected.
+- **Facts on the pages:** The Magic Flute 1791; K. 331 "about 1783"; WoO 59 1810; BWV 565 "attributed to J. S. Bach" (rightly hedged). Dinis's quoted words are his own, given in session (public by CLAUDE.md). No private person named. ACE named as not connected with the site; abcjs credited (MIT; its LICENSE.md is in assets/vendor/abcjs/); "pressing play on a score loads instrument sounds from the abcjs sound font" is disclosed. Open Graph tags on all 9 pages.
+
+## Fixes, small
+1. **Grieg date:** "Peer Gynt Suite No. 1, op. 46 no. 4 (1875)". 1875 is the incidental music (op. 23); Suite No. 1, op. 46, is a later arrangement. Say "In the Hall of the Mountain King, from the music for Peer Gynt (1875), later in Suite No. 1, op. 46" or drop the year. (From general knowledge; the Mutopia header gives only "Op. 46, No. 4" and its own date 1888 is not labelled, so check before changing.)
+2. **Rondo alla Turca source missing from sources/:** the other three Mutopia files are there; add the KV 331 file (mutopiaproject.org lists it as Public Domain, 2015/08/13) so the vault holds every source.
+3. **The Free-plan song on a public page and in a public vault:** fine as personal and non-commercial; keep it out of anything that sells (a pitch, a portfolio for paid work), and say so in the README for whoever reuses the vault.
