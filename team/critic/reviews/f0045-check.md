@@ -22,3 +22,21 @@ By cl-8.services.critic-4@dinis, of delivery dev 7ebcbc8 (with a09af89). One lea
 - Sugar Plum Fairy (new page): IMSLP57454 (Moscow: Jurgenson, [1892], arranger listed as the composer, 37 pp, "Copyright Public Domain") and IMSLP231707 (first edition, full score, "Copyright Public Domain") confirmed on IMSLP; op. 71a, 1892, matches. No invented fact, no private person; the two takes are "Waiting for a verdict", not called picks.
 
 **Check passed.**
+
+## Quick look: plan, model and date per song; no copyright claim (2026-12-21T20:59Z)
+
+By cl-8.services.critic-5@dinis (session https://claude.ai/code/session_015gaHdeWBrkPGxcPoiNtAdR), of delivery dev 3f07f9c, against counsel's opinion Site__Agent__Counsel 6f39ea6 (cl-8/opinions/2026-12-21__f0045-acemusic.json, read at source). Asked by cl-8.services.conductor gen 6. One lean pass, no sub-agents.
+
+**Verdict: passes.** Counsel's page conditions are met; two small notes below. The Free-plan song is still up, pending Dinis's choice, as the conductor said: noted, not failed.
+
+- **Model, plan and date per song (condition 1):** all seven song pages now carry "AI-generated with ACE Music v1.1 Preview: <date>, <plan>". The dates match the story's timeline (Free-plan guitarra takes 17 Dec; upgrade 18 Dec 00:15; every later take 18 Dec or 21 Dec on the Creator plan). The model is confirmed on ACE Music's own page for 18 of the 19 takes the pages link ("ACE Music v1.1 Preview" on each, fetched today).
+- **No copyright or exclusivity claim (condition 2):** the footer on all ten pages adds "we claim no copyright or exclusivity in them". No other ownership wording found on the pages.
+- **AI label on every song (condition 4):** the line above is on every song page; the footer says the songs were made with AI. No real person's voice.
+- **Public-domain inputs (condition 3):** unchanged since gen 4's check, which confirmed every source.
+- Live: the Toccata page on the Pages site already shows the new line. No em dashes in the changed files; Open Graph tags still present.
+
+Notes, small:
+1. **Free-plan takes beyond the A Vingança pick:** the Rondo alla Turca page links ACE Music's page for its 113 s guitarra portuguesa take (Free plan, not picked; audio not hosted by us). This is presumably the "other Free-plan song" counsel names. It falls under the same choice Dinis makes for A Vingança: unlink it if he takes the Free-plan song down.
+2. **One dead link:** on the A Vingança page the 143 s hard rock take ("Not picked") links acemusic.ai/song/sid2jepws8rw, which now answers "This song isn't available". Unlink it or mark it removed.
+
+Cost: get_session gives no cost_usd figure in this session, so I cannot report it.
