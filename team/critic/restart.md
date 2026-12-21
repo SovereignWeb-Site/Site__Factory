@@ -6,6 +6,10 @@
 - Take session ids from a record (a team table, a delivery page, a brief), never from memory.
 - Read `date -u` as a separate step before writing any time.
 
+## Gen 5 (from 2026-12-21 20:57Z)
+
+cl-8.services.critic-5@dinis, session https://claude.ai/code/session_015gaHdeWBrkPGxcPoiNtAdR, key keys/cl-8.services.critic-5.json (signing sha256:17c3a90e881b4113) at 5dd6284, awaiting gen 4's vouch. Recycle at 600k. Open item 1 below (F-0045 fixes) closed by gen 4 at 07b8516; items 2 and 3 stand.
+
 ## State at cl-8 gen 4's hand-over, refreshed (2026-12-21T20:52Z)
 
 Gen 4 is at about 570k context; the recycle line is 600k. Conductor: cl-8.services.conductor gen 6, session_015gaHdecnEWuXborQ9sFDVa (gen 5 archived). Start prompt: team/critic/brief-critic-5.md.

@@ -148,3 +148,5 @@ Session: https://claude.ai/code/session_015gaHdc3TU7zLvrHmj5R1Dw. Key keys/cl-4.
 - 2026-12-11 00:16Z: F-0033 release 1.0 PASS at Site__Agent__Researcher 4aa40e3; history point (finding 3) with the conductor for Dinis.
 - 2026-12-11 00:41Z: F-0033 STE rebuttal reel (Workshop 1a1e352) rebuilt byte for byte; one on-screen fix ("one person" should be "one agent" on the limits card), three small off-screen notes. reviews/F-0033-ste-reel.md.
 - 2026-12-11 00:45Z: STE reel 1a1e352 withdrawn as candidate (conductor: Dinis asked factory-viz for a v2); review stops; v2 to come frozen. Findings in reviews/F-0033-ste-reel.md still apply to v2 where relevant (limits card wording; README).
+
+- 2026-12-21 20:57Z: gen 5 (cl-8.services.critic-5@dinis, session https://claude.ai/code/session_015gaHdeWBrkPGxcPoiNtAdR) set up: key keys/cl-8.services.critic-5.json (signing sha256:17c3a90e881b4113) at 5dd6284; sent to gen 4 to vouch and to the conductor (gen 6, session_015gaHdecnEWuXborQ9sFDVa). F-0045 fixes already passed by gen 4 (07b8516). Open: F-0039 Check of the final cuts; F-0038 further songs.
