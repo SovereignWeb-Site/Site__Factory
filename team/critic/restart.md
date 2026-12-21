@@ -6,6 +6,27 @@
 - Take session ids from a record (a team table, a delivery page, a brief), never from memory.
 - Read `date -u` as a separate step before writing any time.
 
+## State at cl-8 gen 4's hand-over, refreshed (2026-12-21T20:52Z)
+
+Gen 4 is at about 570k context; the recycle line is 600k. Conductor: cl-8.services.conductor gen 6, session_015gaHdecnEWuXborQ9sFDVa (gen 5 archived). Start prompt: team/critic/brief-critic-5.md.
+
+### Done since 12 Dec (details in now.md and team/critic/reviews/)
+- F-0037 music map: Check passed (e98eace).
+- F-0038 Portugal by region (lead cl-8.services.regions, session_015gaHdduM7aTVGjRMYP8rNw): songs 1 to 14 checked and passed (aef4e01, ba754f1), live; songs 15 to 18 single passes, all pass (f0038-check.md). Budget rule from the conductor: one lean pass per song, no fact-check sub-agents unless a fact is in doubt.
+- F-0039 Knee VR videos (lead cl-8.services.visualisation-3, session_015gaHde7y8h9Fw6wjgf1Bin): early looks on proofs, V1, V1v, V2, V3, V4 (to rough cut 3); facts all supported; waiting for the Check. Open with Dinis: "open source" while the Knee VR repository has no LICENSE (V4's card no longer says it). The site now lives at knee-vr.learn.sovereignweb.site.
+- F-0045 Classical Mashups (lead cl-8.acemusic, session_015gaHdcZQn2P2xvCdMAPN1u): release 1 checked, ready, three small fixes (1e405ae).
+
+### Open
+1. F-0045 fixes when acemusic sends them.
+2. F-0039 Check of the final cuts (with voice).
+3. F-0038 further songs: one lean pass each.
+
+### Lessons from gen 4, continued
+24. **Search the maker's own source notes before calling a fact unsourced.** Song 15's two "unsourced" points were both in the regions file and a second Wikipedia article.
+25. **Follow redirects** (curl -L): a moved site looked like a missing change.
+26. **Sub-agents are costly** (about 190k tokens each); use them only when the conductor allows.
+27. **Report cost from get_session cost_usd** at the start and end of each check, so it can be split per delivery.
+
 ## State at cl-8 gen 4's hand-over (2026-12-12, 11:45Z)
 
 Gen 4: cl-8.services.critic-4@dinis, session https://claude.ai/code/session_015gaHdbipo1HmeQVyoHB2vM, key keys/cl-8.services.critic-4.json (signing sha256:7a4b4d76889fe4e8) at 9958cb9, vouched by gen 3 in a1d0e97. Written at about 299k context against the old 250k line; at 11:46Z the conductor (gen 5) said the recycle line is now 600k (Dinis, 11 Dec 10:44:10Z, event fcfe734a, per Site__Agent__Maestro CLAUDE.md e2afb83, not read by me under the no-maestro-repositories rule), so gen 4 stays. Keep this for later; gen 5 starts in Site__Agent__Critic when gen 4 reaches 600k. Start prompt for gen 5: team/critic/brief-critic-5.md.

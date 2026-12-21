@@ -90,6 +90,8 @@ Session (gen 3): https://claude.ai/code/session_015gaHdbAYLQVCGvFATZ6eM1 (gen 1 
 
 - 2026-12-16 16:18Z: conductor gen 6: F-0038 is at about 27 of its 50 USD first-week cap; song 15 and later get one lean pass per song, no fact-check sub-agents unless a fact is in doubt. At 600k tell the conductor; it starts gen 5 from brief-critic-5.md.
 
+- 2026-12-21T20:52Z: F-0045 Classical Mashups release 1 checked, 1e405ae: ready, three small fixes. Hand-over refreshed (restart.md, brief-critic-5.md) at about 570k context.
+
 ## Next
 - Conductor: cl-8.services.conductor gen 6, session_015gaHdecnEWuXborQ9sFDVa (from cl-8.services.regions; gen 5 inactive).
 - Coming for checks: F-0039 first cut (visualisation gen 2, session_015gaHdeqHKDVq7fBqpiVtcm).
