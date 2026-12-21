@@ -1,0 +1,1816 @@
+{
+ "day": "2026-12-21",
+ "how": "git clone --bare --shallow-since of each repository pushed that day; unique commits on any branch between 00:00Z and 23:59Z by committer date",
+ "repos": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commits": 73,
+   "log": [
+    {
+     "commit": "49f625b1",
+     "at": "2026-12-21T00:09:45+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 156, 00:09Z"
+    },
+    {
+     "commit": "bd91284d",
+     "at": "2026-12-21T01:10:08+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 157, 01:09Z"
+    },
+    {
+     "commit": "ea125be1",
+     "at": "2026-12-21T02:09:59+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 158, 02:09Z"
+    },
+    {
+     "commit": "f4d90d93",
+     "at": "2026-12-21T03:09:55+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 159, 03:09Z"
+    },
+    {
+     "commit": "81813cf8",
+     "at": "2026-12-21T04:09:53+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 160, 04:09Z"
+    },
+    {
+     "commit": "cd3e0cdc",
+     "at": "2026-12-21T05:09:55+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 161, 05:09Z"
+    },
+    {
+     "commit": "acfd203a",
+     "at": "2026-12-21T05:10:05+00:00",
+     "subject": "messages: router 05:09"
+    },
+    {
+     "commit": "7d8e1281",
+     "at": "2026-12-21T06:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 162, 06:09Z"
+    },
+    {
+     "commit": "0b986b7f",
+     "at": "2026-12-21T06:13:39+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "560702b0",
+     "at": "2026-12-21T07:10:00+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 163, 07:09Z"
+    },
+    {
+     "commit": "5cd57142",
+     "at": "2026-12-21T08:10:10+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 164, 08:09Z"
+    },
+    {
+     "commit": "14479a05",
+     "at": "2026-12-21T09:10:01+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 165, 09:09Z"
+    },
+    {
+     "commit": "a6a73f98",
+     "at": "2026-12-21T10:09:57+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 166, 10:09Z"
+    },
+    {
+     "commit": "c8d16134",
+     "at": "2026-12-21T10:10:04+00:00",
+     "subject": "messages: router 10:09"
+    },
+    {
+     "commit": "4c417165",
+     "at": "2026-12-21T11:09:58+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 167, 11:09Z"
+    },
+    {
+     "commit": "c33bbefd",
+     "at": "2026-12-21T12:03:53+00:00",
+     "subject": "observatory: daily full run, 5 file(s)"
+    },
+    {
+     "commit": "2eb527ae",
+     "at": "2026-12-21T12:09:51+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 168, 12:09Z"
+    },
+    {
+     "commit": "8dc0dbfe",
+     "at": "2026-12-21T13:08:31+00:00",
+     "subject": "cl-3.maestro gen 13: 14 hours of wakes delivered late, nothing new"
+    },
+    {
+     "commit": "6125e1f5",
+     "at": "2026-12-21T13:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 169, 13:09Z"
+    },
+    {
+     "commit": "be5e7bfa",
+     "at": "2026-12-21T13:28:49+00:00",
+     "subject": "starts: cl-2.send.conductor gen 1 (Dinis: start the Send conductor with QA focus)"
+    },
+    {
+     "commit": "90984402",
+     "at": "2026-12-21T13:29:09+00:00",
+     "subject": "sessions: cl-2.send.conductor gen 1 started"
+    },
+    {
+     "commit": "02f2631c",
+     "at": "2026-12-21T13:33:14+00:00",
+     "subject": "messages: Send conductor wakes every 4 hours via the router"
+    },
+    {
+     "commit": "264e757a",
+     "at": "2026-12-21T13:33:33+00:00",
+     "subject": "cl-2.router@dinis (gen 1): record Send conductor 4-hourly wake"
+    },
+    {
+     "commit": "a555539e",
+     "at": "2026-12-21T13:33:38+00:00",
+     "subject": "outbox: account B's Send cell seat (QA) to cl-8 and cl-3"
+    },
+    {
+     "commit": "bfa92ffb",
+     "at": "2026-12-21T13:34:43+00:00",
+     "subject": "messages: Send conductor wake recorded"
+    },
+    {
+     "commit": "39fcaa64",
+     "at": "2026-12-21T13:35:44+00:00",
+     "subject": "messages: feedback.b daily at 10:07 on Dinis's word"
+    },
+    {
+     "commit": "be54768e",
+     "at": "2026-12-21T13:35:56+00:00",
+     "subject": "cl-2.router@dinis (gen 1): feedback.b moves to a daily round"
+    },
+    {
+     "commit": "7d04df9d",
+     "at": "2026-12-21T13:36:44+00:00",
+     "subject": "messages: new delivery (ChatGPT Send mini app) to infra"
+    },
+    {
+     "commit": "22a353ff",
+     "at": "2026-12-21T13:37:10+00:00",
+     "subject": "messages: F-0046 proposed, needs Dinis in infra"
+    },
+    {
+     "commit": "4953526f",
+     "at": "2026-12-21T13:37:23+00:00",
+     "subject": "messages: F-0046 name kept"
+    },
+    {
+     "commit": "1dda65e7",
+     "at": "2026-12-21T13:39:13+00:00",
+     "subject": "cl-3.maestro gen 13: answer to b.maestro on account B's Send QA seat; labels added"
+    },
+    {
+     "commit": "f668a770",
+     "at": "2026-12-21T13:40:50+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 page from draft 6 (the loop)"
+    },
+    {
+     "commit": "6809dcc5",
+     "at": "2026-12-21T13:41:24+00:00",
+     "subject": "messages: knee clinic sites delivery to infra"
+    },
+    {
+     "commit": "d4485494",
+     "at": "2026-12-21T13:42:32+00:00",
+     "subject": "cl-3.maestro gen 13: T-060 batch 2 filed (#48, #49, loop and attempt labels)"
+    },
+    {
+     "commit": "c9376cf1",
+     "at": "2026-12-21T13:45:55+00:00",
+     "subject": "messages: knee clinic delivery gets its own conductor"
+    },
+    {
+     "commit": "530d64a1",
+     "at": "2026-12-21T13:49:01+00:00",
+     "subject": "cl-1 outbox: Send cell note, send.pm added"
+    },
+    {
+     "commit": "59d84255",
+     "at": "2026-12-21T13:50:45+00:00",
+     "subject": "messages: F-0046 created, F-0044 delivered in Site__Factory, CRM v0.1.315"
+    },
+    {
+     "commit": "fa7440d6",
+     "at": "2026-12-21T13:51:04+00:00",
+     "subject": "messages: F-0047 needs Dinis's line in infra"
+    },
+    {
+     "commit": "2db78835",
+     "at": "2026-12-21T13:51:16+00:00",
+     "subject": "messages: editor-6 started"
+    },
+    {
+     "commit": "19004bf5",
+     "at": "2026-12-21T13:51:54+00:00",
+     "subject": "cl-1 outbox: every *.send.* agent attaches Issues__Send (Dinis, relayed)"
+    },
+    {
+     "commit": "02afa2ba",
+     "at": "2026-12-21T13:53:28+00:00",
+     "subject": "starts: cl-2.f-0047.conductor gen 1 (knee clinic sites; materials for Dinis's meeting)"
+    },
+    {
+     "commit": "4b081e20",
+     "at": "2026-12-21T13:53:35+00:00",
+     "subject": "starts: F-0047 conductor prompt times corrected (date -u 13:53)"
+    },
+    {
+     "commit": "e6e14aef",
+     "at": "2026-12-21T13:53:48+00:00",
+     "subject": "cl-1 outbox: Send cell note, Issues__Send push grant for the security review"
+    },
+    {
+     "commit": "016d0f03",
+     "at": "2026-12-21T13:54:00+00:00",
+     "subject": "sessions: cl-2.f-0047.conductor gen 1 started"
+    },
+    {
+     "commit": "50b8a7fa",
+     "at": "2026-12-21T13:54:08+00:00",
+     "subject": "cl-3.maestro gen 13: T-062 cl-1 Send cell reviews; send agents attach Issues__Send"
+    },
+    {
+     "commit": "66fa7d4e",
+     "at": "2026-12-21T13:54:12+00:00",
+     "subject": "cl-1 outbox: Programme-Manager deploy blocked by cl-8.programme.synthetic's commits (to cl-8.maestro)"
+    },
+    {
+     "commit": "e79db3c9",
+     "at": "2026-12-21T13:54:30+00:00",
+     "subject": "cl-1 outbox: Send cell note, dev added; all three members pass JML"
+    },
+    {
+     "commit": "911d7b45",
+     "at": "2026-12-21T13:55:23+00:00",
+     "subject": "cl-3.security-accountant (gen 5): cl-1 Send cell security and accountant reviews (send.website, send.pm)"
+    },
+    {
+     "commit": "44dc9815",
+     "at": "2026-12-21T13:55:32+00:00",
+     "subject": "cl-3.abp (gen 7): draft ABP points for Send loop work (LP1 to LP14), for Dinis"
+    },
+    {
+     "commit": "bba6235f",
+     "at": "2026-12-21T13:56:02+00:00",
+     "subject": "cl-3.abp (gen 7): cl-1 Send cell: cl-1.send.website (SW1 to SW3) and cl-1.send.pm (PMA1 to PMA3) conditions, with rests_on"
+    },
+    {
+     "commit": "5b0021b1",
+     "at": "2026-12-21T13:56:21+00:00",
+     "subject": "cl-3.abp (gen 7): restart.md last done (21 Dec)"
+    },
+    {
+     "commit": "f903b20a",
+     "at": "2026-12-21T13:56:46+00:00",
+     "subject": "cl-3.maestro gen 13: T-062 verdicts to cl-1; loop policy draft to Dinis"
+    },
+    {
+     "commit": "e48ce187",
+     "at": "2026-12-21T13:58:46+00:00",
+     "subject": "messages: F-0046 Pages seed asked of infra"
+    },
+    {
+     "commit": "6423aee0",
+     "at": "2026-12-21T13:59:23+00:00",
+     "subject": "sessions: F-0047 conductor up"
+    },
+    {
+     "commit": "7abf0278",
+     "at": "2026-12-21T13:59:36+00:00",
+     "subject": "messages: F-0047 created"
+    },
+    {
+     "commit": "c3498434",
+     "at": "2026-12-21T14:00:20+00:00",
+     "subject": "learnings: deliveries need their own pages.yml"
+    },
+    {
+     "commit": "9a90f68d",
+     "at": "2026-12-21T14:08:55+00:00",
+     "subject": "messages: F-0047 meeting materials live"
+    },
+    {
+     "commit": "acd01153",
+     "at": "2026-12-21T14:09:02+00:00",
+     "subject": "cl-3.security-accountant (gen 5): cl-1.send.dev security and accountant review"
+    },
+    {
+     "commit": "760b2d26",
+     "at": "2026-12-21T14:10:08+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 170, 14:09Z"
+    },
+    {
+     "commit": "c3d10586",
+     "at": "2026-12-21T14:10:13+00:00",
+     "subject": "messages: router 14:09"
+    },
+    {
+     "commit": "c4e732c6",
+     "at": "2026-12-21T14:10:16+00:00",
+     "subject": "cl-3.abp (gen 7): cl-1 Send cell: cl-1.send.dev gen 1 conditions DV1 to DV3, with rests_on"
+    },
+    {
+     "commit": "d43c5cf8",
+     "at": "2026-12-21T14:10:41+00:00",
+     "subject": "cl-3.maestro gen 13: cl-1.send.dev verdicts to cl-1"
+    },
+    {
+     "commit": "b388818a",
+     "at": "2026-12-21T14:10:47+00:00",
+     "subject": "outbox: Send QA issues to mark ready (cl-3.send.pm)"
+    },
+    {
+     "commit": "5691e1c3",
+     "at": "2026-12-21T14:14:11+00:00",
+     "subject": "cl-3.maestro gen 13: focus:qa on #34 to #37"
+    },
+    {
+     "commit": "7bc04c4d",
+     "at": "2026-12-21T14:19:29+00:00",
+     "subject": "messages: F-0047 editor-passed"
+    },
+    {
+     "commit": "9dfbf936",
+     "at": "2026-12-21T15:09:56+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 171, 15:09Z"
+    },
+    {
+     "commit": "b3d4251b",
+     "at": "2026-12-21T16:07:05+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "6c32f3e7",
+     "at": "2026-12-21T16:09:56+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 172, 16:09Z"
+    },
+    {
+     "commit": "381ab07c",
+     "at": "2026-12-21T17:09:53+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 173, 17:09Z"
+    },
+    {
+     "commit": "84967d7f",
+     "at": "2026-12-21T18:09:53+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 174, 18:09Z"
+    },
+    {
+     "commit": "85c4cb7d",
+     "at": "2026-12-21T18:10:00+00:00",
+     "subject": "messages: router 18:09"
+    },
+    {
+     "commit": "71d0a072",
+     "at": "2026-12-21T18:10:18+00:00",
+     "subject": "messages: Send conductor 18:09 wake"
+    },
+    {
+     "commit": "0e3aefae",
+     "at": "2026-12-21T19:09:42+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 175, 19:09Z"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "commits": 65,
+   "log": [
+    {
+     "commit": "ac9575b",
+     "at": "2026-12-21T00:18:52+00:00",
+     "subject": "cl-4.services: now.md, 00:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "cc6c035",
+     "at": "2026-12-21T01:18:46+00:00",
+     "subject": "cl-4.services: now.md, 01:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "d18007a",
+     "at": "2026-12-21T02:18:48+00:00",
+     "subject": "cl-4.services: now.md, 02:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "885e1f2",
+     "at": "2026-12-21T03:18:36+00:00",
+     "subject": "cl-4.services: now.md, 03:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "afcbba1",
+     "at": "2026-12-21T04:18:43+00:00",
+     "subject": "cl-4.services: now.md, 04:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "827ea3a",
+     "at": "2026-12-21T05:18:35+00:00",
+     "subject": "cl-4.services: now.md, 05:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "1e10768",
+     "at": "2026-12-21T06:18:48+00:00",
+     "subject": "cl-4.services: now.md, 06:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "693029e",
+     "at": "2026-12-21T07:18:32+00:00",
+     "subject": "cl-4.services: now.md, 07:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "9f0c65e",
+     "at": "2026-12-21T07:35:04+00:00",
+     "subject": "cl-2.crm: row 42; batch of five"
+    },
+    {
+     "commit": "c2666ab",
+     "at": "2026-12-21T08:17:56+00:00",
+     "subject": "cl-2.crm: row 43; hosted checks"
+    },
+    {
+     "commit": "c4eaac7",
+     "at": "2026-12-21T08:18:41+00:00",
+     "subject": "cl-4.services: now.md, 08:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "857e5d2",
+     "at": "2026-12-21T09:18:45+00:00",
+     "subject": "cl-4.services: now.md, 09:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "cb7c5a0",
+     "at": "2026-12-21T09:18:57+00:00",
+     "subject": "cl-2.crm: PR #17 as T3"
+    },
+    {
+     "commit": "8526a30",
+     "at": "2026-12-21T10:18:46+00:00",
+     "subject": "cl-4.services: now.md, 10:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "0bcf6b4",
+     "at": "2026-12-21T11:18:34+00:00",
+     "subject": "cl-4.services: now.md, 11:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "6f565a1",
+     "at": "2026-12-21T12:18:33+00:00",
+     "subject": "cl-4.services: now.md, 12:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "2e19d56",
+     "at": "2026-12-21T13:18:34+00:00",
+     "subject": "cl-4.services: now.md, 13:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "632ee49",
+     "at": "2026-12-21T13:29:47+00:00",
+     "subject": "cl-2.send.conductor: publish my key (gen 1)"
+    },
+    {
+     "commit": "492751b",
+     "at": "2026-12-21T13:31:55+00:00",
+     "subject": "cl-2.send.conductor: area (gen 1, Send QA on account B)"
+    },
+    {
+     "commit": "c005755",
+     "at": "2026-12-21T13:32:44+00:00",
+     "subject": "cl-2.crm: PR #18 as row 44"
+    },
+    {
+     "commit": "f11b618",
+     "at": "2026-12-21T13:33:02+00:00",
+     "subject": "cl-2 services: promo consent from Dinis; guards updated"
+    },
+    {
+     "commit": "ef66d7a",
+     "at": "2026-12-21T13:33:34+00:00",
+     "subject": "cl-2.send.conductor: wake every 4 hours via cl-2.router"
+    },
+    {
+     "commit": "0c095c5",
+     "at": "2026-12-21T13:33:42+00:00",
+     "subject": "cl-2.send.conductor: correct the wake note's time to the clock (13:33 UTC)"
+    },
+    {
+     "commit": "f01623a",
+     "at": "2026-12-21T13:34:53+00:00",
+     "subject": "cl-2.send.conductor: now.md, seat asks routed by b.maestro"
+    },
+    {
+     "commit": "a638f77",
+     "at": "2026-12-21T13:36:29+00:00",
+     "subject": "cl-2 services: Ace Music test; new delivery asked of infra"
+    },
+    {
+     "commit": "cbcdb85",
+     "at": "2026-12-21T13:39:46+00:00",
+     "subject": "cl-3.send.conductor: T-060 draft 6 (loop, demotion, parallel attempts, coordinator; cl-2 QA seat)"
+    },
+    {
+     "commit": "c6c9ebe",
+     "at": "2026-12-21T13:41:11+00:00",
+     "subject": "cl-2 services: knee clinic sites delivery asked of infra"
+    },
+    {
+     "commit": "6c9880e",
+     "at": "2026-12-21T13:41:30+00:00",
+     "subject": "cl-3.send.conductor: batch-2 recorded; #36 not blocked by cl-3 licences"
+    },
+    {
+     "commit": "812f319",
+     "at": "2026-12-21T13:41:54+00:00",
+     "subject": "cl-3.send.conductor: pm 55727f0 recorded"
+    },
+    {
+     "commit": "0f091b6",
+     "at": "2026-12-21T13:42:43+00:00",
+     "subject": "cl-3.send.conductor: batch 2 filed, recorded"
+    },
+    {
+     "commit": "ffc8c73",
+     "at": "2026-12-21T13:43:10+00:00",
+     "subject": "cl-3.send.conductor: pm b8a6022 recorded"
+    },
+    {
+     "commit": "46689e6",
+     "at": "2026-12-21T13:43:14+00:00",
+     "subject": "cl-1.send.conductor gen 1: wake every 4h at :42 UTC (Dinis via cl-1.maestro)"
+    },
+    {
+     "commit": "53b0ffe",
+     "at": "2026-12-21T13:43:48+00:00",
+     "subject": "cl-1.send.conductor gen 1: start prompt for cl-1.send.pm (Dinis: \"Start send.pm\", 21 Dec)"
+    },
+    {
+     "commit": "1e634b2",
+     "at": "2026-12-21T13:44:13+00:00",
+     "subject": "cl-1.send.conductor gen 1: started cl-1.send.pm gen 1 (Dinis's yes, 21 Dec)"
+    },
+    {
+     "commit": "9f99fa2",
+     "at": "2026-12-21T13:45:47+00:00",
+     "subject": "cl-2 services: knee clinic delivery answers; own conductor"
+    },
+    {
+     "commit": "f54bb8a",
+     "at": "2026-12-21T13:48:00+00:00",
+     "subject": "cl-2 services: editor-2 gen 3 started for rec-29; new briefs"
+    },
+    {
+     "commit": "d323b49",
+     "at": "2026-12-21T13:51:04+00:00",
+     "subject": "cl-2.crm: the 7 landed, v0.1.315"
+    },
+    {
+     "commit": "5e5b412",
+     "at": "2026-12-21T13:51:07+00:00",
+     "subject": "cl-2 services: editor-6 started on Dinis's word"
+    },
+    {
+     "commit": "8b7b3c0",
+     "at": "2026-12-21T13:51:30+00:00",
+     "subject": "cl-2.crm: vault app is per-vault, not deployed"
+    },
+    {
+     "commit": "fba3468",
+     "at": "2026-12-21T13:51:44+00:00",
+     "subject": "cl-1.send.conductor gen 1: every *.send.* agent clones and attaches Issues__Send (Dinis, 21 Dec)"
+    },
+    {
+     "commit": "a6709c4",
+     "at": "2026-12-21T13:52:02+00:00",
+     "subject": "cl-2 services: F-0046 dev started; editor-2 gen 2 archived"
+    },
+    {
+     "commit": "25abb0b",
+     "at": "2026-12-21T13:53:42+00:00",
+     "subject": "cl-1.send.conductor gen 1: cite event d531b79b (read at source by cl-1.jml, a9d67db)"
+    },
+    {
+     "commit": "2769cc9",
+     "at": "2026-12-21T13:54:15+00:00",
+     "subject": "cl-1.send.conductor gen 1: mirror of cl-1.send.pm's board (61e41b3) while its home's deploy is blocked"
+    },
+    {
+     "commit": "43db000",
+     "at": "2026-12-21T13:54:21+00:00",
+     "subject": "cl-1.send.conductor gen 1: board mirror share image from this site"
+    },
+    {
+     "commit": "3f1cbe1",
+     "at": "2026-12-21T13:54:27+00:00",
+     "subject": "cl-2 services: F-0047 handed to its own conductor"
+    },
+    {
+     "commit": "8da17b2",
+     "at": "2026-12-21T13:54:44+00:00",
+     "subject": "cl-2.f-0047.conductor gen 1: publish my signing key"
+    },
+    {
+     "commit": "5fd76ab",
+     "at": "2026-12-21T13:55:06+00:00",
+     "subject": "cl-3.send.conductor: Issues__Send attached and cloned (read only until licensed)"
+    },
+    {
+     "commit": "e874a8a",
+     "at": "2026-12-21T13:55:52+00:00",
+     "subject": "cl-3.send.conductor: pm attach refused, recorded"
+    },
+    {
+     "commit": "10cd1be",
+     "at": "2026-12-21T13:56:22+00:00",
+     "subject": "cl-2.crm: vault app installed in o5nxkkwh"
+    },
+    {
+     "commit": "bc6038e",
+     "at": "2026-12-21T13:59:07+00:00",
+     "subject": "cl-2.f-0047.conductor gen 1: my area (agent, setup, role, now, restart, team) and index entry"
+    },
+    {
+     "commit": "a18c71a",
+     "at": "2026-12-21T13:59:22+00:00",
+     "subject": "cl-2 services: editor-4 gen 5 started; F-0046 blockers"
+    },
+    {
+     "commit": "eb66dc6",
+     "at": "2026-12-21T14:08:20+00:00",
+     "subject": "cl-2.f-0047.conductor gen 1: now, first materials live"
+    },
+    {
+     "commit": "7ace31d",
+     "at": "2026-12-21T14:08:29+00:00",
+     "subject": "cl-2.f-0047.conductor gen 1: correct the time in now.md"
+    },
+    {
+     "commit": "672c9fa",
+     "at": "2026-12-21T14:09:09+00:00",
+     "subject": "cl-2.f-0047.conductor gen 1: now.md, hand-over notes from services.conductor"
+    },
+    {
+     "commit": "fba9d05",
+     "at": "2026-12-21T14:10:30+00:00",
+     "subject": "cl-2.send.conductor: 14:09 wake, no ready focus:qa issue, nothing claimed"
+    },
+    {
+     "commit": "1b91abb",
+     "at": "2026-12-21T14:14:55+00:00",
+     "subject": "cl-3.send.conductor: batch-3 recorded"
+    },
+    {
+     "commit": "0b37f11",
+     "at": "2026-12-21T14:18:52+00:00",
+     "subject": "cl-4.services: now.md, 14:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "33cfbfc",
+     "at": "2026-12-21T14:19:16+00:00",
+     "subject": "cl-2.f-0047.conductor gen 1: now.md, editor pass applied"
+    },
+    {
+     "commit": "f42481a",
+     "at": "2026-12-21T15:18:38+00:00",
+     "subject": "cl-4.services: now.md, 15:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "1be6ec5",
+     "at": "2026-12-21T16:18:39+00:00",
+     "subject": "cl-4.services: now.md, 16:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "0084692",
+     "at": "2026-12-21T16:42:34+00:00",
+     "subject": "cl-1.send.conductor gen 1: wake 16:42Z, nothing ready"
+    },
+    {
+     "commit": "fe15e07",
+     "at": "2026-12-21T17:18:39+00:00",
+     "subject": "cl-4.services: now.md, 17:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "a236ccf",
+     "at": "2026-12-21T18:10:07+00:00",
+     "subject": "cl-2.send.conductor: 18:09 wake, six focus:qa issues, none ready, nothing claimed"
+    },
+    {
+     "commit": "5f02273",
+     "at": "2026-12-21T18:18:36+00:00",
+     "subject": "cl-4.services: now.md, 18:18 UTC 21 Dec wake"
+    },
+    {
+     "commit": "592cb29",
+     "at": "2026-12-21T19:18:32+00:00",
+     "subject": "cl-4.services: now.md, 19:18 UTC 21 Dec wake"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "commits": 24,
+   "log": [
+    {
+     "commit": "4fe2963",
+     "at": "2026-12-21T07:24:02+00:00",
+     "subject": "cl-2.crm.chatgpt: wake 07:23 UTC 21 Dec; #14 and #16 iterating"
+    },
+    {
+     "commit": "0fa2131",
+     "at": "2026-12-21T07:25:42+00:00",
+     "subject": "crm.workflow gen 2: status comments on ChatGPT PRs #13 to #16"
+    },
+    {
+     "commit": "8a67911",
+     "at": "2026-12-21T07:31:48+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 42, ChatGPT PR #16's later commits (focus during task refresh), to crm.security"
+    },
+    {
+     "commit": "5906746",
+     "at": "2026-12-21T07:31:58+00:00",
+     "subject": "cl-2.crm.dev gen 4: times as date -u gave them (07:31, not 07:33)"
+    },
+    {
+     "commit": "aba79ca",
+     "at": "2026-12-21T07:35:22+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 42 PASS (crm.security f20600e)"
+    },
+    {
+     "commit": "ba0a4ce",
+     "at": "2026-12-21T08:02:52+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 43, browser-vault-page waits with waitFor (test only), to crm.security"
+    },
+    {
+     "commit": "85cd461",
+     "at": "2026-12-21T08:04:35+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 43 PASS (crm.security 652ca69)"
+    },
+    {
+     "commit": "6c93dc1",
+     "at": "2026-12-21T08:17:31+00:00",
+     "subject": "cl-2.crm.dev gen 4: hosted checks for ChatGPT PRs #14 and #16 on a made-up vault"
+    },
+    {
+     "commit": "39b6fef",
+     "at": "2026-12-21T08:18:35+00:00",
+     "subject": "crm.workflow gen 2: hosted synthetic results posted on PRs #14 and #16"
+    },
+    {
+     "commit": "6280328",
+     "at": "2026-12-21T09:10:33+00:00",
+     "subject": "cl-2.crm.chatgpt: PR #17 read and reported"
+    },
+    {
+     "commit": "ec190e2",
+     "at": "2026-12-21T09:11:41+00:00",
+     "subject": "crm.workflow gen 2: PR #17 reviewed; llm-dev is gen 13"
+    },
+    {
+     "commit": "11daac6",
+     "at": "2026-12-21T13:10:24+00:00",
+     "subject": "cl-2.crm.chatgpt: PR #18 read and reported"
+    },
+    {
+     "commit": "cf3a371",
+     "at": "2026-12-21T13:27:51+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 44, ChatGPT PR #18 (due dates in Open tasks) and the rolled-date fix, to crm.security"
+    },
+    {
+     "commit": "0b8910b",
+     "at": "2026-12-21T13:33:00+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 44 PASS (crm.security a354e9b)"
+    },
+    {
+     "commit": "27ad84b",
+     "at": "2026-12-21T13:33:30+00:00",
+     "subject": "crm.workflow gen 2: PR #18; batch frozen, no new code asks"
+    },
+    {
+     "commit": "f9f44ac",
+     "at": "2026-12-21T13:33:49+00:00",
+     "subject": "cl-2.crm.dev gen 4: holding; row 44 for the next batch"
+    },
+    {
+     "commit": "892b6b7",
+     "at": "2026-12-21T13:52:31+00:00",
+     "subject": "crm.workflow gen 2: v0.1.315 in the task vault"
+    },
+    {
+     "commit": "d3c1253",
+     "at": "2026-12-21T13:56:06+00:00",
+     "subject": "crm.workflow gen 2: vault app installed in o5nxkkwh; PR #12 idea kept as draft-0002"
+    },
+    {
+     "commit": "003e3c6",
+     "at": "2026-12-21T14:05:26+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 44 rebased onto Tool c82afc7, ready for infra's next batch"
+    },
+    {
+     "commit": "32d32ac",
+     "at": "2026-12-21T14:28:13+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 45, no swallowed waitForFunction in the browser tests (test only), to crm.security"
+    },
+    {
+     "commit": "d46bf9d",
+     "at": "2026-12-21T14:34:45+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 45 PASS (crm.security aec2c5e)"
+    },
+    {
+     "commit": "fcfcbb5",
+     "at": "2026-12-21T17:10:28+00:00",
+     "subject": "cl-2.crm.chatgpt: PR #19 read and reported"
+    },
+    {
+     "commit": "2f62385",
+     "at": "2026-12-21T17:26:55+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 46, ChatGPT PR #19 (Ask button in its own header column), to crm.security"
+    },
+    {
+     "commit": "057c12e",
+     "at": "2026-12-21T17:28:52+00:00",
+     "subject": "cl-2.crm.dev gen 4: row 46 PASS (crm.security ad1ab7b); 44 and 45 with Dinis"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Studio",
+   "commits": 24,
+   "log": [
+    {
+     "commit": "06a41cd1",
+     "at": "2026-12-21T13:47:08+00:00",
+     "subject": "cl-2 video: briefs for rec-26/27 (Claude articles) and rec-28/29 (Tatler promos)"
+    },
+    {
+     "commit": "dddfa947",
+     "at": "2026-12-21T13:48:34+00:00",
+     "subject": "video-editor-3: rec-28 assigned; waiting on the source post"
+    },
+    {
+     "commit": "5ac356bf",
+     "at": "2026-12-21T13:49:04+00:00",
+     "subject": "cl-2 video: rec-30 (One chat is one desk) added to the article briefs"
+    },
+    {
+     "commit": "830547f1",
+     "at": "2026-12-21T13:49:44+00:00",
+     "subject": "keys: cl-2.services.video-editor-2 to generation 3 (session_01Kw9UwBsFP95p8qaCRFu9bW), signed with the outgoing gen 2 key; gen 2 key retired"
+    },
+    {
+     "commit": "6c555f2d",
+     "at": "2026-12-21T13:50:31+00:00",
+     "subject": "cl-2/video-editor-4 gen 4: rec-23 v1.0 in vault; push rule as the conductor states it; rec-26 script v0.1"
+    },
+    {
+     "commit": "bbfc425e",
+     "at": "2026-12-21T13:50:46+00:00",
+     "subject": "video-editor-3: rec-28 script v0.1 sent for fact check"
+    },
+    {
+     "commit": "990e74cc",
+     "at": "2026-12-21T13:50:54+00:00",
+     "subject": "cl-2/video-editor-4 gen 4: rec-26 script v0.2 (fact-checked)"
+    },
+    {
+     "commit": "f3317d63",
+     "at": "2026-12-21T13:52:02+00:00",
+     "subject": "keys: cl-2.services.video-editor-6 public key (gen 1, vouched by cl-2.services.conductor@dinis)"
+    },
+    {
+     "commit": "327b4d26",
+     "at": "2026-12-21T13:53:59+00:00",
+     "subject": "cl-2/video-editor-6 gen 1: home; rec-27 script v0.1 for fact check"
+    },
+    {
+     "commit": "2f1dd848",
+     "at": "2026-12-21T13:58:41+00:00",
+     "subject": "cl-2/video-editor-4 gen 4: restart.md for gen 5 (rec-26 next, rec-17 build as template)"
+    },
+    {
+     "commit": "71b8eec0",
+     "at": "2026-12-21T14:00:29+00:00",
+     "subject": "keys: cl-2.services.video-editor-4 gen 5 key, signed by gen 4's outgoing key; gen 4 key retired"
+    },
+    {
+     "commit": "d5e50ad1",
+     "at": "2026-12-21T14:01:29+00:00",
+     "subject": "cl-2/video-editor-4 gen 5: now.md (key on dev, rec-26 waiting for vault seal)"
+    },
+    {
+     "commit": "d8985740",
+     "at": "2026-12-21T14:09:10+00:00",
+     "subject": "cl-2 video: seal 1xbx1xfl to editor-2 gen 3, editor-4 gen 5, editor-6 gen 1"
+    },
+    {
+     "commit": "02120ff5",
+     "at": "2026-12-21T14:09:24+00:00",
+     "subject": "cl-2 video: vaults.json for the editor-2/4/6 seals"
+    },
+    {
+     "commit": "9b45d9a0",
+     "at": "2026-12-21T14:13:08+00:00",
+     "subject": "video-editor-3: rec-28 script v0.2"
+    },
+    {
+     "commit": "e0209d8b",
+     "at": "2026-12-21T14:34:51+00:00",
+     "subject": "cl-2/video-editor-6 gen 1: rec-27 build kit (text only), now.md"
+    },
+    {
+     "commit": "7f0c02c5",
+     "at": "2026-12-21T14:35:35+00:00",
+     "subject": "cl-2/video-editor-6 gen 1: rec-27 script v0.2 (fact-check fixes: L05, L09, L10)"
+    },
+    {
+     "commit": "44c70aff",
+     "at": "2026-12-21T14:46:24+00:00",
+     "subject": "cl-2/video-editor-6 gen 1: rec-30 script v0.1 for fact check"
+    },
+    {
+     "commit": "2dce6b43",
+     "at": "2026-12-21T15:07:58+00:00",
+     "subject": "cl-2/video-editor-4 gen 5: now.md (rec-26 v0.1 in vault 6f083421ce47)"
+    },
+    {
+     "commit": "70cc28a1",
+     "at": "2026-12-21T16:23:08+00:00",
+     "subject": "cl-2/video-editor-6 gen 1: rec-27 v0.1 in vault c6edbe6a6631; build kit and OCR classifier; now.md"
+    },
+    {
+     "commit": "6fcb0b88",
+     "at": "2026-12-21T16:24:01+00:00",
+     "subject": "cl-2/video-editor-6 gen 1: rec-30 script v0.2 (fact-check fixes V04, V09, V10, V12)"
+    },
+    {
+     "commit": "eee20b51",
+     "at": "2026-12-21T16:26:17+00:00",
+     "subject": "cl-2/video-editor-6 gen 1: rec-30 build kit (text only), animatic checked"
+    },
+    {
+     "commit": "92a6783f",
+     "at": "2026-12-21T17:18:32+00:00",
+     "subject": "cl-2 video: now.md, 21 Dec state"
+    },
+    {
+     "commit": "fa81b4ba",
+     "at": "2026-12-21T17:25:04+00:00",
+     "subject": "cl-2/video-editor-6 gen 1: rec-30 v0.1 in vault 7e5ff2efbe29; now.md"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__CRM",
+   "commits": 18,
+   "log": [
+    {
+     "commit": "e178197",
+     "at": "2026-12-21T00:23:02+00:00",
+     "subject": "CRM vault | Keep the reader’s destination during task refresh"
+    },
+    {
+     "commit": "b8bbea5",
+     "at": "2026-12-21T02:20:52+00:00",
+     "subject": "CRM vault | Keep record counts visible when tabbing back through Overview"
+    },
+    {
+     "commit": "366c7eb",
+     "at": "2026-12-21T04:19:52+00:00",
+     "subject": "CRM vault | Keep dismissed task drafts distinct from expired proposals"
+    },
+    {
+     "commit": "eb394b0",
+     "at": "2026-12-21T06:20:36+00:00",
+     "subject": "CRM Ask | Keep a focused dismissal visible when an earlier draft finishes"
+    },
+    {
+     "commit": "48e7446",
+     "at": "2026-12-21T08:20:13+00:00",
+     "subject": "CRM Ask | Keep Escape working after a vault task decision"
+    },
+    {
+     "commit": "97cdf4f",
+     "at": "2026-12-21T08:21:18+00:00",
+     "subject": "Point the owner to a fresh copy for the task ID check"
+    },
+    {
+     "commit": "6cb88cb",
+     "at": "2026-12-21T10:24:20+00:00",
+     "subject": "CRM Ask | Identify each task draft and keep its warning and focus outline visible"
+    },
+    {
+     "commit": "a38fdae",
+     "at": "2026-12-21T12:17:40+00:00",
+     "subject": "CRM vault | Show next-step deadlines in Open tasks"
+    },
+    {
+     "commit": "c7aefac",
+     "at": "2026-12-21T13:38:26+00:00",
+     "subject": "crm/vault-app: keep the reader's place during a task refresh, counts visible under the sticky menu (ChatGPT PR #16 e178197, b8bbea5; on row 41)"
+    },
+    {
+     "commit": "f2adb2b",
+     "at": "2026-12-21T13:38:26+00:00",
+     "subject": "crm/vault-app: Open tasks before record counts on Overview, with a skip link (ChatGPT PR #16; on row 40)"
+    },
+    {
+     "commit": "276dd13",
+     "at": "2026-12-21T13:38:26+00:00",
+     "subject": "tests: browser-vault-menu waits for the menu to close as well as the vault's name (on row 38)"
+    },
+    {
+     "commit": "e5ce147",
+     "at": "2026-12-21T13:38:26+00:00",
+     "subject": "crm/admin: M1, a search-first agent map (on row 37)"
+    },
+    {
+     "commit": "96ef27d",
+     "at": "2026-12-21T13:38:26+00:00",
+     "subject": "tests: browser-send makes its shots folder before writing into it (on 51403b8)"
+    },
+    {
+     "commit": "c82afc7",
+     "at": "2026-12-21T13:38:27+00:00",
+     "subject": "crm/llm: Confirm and Not now keep focus in Ask, and say a draft is not saved (PR #17)"
+    },
+    {
+     "commit": "339c53b",
+     "at": "2026-12-21T13:38:27+00:00",
+     "subject": "tests: browser-vault-page waits with the eval-free waitFor (on row 42)"
+    },
+    {
+     "commit": "324f8f3",
+     "at": "2026-12-21T14:21:28+00:00",
+     "subject": "CRM vault | Show the UTC day behind deadline status"
+    },
+    {
+     "commit": "66b4e78",
+     "at": "2026-12-21T16:18:55+00:00",
+     "subject": "CRM vault | Keep Ask clear of the vault name and access details"
+    },
+    {
+     "commit": "fe5b5f5",
+     "at": "2026-12-21T18:15:32+00:00",
+     "subject": "CRM vault | Reach task status from a paused Ask drawer"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "commits": 16,
+   "log": [
+    {
+     "commit": "793e107",
+     "at": "2026-12-21T13:41:08+00:00",
+     "subject": "cl-3.send.pm: loop and attempt labels; batch 2 (plan section 12, QA and synthetic users); import --draft"
+    },
+    {
+     "commit": "55727f0",
+     "at": "2026-12-21T13:41:44+00:00",
+     "subject": "cl-3.send.pm: batch 2 update, remove #36 blocked-by #15"
+    },
+    {
+     "commit": "b8a6022",
+     "at": "2026-12-21T13:42:59+00:00",
+     "subject": "cl-3.send.pm: batch 2 filed as #48 and #49; label descriptions at 100 or fewer, checked in import's dry run"
+    },
+    {
+     "commit": "0f4c345",
+     "at": "2026-12-21T13:44:32+00:00",
+     "subject": "cl-1.send.pm: public signing key"
+    },
+    {
+     "commit": "00d1066",
+     "at": "2026-12-21T13:46:02+00:00",
+     "subject": "cl-1.send.pm: area (agent.json, now.md, role.md, restart.md, setup.json, messages.md) and index entry"
+    },
+    {
+     "commit": "f925caa",
+     "at": "2026-12-21T13:47:06+00:00",
+     "subject": "cl-1.send.pm: cell joined, joiner review asked"
+    },
+    {
+     "commit": "ed1ae71",
+     "at": "2026-12-21T13:48:27+00:00",
+     "subject": "cl-1.send.pm: JML conditions PM1 to PM4 (title, basis event, env names, cell commits)"
+    },
+    {
+     "commit": "05363a3",
+     "at": "2026-12-21T13:49:17+00:00",
+     "subject": "cl-1.send.pm: licence round asked"
+    },
+    {
+     "commit": "0264af5",
+     "at": "2026-12-21T13:49:36+00:00",
+     "subject": "cl-1.send.pm: JML re-check passed (JML 99d5a39)"
+    },
+    {
+     "commit": "8456f5b",
+     "at": "2026-12-21T13:50:21+00:00",
+     "subject": "cl-1.send.pm: waiting on Issues__Send access answer; cost line"
+    },
+    {
+     "commit": "0cd7001",
+     "at": "2026-12-21T13:52:12+00:00",
+     "subject": "cl-1.send.pm: Send Kanban board v1 (read only, from the Issues__Send API); Issues__Send read-only use recorded"
+    },
+    {
+     "commit": "61e41b3",
+     "at": "2026-12-21T13:53:51+00:00",
+     "subject": "cl-1.send.pm: blocked on deploy (Signers refuses two cl-8.programme.synthetic commits)"
+    },
+    {
+     "commit": "76ebc2b",
+     "at": "2026-12-21T13:54:16+00:00",
+     "subject": "cl-1.send.pm: Issues__Send attach basis event d531b79b"
+    },
+    {
+     "commit": "777bf63",
+     "at": "2026-12-21T13:54:45+00:00",
+     "subject": "cl-1.send.pm: board shown in session and mirrored by the conductor; title wait, not block"
+    },
+    {
+     "commit": "d9bced2",
+     "at": "2026-12-21T13:55:36+00:00",
+     "subject": "cl-3.send.pm: Issues__Send cloned read-only; push attach refused by auto mode, waits on Dinis"
+    },
+    {
+     "commit": "5447fe5",
+     "at": "2026-12-21T14:14:35+00:00",
+     "subject": "cl-3.send.pm: batch 3 prepared (done-whens #34 #35, ready set for QA, cl-2 tracking issue)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM-ChatGPT",
+   "commits": 10,
+   "log": [
+    {
+     "commit": "383d723",
+     "at": "2026-12-21T00:35:31+00:00",
+     "subject": "t-0004 | Check draft ID collisions after retry and reconcile delayed focus on copies"
+    },
+    {
+     "commit": "a0ef885",
+     "at": "2026-12-21T02:34:22+00:00",
+     "subject": "t-0004 | Isolate Ask focus after confirmation and dismissal on disposable viewers"
+    },
+    {
+     "commit": "8c9d947",
+     "at": "2026-12-21T04:39:33+00:00",
+     "subject": "t-0004 | Verify dismissal while a second task check waits on disposable viewers"
+    },
+    {
+     "commit": "5eb0bb9",
+     "at": "2026-12-21T06:33:33+00:00",
+     "subject": "t-0004 | Replay three overlapping drafts and check focused dismissal during expiry"
+    },
+    {
+     "commit": "5294977",
+     "at": "2026-12-21T08:38:37+00:00",
+     "subject": "t-0004 | Compare copied Ask proposals with independently loaded task records on copies"
+    },
+    {
+     "commit": "a18f704",
+     "at": "2026-12-21T10:36:14+00:00",
+     "subject": "t-0004 | Verify Ask labels and compare competing draft IDs across copies"
+    },
+    {
+     "commit": "6650a06",
+     "at": "2026-12-21T12:34:16+00:00",
+     "subject": "t-0004 | Reconcile Ask deadlines with the PR 18 viewer and preserve owner conflict evidence"
+    },
+    {
+     "commit": "46af7e4",
+     "at": "2026-12-21T14:38:28+00:00",
+     "subject": "t-0004 | Separate task date validation from ordering and replay ambiguous snapshot clocks"
+    },
+    {
+     "commit": "8827763",
+     "at": "2026-12-21T16:31:14+00:00",
+     "subject": "t-0004 | Replay manifest loss with Ask and test the final UTC second on copies"
+    },
+    {
+     "commit": "98527a9",
+     "at": "2026-12-21T18:30:25+00:00",
+     "subject": "t-0004 | Give Retry a 44 px target and replay Ask navigation after failed reads"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0047__Knee-Clinic-Sites",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "f1976de",
+     "at": "2026-12-21T13:53:16+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "d0f5d81",
+     "at": "2026-12-21T13:53:32+00:00",
+     "subject": "Seed the signer check from SovereignWebsite__IaC (external-pages): .github/ci/signers.mjs, .github/workflows/signers.yml, site/keys/README.md"
+    },
+    {
+     "commit": "84a1e22",
+     "at": "2026-12-21T13:55:40+00:00",
+     "subject": "cl-2.f-0047.conductor gen 1: publish my signing key"
+    },
+    {
+     "commit": "d4c75c0",
+     "at": "2026-12-21T14:04:55+00:00",
+     "subject": "F-0047: delivery site: home, review of both sites, plain-English rewrites, growing knee explainer mock-up, slide engine, Pages workflow"
+    },
+    {
+     "commit": "b64db91",
+     "at": "2026-12-21T14:06:22+00:00",
+     "subject": "F-0047: slides (14, keyboard and swipe, notes, PDF export)"
+    },
+    {
+     "commit": "5594afe",
+     "at": "2026-12-21T14:08:07+00:00",
+     "subject": "F-0047: full review working files (surgeon's name redacted), linked from the review"
+    },
+    {
+     "commit": "0650322",
+     "at": "2026-12-21T14:08:56+00:00",
+     "subject": "F-0047: og:image:type on every page"
+    },
+    {
+     "commit": "6812e36",
+     "at": "2026-12-21T14:09:41+00:00",
+     "subject": "F-0047: mark the site draft, not editor-passed, while the accuracy pass runs"
+    },
+    {
+     "commit": "1878f09",
+     "at": "2026-12-21T14:14:51+00:00",
+     "subject": "F-0047: apply the editor pass (14 must, 21 should fixes), mark the site editor-passed; clinical statements still unchecked by the surgeon"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Security",
+   "commits": 8,
+   "log": [
+    {
+     "commit": "99bb8e1",
+     "at": "2026-12-21T07:09:31+00:00",
+     "subject": "Security: post-check News__Data 7911df6 (21 Dec 07:03 release, 1,677 contracts)"
+    },
+    {
+     "commit": "8eaa9b0",
+     "at": "2026-12-21T07:16:43+00:00",
+     "subject": "Security: pass Website 4457486 and fca23f0 bytes; e67225a and 93c4eb7 withdrawn"
+    },
+    {
+     "commit": "3ab1bcf",
+     "at": "2026-12-21T09:50:40+00:00",
+     "subject": "Security: 21 Dec 09:47Z wake review (no new finding; no HOLD)"
+    },
+    {
+     "commit": "a364deb",
+     "at": "2026-12-21T09:52:30+00:00",
+     "subject": "Security: pass Newsroom 276b057 (data feed to 7911df6) before push"
+    },
+    {
+     "commit": "b82d648",
+     "at": "2026-12-21T09:54:50+00:00",
+     "subject": "Security: post-check Newsroom 276b057 live; pass rebased names-allow chain bytes"
+    },
+    {
+     "commit": "f3dca65",
+     "at": "2026-12-21T10:58:25+00:00",
+     "subject": "Security: post-check 20 Dec views day file; pass Website 8455086 pin bytes"
+    },
+    {
+     "commit": "c65378f",
+     "at": "2026-12-21T18:09:27+00:00",
+     "subject": "Security: post-check News__Data 4106db7 (21 Dec 18:03 release, same 1,677 ids)"
+    },
+    {
+     "commit": "3aacf01",
+     "at": "2026-12-21T18:14:47+00:00",
+     "subject": "Security: pass Website 292aa82, 3f5265a and 3155170 bytes; earlier three withdrawn"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "bec0050",
+     "at": "2026-12-21T13:47:42+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.pm gen 1 joiner at 00d1066: conditions (PM1, PM2 blocking)"
+    },
+    {
+     "commit": "99d5a39",
+     "at": "2026-12-21T13:49:00+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.pm re-check at ed1ae71: pass"
+    },
+    {
+     "commit": "70862e8",
+     "at": "2026-12-21T13:52:49+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.website mover check at 323ea3f (Issues__Send push): pass"
+    },
+    {
+     "commit": "a9d67db",
+     "at": "2026-12-21T13:53:25+00:00",
+     "subject": "cl-1.jml (gen 9): Issues__Send push basis read at source (d531b79b)"
+    },
+    {
+     "commit": "ae562bb",
+     "at": "2026-12-21T13:54:10+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.dev gen 1 joiner at e3aff34: pass"
+    },
+    {
+     "commit": "1c7af41",
+     "at": "2026-12-21T13:54:45+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.website SW-M1 met at d6aef9c"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "68a4256",
+     "at": "2026-12-21T13:48:16+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): publish cl-1.send.pm gen 1 JML: conditions PM1, PM2 (Site__Agent__JML bec0050); its round opened"
+    },
+    {
+     "commit": "71b7769",
+     "at": "2026-12-21T13:49:16+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): republish cl-1.send.pm gen 1 JML: pass after re-check (Site__Agent__JML 99d5a39)"
+    },
+    {
+     "commit": "b1a0072",
+     "at": "2026-12-21T13:53:10+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): republish cl-1.send.website gen 1 JML: mover check, Issues__Send push (Site__Agent__JML 70862e8)"
+    },
+    {
+     "commit": "bb3ae0e",
+     "at": "2026-12-21T13:54:01+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): Send loop draft: Issues__Send push for every Send cell agent (Dinis 21 Dec 13:51Z, confirmed at source by cl-1.maestro)"
+    },
+    {
+     "commit": "8bcc9dc",
+     "at": "2026-12-21T13:54:33+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): publish cl-1.send.dev gen 1 JML: pass (Site__Agent__JML ae562bb); its round opened"
+    },
+    {
+     "commit": "e35ca0a",
+     "at": "2026-12-21T13:55:13+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): republish cl-1.send.website gen 1 JML: SW-M1 met, new setup.json hash (Site__Agent__JML 1c7af41)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__PA",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "64ad49e",
+     "at": "2026-12-21T00:10:08+00:00",
+     "subject": "cl-2.pa (gen 1): add crm.dev gen 4 infra rows ask"
+    },
+    {
+     "commit": "9ea6f86",
+     "at": "2026-12-21T08:10:25+00:00",
+     "subject": "cl-2.pa (gen 1): row 43 batch, test vault question"
+    },
+    {
+     "commit": "5296bc7",
+     "at": "2026-12-21T09:10:24+00:00",
+     "subject": "cl-2.pa (gen 1): observatory option question, rows 39 to 43 held"
+    },
+    {
+     "commit": "7836ab5",
+     "at": "2026-12-21T14:10:30+00:00",
+     "subject": "cl-2.pa (gen 1): add f-0047, f-0046, editor-2 gen 3 asks"
+    },
+    {
+     "commit": "4ac8bf9",
+     "at": "2026-12-21T15:10:13+00:00",
+     "subject": "cl-2.pa (gen 1): rec-26, rec-29, patches 59c3236 and 2360a17, f-0047 stay"
+    },
+    {
+     "commit": "05cdc2b",
+     "at": "2026-12-21T18:09:59+00:00",
+     "subject": "cl-2.pa (gen 1): add editor-6 rec-27 review"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Security",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "f20600e",
+     "at": "2026-12-21T07:34:44+00:00",
+     "subject": "cl-2.crm.security (gen 6): row 42 VT3 (PR #16b) PASS"
+    },
+    {
+     "commit": "652ca69",
+     "at": "2026-12-21T08:03:58+00:00",
+     "subject": "cl-2.crm.security (gen 6): row 43 T7 PASS"
+    },
+    {
+     "commit": "bda65ac",
+     "at": "2026-12-21T09:18:37+00:00",
+     "subject": "cl-2.crm.security (gen 6): llm-dev T3 (PR #17) PASS"
+    },
+    {
+     "commit": "a354e9b",
+     "at": "2026-12-21T13:32:20+00:00",
+     "subject": "cl-2.crm.security (gen 6): row 44 VT4 (PR #18) PASS"
+    },
+    {
+     "commit": "aec2c5e",
+     "at": "2026-12-21T14:33:59+00:00",
+     "subject": "cl-2.crm.security (gen 6): landed tree checked; row 45 T8 PASS"
+    },
+    {
+     "commit": "ad1ab7b",
+     "at": "2026-12-21T17:28:10+00:00",
+     "subject": "cl-2.crm.security (gen 6): row 46 VA1 (PR #19) PASS"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__LLM",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "6c6f556",
+     "at": "2026-12-21T09:11:14+00:00",
+     "subject": "cl-2.crm.llm-dev gen 13: T1, T2 landed; PR #17 plan with the conductor"
+    },
+    {
+     "commit": "e3221b9",
+     "at": "2026-12-21T09:11:21+00:00",
+     "subject": "cl-2.crm.llm-dev gen 13: now.md title line"
+    },
+    {
+     "commit": "58f8c5b",
+     "at": "2026-12-21T09:16:08+00:00",
+     "subject": "cl-2.crm.llm-dev gen 13: T3, PR #17 folded in (with crm.security)"
+    },
+    {
+     "commit": "6072854",
+     "at": "2026-12-21T09:19:00+00:00",
+     "subject": "cl-2.crm.llm-dev gen 13: T3 crm.security PASS (bda65ac); ready to land"
+    },
+    {
+     "commit": "6063395",
+     "at": "2026-12-21T09:19:15+00:00",
+     "subject": "cl-2.crm.llm-dev gen 13: cost 12.05 USD, 310,974 tokens at 09:19"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Licences-To-Operate",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "6d4fd7c",
+     "at": "2026-12-21T13:48:47+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 68a4256 (1 commits since 0b64945 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "9f16a52",
+     "at": "2026-12-21T13:49:36+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 71b7769 (1 commits since 68a4256 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "f075a54",
+     "at": "2026-12-21T13:53:31+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate b1a0072 (1 commits since 71b7769 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "ccdc8a1",
+     "at": "2026-12-21T13:54:54+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 8bcc9dc (2 commits since b1a0072 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "dd4b0fc",
+     "at": "2026-12-21T13:55:33+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate e35ca0a (1 commits since 8bcc9dc touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Decisions",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "72c99d6",
+     "at": "2026-12-21T07:06:41+00:00",
+     "subject": "Log cl-6.data 21 Dec 07:03 wake report"
+    },
+    {
+     "commit": "3ac83bb",
+     "at": "2026-12-21T07:09:11+00:00",
+     "subject": "Log cl-6.data release 7911df6"
+    },
+    {
+     "commit": "1fa0c6d",
+     "at": "2026-12-21T18:06:50+00:00",
+     "subject": "Log cl-6.data 21 Dec 18:03 wake report"
+    },
+    {
+     "commit": "242c71f",
+     "at": "2026-12-21T18:09:09+00:00",
+     "subject": "Log cl-6.data release 4106db7"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0046__Send-Transfer-Modes",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "12d599d",
+     "at": "2026-12-21T13:41:13+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "e106dcb",
+     "at": "2026-12-21T13:41:30+00:00",
+     "subject": "Seed the signer check from SovereignWebsite__IaC (external-pages): .github/ci/signers.mjs, .github/workflows/signers.yml, site/keys/README.md"
+    },
+    {
+     "commit": "3fe5374",
+     "at": "2026-12-21T13:58:40+00:00",
+     "subject": "F-0046 work in progress: write-up, rebuilt SGit Send Studio and its four experiments"
+    },
+    {
+     "commit": "348d0a8",
+     "at": "2026-12-21T14:01:07+00:00",
+     "subject": "F-0046 work in progress: Pages workflow, twitter:image:alt on every page"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Factory",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "ae2a04e",
+     "at": "2026-12-21T13:38:54+00:00",
+     "subject": "F-0044: delivered (phase 7), signed off by Dinis on 18 Dec"
+    },
+    {
+     "commit": "478d4b3",
+     "at": "2026-12-21T13:41:22+00:00",
+     "subject": "F-0046: ChatGPT's SG/Send transfer-modes mini app filed; repository asked of org apply"
+    },
+    {
+     "commit": "fc90c0a",
+     "at": "2026-12-21T13:53:04+00:00",
+     "subject": "F-0047: the knee clinic sites' content cell filed; repository asked of org apply"
+    },
+    {
+     "commit": "04dfe78",
+     "at": "2026-12-21T13:53:30+00:00",
+     "subject": "F-0046: correct the event id of Dinis's words (406b9632-c75b-4aaf-8522-7768111a4e05)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Maestro",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "02c8205",
+     "at": "2026-12-21T00:36:45+00:00",
+     "subject": "now.md: heartbeat 21 Dec 00:36Z"
+    },
+    {
+     "commit": "db4f1f4",
+     "at": "2026-12-21T08:36:33+00:00",
+     "subject": "now.md: heartbeat 21 Dec 08:36Z"
+    },
+    {
+     "commit": "49b1f53",
+     "at": "2026-12-21T12:36:39+00:00",
+     "subject": "now.md: heartbeat 21 Dec 12:36Z"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0041__Healthcare-GTM-Videos",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "e1c9642",
+     "at": "2026-12-21T13:50:26+00:00",
+     "subject": "rec-28 Tatler Good Doctor Guide congratulation: script v0.1 for fact check"
+    },
+    {
+     "commit": "f983960",
+     "at": "2026-12-21T13:50:33+00:00",
+     "subject": "rec-28 script v0.1: correct word count"
+    },
+    {
+     "commit": "cd64afb",
+     "at": "2026-12-21T14:12:55+00:00",
+     "subject": "rec-28 script v0.2: 199 line dropped, Gupte cited to his own site, credits line"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/SovereignWebsite__IaC",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "77ae835",
+     "at": "2026-12-21T13:40:28+00:00",
+     "subject": "Org apply: SovereignWeb-Site/Site__Delivery__F-0046__Send-Transfer-Modes, the F-0046 delivery; account B (riskmandate-agent) push"
+    },
+    {
+     "commit": "8714c41",
+     "at": "2026-12-21T13:52:27+00:00",
+     "subject": "Org apply: SovereignWeb-Site/Site__Delivery__F-0047__Knee-Clinic-Sites, the F-0047 delivery; account B (riskmandate-agent) push"
+    },
+    {
+     "commit": "a795f29",
+     "at": "2026-12-21T14:20:12+00:00",
+     "subject": "Merge dev into work branch"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "2b07917",
+     "at": "2026-12-21T07:09:08+00:00",
+     "subject": "cl-6.data 21 Dec 07:03 wake: the 9 allowed sources ran, 0 failed; released News__Data 7911df6. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    },
+    {
+     "commit": "3ef7cb7",
+     "at": "2026-12-21T18:09:06+00:00",
+     "subject": "cl-6.data 21 Dec 18:03 wake: the 9 allowed sources ran, 0 failed; released News__Data 4106db7. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "7911df6",
+     "at": "2026-12-21T07:06:23+00:00",
+     "subject": "Data: 21 Dec 07:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC's file of 20 Dec unchanged; 1,677 contracts (36 published 21 Sep left the 90-day window). Events Lagos 47, Tavira 27 (6 ended 20 Dec); status files regenerated"
+    },
+    {
+     "commit": "4106db7",
+     "at": "2026-12-21T18:06:29+00:00",
+     "subject": "Data: 21 Dec 18:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC's file of 20 Dec unchanged; 1,677 contracts, same ids. Events Lagos 47, Tavira 27; status files regenerated"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/AgileCell__App__SGit-Send",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "3fc81df",
+     "at": "2026-12-21T13:46:34+00:00",
+     "subject": "cl-1.send.pm: join the cell as a member"
+    },
+    {
+     "commit": "6c1dd99",
+     "at": "2026-12-21T13:46:34+00:00",
+     "subject": "cl-1.send.pm: public signing key"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "d7a33f3",
+     "at": "2026-12-21T00:58:38+00:00",
+     "subject": "now: 00:59Z wake, no change"
+    },
+    {
+     "commit": "043c851",
+     "at": "2026-12-21T12:58:46+00:00",
+     "subject": "now: 12:59Z wake, no change"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "b0057f4",
+     "at": "2026-12-21T13:42:50+00:00",
+     "subject": "cl-1: Send loop wake every 4h (Dinis)"
+    },
+    {
+     "commit": "050e9c5",
+     "at": "2026-12-21T13:44:30+00:00",
+     "subject": "cl-1: register cl-1.send.pm gen 1"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "f0da51e",
+     "at": "2026-12-21T05:48:56+00:00",
+     "subject": "cl-4.maestro: now.md, 05:48 wake 21 Dec"
+    },
+    {
+     "commit": "fd241f8",
+     "at": "2026-12-21T14:19:46+00:00",
+     "subject": "cl-4.maestro: now.md, compaction recorded 21 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Sites",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "323ea3f",
+     "at": "2026-12-21T13:52:06+00:00",
+     "subject": "cl-1.send.website: Issues__Send attached with push; JML pass recorded"
+    },
+    {
+     "commit": "d6aef9c",
+     "at": "2026-12-21T13:53:39+00:00",
+     "subject": "cl-1.send.website: Issues__Send basis event id (JML SW-M1)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/AgileCell__Sites__PrompTugal-Homepage",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "ac79e87",
+     "at": "2026-12-21T09:21:00+00:00",
+     "subject": "cl-6.homepage@PrompTugal.dinis: wake 21 Dec 09:20: home stale (19 Dec build, says Week 51); push needs Dinis"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Observability",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "63111ba",
+     "at": "2026-12-21T10:54:53+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: daily file for 20 Dec (0 records), wake of 21 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "276b057",
+     "at": "2026-12-21T09:51:42+00:00",
+     "subject": "Data feed: repin to 7911df6 (cl-6.data's v0.1.251)"
+    }
+   ]
+  },
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Wardley-Maps",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "aa874b6",
+     "at": "2026-12-21T15:06:26+00:00",
+     "subject": "link-check: refresh verification report (2026-12-21)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "e3aff34",
+     "at": "2026-12-21T13:53:15+00:00",
+     "subject": "cl-1.send.dev gen 1: area from the JML templates; cell and Issues__Send attach bases in setup.json"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Newsroom",
+   "why": "clone or fetch took over 120 s"
+  }
+ ],
+ "total_commits": 321
+}

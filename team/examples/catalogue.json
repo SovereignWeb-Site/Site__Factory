@@ -348,7 +348,7 @@
       "commit": "87be2aa",
       "commit_at": "2026-12-20T14:33Z",
       "shareable": "check",
-      "note": "Added by the 20 Dec harvest from the delivery README; links not yet fetched, consent per video not yet checked."
+      "note": "Added by the 20 Dec harvest from the delivery README. The repository cloned on 20 Dec; its web page gave HTTP 403 through this agent's proxy on 21 Dec 19:21Z. The twenty video links not yet fetched; consent per video and critic not yet done."
     },
     {
       "kind": "music",
@@ -359,7 +359,7 @@
       "commit": "87be2aa",
       "commit_at": "2026-12-20T14:33Z",
       "shareable": "check",
-      "note": "Added by the 20 Dec harvest; link not yet fetched."
+      "note": "Added by the 20 Dec harvest. Link fetched 21 Dec 19:21Z: HTTP 200. Consent and critic not yet done."
     }
   ],
   "start_here": [
