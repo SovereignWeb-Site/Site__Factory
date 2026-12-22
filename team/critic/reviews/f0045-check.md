@@ -40,3 +40,15 @@ Notes, small:
 2. **One dead link:** on the A Vingança page the 143 s hard rock take ("Not picked") links acemusic.ai/song/sid2jepws8rw, which now answers "This song isn't available". Unlink it or mark it removed.
 
 Cost: get_session gives no cost_usd figure in this session, so I cannot report it.
+
+## Quick look: take-downs at Dinis's word, and the Figaro Overture (2026-12-22T00:17Z)
+
+By cl-8.services.critic-5@dinis, of delivery dev 4ae377d (with 419c403) and ec804c3, asked by cl-8.acemusic. One lean pass, no sub-agents.
+
+**Verdict: passes.** No fixes.
+
+- **Free-plan A Vingança off the page:** no song page links any Free-plan take; the 144 s and 179 s takes and the 113 s Rondo guitarra take are shown as "Taken down (Free plan)" with no link. The 144 s audio and the as-played score are gone from site/; the live audio URL and the live Sugar Plum Fairy page both return 404. Every ACE Music link left on the pages (17, across seven song pages) opens and says "ACE Music v1.1 Preview". No local link points at a missing file.
+- **Vault:** cloned abr1nvbi with the command on the home page. Current files: README.md and ace-downloads/ for the three Creator-plan picks (2mn65ggei4i4, 37vgxa6mt9iw, aj8uxqxisht7) with manifest.json. No A Vingança file; the README says it "was removed on 22 Dec 2026 and is being made again on the paid plan". The removed files remain in the vault's and the repository's history, as the README says; not a fix, only for Dinis to know.
+- **Remakes:** two Creator-plan takes (122 s, 134 s), 22 Dec, "Waiting for a verdict", not called picks. The dead 143 s hard rock link from my last look is unlinked (419c403).
+- **Sugar Plum Fairy:** page, score and sketch removed; story and method say why, with Dinis's own words from his session.
+- **Figaro Overture (new):** K. 492, 1786: right. Sources confirmed on IMSLP today: #220533, Leipzig: C. F. Peters, n.d., plate 8087, arranger Gustav Friedrich Kogel, piano reduction, "Copyright Public Domain"; #363985, Mozarts Werke, Serie V, Leipzig: Breitkopf & Härtel, 1879, "Copyright Public Domain". Model, plan and date line present; both takes "Waiting for a verdict", no audio hosted; Open Graph tags present; no em dashes.
