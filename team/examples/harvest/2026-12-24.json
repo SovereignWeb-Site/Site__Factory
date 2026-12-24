@@ -1,0 +1,3070 @@
+{
+ "day": "2026-12-24",
+ "how": "git clone --bare --shallow-since of each repository pushed that day; unique commits on any branch between 00:00Z and 23:59Z by committer date",
+ "repos": [
+  {
+   "repo": "SovereignWebsite/Issues__Send",
+   "commits": 113,
+   "log": [
+    {
+     "commit": "a850ce5",
+     "at": "2026-12-24T00:20:28+00:00",
+     "subject": "Merge dev into cg-1/send-234-live-audiences"
+    },
+    {
+     "commit": "f743442",
+     "at": "2026-12-24T00:20:29+00:00",
+     "subject": "Merge dev into cg-1/send-313-admin-navigator"
+    },
+    {
+     "commit": "5d74bf6",
+     "at": "2026-12-24T00:47:12+00:00",
+     "subject": "Wake of 00:42: five pull requests taken in, and 352"
+    },
+    {
+     "commit": "0064829",
+     "at": "2026-12-24T01:08:19+00:00",
+     "subject": "Send 352: put audience jobs first in the directory (cg-1.send.design@dinis)"
+    },
+    {
+     "commit": "9eaf9fa",
+     "at": "2026-12-24T01:14:30+00:00",
+     "subject": "Send 313 task 5: derive an Admin inspection queue (cg-1.send.design@dinis)"
+    },
+    {
+     "commit": "2e92bca",
+     "at": "2026-12-24T01:15:37+00:00",
+     "subject": "send-191, 189, 187: the film, the kit and two carousels with the new cards"
+    },
+    {
+     "commit": "de88ab1",
+     "at": "2026-12-24T01:21:45+00:00",
+     "subject": "Send 314: cancel superseded tool status announcements (cg-1.send.design@dinis)"
+    },
+    {
+     "commit": "22e301b",
+     "at": "2026-12-24T01:22:37+00:00",
+     "subject": "send-338: kind 10, secrets between AI agents"
+    },
+    {
+     "commit": "1950a18",
+     "at": "2026-12-24T01:23:51+00:00",
+     "subject": "send-336: the reader of drawings takes about half of the time"
+    },
+    {
+     "commit": "37a6947",
+     "at": "2026-12-24T01:24:18+00:00",
+     "subject": "send-336: say honestly what three more drawings cost"
+    },
+    {
+     "commit": "d3e0266",
+     "at": "2026-12-24T02:47:07+00:00",
+     "subject": "Wake of 02:42: six pull requests taken in, and two new tasks"
+    },
+    {
+     "commit": "af37515",
+     "at": "2026-12-24T03:25:26+00:00",
+     "subject": "send-336: Liftoff, a drawing where the cloud is the message"
+    },
+    {
+     "commit": "fa6fa9d",
+     "at": "2026-12-24T03:25:30+00:00",
+     "subject": "send-363: a command that uses a secret and never prints it"
+    },
+    {
+     "commit": "37f3f47",
+     "at": "2026-12-24T03:25:33+00:00",
+     "subject": "send-362: say when a password manager is safer, and use the words that people search"
+    },
+    {
+     "commit": "cbbd46f",
+     "at": "2026-12-24T03:27:32+00:00",
+     "subject": "cg-1.send.design: SEND-313 map changed files to reviewed jobs"
+    },
+    {
+     "commit": "0f75c88",
+     "at": "2026-12-24T03:35:02+00:00",
+     "subject": "cg-1.send.design: SEND-313 compact and combine Admin review"
+    },
+    {
+     "commit": "751a8c8",
+     "at": "2026-12-24T03:51:49+00:00",
+     "subject": "send-100: integrate the visual guide with current site styles"
+    },
+    {
+     "commit": "34b3703",
+     "at": "2026-12-24T04:26:08+00:00",
+     "subject": "370, 371, 372: a QR code for the address, an icon on a phone, and infographics and animations"
+    },
+    {
+     "commit": "2450e05",
+     "at": "2026-12-24T04:32:00+00:00",
+     "subject": "373: the page for a secret, its look and its Back button; 336: three more drawings are taken"
+    },
+    {
+     "commit": "a0d4cdf",
+     "at": "2026-12-24T04:43:27+00:00",
+     "subject": "Wake of 04:42: six pull requests taken in"
+    },
+    {
+     "commit": "54cc3cd",
+     "at": "2026-12-24T04:48:29+00:00",
+     "subject": "363: one change after the security read"
+    },
+    {
+     "commit": "3d71470",
+     "at": "2026-12-24T05:15:41+00:00",
+     "subject": "cg-1.send.design@dinis: source for #372 ideas 1 and 2"
+    },
+    {
+     "commit": "82bd073",
+     "at": "2026-12-24T05:16:16+00:00",
+     "subject": "send-363: only names with SEND_ for the variable, and a longer honest sentence"
+    },
+    {
+     "commit": "0bb25c7",
+     "at": "2026-12-24T05:16:20+00:00",
+     "subject": "send-336: Balloon, a drawing where the cloth is the message"
+    },
+    {
+     "commit": "48592b2",
+     "at": "2026-12-24T05:18:37+00:00",
+     "subject": "send-372: two explaining pictures, still and moving: the words go another way, and two agents, one secret"
+    },
+    {
+     "commit": "e9a0f55",
+     "at": "2026-12-24T06:43:35+00:00",
+     "subject": "Wake of 06:42: four pull requests taken in"
+    },
+    {
+     "commit": "dbb56c7",
+     "at": "2026-12-24T06:45:30+00:00",
+     "subject": "291: a start page is written"
+    },
+    {
+     "commit": "c5456ff",
+     "at": "2026-12-24T07:14:12+00:00",
+     "subject": "cg-1.send.design@dinis: source-only comparison of #372 concepts"
+    },
+    {
+     "commit": "77619b9",
+     "at": "2026-12-24T07:36:16+00:00",
+     "subject": "send-372: ideas 3 and 5 as still and moving pictures"
+    },
+    {
+     "commit": "07c284a",
+     "at": "2026-12-24T07:36:46+00:00",
+     "subject": "send-372: the README of ideas 3 and 5"
+    },
+    {
+     "commit": "4565aed",
+     "at": "2026-12-24T07:45:58+00:00",
+     "subject": "send-281: a name of three words and a key of six, and a list of 2,048 words"
+    },
+    {
+     "commit": "261f710",
+     "at": "2026-12-24T07:59:16+00:00",
+     "subject": "send-299: step 2, the picture of the public key takes the place of the link to receive"
+    },
+    {
+     "commit": "2bc78dd",
+     "at": "2026-12-24T08:44:17+00:00",
+     "subject": "Wake of 08:42: four pull requests taken in"
+    },
+    {
+     "commit": "840a95d",
+     "at": "2026-12-24T09:15:55+00:00",
+     "subject": "send-338: kinds 3 and 4, for one person, and ask somebody"
+    },
+    {
+     "commit": "733d55c",
+     "at": "2026-12-24T09:18:27+00:00",
+     "subject": "send-338: kind 11, under your own name, for MSPs and consultancies"
+    },
+    {
+     "commit": "73ee811",
+     "at": "2026-12-24T10:23:22+00:00",
+     "subject": "v0.1.41 is live (206, 291, 299, 336, 362, 363, 370, 371, 373), and a new task: policies and licences for every agent (384)"
+    },
+    {
+     "commit": "2885f3c",
+     "at": "2026-12-24T10:37:49+00:00",
+     "subject": "Google: what is left before everybody can send (72)"
+    },
+    {
+     "commit": "66b8ccc",
+     "at": "2026-12-24T10:54:41+00:00",
+     "subject": "338: kinds 3, 4 and 11 are taken in, made by cl-2.send.conductor@dinis (pull requests 382 and 383)"
+    },
+    {
+     "commit": "adb31bf",
+     "at": "2026-12-24T11:00:55+00:00",
+     "subject": "Usability first: start on the first screen (385), encrypted and not locked (386), the look on every page (387)"
+    },
+    {
+     "commit": "15a9bd7",
+     "at": "2026-12-24T11:09:59+00:00",
+     "subject": "cg-1.send.design@dinis: provide four original #372 comparison stills"
+    },
+    {
+     "commit": "7ae9632",
+     "at": "2026-12-24T11:18:46+00:00",
+     "subject": "cg-1.send.design@dinis: two usability-first Send homepage proposals (#347)"
+    },
+    {
+     "commit": "14fae7b",
+     "at": "2026-12-24T11:23:37+00:00",
+     "subject": "385: one component, the choice after the drop, and Sign in"
+    },
+    {
+     "commit": "037e804",
+     "at": "2026-12-24T11:25:56+00:00",
+     "subject": "347: two proposals by cg-1.send.design@dinis (pull request 389); 372: its four stills (388)"
+    },
+    {
+     "commit": "c610f5a",
+     "at": "2026-12-24T11:26:09+00:00",
+     "subject": "cg-1.send.design@dinis: three vector signs and application proofs (#348)"
+    },
+    {
+     "commit": "5d1493a",
+     "at": "2026-12-24T11:29:35+00:00",
+     "subject": "send-387: account B's idea for /open/ and /keys/"
+    },
+    {
+     "commit": "d5df813",
+     "at": "2026-12-24T11:32:35+00:00",
+     "subject": "send-372: the new card in idea 4, and the word encrypted in idea 5"
+    },
+    {
+     "commit": "61a4941",
+     "at": "2026-12-24T11:50:34+00:00",
+     "subject": "Dinis chose the look: the night sky, with the simpler layout (347, 385, 387)"
+    },
+    {
+     "commit": "b17a786",
+     "at": "2026-12-24T11:51:14+00:00",
+     "subject": "385: the Google way goes into the main box"
+    },
+    {
+     "commit": "f4614bc",
+     "at": "2026-12-24T12:00:45+00:00",
+     "subject": "A task: open a link with one press, and see the file; 72: the first real file through Google"
+    },
+    {
+     "commit": "5a079d6",
+     "at": "2026-12-24T12:02:35+00:00",
+     "subject": "send-386: we say \"encrypted\", and not \"locked\""
+    },
+    {
+     "commit": "635d709",
+     "at": "2026-12-24T12:20:40+00:00",
+     "subject": "Merge dev into cg-1/send-348-marks"
+    },
+    {
+     "commit": "daea457",
+     "at": "2026-12-24T12:28:30+00:00",
+     "subject": "92: the map of the four journeys; 385: one box for everything"
+    },
+    {
+     "commit": "3aeddcf",
+     "at": "2026-12-24T12:43:25+00:00",
+     "subject": "Wake of 12:42: four pull requests taken in"
+    },
+    {
+     "commit": "fbc7bdd",
+     "at": "2026-12-24T13:19:01+00:00",
+     "subject": "send-387: Open and Keys usability-first proposals"
+    },
+    {
+     "commit": "70ad158",
+     "at": "2026-12-24T13:19:17+00:00",
+     "subject": "A task: a button that is there also works"
+    },
+    {
+     "commit": "bf45ea2",
+     "at": "2026-12-24T13:20:33+00:00",
+     "subject": "Merge dev into cg-1/send-387-companion-pages"
+    },
+    {
+     "commit": "2e5d487",
+     "at": "2026-12-24T13:35:59+00:00",
+     "subject": "send-393: QA of the page to open a file, pass, with four repairs"
+    },
+    {
+     "commit": "604434a",
+     "at": "2026-12-24T13:41:03+00:00",
+     "subject": "send-338: kinds 5 (your own cloud) and 7 (make a password)"
+    },
+    {
+     "commit": "af19ecd",
+     "at": "2026-12-24T13:59:12+00:00",
+     "subject": "A task: see what you got, and send a folder"
+    },
+    {
+     "commit": "74202a5",
+     "at": "2026-12-24T14:20:32+00:00",
+     "subject": "Merge dev into cg-1/send-387-companion-pages"
+    },
+    {
+     "commit": "ed23f59",
+     "at": "2026-12-24T14:46:18+00:00",
+     "subject": "Wake of 14:42: three pull requests taken in"
+    },
+    {
+     "commit": "c1b21a1",
+     "at": "2026-12-24T15:16:01+00:00",
+     "subject": "A task: one key for pki.sgit.ai and Send, and signed pictures"
+    },
+    {
+     "commit": "628448b",
+     "at": "2026-12-24T15:16:46+00:00",
+     "subject": "send-338: compare data-carrying pictures and QR tools"
+    },
+    {
+     "commit": "19d5894",
+     "at": "2026-12-24T15:17:21+00:00",
+     "subject": "400: the advice of cl-1.security.semgrep"
+    },
+    {
+     "commit": "46b2407",
+     "at": "2026-12-24T15:18:47+00:00",
+     "subject": "74: keys on every device through one's own Google Drive is queued"
+    },
+    {
+     "commit": "1a4c7cf",
+     "at": "2026-12-24T15:20:50+00:00",
+     "subject": "Merge dev into cg-1/send-338-data-in-pictures"
+    },
+    {
+     "commit": "630102f",
+     "at": "2026-12-24T15:23:57+00:00",
+     "subject": "send-399: QA of what you got (movies, zips, galleries), pass, with repairs"
+    },
+    {
+     "commit": "6549ea9",
+     "at": "2026-12-24T15:27:27+00:00",
+     "subject": "send-338: kinds 8 (make and read a key) and 9 (data in a picture)"
+    },
+    {
+     "commit": "a797546",
+     "at": "2026-12-24T15:33:01+00:00",
+     "subject": "Pictures of what is being built: 385, 393, 399"
+    },
+    {
+     "commit": "1b4fd81",
+     "at": "2026-12-24T15:33:43+00:00",
+     "subject": "Pictures in the comments: 348, 385, 393, 399; and how, on 175"
+    },
+    {
+     "commit": "dbf46ad",
+     "at": "2026-12-24T15:37:05+00:00",
+     "subject": "send-348: six further logo studies by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "41eae36",
+     "at": "2026-12-24T15:41:16+00:00",
+     "subject": "send-348: Swift lettering and origami motion study by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "2eb6955",
+     "at": "2026-12-24T15:44:03+00:00",
+     "subject": "A task: what you see is the message"
+    },
+    {
+     "commit": "3600226",
+     "at": "2026-12-24T15:47:25+00:00",
+     "subject": "406: drag the picture anywhere, and see the secret at once"
+    },
+    {
+     "commit": "4a4f27e",
+     "at": "2026-12-24T15:53:52+00:00",
+     "subject": "A task: sign in on the home page, and your key and contacts are there"
+    },
+    {
+     "commit": "9a7c907",
+     "at": "2026-12-24T15:54:23+00:00",
+     "subject": "407: its place names both areas, keys and site"
+    },
+    {
+     "commit": "f7023fc",
+     "at": "2026-12-24T16:03:12+00:00",
+     "subject": "74: Dinis chose, the Google sign-in protects the keys; 242 and 407 follow"
+    },
+    {
+     "commit": "013ded4",
+     "at": "2026-12-24T16:08:36+00:00",
+     "subject": "A task: follow one visit, and let people choose to share who they are"
+    },
+    {
+     "commit": "c3a43d3",
+     "at": "2026-12-24T16:17:09+00:00",
+     "subject": "408: part 1 is built, and what the closed pages count"
+    },
+    {
+     "commit": "b0a0b1d",
+     "at": "2026-12-24T16:19:43+00:00",
+     "subject": "385 is complete with four small things to repair; 408, removing the past"
+    },
+    {
+     "commit": "7291193",
+     "at": "2026-12-24T16:21:01+00:00",
+     "subject": "Merge dev into cg-1/send-348-round-two"
+    },
+    {
+     "commit": "880349a",
+     "at": "2026-12-24T16:21:02+00:00",
+     "subject": "Merge dev into cg-1/send-338-data-in-pictures"
+    },
+    {
+     "commit": "86d4661",
+     "at": "2026-12-24T16:21:02+00:00",
+     "subject": "Merge dev into cg-1/send-348-swift-flight"
+    },
+    {
+     "commit": "58c15b5",
+     "at": "2026-12-24T16:22:46+00:00",
+     "subject": "408: part 1 passed its reading"
+    },
+    {
+     "commit": "0e5ceae",
+     "at": "2026-12-24T16:23:37+00:00",
+     "subject": "408: what it takes to remove a person's past"
+    },
+    {
+     "commit": "9bc24fe",
+     "at": "2026-12-24T16:45:16+00:00",
+     "subject": "399: QA of what you got, by cl-2.send.conductor@dinis: Back inside a zip, and two smaller repairs"
+    },
+    {
+     "commit": "fadcefa",
+     "at": "2026-12-24T16:45:17+00:00",
+     "subject": "348: Swift explored, with a flight, by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "8b65685",
+     "at": "2026-12-24T16:45:17+00:00",
+     "subject": "348: six more signs, by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "ce6d317",
+     "at": "2026-12-24T16:45:17+00:00",
+     "subject": "338: a second look at kind 9, data in a picture, by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "4f82d0d",
+     "at": "2026-12-24T16:45:17+00:00",
+     "subject": "338: kinds 8 and 9 compared, by cl-2.send.conductor@dinis"
+    },
+    {
+     "commit": "e57a8a8",
+     "at": "2026-12-24T16:47:05+00:00",
+     "subject": "348, 338 and 399: six more signs and Swift, two comparisons, and a QA, answered"
+    },
+    {
+     "commit": "b41456e",
+     "at": "2026-12-24T16:48:26+00:00",
+     "subject": "280: a file of up to 20 MB in a picture, measured; 407: sign in on this device or with Google"
+    },
+    {
+     "commit": "cc4f283",
+     "at": "2026-12-24T16:54:01+00:00",
+     "subject": "408: Dinis decided, the number is on for everybody; a mode for testers who share who they are"
+    },
+    {
+     "commit": "398daba",
+     "at": "2026-12-24T17:01:28+00:00",
+     "subject": "72: the threat model has the photo, the name, the email and the sign-in on the home page; 408, part 2 is ready on one side"
+    },
+    {
+     "commit": "f320aa3",
+     "at": "2026-12-24T17:15:13+00:00",
+     "subject": "send-348: package the selected SGit Send Fold identity and download page by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "421eb06",
+     "at": "2026-12-24T17:25:06+00:00",
+     "subject": "399: sending a folder comes into this release"
+    },
+    {
+     "commit": "03402d6",
+     "at": "2026-12-24T17:34:18+00:00",
+     "subject": "410, 411 and 412: swap keys in two drags, the conversation after it, and where to find somebody's key"
+    },
+    {
+     "commit": "d3e3748",
+     "at": "2026-12-24T17:34:47+00:00",
+     "subject": "send-385: QA of the new first screen, pass, with repairs"
+    },
+    {
+     "commit": "539b343",
+     "at": "2026-12-24T17:37:04+00:00",
+     "subject": "send-338: kind 6, shared folders with a history (vaults)"
+    },
+    {
+     "commit": "7cc5131",
+     "at": "2026-12-24T17:37:23+00:00",
+     "subject": "348: the brand kit of Fold, by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "e081cea",
+     "at": "2026-12-24T17:37:48+00:00",
+     "subject": "348: Dinis chose Fold, with the name SGit Send"
+    },
+    {
+     "commit": "8c7f09e",
+     "at": "2026-12-24T17:39:46+00:00",
+     "subject": "280: an example whose dots draw the swift; 348: the logo everywhere, and its animation"
+    },
+    {
+     "commit": "5f1d62a",
+     "at": "2026-12-24T17:41:06+00:00",
+     "subject": "280: three wavy looks, and every dot is still the file"
+    },
+    {
+     "commit": "98d4c17",
+     "at": "2026-12-24T17:42:13+00:00",
+     "subject": "280: Dinis chose the pale paper look, and no sun behind the bird"
+    },
+    {
+     "commit": "f7401ca",
+     "at": "2026-12-24T17:47:09+00:00",
+     "subject": "A task: every tool ends in sending, and a tool that makes a UUID"
+    },
+    {
+     "commit": "137fe29",
+     "at": "2026-12-24T17:54:32+00:00",
+     "subject": "338: kind 6 compared, shared folders with a history, by cl-2.send.conductor@dinis"
+    },
+    {
+     "commit": "d6c9f6a",
+     "at": "2026-12-24T17:54:32+00:00",
+     "subject": "385: QA of the first screen, by cl-2.send.conductor@dinis: a keyboard that puts letters together, and four smaller repairs"
+    },
+    {
+     "commit": "e5fbf49",
+     "at": "2026-12-24T17:54:59+00:00",
+     "subject": "Two tools of ours come to Send; 410, the key travels with the first file; 413 and 414 answered"
+    },
+    {
+     "commit": "9d8e202",
+     "at": "2026-12-24T18:35:42+00:00",
+     "subject": "v0.1.45 is live: noted on its nine tasks"
+    },
+    {
+     "commit": "a9abf24",
+     "at": "2026-12-24T18:43:52+00:00",
+     "subject": "386, 406 and 393 are done; a task for the drop box on any website, from the newsroom"
+    },
+    {
+     "commit": "bef07e2",
+     "at": "2026-12-24T18:51:40+00:00",
+     "subject": "72: the app is published at Google; one localhost address and the name are left"
+    },
+    {
+     "commit": "bb2699d",
+     "at": "2026-12-24T18:57:08+00:00",
+     "subject": "A task: see the file, watch it go, and hand it over as a picture with its key"
+    },
+    {
+     "commit": "605c881",
+     "at": "2026-12-24T19:10:30+00:00",
+     "subject": "send-348: sequence Fold panels and test local progress by cg-1.send.design@dinis (ChatGPT)"
+    }
+   ]
+  },
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Send",
+   "commits": 97,
+   "log": [
+    {
+     "commit": "3bfbe20",
+     "at": "2026-12-24T00:31:57+00:00",
+     "subject": "site v0.1.34 : count page views and four steps, on the repaired v0.1.33"
+    },
+    {
+     "commit": "87d60c5",
+     "at": "2026-12-24T00:37:30+00:00",
+     "subject": "site v0.1.34 : count page views and four steps, with the privacy page and the switch"
+    },
+    {
+     "commit": "84ce840",
+     "at": "2026-12-24T00:38:49+00:00",
+     "subject": "The counting: three sentences that said more than the code, and a policy for /secret/done/"
+    },
+    {
+     "commit": "d8f45ea",
+     "at": "2026-12-24T00:41:30+00:00",
+     "subject": "The counting: the bug bounty pages count nothing, a button leads on from a secret, and the pause has its own line"
+    },
+    {
+     "commit": "a9b7be9",
+     "at": "2026-12-24T02:43:10+00:00",
+     "subject": "Alpine: a drawing where the lake is the message (Issues__Send #336)"
+    },
+    {
+     "commit": "bf65165",
+     "at": "2026-12-24T02:43:34+00:00",
+     "subject": "Drawings: a damaged picture is refused in about half of the time (Issues__Send #336)"
+    },
+    {
+     "commit": "c910faf",
+     "at": "2026-12-24T02:43:57+00:00",
+     "subject": "Who it is for: both choices on the first screen of a phone (Issues__Send #352)"
+    },
+    {
+     "commit": "a227a44",
+     "at": "2026-12-24T02:44:21+00:00",
+     "subject": "The tools: a cleared message does not come back (Issues__Send #314)"
+    },
+    {
+     "commit": "f529e3d",
+     "at": "2026-12-24T03:06:17+00:00",
+     "subject": "site v0.1.35 : two designs by account B in the pop-up, Departures and Lights on"
+    },
+    {
+     "commit": "397d70a",
+     "at": "2026-12-24T03:19:10+00:00",
+     "subject": "Designs 9 and 10: as their makers drew them, under the bar, and with named colours"
+    },
+    {
+     "commit": "6e3ec63",
+     "at": "2026-12-24T04:28:38+00:00",
+     "subject": "site v0.1.36 : a QR code that says where to open a picture, and Send as an icon on a phone"
+    },
+    {
+     "commit": "e42ef60",
+     "at": "2026-12-24T04:35:04+00:00",
+     "subject": "v0.1.36: two tests name the QR code exactly, and a link text on /use/phone/"
+    },
+    {
+     "commit": "6ab8a3f",
+     "at": "2026-12-24T04:36:00+00:00",
+     "subject": "v0.1.36: the third place where a test names the QR code exactly"
+    },
+    {
+     "commit": "1dee348",
+     "at": "2026-12-24T04:39:25+00:00",
+     "subject": "v0.1.36: a word against lookalike pictures, on /open/ and /learn/qr-codes/"
+    },
+    {
+     "commit": "2b6b6d7",
+     "at": "2026-12-24T04:50:53+00:00",
+     "subject": "v0.1.36: the address on /open/ breaks on a small phone with large text"
+    },
+    {
+     "commit": "dc75311",
+     "at": "2026-12-24T05:07:09+00:00",
+     "subject": "site v0.1.37 : six drawings to choose from, and each of them once on the home page"
+    },
+    {
+     "commit": "a9a68a8",
+     "at": "2026-12-24T05:15:25+00:00",
+     "subject": "site v0.1.38 : every page counts its visits, and nothing that you do there"
+    },
+    {
+     "commit": "ae9da64",
+     "at": "2026-12-24T05:26:17+00:00",
+     "subject": "The counting: the policy names the write-only box, not the host"
+    },
+    {
+     "commit": "f8239b1",
+     "at": "2026-12-24T05:31:18+00:00",
+     "subject": "site v0.1.39 : sharing a secret looks like the rest of the site, and Back goes back"
+    },
+    {
+     "commit": "9ee97d0",
+     "at": "2026-12-24T05:34:19+00:00",
+     "subject": "v0.1.39: the privacy page says what is not counted when somebody closes the tab"
+    },
+    {
+     "commit": "7a9b70b",
+     "at": "2026-12-24T05:36:36+00:00",
+     "subject": "v0.1.39: a clear word for somebody at a shared computer"
+    },
+    {
+     "commit": "4b99cca",
+     "at": "2026-12-24T06:45:11+00:00",
+     "subject": "A start page: your first five minutes with Send"
+    },
+    {
+     "commit": "249b76c",
+     "at": "2026-12-24T07:05:30+00:00",
+     "subject": "v0.1.40: Balloon, the seventh drawing; run a command with a secret; when a password manager is safer"
+    },
+    {
+     "commit": "a274e60",
+     "at": "2026-12-24T07:07:15+00:00",
+     "subject": "v0.1.40: with a start page, /learn/start/"
+    },
+    {
+     "commit": "7d4f2d6",
+     "at": "2026-12-24T09:26:06+00:00",
+     "subject": "v0.1.41: the picture of your open lock in place of a link to receive (#299 step 2)"
+    },
+    {
+     "commit": "d7d72e2",
+     "at": "2026-12-24T09:41:21+00:00",
+     "subject": "v0.1.41: a shorter first line on \"Ask for a secret\", so that the button is on the first screen of a small phone"
+    },
+    {
+     "commit": "d8152ca",
+     "at": "2026-12-24T09:42:44+00:00",
+     "subject": "The note to the next page carries its time; data-send-to in place of data-for"
+    },
+    {
+     "commit": "5124e08",
+     "at": "2026-12-24T09:54:44+00:00",
+     "subject": "v0.1.41: a picture that is chosen before the code of the page is there is looked at too"
+    },
+    {
+     "commit": "92203aa",
+     "at": "2026-12-24T10:04:30+00:00",
+     "subject": "site v0.1.33 to v0.1.41 : counting on every page, a new page for a secret, seven drawings, a QR code for the address, and an open lock in place of a link"
+    },
+    {
+     "commit": "cb11258",
+     "at": "2026-12-24T10:18:52+00:00",
+     "subject": "The note to the next page carries its time; data-send-to in place of data-for"
+    },
+    {
+     "commit": "4d967f0",
+     "at": "2026-12-24T10:21:26+00:00",
+     "subject": "v0.1.42: the note lasts a minute; the Google test waits up to 10 s"
+    },
+    {
+     "commit": "a54f579",
+     "at": "2026-12-24T10:21:56+00:00",
+     "subject": "v0.1.43: how our agents are governed, as a page and as a file, with RiskMandate linked"
+    },
+    {
+     "commit": "32bea18",
+     "at": "2026-12-24T10:24:15+00:00",
+     "subject": "v0.1.43: how our agents are governed, as a page and as a file, with RiskMandate linked"
+    },
+    {
+     "commit": "d2688a8",
+     "at": "2026-12-24T10:30:56+00:00",
+     "subject": "v0.1.43: the policy says what the security reader really does: it advises, and the owner decides"
+    },
+    {
+     "commit": "df19268",
+     "at": "2026-12-24T10:42:47+00:00",
+     "subject": "v0.1.43: the line about no outside review is gone, and the Security page says what has been reviewed"
+    },
+    {
+     "commit": "44cda63",
+     "at": "2026-12-24T10:50:25+00:00",
+     "subject": "v0.1.44: sending through your own Google Drive is on for everybody"
+    },
+    {
+     "commit": "75cd970",
+     "at": "2026-12-24T10:53:04+00:00",
+     "subject": "v0.1.43: the Security page names every change that our security agent read"
+    },
+    {
+     "commit": "33ff124",
+     "at": "2026-12-24T10:53:33+00:00",
+     "subject": "v0.1.44: with the Security page of v0.1.43"
+    },
+    {
+     "commit": "7457ea5",
+     "at": "2026-12-24T11:07:47+00:00",
+     "subject": "v0.1.44: the test of the simplest way knows that Google is there"
+    },
+    {
+     "commit": "5ec6af2",
+     "at": "2026-12-24T11:08:35+00:00",
+     "subject": "#385 hand-in one: the first screen is the box that sends"
+    },
+    {
+     "commit": "f508ee9",
+     "at": "2026-12-24T11:11:22+00:00",
+     "subject": "site v0.1.42 and v0.1.43 : how our agents are governed, RiskMandate linked, and what has been reviewed"
+    },
+    {
+     "commit": "22f671f",
+     "at": "2026-12-24T11:14:44+00:00",
+     "subject": "#385 hand-in two, first part: the result in place of the box, six words for a secret, fewer words, wider box"
+    },
+    {
+     "commit": "5be1dd9",
+     "at": "2026-12-24T11:30:07+00:00",
+     "subject": "#385: tests follow the moves; the form comes back after taking a Drive file back"
+    },
+    {
+     "commit": "46ba10b",
+     "at": "2026-12-24T12:04:57+00:00",
+     "subject": "#385: home tests follow the new first screen; tab focus seen; helpers for More choices and Send another"
+    },
+    {
+     "commit": "44d3944",
+     "at": "2026-12-24T12:48:05+00:00",
+     "subject": "Open a link: one card, one press, and the file is there (issue 393)"
+    },
+    {
+     "commit": "d084702",
+     "at": "2026-12-24T12:49:07+00:00",
+     "subject": "#385: the last tests follow the new box"
+    },
+    {
+     "commit": "52ed7c8",
+     "at": "2026-12-24T12:58:56+00:00",
+     "subject": "Open a file: a text says who wrote it, and an .html file says that it is shown as text (393)"
+    },
+    {
+     "commit": "1e7af28",
+     "at": "2026-12-24T13:07:41+00:00",
+     "subject": "#385: the local server lets the design frames in on a page that talks to a server too"
+    },
+    {
+     "commit": "7935925",
+     "at": "2026-12-24T13:11:29+00:00",
+     "subject": "#385: the first screen is the box that sends"
+    },
+    {
+     "commit": "61edfdf",
+     "at": "2026-12-24T13:13:13+00:00",
+     "subject": "Merge send-44-google (7457ea5) into the box: Google goes with the new first screen (#385)"
+    },
+    {
+     "commit": "fbb2ddb",
+     "at": "2026-12-24T13:27:28+00:00",
+     "subject": "#385 hand-in three, first part: one box that sees what it is given; Google inside it, with who is signed in; the box loads at the first touch"
+    },
+    {
+     "commit": "38c1862",
+     "at": "2026-12-24T13:51:05+00:00",
+     "subject": "#385 hand-in three: tests follow the one box; the cards choose the place; the button waits for the Google sign-in"
+    },
+    {
+     "commit": "b0e7c99",
+     "at": "2026-12-24T13:59:04+00:00",
+     "subject": "Speed: the QR reader, the small drawings and the hidden pictures no longer hold a page up"
+    },
+    {
+     "commit": "dc0833a",
+     "at": "2026-12-24T13:59:05+00:00",
+     "subject": "/open/: a button works from the moment it is painted"
+    },
+    {
+     "commit": "861677e",
+     "at": "2026-12-24T13:59:05+00:00",
+     "subject": "Speed: the head of each page names every module that the page needs, and the gate has a budget"
+    },
+    {
+     "commit": "20a5735",
+     "at": "2026-12-24T13:59:41+00:00",
+     "subject": "Speed: the scripts of the head stand in the page as one, with its hash in the policy"
+    },
+    {
+     "commit": "985ae41",
+     "at": "2026-12-24T14:05:44+00:00",
+     "subject": "Open a file: movies and sound play in the browser's own player (issue 399)"
+    },
+    {
+     "commit": "72f3954",
+     "at": "2026-12-24T14:15:17+00:00",
+     "subject": "Open a file: a zip is a list, and one file of it is shown at a time (issue 399)"
+    },
+    {
+     "commit": "0460c84",
+     "at": "2026-12-24T14:17:40+00:00",
+     "subject": "Open a file: the pictures of a zip are a gallery (issue 399)"
+    },
+    {
+     "commit": "fc02b1a",
+     "at": "2026-12-24T14:20:08+00:00",
+     "subject": "Open a file: the previews that the original Send adds to a zip are not in the list (issue 399)"
+    },
+    {
+     "commit": "084fea3",
+     "at": "2026-12-24T14:22:31+00:00",
+     "subject": "A small writer of zips, for sending a folder (issue 399)"
+    },
+    {
+     "commit": "9872df0",
+     "at": "2026-12-24T14:26:11+00:00",
+     "subject": "Open a file: a movie whose picture this browser cannot draw is called that (issue 399)"
+    },
+    {
+     "commit": "3fad56e",
+     "at": "2026-12-24T14:39:02+00:00",
+     "subject": "Join the viewers (399), the page to open a link (393) and the speed (395); opening a Google file counts as one step (206)"
+    },
+    {
+     "commit": "be85f96",
+     "at": "2026-12-24T14:39:47+00:00",
+     "subject": "#385: Send another is Start again; a key that comes switches to Send; tests follow the one box"
+    },
+    {
+     "commit": "b9c608d",
+     "at": "2026-12-24T14:45:49+00:00",
+     "subject": "Open a file, as people really do it: a screenshot can be made larger, a link with a full stop, a whole link as the key, and a link that opens once and breaks (393)"
+    },
+    {
+     "commit": "7771427",
+     "at": "2026-12-24T14:55:22+00:00",
+     "subject": "A picture gives the same answer each time: without the QR reader nothing of it is opened; a text with no name is saved as .txt (395, 393)"
+    },
+    {
+     "commit": "5168d48",
+     "at": "2026-12-24T14:57:59+00:00",
+     "subject": "The QR reader is asked for again under another address: some browsers never ask again for a module that failed once (395)"
+    },
+    {
+     "commit": "9177543",
+     "at": "2026-12-24T15:10:57+00:00",
+     "subject": "#385: the local server rewrites only the frame-src rule (the look-behind made every page late in tests); tests follow the one box"
+    },
+    {
+     "commit": "a560964",
+     "at": "2026-12-24T15:11:14+00:00",
+     "subject": "#385: one box on the first screen, with Google inside it"
+    },
+    {
+     "commit": "bc58279",
+     "at": "2026-12-24T15:19:50+00:00",
+     "subject": "#385 review of hand-in three, step 1: one main button with Google, the file in one row, the card once in the bar, the result with Copy first"
+    },
+    {
+     "commit": "d867b26",
+     "at": "2026-12-24T15:21:41+00:00",
+     "subject": "Merge send-45-join (5168d48) into the box: the page to open, the viewers, the speed (#385)"
+    },
+    {
+     "commit": "15032cb",
+     "at": "2026-12-24T15:24:04+00:00",
+     "subject": "#385: our picture or encrypted text given on the home page goes on in a note, read once, for a minute; idle loading respects saving data"
+    },
+    {
+     "commit": "c449f89",
+     "at": "2026-12-24T15:27:04+00:00",
+     "subject": "#385: a file through Google Drive counts file.sent with its size band; the privacy page names the home page; a test for each"
+    },
+    {
+     "commit": "5addc66",
+     "at": "2026-12-24T16:15:48+00:00",
+     "subject": "#385: tests follow the one button and the note; the box loads a second after the page"
+    },
+    {
+     "commit": "8f1bb8d",
+     "at": "2026-12-24T16:16:04+00:00",
+     "subject": "#385: one box on the first screen, with Google inside it"
+    },
+    {
+     "commit": "99e3b53",
+     "at": "2026-12-24T16:16:30+00:00",
+     "subject": "#408 part 1: a random number for the browser joins the pages of a visit, and the privacy page says so"
+    },
+    {
+     "commit": "462ed80",
+     "at": "2026-12-24T16:17:34+00:00",
+     "subject": "The picture on the page is the message, all the time: no \"Make the picture\" any more, Copy, Share and Save take what stands there (406)"
+    },
+    {
+     "commit": "def35c6",
+     "at": "2026-12-24T16:18:25+00:00",
+     "subject": "The new first screen (385) and the number that joins a visit (408), together"
+    },
+    {
+     "commit": "ab14935",
+     "at": "2026-12-24T16:22:14+00:00",
+     "subject": "#408: the privacy page says which step carries the number, and that a note names the address of the site"
+    },
+    {
+     "commit": "464d3e3",
+     "at": "2026-12-24T16:31:43+00:00",
+     "subject": "The test of the designs waits for the box of the home page, which comes a moment after the page (385)"
+    },
+    {
+     "commit": "3cf3a6c",
+     "at": "2026-12-24T16:34:18+00:00",
+     "subject": "#385: one box on the first screen, with Google inside it"
+    },
+    {
+     "commit": "8408bc4",
+     "at": "2026-12-24T16:38:51+00:00",
+     "subject": "#385: sign in only where it belongs, the choices on two lines, an example says that it is one"
+    },
+    {
+     "commit": "4f1167e",
+     "at": "2026-12-24T16:40:18+00:00",
+     "subject": "#385: Sign in from the start, the two ways in alike, what one gets under the title; stale notes go"
+    },
+    {
+     "commit": "85e2760",
+     "at": "2026-12-24T16:42:17+00:00",
+     "subject": "#385: \"Sign in\" from the start on every width, two buttons of one size, one sentence once, and a stale hand-over note is deleted"
+    },
+    {
+     "commit": "b13ab3a",
+     "at": "2026-12-24T16:42:41+00:00",
+     "subject": "#385: Sign in from the start, the two ways in alike, what one gets under the title; stale notes go"
+    },
+    {
+     "commit": "6f3bde7",
+     "at": "2026-12-24T16:45:14+00:00",
+     "subject": "Back on a phone comes to the list of a zip and does not leave the page; the shadows of a Mac are no pictures; names from an older Windows (399)"
+    },
+    {
+     "commit": "e59c6bb",
+     "at": "2026-12-24T17:04:59+00:00",
+     "subject": "Drag the picture from one window to another, and see it and its secret at once (406)"
+    },
+    {
+     "commit": "c065937",
+     "at": "2026-12-24T17:13:33+00:00",
+     "subject": "The live picture joins the release: the picture on the page is the message, dragged from window to window, and open at once (406)"
+    },
+    {
+     "commit": "01a64ba",
+     "at": "2026-12-24T17:34:58+00:00",
+     "subject": "The box of the home page and of /send/: while somebody types a secret, the picture beside it is the message (406, 385)"
+    },
+    {
+     "commit": "3d99b9f",
+     "at": "2026-12-24T17:45:53+00:00",
+     "subject": "A folder, or several files, go as one zip that this browser makes: dropped, pasted or chosen (406)"
+    },
+    {
+     "commit": "b216bf6",
+     "at": "2026-12-24T17:49:02+00:00",
+     "subject": "We say \"encrypted\", and not \"locked\", on the whole site, and a check keeps it so (386). The version is v0.1.45"
+    },
+    {
+     "commit": "f73cc25",
+     "at": "2026-12-24T17:53:16+00:00",
+     "subject": "A keyboard that puts letters together does not double the first one; nothing moves when the code is there; before the only copy of a file is gone, the browser asks (385, 399)"
+    },
+    {
+     "commit": "a299852",
+     "at": "2026-12-24T17:58:12+00:00",
+     "subject": "Two tests: the word that the page says now (386), and a phone that is one, with no folder to choose (385)"
+    },
+    {
+     "commit": "ede6884",
+     "at": "2026-12-24T18:04:50+00:00",
+     "subject": "A test waits until the browser says \"Copied\" before it reads the clipboard"
+    },
+    {
+     "commit": "43e7435",
+     "at": "2026-12-24T18:16:28+00:00",
+     "subject": "site v0.1.44 and v0.1.45 : start on the home page, send a file, a folder or a password, or open what you got"
+    },
+    {
+     "commit": "1f4a57b",
+     "at": "2026-12-24T19:12:01+00:00",
+     "subject": "The new logo, \"Fold\" with the name SGit Send, on the whole site (348)"
+    },
+    {
+     "commit": "d4cf775",
+     "at": "2026-12-24T19:14:29+00:00",
+     "subject": "The app on a phone says \"encrypted\" too, and the check of the words looks there (386)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "commits": 92,
+   "log": [
+    {
+     "commit": "d337221",
+     "at": "2026-12-24T00:18:53+00:00",
+     "subject": "cl-4.services: now.md, 00:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "f846afe",
+     "at": "2026-12-24T00:32:23+00:00",
+     "subject": "cl-1.send.conductor: v0.1.34 in its checks"
+    },
+    {
+     "commit": "c328b6e",
+     "at": "2026-12-24T00:47:41+00:00",
+     "subject": "cl-1.send.conductor: the wake of 00:42, status and decisions"
+    },
+    {
+     "commit": "d8c9594",
+     "at": "2026-12-24T01:15:21+00:00",
+     "subject": "cl-2.send.conductor: the film and two carousels with the new cards, to approve"
+    },
+    {
+     "commit": "b2538e9",
+     "at": "2026-12-24T01:18:42+00:00",
+     "subject": "cl-4.services: now.md, 01:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "8dbc832",
+     "at": "2026-12-24T01:24:23+00:00",
+     "subject": "cl-2.send.conductor: the 01:09 wake, 358, 360 and 361 handed in"
+    },
+    {
+     "commit": "f343b19",
+     "at": "2026-12-24T02:18:40+00:00",
+     "subject": "cl-4.services: now.md, 02:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "e3eea21",
+     "at": "2026-12-24T02:47:43+00:00",
+     "subject": "cl-1.send.conductor: the wake of 02:42, and secrets between AI agents compared"
+    },
+    {
+     "commit": "63e57e9",
+     "at": "2026-12-24T03:18:53+00:00",
+     "subject": "cl-4.services: now.md, 03:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "a656ff5",
+     "at": "2026-12-24T03:25:42+00:00",
+     "subject": "cl-1.send.conductor: v0.1.35 is ready, with v0.1.34 inside"
+    },
+    {
+     "commit": "842b6af",
+     "at": "2026-12-24T03:26:06+00:00",
+     "subject": "cl-2.send.conductor: the 03:09 wake, 364, 365 and 366 handed in"
+    },
+    {
+     "commit": "20a01da",
+     "at": "2026-12-24T04:18:47+00:00",
+     "subject": "cl-4.services: now.md, 04:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "36dca5a",
+     "at": "2026-12-24T04:32:38+00:00",
+     "subject": "cl-1.send.conductor: Dinis's wishes of 24 Dec, 04:19 to 04:32Z"
+    },
+    {
+     "commit": "afab8a2",
+     "at": "2026-12-24T04:43:51+00:00",
+     "subject": "cl-1.send.conductor: the wake of 04:42"
+    },
+    {
+     "commit": "983f0dd",
+     "at": "2026-12-24T05:18:50+00:00",
+     "subject": "cl-4.services: now.md, 05:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "c8b76f1",
+     "at": "2026-12-24T05:19:15+00:00",
+     "subject": "cl-2.send.conductor: the 05:09 wake, 375, 376 and 377 handed in, two short films to look at"
+    },
+    {
+     "commit": "0a2c2ef",
+     "at": "2026-12-24T05:34:23+00:00",
+     "subject": "cl-1.send.conductor: one release, v0.1.34 to v0.1.39, waits for Dinis"
+    },
+    {
+     "commit": "6911007",
+     "at": "2026-12-24T06:18:47+00:00",
+     "subject": "cl-4.services: now.md, 06:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "4ca6b77",
+     "at": "2026-12-24T06:45:33+00:00",
+     "subject": "cl-1.send.conductor: the wake of 06:42"
+    },
+    {
+     "commit": "70d1a80",
+     "at": "2026-12-24T07:15:54+00:00",
+     "subject": "cl-1.send.conductor: the release is v0.1.34 to v0.1.40 now"
+    },
+    {
+     "commit": "9834185",
+     "at": "2026-12-24T07:18:41+00:00",
+     "subject": "cl-4.services: now.md, 07:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "c510b31",
+     "at": "2026-12-24T07:26:30+00:00",
+     "subject": "cl-2.crm: 24 Dec morning"
+    },
+    {
+     "commit": "ef3ba23",
+     "at": "2026-12-24T07:38:48+00:00",
+     "subject": "cl-2.send.conductor: two more short films on the page of drafts (Issues__Send 372)"
+    },
+    {
+     "commit": "f499374",
+     "at": "2026-12-24T07:59:40+00:00",
+     "subject": "cl-2.send.conductor: 07:09 wake, #299 step 2, #281 and #372 ideas 3 and 5 handed in"
+    },
+    {
+     "commit": "30f0b6c",
+     "at": "2026-12-24T08:18:45+00:00",
+     "subject": "cl-4.services: now.md, 08:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "18e4efb",
+     "at": "2026-12-24T08:44:50+00:00",
+     "subject": "cl-1.send.conductor: the wake of 08:42"
+    },
+    {
+     "commit": "678ac0d",
+     "at": "2026-12-24T09:18:42+00:00",
+     "subject": "cl-4.services: now.md, 09:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "8156f27",
+     "at": "2026-12-24T09:18:51+00:00",
+     "subject": "cl-2.send.conductor: 09:09 wake, three comparisons handed in, and the night in numbers"
+    },
+    {
+     "commit": "b499fef",
+     "at": "2026-12-24T10:01:12+00:00",
+     "subject": "cl-1.send.conductor: the release is v0.1.34 to v0.1.41 now"
+    },
+    {
+     "commit": "c5f9352",
+     "at": "2026-12-24T10:18:58+00:00",
+     "subject": "cl-4.services: now.md, 10:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "0cded9a",
+     "at": "2026-12-24T10:23:26+00:00",
+     "subject": "cl-1.send.conductor: v0.1.41 is live; policies and licences for every agent (384)"
+    },
+    {
+     "commit": "3fd08b2",
+     "at": "2026-12-24T10:27:32+00:00",
+     "subject": "cl-1.send.conductor: my licence to operate, and the state of v0.1.43"
+    },
+    {
+     "commit": "f48b40a",
+     "at": "2026-12-24T10:50:28+00:00",
+     "subject": "cl-1.send.conductor: what is left for Google, and v0.1.43"
+    },
+    {
+     "commit": "8df7359",
+     "at": "2026-12-24T10:55:14+00:00",
+     "subject": "cl-1.send.conductor: comparisons 3, 4 and 11, and the wake of 10:42"
+    },
+    {
+     "commit": "268e21a",
+     "at": "2026-12-24T11:00:59+00:00",
+     "subject": "cl-1.send.conductor: usability first, three tasks"
+    },
+    {
+     "commit": "3f85bc5",
+     "at": "2026-12-24T11:10:48+00:00",
+     "subject": "cl-1.send.conductor: the first version of the new first screen"
+    },
+    {
+     "commit": "cd782ae",
+     "at": "2026-12-24T11:18:37+00:00",
+     "subject": "cl-4.services: now.md, 11:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "1135302",
+     "at": "2026-12-24T11:25:00+00:00",
+     "subject": "cl-1.send.conductor: v0.1.43 is live"
+    },
+    {
+     "commit": "1f4911a",
+     "at": "2026-12-24T11:33:18+00:00",
+     "subject": "cl-2.send.conductor: 11:09 wake, the word encrypted, an idea for two pages, and new films"
+    },
+    {
+     "commit": "e610256",
+     "at": "2026-12-24T11:50:38+00:00",
+     "subject": "cl-1.send.conductor: Dinis chose the look"
+    },
+    {
+     "commit": "8175c9d",
+     "at": "2026-12-24T11:51:17+00:00",
+     "subject": "cl-1.send.conductor: Google goes into the main box"
+    },
+    {
+     "commit": "5044bf0",
+     "at": "2026-12-24T12:01:35+00:00",
+     "subject": "cl-1.send.conductor: the first real file through Google, and a better page to open"
+    },
+    {
+     "commit": "35bf3d6",
+     "at": "2026-12-24T12:11:19+00:00",
+     "subject": "cl-2.send.conductor: #386 handed in, and how to run the large tests"
+    },
+    {
+     "commit": "e254263",
+     "at": "2026-12-24T12:18:50+00:00",
+     "subject": "cl-4.services: now.md, 12:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "8078610",
+     "at": "2026-12-24T12:28:34+00:00",
+     "subject": "cl-1.send.conductor: the map of the four journeys"
+    },
+    {
+     "commit": "c184708",
+     "at": "2026-12-24T12:43:30+00:00",
+     "subject": "cl-1.send.conductor: the wake of 12:42"
+    },
+    {
+     "commit": "a62540e",
+     "at": "2026-12-24T12:52:48+00:00",
+     "subject": "cl-1.send.conductor: the page to open a link is built"
+    },
+    {
+     "commit": "829c5fb",
+     "at": "2026-12-24T13:12:27+00:00",
+     "subject": "cl-1.send.conductor: the second version of the first screen"
+    },
+    {
+     "commit": "4e3d4a5",
+     "at": "2026-12-24T13:18:46+00:00",
+     "subject": "cl-4.services: now.md, 13:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "a0c977a",
+     "at": "2026-12-24T13:19:22+00:00",
+     "subject": "cl-1.send.conductor: why the site feels slow"
+    },
+    {
+     "commit": "cc6e561",
+     "at": "2026-12-24T13:29:39+00:00",
+     "subject": "cl-1.send.conductor: the third version of the first screen"
+    },
+    {
+     "commit": "8a11b5d",
+     "at": "2026-12-24T13:36:31+00:00",
+     "subject": "cl-2.send.conductor: 13:09 wake, QA of #393 handed in"
+    },
+    {
+     "commit": "f1e82e3",
+     "at": "2026-12-24T13:41:08+00:00",
+     "subject": "cl-2.send.conductor: 13:09 wake, kinds 5 and 7 of #338 handed in"
+    },
+    {
+     "commit": "87db86f",
+     "at": "2026-12-24T13:56:09+00:00",
+     "subject": "cl-1.send.conductor: the first numbers"
+    },
+    {
+     "commit": "5de04fe",
+     "at": "2026-12-24T13:59:47+00:00",
+     "subject": "cl-1.send.conductor: viewers, folders, and a test with a signed key"
+    },
+    {
+     "commit": "80e0286",
+     "at": "2026-12-24T14:18:50+00:00",
+     "subject": "cl-4.services: now.md, 14:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "4975449",
+     "at": "2026-12-24T14:33:23+00:00",
+     "subject": "cl-1.send.conductor: the viewers are built"
+    },
+    {
+     "commit": "a449574",
+     "at": "2026-12-24T14:42:13+00:00",
+     "subject": "cl-1.send.conductor: the second half of the next release is joined"
+    },
+    {
+     "commit": "2f3c869",
+     "at": "2026-12-24T14:55:26+00:00",
+     "subject": "cl-1.send.conductor: the wake of 14:42"
+    },
+    {
+     "commit": "c415d34",
+     "at": "2026-12-24T15:09:26+00:00",
+     "subject": "cl-1.send.conductor: the numbers are read every 4 hours"
+    },
+    {
+     "commit": "2a0e553",
+     "at": "2026-12-24T15:12:27+00:00",
+     "subject": "cl-1.send.conductor: the first screen, complete but for the last corrections"
+    },
+    {
+     "commit": "f7d29c6",
+     "at": "2026-12-24T15:17:24+00:00",
+     "subject": "cl-1.send.conductor: a question about one key for two sites"
+    },
+    {
+     "commit": "7249cb3",
+     "at": "2026-12-24T15:18:51+00:00",
+     "subject": "cl-1.send.conductor: keys on every device"
+    },
+    {
+     "commit": "ae47f4d",
+     "at": "2026-12-24T15:18:57+00:00",
+     "subject": "cl-4.services: now.md, 15:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "20fb0f4",
+     "at": "2026-12-24T15:27:33+00:00",
+     "subject": "cl-2.send.conductor: 15:09 wake, QA of #399 and kinds 8 and 9 of #338 handed in"
+    },
+    {
+     "commit": "f6c16aa",
+     "at": "2026-12-24T15:44:38+00:00",
+     "subject": "cl-1.send.conductor: what you see is the message"
+    },
+    {
+     "commit": "8dd1932",
+     "at": "2026-12-24T15:55:00+00:00",
+     "subject": "cl-1.send.conductor: sign in on the home page (407), and the 10 second stall"
+    },
+    {
+     "commit": "77bf587",
+     "at": "2026-12-24T16:03:26+00:00",
+     "subject": "cl-1.send.conductor: Dinis decided 74, the Google sign-in protects the keys"
+    },
+    {
+     "commit": "b81808a",
+     "at": "2026-12-24T16:08:51+00:00",
+     "subject": "cl-1.send.conductor: 408, follow one visit"
+    },
+    {
+     "commit": "121502e",
+     "at": "2026-12-24T16:17:13+00:00",
+     "subject": "cl-1.send.conductor: 408 part 1 is built"
+    },
+    {
+     "commit": "3ffe49f",
+     "at": "2026-12-24T16:18:57+00:00",
+     "subject": "cl-4.services: now.md, 16:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "c66ec18",
+     "at": "2026-12-24T16:19:47+00:00",
+     "subject": "cl-1.send.conductor: the next release is joined on send-46-join"
+    },
+    {
+     "commit": "b93b5b2",
+     "at": "2026-12-24T16:27:34+00:00",
+     "subject": "cl-1.send.conductor: security passed the joined release"
+    },
+    {
+     "commit": "5647102",
+     "at": "2026-12-24T16:38:54+00:00",
+     "subject": "cl-1.send.conductor: the joined release is green"
+    },
+    {
+     "commit": "c06c06d",
+     "at": "2026-12-24T16:49:04+00:00",
+     "subject": "cl-1.send.conductor: the round of 16:42Z, files in pictures, two ways to sign in, comparisons 8 and 9"
+    },
+    {
+     "commit": "9ee1fa6",
+     "at": "2026-12-24T16:54:07+00:00",
+     "subject": "cl-1.send.conductor: Dinis decided 408"
+    },
+    {
+     "commit": "cea3340",
+     "at": "2026-12-24T16:56:43+00:00",
+     "subject": "cl-1.send.conductor: Dinis's yes to the next release, when it is ready"
+    },
+    {
+     "commit": "d53e25f",
+     "at": "2026-12-24T16:57:59+00:00",
+     "subject": "cl-1.send.conductor: the release goes out with everything on"
+    },
+    {
+     "commit": "dded3bc",
+     "at": "2026-12-24T17:06:08+00:00",
+     "subject": "cl-1.send.conductor: the live picture is built"
+    },
+    {
+     "commit": "73b16b3",
+     "at": "2026-12-24T17:18:52+00:00",
+     "subject": "cl-4.services: now.md, 17:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "786273f",
+     "at": "2026-12-24T17:25:11+00:00",
+     "subject": "cl-1.send.conductor: a folder comes into this release"
+    },
+    {
+     "commit": "6c39c96",
+     "at": "2026-12-24T17:34:26+00:00",
+     "subject": "cl-1.send.conductor: the loop of keys and messages is mapped"
+    },
+    {
+     "commit": "be692f0",
+     "at": "2026-12-24T17:37:11+00:00",
+     "subject": "cl-2.send.conductor: 17:09 wake, QA of the new first screen and kind 6 of #338 handed in"
+    },
+    {
+     "commit": "4eda5d2",
+     "at": "2026-12-24T17:37:54+00:00",
+     "subject": "cl-1.send.conductor: the logo is chosen"
+    },
+    {
+     "commit": "01dda11",
+     "at": "2026-12-24T17:55:22+00:00",
+     "subject": "cl-1.send.conductor: the release is complete and in its checks; kind 6 compared"
+    },
+    {
+     "commit": "3f6a05a",
+     "at": "2026-12-24T18:16:40+00:00",
+     "subject": "cl-1.send.conductor: v0.1.45 is going out"
+    },
+    {
+     "commit": "25032aa",
+     "at": "2026-12-24T18:18:54+00:00",
+     "subject": "cl-4.services: now.md, 18:18 UTC 24 Dec wake"
+    },
+    {
+     "commit": "3dbf807",
+     "at": "2026-12-24T18:35:50+00:00",
+     "subject": "cl-1.send.conductor: v0.1.45 is live"
+    },
+    {
+     "commit": "2a342de",
+     "at": "2026-12-24T18:44:24+00:00",
+     "subject": "cl-1.send.conductor: the round of 18:42Z"
+    },
+    {
+     "commit": "23fe205",
+     "at": "2026-12-24T18:51:45+00:00",
+     "subject": "cl-1.send.conductor: the Google app is published"
+    },
+    {
+     "commit": "723618d",
+     "at": "2026-12-24T18:57:44+00:00",
+     "subject": "cl-1.send.conductor: the journey of a file is being built"
+    },
+    {
+     "commit": "177c4ad",
+     "at": "2026-12-24T19:18:49+00:00",
+     "subject": "cl-4.services: now.md, 19:18 UTC 24 Dec wake"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commits": 56,
+   "log": [
+    {
+     "commit": "bb361660",
+     "at": "2026-12-24T00:09:51+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 228, 00:09Z"
+    },
+    {
+     "commit": "83226624",
+     "at": "2026-12-24T00:45:11+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "8e6ad0be",
+     "at": "2026-12-24T01:09:48+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 229, 01:09Z"
+    },
+    {
+     "commit": "655c57d8",
+     "at": "2026-12-24T02:09:50+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 230, 02:09Z"
+    },
+    {
+     "commit": "7a83ba39",
+     "at": "2026-12-24T03:09:44+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 231, 03:09Z"
+    },
+    {
+     "commit": "cb573ff8",
+     "at": "2026-12-24T03:10:01+00:00",
+     "subject": "messages: router 03:10"
+    },
+    {
+     "commit": "2009d829",
+     "at": "2026-12-24T04:09:50+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 232, 04:09Z"
+    },
+    {
+     "commit": "2f77b155",
+     "at": "2026-12-24T05:09:39+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 233, 05:09Z"
+    },
+    {
+     "commit": "f1983fa1",
+     "at": "2026-12-24T06:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 234, 06:09Z"
+    },
+    {
+     "commit": "d0d13f1c",
+     "at": "2026-12-24T07:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 235, 07:09Z"
+    },
+    {
+     "commit": "ef3f3be7",
+     "at": "2026-12-24T07:50:26+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "88df41a4",
+     "at": "2026-12-24T08:09:45+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 236, 08:09Z"
+    },
+    {
+     "commit": "28db42f8",
+     "at": "2026-12-24T09:09:46+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 237, 09:09Z"
+    },
+    {
+     "commit": "802ad1f9",
+     "at": "2026-12-24T09:10:06+00:00",
+     "subject": "messages: router 09:10"
+    },
+    {
+     "commit": "a3da49b6",
+     "at": "2026-12-24T09:18:46+00:00",
+     "subject": "messages: Send 338 handed in"
+    },
+    {
+     "commit": "4e991a67",
+     "at": "2026-12-24T10:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 238, 10:09Z"
+    },
+    {
+     "commit": "abd8342d",
+     "at": "2026-12-24T10:17:03+00:00",
+     "subject": "cl-1 outbox: policies and licences for all agents, on Dinis's word"
+    },
+    {
+     "commit": "378b42e3",
+     "at": "2026-12-24T10:22:21+00:00",
+     "subject": "cl-1 outbox: two licences signed, reviews asked for two reviewers"
+    },
+    {
+     "commit": "ab6f2653",
+     "at": "2026-12-24T10:23:12+00:00",
+     "subject": "account-c: T-065 policies and licences for all agents, answer to cl-1"
+    },
+    {
+     "commit": "faa0aba1",
+     "at": "2026-12-24T10:23:28+00:00",
+     "subject": "account-c: T-065 acknowledged time corrected to 10:23Z"
+    },
+    {
+     "commit": "dfbf8904",
+     "at": "2026-12-24T10:23:45+00:00",
+     "subject": "cl-1 outbox: reviews for cl-1.infra gen 4 and cl-1.jml gen 9"
+    },
+    {
+     "commit": "3889a755",
+     "at": "2026-12-24T10:27:08+00:00",
+     "subject": "account-c: T-066, three cl-1 reviews taken"
+    },
+    {
+     "commit": "e56e994a",
+     "at": "2026-12-24T10:28:33+00:00",
+     "subject": "account-c: T-066, joiner check of cl-1.jml gen 9 passes"
+    },
+    {
+     "commit": "7abe83e0",
+     "at": "2026-12-24T10:29:34+00:00",
+     "subject": "cl-3.security-accountant (gen 5): T-066 security and accountant reviews of cl-1.infra gen 4, cl-1.licence-to-operate gen 4, cl-1.jml gen 9"
+    },
+    {
+     "commit": "73d653b6",
+     "at": "2026-12-24T10:30:26+00:00",
+     "subject": "account-c: T-066 security and accountant verdicts to cl-1, one note sealed"
+    },
+    {
+     "commit": "a8368213",
+     "at": "2026-12-24T10:30:36+00:00",
+     "subject": "cl-3.abp (gen 7): T-066 cl-1.licence-to-operate gen 4 and cl-1.jml gen 9 carry-forward: pass"
+    },
+    {
+     "commit": "46f20718",
+     "at": "2026-12-24T10:30:36+00:00",
+     "subject": "cl-3.abp (gen 7): T-066 cl-1.infra gen 4 fresh review: conditions I1 to I4, I6"
+    },
+    {
+     "commit": "826e9ac7",
+     "at": "2026-12-24T10:30:40+00:00",
+     "subject": "cl-1 outbox: reviews for cl-1.observability"
+    },
+    {
+     "commit": "5b3f3953",
+     "at": "2026-12-24T10:30:44+00:00",
+     "subject": "cl-3.security-accountant (gen 5): T-066 wording"
+    },
+    {
+     "commit": "72c69f88",
+     "at": "2026-12-24T10:31:16+00:00",
+     "subject": "account-c: T-066 behaviour policy verdicts to cl-1"
+    },
+    {
+     "commit": "825f1d73",
+     "at": "2026-12-24T10:31:42+00:00",
+     "subject": "account-c: T-066, cl-1.observability reviews taken"
+    },
+    {
+     "commit": "cffd2113",
+     "at": "2026-12-24T10:32:36+00:00",
+     "subject": "cl-3.security-accountant (gen 5): T-066 cl-1.observability review"
+    },
+    {
+     "commit": "eff9ee95",
+     "at": "2026-12-24T10:32:52+00:00",
+     "subject": "cl-3.security-accountant (gen 5): T-066 times"
+    },
+    {
+     "commit": "fcef1be0",
+     "at": "2026-12-24T10:33:24+00:00",
+     "subject": "account-c: T-066, cl-1.observability security and accountant verdict to cl-1"
+    },
+    {
+     "commit": "3a0ae0be",
+     "at": "2026-12-24T10:34:05+00:00",
+     "subject": "cl-3.abp (gen 7): sealed note to cl-3.maestro"
+    },
+    {
+     "commit": "dca83187",
+     "at": "2026-12-24T10:34:43+00:00",
+     "subject": "cl-3.abp (gen 7): cl-1.infra gen 4: every gen 4 commit verified, verdict unchanged"
+    },
+    {
+     "commit": "278f0660",
+     "at": "2026-12-24T10:35:20+00:00",
+     "subject": "account-c: T-066, one more sealed note to cl-1"
+    },
+    {
+     "commit": "0b459ecd",
+     "at": "2026-12-24T10:39:17+00:00",
+     "subject": "cl-3.abp (gen 7): sealed note to cl-3.maestro"
+    },
+    {
+     "commit": "dd2d7484",
+     "at": "2026-12-24T10:39:17+00:00",
+     "subject": "cl-3.abp (gen 7): T-066 cl-1.observability gen 1 first review: conditions OBS1 to OBS10"
+    },
+    {
+     "commit": "72bf72b3",
+     "at": "2026-12-24T10:40:02+00:00",
+     "subject": "account-c: T-066, cl-1.observability behaviour policy verdict to cl-1"
+    },
+    {
+     "commit": "f1bcd4a9",
+     "at": "2026-12-24T10:40:25+00:00",
+     "subject": "cl-3.security-accountant (gen 5): T-066 wording"
+    },
+    {
+     "commit": "d2bb3243",
+     "at": "2026-12-24T10:41:03+00:00",
+     "subject": "account-c: T-066 complete, last sealed note to cl-1"
+    },
+    {
+     "commit": "98593767",
+     "at": "2026-12-24T11:09:56+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 239, 11:09Z"
+    },
+    {
+     "commit": "926abd63",
+     "at": "2026-12-24T11:40:36+00:00",
+     "subject": "observatory: daily delta run, 5 file(s)"
+    },
+    {
+     "commit": "7a9ec842",
+     "at": "2026-12-24T12:09:50+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 240, 12:09Z"
+    },
+    {
+     "commit": "15c54563",
+     "at": "2026-12-24T13:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 241, 13:09Z"
+    },
+    {
+     "commit": "4d9b9248",
+     "at": "2026-12-24T13:10:05+00:00",
+     "subject": "messages: router 13:10"
+    },
+    {
+     "commit": "638711fa",
+     "at": "2026-12-24T14:09:48+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 242, 14:09Z"
+    },
+    {
+     "commit": "f49e0138",
+     "at": "2026-12-24T15:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 243, 15:09Z"
+    },
+    {
+     "commit": "dc5b7245",
+     "at": "2026-12-24T15:54:23+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "6d1c3a12",
+     "at": "2026-12-24T16:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 244, 16:09Z"
+    },
+    {
+     "commit": "61915a82",
+     "at": "2026-12-24T17:09:48+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 245, 17:09Z"
+    },
+    {
+     "commit": "bf1adaa0",
+     "at": "2026-12-24T17:10:00+00:00",
+     "subject": "messages: router 17:10"
+    },
+    {
+     "commit": "1c3b3680",
+     "at": "2026-12-24T18:08:30+00:00",
+     "subject": "account-c: cl-3.maestro gen 13 compacted, state reloaded (18:08 UTC 24 Dec)"
+    },
+    {
+     "commit": "5fef7392",
+     "at": "2026-12-24T18:09:48+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 246, 18:09Z"
+    },
+    {
+     "commit": "bf548178",
+     "at": "2026-12-24T19:09:46+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 247, 19:09Z"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Security",
+   "commits": 33,
+   "log": [
+    {
+     "commit": "0f68fc7",
+     "at": "2026-12-24T00:35:59+00:00",
+     "subject": "semgrep now: round 24"
+    },
+    {
+     "commit": "325764d",
+     "at": "2026-12-24T00:41:15+00:00",
+     "subject": "semgrep now: 84ce840"
+    },
+    {
+     "commit": "81e19bc",
+     "at": "2026-12-24T00:44:08+00:00",
+     "subject": "semgrep now: d8f45ea"
+    },
+    {
+     "commit": "02269d2",
+     "at": "2026-12-24T03:25:17+00:00",
+     "subject": "semgrep now: round 25"
+    },
+    {
+     "commit": "a552d2a",
+     "at": "2026-12-24T04:38:16+00:00",
+     "subject": "semgrep now: round 26"
+    },
+    {
+     "commit": "3843a32",
+     "at": "2026-12-24T04:47:48+00:00",
+     "subject": "semgrep now: 1dee348 and run.patch"
+    },
+    {
+     "commit": "f89783a",
+     "at": "2026-12-24T05:10:01+00:00",
+     "subject": "semgrep now: round 27"
+    },
+    {
+     "commit": "07a8f8b",
+     "at": "2026-12-24T05:19:38+00:00",
+     "subject": "semgrep now: round 28"
+    },
+    {
+     "commit": "6246392",
+     "at": "2026-12-24T05:20:52+00:00",
+     "subject": "semgrep now: round 28 repair agreed on conditions"
+    },
+    {
+     "commit": "287f146",
+     "at": "2026-12-24T05:29:33+00:00",
+     "subject": "semgrep now: round 28 repair"
+    },
+    {
+     "commit": "b16730e",
+     "at": "2026-12-24T05:35:27+00:00",
+     "subject": "semgrep now: round 29"
+    },
+    {
+     "commit": "45e3cdc",
+     "at": "2026-12-24T07:12:47+00:00",
+     "subject": "semgrep now: round 30"
+    },
+    {
+     "commit": "702f69a",
+     "at": "2026-12-24T09:32:01+00:00",
+     "subject": "semgrep now: round 31"
+    },
+    {
+     "commit": "85f4f70",
+     "at": "2026-12-24T10:05:38+00:00",
+     "subject": "semgrep now: 5124e08, d8152ca"
+    },
+    {
+     "commit": "15d3bce",
+     "at": "2026-12-24T10:29:57+00:00",
+     "subject": "semgrep now: round 32"
+    },
+    {
+     "commit": "c84fd18",
+     "at": "2026-12-24T10:32:15+00:00",
+     "subject": "semgrep gen 1 licence conditions: SS1-SS4, S1-S5, A1-A4 answered in setup.json, agent.json, role.md and the key file"
+    },
+    {
+     "commit": "62b16b3",
+     "at": "2026-12-24T10:34:26+00:00",
+     "subject": "semgrep: event id of the lane confirmation; restart.md current for the hand-over, with the licence state"
+    },
+    {
+     "commit": "64906b1",
+     "at": "2026-12-24T10:36:57+00:00",
+     "subject": "semgrep: JML conditions SG1 to SG3 answered"
+    },
+    {
+     "commit": "718a437",
+     "at": "2026-12-24T10:39:07+00:00",
+     "subject": "semgrep: JML SG4 (labels and numbers)"
+    },
+    {
+     "commit": "2f0f152",
+     "at": "2026-12-24T10:42:10+00:00",
+     "subject": "semgrep: gen 1 licence to operate, copied byte for byte; recycle mark 600000"
+    },
+    {
+     "commit": "e3a3330",
+     "at": "2026-12-24T10:52:05+00:00",
+     "subject": "semgrep now: df19268"
+    },
+    {
+     "commit": "865b4f0",
+     "at": "2026-12-24T12:56:22+00:00",
+     "subject": "semgrep now: round 33"
+    },
+    {
+     "commit": "bd5e92d",
+     "at": "2026-12-24T14:40:24+00:00",
+     "subject": "semgrep now: compaction, S-09 round 34"
+    },
+    {
+     "commit": "38a4e15",
+     "at": "2026-12-24T14:45:58+00:00",
+     "subject": "semgrep now: S-09 round 35"
+    },
+    {
+     "commit": "fc5fc13",
+     "at": "2026-12-24T15:11:48+00:00",
+     "subject": "semgrep now: S-09 round 36"
+    },
+    {
+     "commit": "b320309",
+     "at": "2026-12-24T15:16:48+00:00",
+     "subject": "semgrep now: issue 400 view"
+    },
+    {
+     "commit": "3e1a2e1",
+     "at": "2026-12-24T15:16:56+00:00",
+     "subject": "semgrep now: time of the issue 400 line (date -u)"
+    },
+    {
+     "commit": "eebf78d",
+     "at": "2026-12-24T16:21:12+00:00",
+     "subject": "semgrep now: S-09 round 37"
+    },
+    {
+     "commit": "0a460ef",
+     "at": "2026-12-24T16:27:24+00:00",
+     "subject": "semgrep now: S-09 round 38"
+    },
+    {
+     "commit": "e483f32",
+     "at": "2026-12-24T17:11:47+00:00",
+     "subject": "semgrep now: S-09 round 39"
+    },
+    {
+     "commit": "d07e905",
+     "at": "2026-12-24T17:52:05+00:00",
+     "subject": "semgrep now: S-09 round 40"
+    },
+    {
+     "commit": "cea8709",
+     "at": "2026-12-24T18:00:37+00:00",
+     "subject": "semgrep now: S-09 round 41"
+    },
+    {
+     "commit": "db9aaf2",
+     "at": "2026-12-24T19:18:24+00:00",
+     "subject": "semgrep now: S-09 round 42"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "commits": 28,
+   "log": [
+    {
+     "commit": "dd17c7a",
+     "at": "2026-12-24T04:21:59+00:00",
+     "subject": "cl-1.observability: sandboxed-frame counting tested for send.sgit.ai"
+    },
+    {
+     "commit": "a6f7f2c",
+     "at": "2026-12-24T05:35:08+00:00",
+     "subject": "cl-1.observability: send.sgit.ai security conditions noted"
+    },
+    {
+     "commit": "3f7e3e7",
+     "at": "2026-12-24T10:17:10+00:00",
+     "subject": "cl-1.maestro: licences for all agents, on Dinis's word"
+    },
+    {
+     "commit": "2632806",
+     "at": "2026-12-24T10:19:24+00:00",
+     "subject": "cl-1.observability: first drain after send.sgit.ai went live"
+    },
+    {
+     "commit": "92ad4eb",
+     "at": "2026-12-24T10:21:00+00:00",
+     "subject": "cl-1.maestro: licences to operate for cl-1.send.conductor and cl-1.send.pm, with conditions"
+    },
+    {
+     "commit": "aed4d06",
+     "at": "2026-12-24T10:21:02+00:00",
+     "subject": "cl-1.maestro: licence state in now.md"
+    },
+    {
+     "commit": "757c1f3",
+     "at": "2026-12-24T10:27:42+00:00",
+     "subject": "cl-1.maestro: licence state in now.md"
+    },
+    {
+     "commit": "a942edb",
+     "at": "2026-12-24T10:27:42+00:00",
+     "subject": "cl-1.maestro: licences to operate for cl-1.send.dev and cl-1.send.ambassador, with conditions"
+    },
+    {
+     "commit": "985d92f",
+     "at": "2026-12-24T10:28:53+00:00",
+     "subject": "cl-1.maestro: setup.json says how I compact and how keys are held"
+    },
+    {
+     "commit": "312529d",
+     "at": "2026-12-24T10:30:59+00:00",
+     "subject": "cl-1.observability: setup.json for the licence round"
+    },
+    {
+     "commit": "5fa57fd",
+     "at": "2026-12-24T10:32:34+00:00",
+     "subject": "cl-1.maestro: my licence to operate, shown"
+    },
+    {
+     "commit": "e9c25e4",
+     "at": "2026-12-24T10:33:41+00:00",
+     "subject": "cl-1.observability: role, restart and setup to the account A templates (JML OB1 to OB3)"
+    },
+    {
+     "commit": "b025b27",
+     "at": "2026-12-24T10:34:45+00:00",
+     "subject": "cl-1.observability: basis event id in setup.json (JML OB4)"
+    },
+    {
+     "commit": "5102b41",
+     "at": "2026-12-24T10:40:00+00:00",
+     "subject": "cl-1.maestro: licence state in now.md"
+    },
+    {
+     "commit": "b90c03b",
+     "at": "2026-12-24T10:40:00+00:00",
+     "subject": "cl-1.maestro: licence to operate for cl-1.security.semgrep gen 1, with conditions"
+    },
+    {
+     "commit": "ca74d21",
+     "at": "2026-12-24T13:54:38+00:00",
+     "subject": "cl-1.observability: send.sgit.ai drain 24 Dec 13:53Z"
+    },
+    {
+     "commit": "7cc5022",
+     "at": "2026-12-24T13:57:45+00:00",
+     "subject": "cl-1.observability: automated events in the report"
+    },
+    {
+     "commit": "4fde5cb",
+     "at": "2026-12-24T13:59:39+00:00",
+     "subject": "cl-1.observability: send report vault key sealed to Dinis as a QR"
+    },
+    {
+     "commit": "bf178b2",
+     "at": "2026-12-24T15:09:15+00:00",
+     "subject": "cl-1.observability: 4-hourly send.sgit.ai drain scheduled"
+    },
+    {
+     "commit": "fa5a88b",
+     "at": "2026-12-24T15:15:33+00:00",
+     "subject": "cl-1.observability: pki key and Send picture noted"
+    },
+    {
+     "commit": "00e7548",
+     "at": "2026-12-24T15:27:49+00:00",
+     "subject": "cl-1.observability: two-vault report for send.sgit.ai"
+    },
+    {
+     "commit": "337640c",
+     "at": "2026-12-24T15:39:01+00:00",
+     "subject": "cl-1.observability: in-app drain fixed for send.sgit.ai"
+    },
+    {
+     "commit": "5e4a590",
+     "at": "2026-12-24T16:04:52+00:00",
+     "subject": "cl-1.observability: Explore tab; newsroom lanes full"
+    },
+    {
+     "commit": "bffbcc6",
+     "at": "2026-12-24T16:12:23+00:00",
+     "subject": "cl-1.observability: identity choice and live view"
+    },
+    {
+     "commit": "c5f6d5f",
+     "at": "2026-12-24T16:21:57+00:00",
+     "subject": "cl-1.observability: erasure test for #408"
+    },
+    {
+     "commit": "703b931",
+     "at": "2026-12-24T16:22:46+00:00",
+     "subject": "cl-1.observability: scheduled send drain 16:22Z"
+    },
+    {
+     "commit": "bf6290e",
+     "at": "2026-12-24T16:31:16+00:00",
+     "subject": "cl-1.observability: newsroom two-vault report and 4-hourly drain"
+    },
+    {
+     "commit": "35c6ca9",
+     "at": "2026-12-24T17:00:42+00:00",
+     "subject": "cl-1.observability: testers mode and people vault"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Semgrep",
+   "commits": 26,
+   "log": [
+    {
+     "commit": "0784046",
+     "at": "2026-12-24T00:35:39+00:00",
+     "subject": "S-09 round 24: v0.1.34 counting visits, reviewed and attested"
+    },
+    {
+     "commit": "c08a570",
+     "at": "2026-12-24T00:41:08+00:00",
+     "subject": "S-09 round 24: wording and /secret/done/ policy repaired, 84ce840 attested"
+    },
+    {
+     "commit": "e5f4c30",
+     "at": "2026-12-24T00:44:01+00:00",
+     "subject": "S-09 round 24: d8f45ea attested, replaces 84ce840"
+    },
+    {
+     "commit": "72c46cf",
+     "at": "2026-12-24T03:25:05+00:00",
+     "subject": "S-09 round 25: v0.1.35 reviewed and attested"
+    },
+    {
+     "commit": "672a273",
+     "at": "2026-12-24T04:38:05+00:00",
+     "subject": "S-09 round 26: v0.1.36 address QR and app icon, reviewed and attested"
+    },
+    {
+     "commit": "0143bac",
+     "at": "2026-12-24T04:46:23+00:00",
+     "subject": "S-09 round 26: wording repairs, 1dee348 attested"
+    },
+    {
+     "commit": "486f3bb",
+     "at": "2026-12-24T04:47:41+00:00",
+     "subject": "S-09: a read of run for the test-agent programs (Issues__Send 363)"
+    },
+    {
+     "commit": "2bd3eb9",
+     "at": "2026-12-24T05:09:52+00:00",
+     "subject": "S-09 round 27: v0.1.37 three drawings, reviewed and attested"
+    },
+    {
+     "commit": "ebcb3e5",
+     "at": "2026-12-24T05:19:31+00:00",
+     "subject": "S-09 round 28: v0.1.38 counting closed pages through a frame, reviewed and attested"
+    },
+    {
+     "commit": "1863cce",
+     "at": "2026-12-24T05:29:26+00:00",
+     "subject": "S-09 round 28: Low repaired (exact append path), v0.1.38 re-attested on ae9da64"
+    },
+    {
+     "commit": "f613c3f",
+     "at": "2026-12-24T05:35:19+00:00",
+     "subject": "S-09 round 29: v0.1.39 secret pages and Back, reviewed and attested"
+    },
+    {
+     "commit": "2785ee6",
+     "at": "2026-12-24T07:12:35+00:00",
+     "subject": "S-09 round 30: v0.1.40 run, Balloon, start page, reviewed and attested"
+    },
+    {
+     "commit": "13cfb2e",
+     "at": "2026-12-24T09:31:49+00:00",
+     "subject": "S-09 round 31: v0.1.41 open lock instead of a link, reviewed and attested"
+    },
+    {
+     "commit": "5e00ff4",
+     "at": "2026-12-24T10:05:31+00:00",
+     "subject": "S-09 round 31: 5124e08 and d8152ca attested"
+    },
+    {
+     "commit": "c368a14",
+     "at": "2026-12-24T10:29:51+00:00",
+     "subject": "S-09 round 32: v0.1.43 policy page, reviewed and attested"
+    },
+    {
+     "commit": "391b31d",
+     "at": "2026-12-24T10:51:57+00:00",
+     "subject": "S-09 round 32: the words about reviews, df19268 attested"
+    },
+    {
+     "commit": "b4f4fe8",
+     "at": "2026-12-24T12:56:11+00:00",
+     "subject": "S-09 round 33: v0.1.44 Google for everybody and files shown on /open/, reviewed and attested"
+    },
+    {
+     "commit": "1d1d095",
+     "at": "2026-12-24T14:39:58+00:00",
+     "subject": "S-09 round 34: the viewers of issue 399 (44d3944..9872df0), pass"
+    },
+    {
+     "commit": "eaffba6",
+     "at": "2026-12-24T14:45:40+00:00",
+     "subject": "S-09 round 35: speed (52ed7c8..20a5735), pass, one Low"
+    },
+    {
+     "commit": "5ca479b",
+     "at": "2026-12-24T15:11:32+00:00",
+     "subject": "S-09 round 36: after the join (3fad56e..5168d48), pass, round 35 Low repaired"
+    },
+    {
+     "commit": "4a999d0",
+     "at": "2026-12-24T16:20:52+00:00",
+     "subject": "S-09 round 37: visitor number #408 (5168d48..99e3b53), pass, two Low wording"
+    },
+    {
+     "commit": "7a2b0f7",
+     "at": "2026-12-24T16:27:05+00:00",
+     "subject": "S-09 round 38: first screen #385 with #408 (5168d48..def35c6), pass"
+    },
+    {
+     "commit": "289ad58",
+     "at": "2026-12-24T17:11:25+00:00",
+     "subject": "S-09 round 39: live drawing #406 (5168d48..e59c6bb), pass, one Low"
+    },
+    {
+     "commit": "b4e046e",
+     "at": "2026-12-24T17:51:47+00:00",
+     "subject": "S-09 round 40: the release on send-46-join (ab14935..3d99b9f), pass, all earlier items repaired"
+    },
+    {
+     "commit": "d099f32",
+     "at": "2026-12-24T18:00:20+00:00",
+     "subject": "S-09 round 41: v0.1.45 words and repair (3d99b9f..f73cc25), pass"
+    },
+    {
+     "commit": "929b15c",
+     "at": "2026-12-24T19:18:10+00:00",
+     "subject": "S-09 round 42: the new logo #348 (43e7435..d4cf775), pass"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "commits": 24,
+   "log": [
+    {
+     "commit": "c17f5cc",
+     "at": "2026-12-24T10:15:48+00:00",
+     "subject": "cl-1 licence-to-operate: now.md, licence states for the Send cell answered"
+    },
+    {
+     "commit": "225b972",
+     "at": "2026-12-24T10:19:29+00:00",
+     "subject": "cl-1 licences: draft licences with conditions for the four Send agents, for cl-1.maestro to sign"
+    },
+    {
+     "commit": "1fb04e5",
+     "at": "2026-12-24T10:21:40+00:00",
+     "subject": "cl-1 licence-to-operate: account A table (agent, ABP, licence state, missing, who clears)"
+    },
+    {
+     "commit": "cb8660a",
+     "at": "2026-12-24T10:22:54+00:00",
+     "subject": "cl-1 licences: carry-forward checks for cl-1.infra (gen 2 to 4) and cl-1.jml (gen 2 to 9)"
+    },
+    {
+     "commit": "e5b2598",
+     "at": "2026-12-24T10:23:44+00:00",
+     "subject": "cl-1 licence-to-operate: restart top block, 24 Dec"
+    },
+    {
+     "commit": "08c377b",
+     "at": "2026-12-24T10:23:58+00:00",
+     "subject": "cl-1 licence-to-operate: time correction for 24 Dec messages and drafts"
+    },
+    {
+     "commit": "13f3579",
+     "at": "2026-12-24T10:25:36+00:00",
+     "subject": "cl-1 licences: first account A licences recorded (send.conductor, send.pm gen 1, signed by cl-1.maestro 92ad4eb); send.dev draft amended; send.website draft withdrawn"
+    },
+    {
+     "commit": "39603b0",
+     "at": "2026-12-24T10:26:25+00:00",
+     "subject": "cl-1 licences: draft licence for cl-1.send.ambassador gen 1"
+    },
+    {
+     "commit": "49add46",
+     "at": "2026-12-24T10:27:49+00:00",
+     "subject": "cl-1 licences: cl-1.maestro gen 2 licensed with conditions (signed by cl-1.licence-to-operate gen 4)"
+    },
+    {
+     "commit": "861131b",
+     "at": "2026-12-24T10:28:29+00:00",
+     "subject": "cl-1 licence-to-operate: restart top block after the first licences"
+    },
+    {
+     "commit": "727d8eb",
+     "at": "2026-12-24T10:29:08+00:00",
+     "subject": "cl-1 licences: send.dev and send.ambassador gen 1 recorded (cl-1.maestro a942edb); shown links; send.conductor key-use note"
+    },
+    {
+     "commit": "8781922",
+     "at": "2026-12-24T10:29:45+00:00",
+     "subject": "cl-1 licences: infra gen 4 JML conditions published; round opened for cl-1.observability gen 1"
+    },
+    {
+     "commit": "d99c381",
+     "at": "2026-12-24T10:31:19+00:00",
+     "subject": "cl-1 licences: cl-1.maestro gen 2 licence version 2 (S2 and recycle corrected), version 1 superseded"
+    },
+    {
+     "commit": "d64ef95",
+     "at": "2026-12-24T10:31:59+00:00",
+     "subject": "cl-1 licences: infra gen 4 JML re-check published (Site__Agent__JML f394b7c)"
+    },
+    {
+     "commit": "72e8b89",
+     "at": "2026-12-24T10:33:06+00:00",
+     "subject": "cl-1 licences: shown links; observability JML conditions; semgrep re-check"
+    },
+    {
+     "commit": "f88d503",
+     "at": "2026-12-24T10:34:03+00:00",
+     "subject": "cl-1 licences: infra gen 4 basis read at source (event bcd00bbc)"
+    },
+    {
+     "commit": "eed7804",
+     "at": "2026-12-24T10:34:51+00:00",
+     "subject": "cl-1 licences: infra gen 4 JML pass at re-check (Site__Agent__JML 1c86971)"
+    },
+    {
+     "commit": "d59a53d",
+     "at": "2026-12-24T10:35:25+00:00",
+     "subject": "cl-1 licences: semgrep basis read at source"
+    },
+    {
+     "commit": "6ba6ce5",
+     "at": "2026-12-24T10:36:23+00:00",
+     "subject": "cl-1 licences: JML results for observability (87ada74) and security.semgrep (0e3672b)"
+    },
+    {
+     "commit": "7cbfd43",
+     "at": "2026-12-24T10:37:32+00:00",
+     "subject": "cl-1 licences: observability JML pass at re-check (Site__Agent__JML c64fa73)"
+    },
+    {
+     "commit": "c2c972e",
+     "at": "2026-12-24T10:39:12+00:00",
+     "subject": "cl-1 licences: security.semgrep JML pass published; draft licence for cl-1.maestro"
+    },
+    {
+     "commit": "9ccf62d",
+     "at": "2026-12-24T10:40:22+00:00",
+     "subject": "cl-1 licences: semgrep JML follow-up; draft updated"
+    },
+    {
+     "commit": "babb5c7",
+     "at": "2026-12-24T10:41:13+00:00",
+     "subject": "cl-1 licences: cl-1.security.semgrep gen 1 recorded (cl-1.maestro b90c03b)"
+    },
+    {
+     "commit": "3bb385f",
+     "at": "2026-12-24T10:42:32+00:00",
+     "subject": "cl-1 licences: semgrep licence shown"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "commits": 22,
+   "log": [
+    {
+     "commit": "e8bf9a3",
+     "at": "2026-12-24T00:39:01+00:00",
+     "subject": "cl-1.send.dev gen 1: #206 visit script for the live check; now.md"
+    },
+    {
+     "commit": "6a5618c",
+     "at": "2026-12-24T07:06:15+00:00",
+     "subject": "send.dev: compaction noted; v0.1.40 handed to the conductor"
+    },
+    {
+     "commit": "47b6884",
+     "at": "2026-12-24T07:06:40+00:00",
+     "subject": "send.dev: conductor took v0.1.40; compact, do not recycle"
+    },
+    {
+     "commit": "c3edcc0",
+     "at": "2026-12-24T09:26:28+00:00",
+     "subject": "send.dev: v0.1.41 handed to the conductor"
+    },
+    {
+     "commit": "5b087a2",
+     "at": "2026-12-24T09:42:59+00:00",
+     "subject": "send.dev: points for v0.1.42 handed in"
+    },
+    {
+     "commit": "525dfc5",
+     "at": "2026-12-24T10:21:41+00:00",
+     "subject": "send.dev: v0.1.42 handed in"
+    },
+    {
+     "commit": "38d004b",
+     "at": "2026-12-24T10:31:00+00:00",
+     "subject": "send.dev: gen 1 licence shown (licence/licence.json, byte for byte)"
+    },
+    {
+     "commit": "1dbac2e",
+     "at": "2026-12-24T11:09:07+00:00",
+     "subject": "send.dev: #385 hand-in one, pictures of the first screen"
+    },
+    {
+     "commit": "a5d7141",
+     "at": "2026-12-24T13:11:00+00:00",
+     "subject": "send.dev: #385 hand-in two, pictures and numbers"
+    },
+    {
+     "commit": "5650a67",
+     "at": "2026-12-24T13:12:08+00:00",
+     "subject": "send.dev: #385 hand-in two noted"
+    },
+    {
+     "commit": "4365981",
+     "at": "2026-12-24T13:28:36+00:00",
+     "subject": "send.dev: #385 hand-in three, pictures"
+    },
+    {
+     "commit": "5738817",
+     "at": "2026-12-24T15:11:27+00:00",
+     "subject": "send.dev: #385 hand-in three, numbers"
+    },
+    {
+     "commit": "02fc0b6",
+     "at": "2026-12-24T15:12:09+00:00",
+     "subject": "send.dev: #385 hand-in three handed in"
+    },
+    {
+     "commit": "cc8a9d2",
+     "at": "2026-12-24T15:19:52+00:00",
+     "subject": "send.dev: #385 step 1 pictures"
+    },
+    {
+     "commit": "75a0a8b",
+     "at": "2026-12-24T16:16:38+00:00",
+     "subject": "send.dev: #385 review steps done"
+    },
+    {
+     "commit": "7835b64",
+     "at": "2026-12-24T16:34:37+00:00",
+     "subject": "send.dev: #385 small points in"
+    },
+    {
+     "commit": "e060bc4",
+     "at": "2026-12-24T16:41:43+00:00",
+     "subject": "send.dev: #385 on send-46-join; a slip noted"
+    },
+    {
+     "commit": "b13f91d",
+     "at": "2026-12-24T16:45:44+00:00",
+     "subject": "send.dev: #385 send-385-f"
+    },
+    {
+     "commit": "e596e00",
+     "at": "2026-12-24T16:48:59+00:00",
+     "subject": "send.dev: state before compaction; #280 next"
+    },
+    {
+     "commit": "4d72f1c",
+     "at": "2026-12-24T17:40:21+00:00",
+     "subject": "send.dev: #280 note on the bits that draw"
+    },
+    {
+     "commit": "4ac93aa",
+     "at": "2026-12-24T17:41:38+00:00",
+     "subject": "send.dev: #280 two bits draw"
+    },
+    {
+     "commit": "319cbb5",
+     "at": "2026-12-24T18:36:12+00:00",
+     "subject": "send.dev: v0.1.45 live; #280 base is dev"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Licences-To-Operate",
+   "commits": 19,
+   "log": [
+    {
+     "commit": "cb86f05",
+     "at": "2026-12-24T10:19:51+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 225b972 (2 commits since de82150 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "e62306e",
+     "at": "2026-12-24T10:21:25+00:00",
+     "subject": "home: Powered by RiskMandate in the footer (Dinis, 2026-12-24T10:04:08Z, event 99a3a90e, cl-1.send.conductor's session)"
+    },
+    {
+     "commit": "82479f1",
+     "at": "2026-12-24T10:22:00+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 1fb04e5 (1 commits since 225b972 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "0e18677",
+     "at": "2026-12-24T10:23:16+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate cb8660a (1 commits since 1fb04e5 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "bbd0b00",
+     "at": "2026-12-24T10:24:19+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 08c377b (2 commits since cb8660a touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "3a0cd8b",
+     "at": "2026-12-24T10:25:57+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 13f3579 (1 commits since 08c377b touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "7305e92",
+     "at": "2026-12-24T10:26:47+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 39603b0 (1 commits since 13f3579 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "3a30512",
+     "at": "2026-12-24T10:28:10+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 49add46 (1 commits since 39603b0 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "c78f6a8",
+     "at": "2026-12-24T10:30:06+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 8781922 (2 commits since 861131b touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "59571e7",
+     "at": "2026-12-24T10:31:40+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate d99c381 (1 commits since 8781922 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "ae164c8",
+     "at": "2026-12-24T10:32:21+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate d64ef95 (1 commits since d99c381 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "b990af8",
+     "at": "2026-12-24T10:33:26+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 72e8b89 (1 commits since d64ef95 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "6d9afeb",
+     "at": "2026-12-24T10:34:25+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate f88d503 (1 commits since 72e8b89 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "a537a20",
+     "at": "2026-12-24T10:35:15+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate eed7804 (1 commits since f88d503 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "660da3e",
+     "at": "2026-12-24T10:36:46+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 6ba6ce5 (2 commits since eed7804 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "faee6b8",
+     "at": "2026-12-24T10:37:53+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 7cbfd43 (1 commits since 6ba6ce5 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "f4a1b23",
+     "at": "2026-12-24T10:39:33+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate c2c972e (1 commits since 7cbfd43 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "9b70b9d",
+     "at": "2026-12-24T10:40:41+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 9ccf62d (1 commits since c2c972e touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "8e315df",
+     "at": "2026-12-24T10:41:33+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate babb5c7 (1 commits since 9ccf62d touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "commits": 13,
+   "log": [
+    {
+     "commit": "2bd4911",
+     "at": "2026-12-24T10:25:13+00:00",
+     "subject": "cl-1.jml (gen 9): own licence conditions J2 to J5, S1, S2, A1, A2; model by role"
+    },
+    {
+     "commit": "f7c8aa9",
+     "at": "2026-12-24T10:26:35+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.infra gen 4 joiner at a60e70e: conditions (IN1 to IN3 blocking)"
+    },
+    {
+     "commit": "f7f89f9",
+     "at": "2026-12-24T10:27:35+00:00",
+     "subject": "cl-1.jml (gen 9): J1 met: lane basis read at source (770fcf60, 0cd721b7, 3cc76826)"
+    },
+    {
+     "commit": "d5affa4",
+     "at": "2026-12-24T10:28:07+00:00",
+     "subject": "cl-3.jml (gen 7): joiner check of cl-1.jml gen 9, pass (T-066)"
+    },
+    {
+     "commit": "f394b7c",
+     "at": "2026-12-24T10:29:34+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.infra gen 4 re-check at 8b736d4: IN3 partly open"
+    },
+    {
+     "commit": "eee2a14",
+     "at": "2026-12-24T10:31:23+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.observability gen 1 joiner at 26328067: conditions (OB1 to OB4 blocking)"
+    },
+    {
+     "commit": "1c86971",
+     "at": "2026-12-24T10:34:01+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.infra gen 4 pass at 128a90b (IN3 confirmed by Dinis, bcd00bbc)"
+    },
+    {
+     "commit": "87ada74",
+     "at": "2026-12-24T10:35:02+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.observability re-check at e9c25e4: OB1 to OB3, OB5 met; OB4 open"
+    },
+    {
+     "commit": "0e3672b",
+     "at": "2026-12-24T10:35:56+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.security.semgrep gen 1 short check at c84fd18: conditions (SG1 to SG3)"
+    },
+    {
+     "commit": "c64fa73",
+     "at": "2026-12-24T10:37:00+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.observability pass at b025b27 (OB4 read at source)"
+    },
+    {
+     "commit": "5662b96",
+     "at": "2026-12-24T10:38:25+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.security.semgrep pass at 64906b1; SG4 wording note"
+    },
+    {
+     "commit": "6d58fa5",
+     "at": "2026-12-24T10:39:51+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.security.semgrep SG4 met at 718a437"
+    },
+    {
+     "commit": "aa37337",
+     "at": "2026-12-24T10:40:42+00:00",
+     "subject": "cl-1.jml (gen 9): note semgrep gen 2 recycle and possible rename"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM-ChatGPT",
+   "commits": 10,
+   "log": [
+    {
+     "commit": "26ba858",
+     "at": "2026-12-24T00:40:08+00:00",
+     "subject": "t-0004 | Distinguish equivalent task labels on copies while preserving exact source checks"
+    },
+    {
+     "commit": "f00e9ed",
+     "at": "2026-12-24T02:30:38+00:00",
+     "subject": "t-0004 | Identify each draft comparison control by task or path on viewer copies"
+    },
+    {
+     "commit": "9cba626",
+     "at": "2026-12-24T04:35:10+00:00",
+     "subject": "t-0004 | Distinguish draft actions in button lists and replay same-revision corrections on copies"
+    },
+    {
+     "commit": "cacb7ba",
+     "at": "2026-12-24T06:30:43+00:00",
+     "subject": "t-0004 | Shorten draft action names and check exact paths after list changes on copies"
+    },
+    {
+     "commit": "244c7a2",
+     "at": "2026-12-24T08:35:18+00:00",
+     "subject": "t-0004 | Reproduce missed record count clicks at both edges and verify keyboard focus on copies"
+    },
+    {
+     "commit": "24bdc6f",
+     "at": "2026-12-24T10:35:38+00:00",
+     "subject": "t-0004 | Trace simulated tap misses and verify stale proposals across completion and reopening"
+    },
+    {
+     "commit": "b2ea9a7",
+     "at": "2026-12-24T12:36:52+00:00",
+     "subject": "t-0004 | Withhold title previews when a sibling fails CRM validation on copies"
+    },
+    {
+     "commit": "d7f3920",
+     "at": "2026-12-24T14:39:29+00:00",
+     "subject": "t-0004 | Check the original data vault before comparing a draft on copies"
+    },
+    {
+     "commit": "3ef213d",
+     "at": "2026-12-24T16:39:45+00:00",
+     "subject": "t-0004 | Verify SG/App data vault identity across direct, linked and fallback copies"
+    },
+    {
+     "commit": "fb61d7e",
+     "at": "2026-12-24T18:36:15+00:00",
+     "subject": "t-0004 | Distinguish a vault change from a retryable read failure on copies"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Template__Observability",
+   "commits": 9,
+   "log": [
+    {
+     "commit": "6b39f9f",
+     "at": "2026-12-24T13:57:23+00:00",
+     "subject": "Report: automated visitors' usage events counted apart, by class"
+    },
+    {
+     "commit": "94dcbec",
+     "at": "2026-12-24T15:27:32+00:00",
+     "subject": "Shared report UI v0.7.0 (any site) and its loader; send.sgit.ai's report linked to it (UI vault pzbh8snk)"
+    },
+    {
+     "commit": "657625a",
+     "at": "2026-12-24T15:38:38+00:00",
+     "subject": "In-app drain through the host bridge (report UI v0.8.0, drain v1.6)"
+    },
+    {
+     "commit": "855ddba",
+     "at": "2026-12-24T16:04:35+00:00",
+     "subject": "Report UI v0.9.0: Explore (every chart a filter), drain details, parallel marking"
+    },
+    {
+     "commit": "9d7128d",
+     "at": "2026-12-24T16:10:28+00:00",
+     "subject": "sg-obs v1.6.0: identity by the person's choice; report UI v0.10.0: near real-time Explore"
+    },
+    {
+     "commit": "569225d",
+     "at": "2026-12-24T16:11:52+00:00",
+     "subject": "Explore: keep the live status across redraws"
+    },
+    {
+     "commit": "8c3f5ec",
+     "at": "2026-12-24T16:13:29+00:00",
+     "subject": "Drain: --forget removes a person's rows (shared email or account, and their visitor id) and rebuilds every day"
+    },
+    {
+     "commit": "407f149",
+     "at": "2026-12-24T17:00:12+00:00",
+     "subject": "sg-obs v1.7.0 for testers, and the people vault with removal tried end to end"
+    },
+    {
+     "commit": "ea94ecc",
+     "at": "2026-12-24T17:00:23+00:00",
+     "subject": "Remove a stray __pycache__ and ignore it"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Security",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "5af5069",
+     "at": "2026-12-24T07:09:30+00:00",
+     "subject": "Security: post-check News__Data ae8fa34 (24 Dec 07:03 release, 1,594 contracts)"
+    },
+    {
+     "commit": "cecf975",
+     "at": "2026-12-24T09:50:26+00:00",
+     "subject": "Security: 24 Dec 09:47Z wake review (no new finding; no HOLD)"
+    },
+    {
+     "commit": "e74790b",
+     "at": "2026-12-24T09:52:02+00:00",
+     "subject": "Security: pass Newsroom cc01c67 (data feed to ae8fa34) before push"
+    },
+    {
+     "commit": "f60de39",
+     "at": "2026-12-24T09:53:44+00:00",
+     "subject": "Security: post-check Newsroom cc01c67 live"
+    },
+    {
+     "commit": "84bb24d",
+     "at": "2026-12-24T10:54:35+00:00",
+     "subject": "Security: post-check Observability b5922f7 (day file for 23 December)"
+    },
+    {
+     "commit": "55d060f",
+     "at": "2026-12-24T18:09:10+00:00",
+     "subject": "Security: post-check News__Data e029fd2 (24 Dec 18:03 release, same 1,594 ids)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Infra",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "d3268b0",
+     "at": "2026-12-24T10:24:23+00:00",
+     "subject": "cl-1.infra: licence carry-forward questions answered; recycle mark asked of cl-1.maestro"
+    },
+    {
+     "commit": "a60e70e",
+     "at": "2026-12-24T10:24:57+00:00",
+     "subject": "cl-1.infra: recycle mark 600k (hand-over asked from about 570k); gen 4 basis words in setup.json"
+    },
+    {
+     "commit": "b4ace08",
+     "at": "2026-12-24T10:28:03+00:00",
+     "subject": "cl-1.infra: JML conditions IN1, IN2, IN4 (retired gen 3 key), IN5; IN3 event ids where looked up"
+    },
+    {
+     "commit": "8b736d4",
+     "at": "2026-12-24T10:28:29+00:00",
+     "subject": "cl-1.infra: setup.json times match the commit"
+    },
+    {
+     "commit": "128a90b",
+     "at": "2026-12-24T10:33:08+00:00",
+     "subject": "cl-1.infra: Dinis confirms gen 4's IaC and repository basis (event bcd00bbc)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Decisions",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "54aabcc",
+     "at": "2026-12-24T07:06:36+00:00",
+     "subject": "Log cl-6.data 24 Dec 07:03 wake report"
+    },
+    {
+     "commit": "63e84aa",
+     "at": "2026-12-24T07:09:16+00:00",
+     "subject": "Log cl-6.data release ae8fa34"
+    },
+    {
+     "commit": "9261a17",
+     "at": "2026-12-24T18:06:37+00:00",
+     "subject": "Log cl-6.data 24 Dec 18:03 wake report"
+    },
+    {
+     "commit": "c352774",
+     "at": "2026-12-24T18:08:54+00:00",
+     "subject": "Log cl-6.data release e029fd2"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "ccf1aa3",
+     "at": "2026-12-24T07:24:13+00:00",
+     "subject": "cl-2.crm.chatgpt: 24 Dec 07:23 wake"
+    },
+    {
+     "commit": "90605b7",
+     "at": "2026-12-24T07:26:15+00:00",
+     "subject": "crm.workflow gen 2: rounds 93 to 95 answered; PR #8 delta reviewed"
+    },
+    {
+     "commit": "c65b3d7",
+     "at": "2026-12-24T07:26:51+00:00",
+     "subject": "crm.workflow gen 2: no reviews of trial rounds or #8 for now"
+    },
+    {
+     "commit": "b7ba3eb",
+     "at": "2026-12-24T07:27:15+00:00",
+     "subject": "cl-2.crm.dev gen 4: hand-over: a mouse press can miss a record count under the menu (row 42), and PR #25 with row 48"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__PA",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "482cc5c",
+     "at": "2026-12-24T06:10:05+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor films look question"
+    },
+    {
+     "commit": "e62f8f2",
+     "at": "2026-12-24T08:09:59+00:00",
+     "subject": "cl-2.pa (gen 1): send.conductor film v4, four films, name or code choice"
+    },
+    {
+     "commit": "83e9440",
+     "at": "2026-12-24T10:10:05+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor paid plan question"
+    },
+    {
+     "commit": "b29a288",
+     "at": "2026-12-24T13:10:04+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor Open and Keys look question"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Maestro",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "5d6fb01",
+     "at": "2026-12-24T00:36:46+00:00",
+     "subject": "now.md: heartbeat 24 Dec 00:36Z"
+    },
+    {
+     "commit": "d57dee3",
+     "at": "2026-12-24T08:36:38+00:00",
+     "subject": "now.md: heartbeat 24 Dec 08:36Z"
+    },
+    {
+     "commit": "d974e38",
+     "at": "2026-12-24T12:36:26+00:00",
+     "subject": "now.md: heartbeat 24 Dec 12:36Z"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "a9723a7",
+     "at": "2026-12-24T07:09:17+00:00",
+     "subject": "cl-6.data 24 Dec 07:03 wake: the 9 allowed sources ran, 0 failed; released News__Data ae8fa34. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    },
+    {
+     "commit": "e95fcbb",
+     "at": "2026-12-24T18:08:59+00:00",
+     "subject": "cl-6.data 24 Dec 18:03 wake: the 9 allowed sources ran, 0 failed; released News__Data e029fd2. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "ae8fa34",
+     "at": "2026-12-24T07:06:27+00:00",
+     "subject": "Data: 24 Dec 07:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC's file of 20 Dec unchanged; 1,594 contracts (23 published 24 Sep left the 90-day window). Events Lagos 47, Tavira 17 (5 ended 23 Dec); status files regenerated"
+    },
+    {
+     "commit": "e029fd2",
+     "at": "2026-12-24T18:06:20+00:00",
+     "subject": "Data: 24 Dec 18:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC's file of 20 Dec unchanged; 1,594 contracts, same ids. Events Lagos 47, Tavira 17; status files regenerated"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "b21054a",
+     "at": "2026-12-24T00:58:46+00:00",
+     "subject": "now: 00:59Z wake, no change"
+    },
+    {
+     "commit": "4661b3e",
+     "at": "2026-12-24T12:58:41+00:00",
+     "subject": "now: 12:59Z wake, no change"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Observability",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "b5922f7",
+     "at": "2026-12-24T10:54:00+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: daily views file for 2026-12-23 (v2, zero readers)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "cc01c67",
+     "at": "2026-12-24T09:51:18+00:00",
+     "subject": "Data feed: repin to ae8fa34 (cl-6.data's v0.1.257)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "af75829",
+     "at": "2026-12-24T05:48:48+00:00",
+     "subject": "cl-4.maestro: now.md, compaction recorded 24 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Outreach",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "9903ea9",
+     "at": "2026-12-24T10:31:07+00:00",
+     "subject": "cl-1.send.ambassador (gen 1): licence published, byte for byte"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "fac9032",
+     "at": "2026-12-24T10:27:48+00:00",
+     "subject": "cl-1.send.pm: licence (issued with conditions by cl-1.maestro, Site__Agent__Maestro__Claude__1 92ad4eb)"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Newsroom",
+   "why": "clone or fetch took over 120 s"
+  }
+ ],
+ "total_commits": 579
+}
