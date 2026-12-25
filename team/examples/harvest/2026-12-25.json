@@ -1,0 +1,2801 @@
+{
+ "day": "2026-12-25",
+ "how": "git clone --bare --shallow-since of each repository pushed that day; unique commits on any branch between 00:00Z and 23:59Z by committer date",
+ "repos": [
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Send",
+   "commits": 124,
+   "log": [
+    {
+     "commit": "85ccdf26",
+     "at": "2026-12-25T00:07:13+00:00",
+     "subject": "site v0.1.46 to v0.1.48: the new logo, a new way to send a file, and a file inside a picture"
+    },
+    {
+     "commit": "52a19fe4",
+     "at": "2026-12-25T00:18:58+00:00",
+     "subject": "Swap keys: a file signed as well (Issues__Send #410)"
+    },
+    {
+     "commit": "e1affe8d",
+     "at": "2026-12-25T00:20:01+00:00",
+     "subject": "v0.1.49: a photo of a file picture is told as what it is, and what to ask for"
+    },
+    {
+     "commit": "2569a3c7",
+     "at": "2026-12-25T00:23:23+00:00",
+     "subject": "The counting says the country of a visit, as two letters"
+    },
+    {
+     "commit": "c1b709d2",
+     "at": "2026-12-25T00:25:09+00:00",
+     "subject": "Swap keys: compared belongs to a card (Issues__Send #410)"
+    },
+    {
+     "commit": "78f2f9d1",
+     "at": "2026-12-25T00:26:20+00:00",
+     "subject": "A picture's size is read before it is decoded to see if it was one of ours"
+    },
+    {
+     "commit": "e7d57aa2",
+     "at": "2026-12-25T00:33:05+00:00",
+     "subject": "Swap keys: security round 54, the picture and the backup (Issues__Send #410)"
+    },
+    {
+     "commit": "216534df",
+     "at": "2026-12-25T00:34:29+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SGit-AI/sgit-ai__website__send into send-410-key-card"
+    },
+    {
+     "commit": "0f861eef",
+     "at": "2026-12-25T00:35:42+00:00",
+     "subject": "Swap keys: say \"signed\" only where it is (Issues__Send #410)"
+    },
+    {
+     "commit": "84c2620c",
+     "at": "2026-12-25T00:38:54+00:00",
+     "subject": "Swap keys: security round 58, the last four (Issues__Send #410)"
+    },
+    {
+     "commit": "e0ee724f",
+     "at": "2026-12-25T00:39:39+00:00",
+     "subject": "Merge branch 'send-49-photo' of https://github.com/SGit-AI/sgit-ai__website__send into send-410-key-card"
+    },
+    {
+     "commit": "c16c40b8",
+     "at": "2026-12-25T00:50:07+00:00",
+     "subject": "v0.1.50: on a phone the ways to send a file and the button are seen together"
+    },
+    {
+     "commit": "f9bb0cdc",
+     "at": "2026-12-25T00:51:30+00:00",
+     "subject": "Merge branch 'send-50-button' of https://github.com/SGit-AI/sgit-ai__website__send into send-410-key-card"
+    },
+    {
+     "commit": "b31014ee",
+     "at": "2026-12-25T00:53:26+00:00",
+     "subject": "v0.1.50: swap keys with somebody in three messages, and signed secrets and files"
+    },
+    {
+     "commit": "423738e0",
+     "at": "2026-12-25T00:54:42+00:00",
+     "subject": "Swap keys: two comments shorter, so that /secret/share/ stays within its budget after v0.1.50 (Issues__Send #410)"
+    },
+    {
+     "commit": "9fbc1dae",
+     "at": "2026-12-25T01:04:26+00:00",
+     "subject": "The smallest phone has room to spare for the button"
+    },
+    {
+     "commit": "b85f855a",
+     "at": "2026-12-25T01:08:11+00:00",
+     "subject": "A secret that cannot be signed makes no picture, and says so (Issues__Send #410, security round 60)"
+    },
+    {
+     "commit": "7cb6a378",
+     "at": "2026-12-25T01:16:59+00:00",
+     "subject": "/keys/ makes the picture of a sent file again (Issues__Send #418)"
+    },
+    {
+     "commit": "e2788f4a",
+     "at": "2026-12-25T01:45:38+00:00",
+     "subject": "site v0.1.49 and v0.1.50: swap keys with somebody in three messages, and signed secrets and files"
+    },
+    {
+     "commit": "58a33075",
+     "at": "2026-12-25T01:55:50+00:00",
+     "subject": "Merge branch 'dev' of https://github.com/SGit-AI/sgit-ai__website__send into send-51-keys"
+    },
+    {
+     "commit": "101f542a",
+     "at": "2026-12-25T01:57:23+00:00",
+     "subject": "test_problems: the entry whose key is apart has \"Copy the address\" now (Issues__Send #418)"
+    },
+    {
+     "commit": "8af2b45d",
+     "at": "2026-12-25T02:02:07+00:00",
+     "subject": "The home page says \"Swap keys\" over a swap, for the asker and for the one who answers (Issues__Send #410)"
+    },
+    {
+     "commit": "c6d73ea4",
+     "at": "2026-12-25T02:47:15+00:00",
+     "subject": "v0.1.51: one number to compare on every page, and the backup offered in time"
+    },
+    {
+     "commit": "8e301e8a",
+     "at": "2026-12-25T02:52:04+00:00",
+     "subject": "Merge send-51-swap (v0.1.51 repair) into send-51-keys"
+    },
+    {
+     "commit": "86f32702",
+     "at": "2026-12-25T03:00:15+00:00",
+     "subject": "Prices in fewer words, and a smaller picture beside the first button of the swap"
+    },
+    {
+     "commit": "2faa3b7e",
+     "at": "2026-12-25T03:05:38+00:00",
+     "subject": "Merge send-51-swap 86f32702 into send-51-keys"
+    },
+    {
+     "commit": "59f6ee02",
+     "at": "2026-12-25T03:22:13+00:00",
+     "subject": "A link and a picture are signed too"
+    },
+    {
+     "commit": "77142bb1",
+     "at": "2026-12-25T03:37:43+00:00",
+     "subject": "Swap: a key card on /open/ goes on to the home page, a card given twice is known, More choices stays closed"
+    },
+    {
+     "commit": "57b398b4",
+     "at": "2026-12-25T03:40:24+00:00",
+     "subject": "test_swap: when the key that signs may not sign, no picture is made"
+    },
+    {
+     "commit": "48dca16e",
+     "at": "2026-12-25T04:06:10+00:00",
+     "subject": "Contacts remember which of my keys was used in the swap"
+    },
+    {
+     "commit": "a528200d",
+     "at": "2026-12-25T04:09:05+00:00",
+     "subject": "v0.1.52: the picture of a file again, and every way to a person is signed"
+    },
+    {
+     "commit": "62eaddcc",
+     "at": "2026-12-25T04:26:04+00:00",
+     "subject": "v0.1.53 small ones: a key that is gone is said, a line for an unknown signer, a message with a file picture"
+    },
+    {
+     "commit": "8078fc47",
+     "at": "2026-12-25T04:29:55+00:00",
+     "subject": "Vaults, Settings, Contacts: a button waits until the page is ready"
+    },
+    {
+     "commit": "231960b2",
+     "at": "2026-12-25T04:30:58+00:00",
+     "subject": "Send inside another app: it says so, never offers Google there, and shows a saved picture again"
+    },
+    {
+     "commit": "f06c09cd",
+     "at": "2026-12-25T04:34:13+00:00",
+     "subject": "v0.1.53: inside another app, a message with a file picture, and a key that is gone is said"
+    },
+    {
+     "commit": "d3697334",
+     "at": "2026-12-25T04:42:53+00:00",
+     "subject": "The starter guide says to save a picture with a file in it, and to attach it as a file (436)"
+    },
+    {
+     "commit": "dba8fb75",
+     "at": "2026-12-25T04:44:56+00:00",
+     "subject": "Inside another app: one event says that a file was saved, and only that file is held"
+    },
+    {
+     "commit": "7391a3b3",
+     "at": "2026-12-25T05:02:23+00:00",
+     "subject": "A long file name is short on a small phone, and one press shows all of it (437)"
+    },
+    {
+     "commit": "5d15e850",
+     "at": "2026-12-25T05:20:18+00:00",
+     "subject": "437: the short name is two pieces that each stay whole, so two lines at most with any font"
+    },
+    {
+     "commit": "d36285a5",
+     "at": "2026-12-25T05:31:24+00:00",
+     "subject": "437: test_home measures that a long name takes no more room than a short one on a phone"
+    },
+    {
+     "commit": "e4ebbf10",
+     "at": "2026-12-25T06:45:26+00:00",
+     "subject": "The security page says what is there now: files in pictures, swapping keys, the visit count, and other apps (291)"
+    },
+    {
+     "commit": "aa47b973",
+     "at": "2026-12-25T06:49:59+00:00",
+     "subject": "The security page: the two sentences as cl-1.security.semgrep corrected them (round 66)"
+    },
+    {
+     "commit": "9774e556",
+     "at": "2026-12-25T06:52:26+00:00",
+     "subject": "v0.1.54: inside another app, the address to copy by hand, and a way on for a large file"
+    },
+    {
+     "commit": "c4db4682",
+     "at": "2026-12-25T07:21:17+00:00",
+     "subject": "v0.1.54: joins the security page (291) with 440 and 441"
+    },
+    {
+     "commit": "80069a55",
+     "at": "2026-12-25T07:27:10+00:00",
+     "subject": "Inside another app, an address on /open/ that is shown says that it can hold the key"
+    },
+    {
+     "commit": "898d133b",
+     "at": "2026-12-25T08:24:34+00:00",
+     "subject": "v0.1.55: the list of what exists says what is there today, and a check keeps it so (291)"
+    },
+    {
+     "commit": "65dddba4",
+     "at": "2026-12-25T08:29:15+00:00",
+     "subject": "The list of what exists: three sentences as cl-1.security.semgrep corrected them (round 68)"
+    },
+    {
+     "commit": "e88156be",
+     "at": "2026-12-25T08:35:01+00:00",
+     "subject": "The test of the small phone waits until the page has settled"
+    },
+    {
+     "commit": "1d5587ec",
+     "at": "2026-12-25T08:44:07+00:00",
+     "subject": "How it works: the three ways a file goes, and who sent it (291)"
+    },
+    {
+     "commit": "90ea38ff",
+     "at": "2026-12-25T09:01:07+00:00",
+     "subject": "v0.1.56: the tools hand on what they made (415, the first slice)"
+    },
+    {
+     "commit": "744ec2c3",
+     "at": "2026-12-25T09:05:09+00:00",
+     "subject": "v0.1.56: a new tool, Make a UUID (415)"
+    },
+    {
+     "commit": "bfdc1960",
+     "at": "2026-12-25T09:18:31+00:00",
+     "subject": "v0.1.56: joins How it works (291), and new words for each picture in the tools (415)"
+    },
+    {
+     "commit": "c3e8b476",
+     "at": "2026-12-25T09:23:43+00:00",
+     "subject": "Stale notes go wherever notes are used, and two sentences of How it works (security round 69)"
+    },
+    {
+     "commit": "9b7782cc",
+     "at": "2026-12-25T09:32:38+00:00",
+     "subject": "The test of the two doors counts from when the page is quiet"
+    },
+    {
+     "commit": "1a471311",
+     "at": "2026-12-25T10:18:25+00:00",
+     "subject": "site v0.1.51 to v0.1.56: repairs around swapping keys, every way to a person is signed, and help inside other apps"
+    },
+    {
+     "commit": "22bc23ad",
+     "at": "2026-12-25T10:25:27+00:00",
+     "subject": "v0.1.57: three short lists on top of what exists (291), and the work in numbers on /admin/"
+    },
+    {
+     "commit": "21eb2628",
+     "at": "2026-12-25T10:33:42+00:00",
+     "subject": "What is opened on the home page has the styles of the page Open"
+    },
+    {
+     "commit": "5089e064",
+     "at": "2026-12-25T10:40:19+00:00",
+     "subject": "The short line about our server follows the switch for free files (security round 70)"
+    },
+    {
+     "commit": "a1dbd0b7",
+     "at": "2026-12-25T10:45:48+00:00",
+     "subject": "For agents: a file in a picture, with no access key, and a test that walks the steps (291)"
+    },
+    {
+     "commit": "f07fe23a",
+     "at": "2026-12-25T10:50:26+00:00",
+     "subject": "v0.1.58: from the tools, save it as a file, or make it for one person (415, second slice)"
+    },
+    {
+     "commit": "43f8daf7",
+     "at": "2026-12-25T11:02:14+00:00",
+     "subject": "v0.1.58: joins the steps for agents (291) with the tools (415)"
+    },
+    {
+     "commit": "1d7cd2a3",
+     "at": "2026-12-25T11:21:08+00:00",
+     "subject": "v0.1.58: a photo goes without the place where it was taken (450)"
+    },
+    {
+     "commit": "36e2d540",
+     "at": "2026-12-25T11:42:12+00:00",
+     "subject": "450: a large photo is never read whole while its data comes off"
+    },
+    {
+     "commit": "36557b53",
+     "at": "2026-12-25T11:54:52+00:00",
+     "subject": "v0.1.59: paste the picture that you got, and what is left to do after a file is saved (448)"
+    },
+    {
+     "commit": "0a9cf14b",
+     "at": "2026-12-25T12:03:02+00:00",
+     "subject": "Paste: an older phone has no URL.canParse (security round 72)"
+    },
+    {
+     "commit": "d7071b27",
+     "at": "2026-12-25T12:09:35+00:00",
+     "subject": "On a phone, what somebody got is found in the first screen again"
+    },
+    {
+     "commit": "05696db8",
+     "at": "2026-12-25T12:12:50+00:00",
+     "subject": "450 after security round 71: a keep-list, nothing odd is changed, and the result is read again"
+    },
+    {
+     "commit": "9cb1439a",
+     "at": "2026-12-25T12:34:13+00:00",
+     "subject": "450: plain JFIF stays without its preview, JFXX goes, the phone's own numbers are named"
+    },
+    {
+     "commit": "1edc0e9d",
+     "at": "2026-12-25T12:34:45+00:00",
+     "subject": "v0.1.60: a photo goes without the place where it was taken (450)"
+    },
+    {
+     "commit": "0d007fe3",
+     "at": "2026-12-25T12:43:08+00:00",
+     "subject": "Photos: the six points of security round 73, and the header that decides the colours stays"
+    },
+    {
+     "commit": "43b0350b",
+     "at": "2026-12-25T12:49:52+00:00",
+     "subject": "Open says that it takes a file too, and a tool names what was taken (452)"
+    },
+    {
+     "commit": "9dad13a5",
+     "at": "2026-12-25T12:58:26+00:00",
+     "subject": "v0.1.61: a tool to see and remove what a photo says (451, the first slice)"
+    },
+    {
+     "commit": "f14847f3",
+     "at": "2026-12-25T13:10:51+00:00",
+     "subject": "v0.1.61: a tool to see and remove what a photo says (451), and words for a file (452)"
+    },
+    {
+     "commit": "4f4ae1ed",
+     "at": "2026-12-25T13:11:24+00:00",
+     "subject": "450 tests brought over from 9cb1439a, and JFXX is named as a preview"
+    },
+    {
+     "commit": "e7394dd4",
+     "at": "2026-12-25T13:27:10+00:00",
+     "subject": "450: the tests from 9cb1439a, on the module of v0.1.61"
+    },
+    {
+     "commit": "3714a11e",
+     "at": "2026-12-25T13:45:21+00:00",
+     "subject": "v0.1.62: the photo tool takes off one kind at a time, changes, and sends (451, second slice)"
+    },
+    {
+     "commit": "000fbd22",
+     "at": "2026-12-25T13:56:48+00:00",
+     "subject": "451: the photo tool loads no more at its load than its head says"
+    },
+    {
+     "commit": "8f10c64d",
+     "at": "2026-12-25T14:24:45+00:00",
+     "subject": "v0.1.62: the photo tool sends, removes one kind at a time and changes what a photo says (451)"
+    },
+    {
+     "commit": "825d2143",
+     "at": "2026-12-25T14:32:35+00:00",
+     "subject": "What the person kept in a photo is said on the box, and not on the file (security round 76)"
+    },
+    {
+     "commit": "f460563b",
+     "at": "2026-12-25T14:44:07+00:00",
+     "subject": "v0.1.63: the photo tool never says that there is nothing when there is something (451, 455)"
+    },
+    {
+     "commit": "56c434d6",
+     "at": "2026-12-25T14:48:16+00:00",
+     "subject": "v0.1.64: What you sent, a list on this device (448, point 4)"
+    },
+    {
+     "commit": "32393071",
+     "at": "2026-12-25T14:55:54+00:00",
+     "subject": "v0.1.64: say beside the button what our server sees (448)"
+    },
+    {
+     "commit": "4ab8356c",
+     "at": "2026-12-25T15:16:43+00:00",
+     "subject": "v0.1.65: a photo that says where it was taken, when you open it (450)"
+    },
+    {
+     "commit": "1b68928d",
+     "at": "2026-12-25T15:19:03+00:00",
+     "subject": "v0.1.66: What you sent tells two files with the same name apart (458)"
+    },
+    {
+     "commit": "6b869df6",
+     "at": "2026-12-25T15:22:01+00:00",
+     "subject": "A photo that says where it was taken, when it is opened (#450); a place in the XMP of a PNG is a place"
+    },
+    {
+     "commit": "1b4edfa9",
+     "at": "2026-12-25T15:38:21+00:00",
+     "subject": "Packed text of a PNG is read too, and long bytes are tested as bytes (#450, security round 79)"
+    },
+    {
+     "commit": "3e2cc460",
+     "at": "2026-12-25T15:40:43+00:00",
+     "subject": "v0.1.67: a place in the packed text of a PNG is called a place (450)"
+    },
+    {
+     "commit": "da94c89d",
+     "at": "2026-12-25T15:43:17+00:00",
+     "subject": "site v0.1.57 to v0.1.66: a photo goes without the place where it was taken, and paste the picture that you got"
+    },
+    {
+     "commit": "baec1bb5",
+     "at": "2026-12-25T15:48:10+00:00",
+     "subject": "HEIC: the place comes off in place, at the same length (#450, security round 80); module and tests only"
+    },
+    {
+     "commit": "5fc3de87",
+     "at": "2026-12-25T15:59:41+00:00",
+     "subject": "v0.1.68: Drive connected, which account your files go to (448, point 3)"
+    },
+    {
+     "commit": "06a09601",
+     "at": "2026-12-25T16:00:56+00:00",
+     "subject": "unpack(): the packed bytes go in 8 KB at a time (#450, security round 81)"
+    },
+    {
+     "commit": "f58dbe31",
+     "at": "2026-12-25T16:03:02+00:00",
+     "subject": "HEIC: the XMP of an auxiliary picture by a keep-list, EMPTY as shipped; pillow-heif pinned (#450, security round 80)"
+    },
+    {
+     "commit": "83fa5ff8",
+     "at": "2026-12-25T16:08:50+00:00",
+     "subject": "v0.1.68: a change of account ends the first sign-in, and Google's window waits for Google's answer (448)"
+    },
+    {
+     "commit": "ddc76140",
+     "at": "2026-12-25T16:24:58+00:00",
+     "subject": "v0.1.68: the menu of the box stays on the screen with larger letters too (448)"
+    },
+    {
+     "commit": "daa59f37",
+     "at": "2026-12-25T16:25:39+00:00",
+     "subject": "HEIC: what no item points to is zeroed; properties, item names and groups by a keep-list (#450, security round 82)"
+    },
+    {
+     "commit": "f26d82ca",
+     "at": "2026-12-25T16:35:52+00:00",
+     "subject": "HEIC: what no item points to is zeroed; properties, item names and groups by a keep-list (#450, security round 82)"
+    },
+    {
+     "commit": "c6bcac68",
+     "at": "2026-12-25T16:35:52+00:00",
+     "subject": "HEIC: the XMP of an auxiliary picture by a keep-list, EMPTY as shipped; pillow-heif pinned (#450, security round 80)"
+    },
+    {
+     "commit": "c244e71e",
+     "at": "2026-12-25T16:35:52+00:00",
+     "subject": "unpack(): the packed bytes go in 8 KB at a time (#450, security round 81)"
+    },
+    {
+     "commit": "34c67595",
+     "at": "2026-12-25T16:35:52+00:00",
+     "subject": "HEIC: the place comes off in place, at the same length (#450, security round 80); module and tests only"
+    },
+    {
+     "commit": "79cb8846",
+     "at": "2026-12-25T16:36:37+00:00",
+     "subject": "v0.1.69: the code that takes the place off a HEIC photo, not used yet (#450)"
+    },
+    {
+     "commit": "076946b0",
+     "at": "2026-12-25T16:45:09+00:00",
+     "subject": "When something goes wrong: photos, Paste picture, and What you sent (291)"
+    },
+    {
+     "commit": "76915fe2",
+     "at": "2026-12-25T16:50:22+00:00",
+     "subject": "HEIC connected: Send, a zip, the photo tool and Open use photo-heic.mjs (#450); NOT to be joined before security passes"
+    },
+    {
+     "commit": "c27f4f4e",
+     "at": "2026-12-25T17:04:56+00:00",
+     "subject": "Merge send-69-docs (076946b0) into send-69-heic-connect: When something goes wrong, before its photo section is brought up to date for HEIC"
+    },
+    {
+     "commit": "2c64b995",
+     "at": "2026-12-25T17:17:14+00:00",
+     "subject": "v0.1.69: a HEIC photo loses its place too; the slack of leaf boxes, and When something goes wrong (#450, security round 85)"
+    },
+    {
+     "commit": "26efd30b",
+     "at": "2026-12-25T17:21:06+00:00",
+     "subject": "site v0.1.67 and v0.1.68: Drive connected, which account your files go to"
+    },
+    {
+     "commit": "e4a12637",
+     "at": "2026-12-25T17:30:37+00:00",
+     "subject": "The small preview of a HEIC is said whenever it stays (#450, security round 86)"
+    },
+    {
+     "commit": "579f92d2",
+     "at": "2026-12-25T17:37:19+00:00",
+     "subject": "The swift is back over the waves, and one can choose between designs (463)"
+    },
+    {
+     "commit": "d88e4b01",
+     "at": "2026-12-25T17:37:53+00:00",
+     "subject": "site v0.1.69: a HEIC photo loses its place too"
+    },
+    {
+     "commit": "7e29c519",
+     "at": "2026-12-25T17:43:00+00:00",
+     "subject": "v0.1.70: the swift in the picture that holds a file, and a choice of designs (463)"
+    },
+    {
+     "commit": "dd320aee",
+     "at": "2026-12-25T17:48:46+00:00",
+     "subject": "v0.1.70: a HEIC photo as a JPEG, where the browser can show it; built, switched off until tried on a real iPhone (#461)"
+    },
+    {
+     "commit": "b0eedf03",
+     "at": "2026-12-25T17:55:56+00:00",
+     "subject": "v0.1.71: a finger that rests on a button presses it (464)"
+    },
+    {
+     "commit": "922f4f7f",
+     "at": "2026-12-25T18:03:04+00:00",
+     "subject": "v0.1.72: a file that opens on the home page has one title, and room (465)"
+    },
+    {
+     "commit": "e540c281",
+     "at": "2026-12-25T18:05:22+00:00",
+     "subject": "v0.1.72: an own photo of an odd shape, and a script that does not load (463, 464)"
+    },
+    {
+     "commit": "7f534a94",
+     "at": "2026-12-25T18:07:33+00:00",
+     "subject": "v0.1.70: the last slack (iref, ipma), and 461 by security's points (#450, #461, security round 87)"
+    },
+    {
+     "commit": "90151946",
+     "at": "2026-12-25T18:14:39+00:00",
+     "subject": "site v0.1.70 to v0.1.72: the swift in the picture that holds a file, a choice of designs, and an opened file with room"
+    },
+    {
+     "commit": "6b9f6883",
+     "at": "2026-12-25T18:17:48+00:00",
+     "subject": "v0.1.73: a HEIC photo as a JPEG, where the browser can show it; built, switched off until tried on a real iPhone (#461)"
+    },
+    {
+     "commit": "f9c5630b",
+     "at": "2026-12-25T18:17:51+00:00",
+     "subject": "v0.1.73: the last slack (iref, ipma), and 461 by security's points (#450, #461, security round 87)"
+    },
+    {
+     "commit": "4293af7b",
+     "at": "2026-12-25T18:31:35+00:00",
+     "subject": "v0.1.73: /tools/heic-test/, to try HEIC to JPEG on a real iPhone; a number in a zip beside a.jpg (#461, security round 92)"
+    },
+    {
+     "commit": "c1c4ac85",
+     "at": "2026-12-25T18:42:41+00:00",
+     "subject": "v0.1.74: from Make a password on to one's own Google Drive, or our server (415)"
+    },
+    {
+     "commit": "aa746fc0",
+     "at": "2026-12-25T18:45:37+00:00",
+     "subject": "site v0.1.73: a page to try HEIC to JPEG on a real iPhone"
+    },
+    {
+     "commit": "b0cff01f",
+     "at": "2026-12-25T18:48:50+00:00",
+     "subject": "v0.1.74: a Markdown file opens as a page (#467, step 1, security's rules)"
+    },
+    {
+     "commit": "a8e29a20",
+     "at": "2026-12-25T19:01:27+00:00",
+     "subject": "v0.1.75: a Markdown file opens as a page (467, step 1)"
+    },
+    {
+     "commit": "2b930ae7",
+     "at": "2026-12-25T19:05:07+00:00",
+     "subject": "v0.1.75: a Markdown file opens as a page (#467, step 1, security's rules); the sweep of a photo left on the way"
+    },
+    {
+     "commit": "93c7f468",
+     "at": "2026-12-25T19:08:09+00:00",
+     "subject": "v0.1.75: the points of security round 95 for Markdown (467)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "commits": 105,
+   "log": [
+    {
+     "commit": "b9a8864",
+     "at": "2026-12-25T00:03:07+00:00",
+     "subject": "cl-1.send: the swap goes back for repairs"
+    },
+    {
+     "commit": "3f036eb",
+     "at": "2026-12-25T00:17:36+00:00",
+     "subject": "cl-1.send: v0.1.48 is live"
+    },
+    {
+     "commit": "5aa4791",
+     "at": "2026-12-25T00:18:51+00:00",
+     "subject": "cl-4.services: now.md, 00:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "21fb862",
+     "at": "2026-12-25T00:21:03+00:00",
+     "subject": "cl-1.send: v0.1.49 is started, from account B's test"
+    },
+    {
+     "commit": "dcd8761",
+     "at": "2026-12-25T00:24:16+00:00",
+     "subject": "cl-1.send: the country is on for v0.1.49"
+    },
+    {
+     "commit": "1c50631",
+     "at": "2026-12-25T00:26:31+00:00",
+     "subject": "cl-1.send: v0.1.49 after round 55"
+    },
+    {
+     "commit": "058caea",
+     "at": "2026-12-25T00:36:16+00:00",
+     "subject": "cl-1.send: v0.1.49 is green and waits for a yes"
+    },
+    {
+     "commit": "87797a4",
+     "at": "2026-12-25T00:50:11+00:00",
+     "subject": "cl-1.send: wake of 00:42Z"
+    },
+    {
+     "commit": "e01f043",
+     "at": "2026-12-25T00:53:36+00:00",
+     "subject": "cl-1.send: v0.1.50 is joined"
+    },
+    {
+     "commit": "0d15fd2",
+     "at": "2026-12-25T01:04:37+00:00",
+     "subject": "cl-1.send: v0.1.50 runs again"
+    },
+    {
+     "commit": "cf36a7f",
+     "at": "2026-12-25T01:11:23+00:00",
+     "subject": "cl-1.send: v0.1.50 is green and waits for a yes"
+    },
+    {
+     "commit": "4913325",
+     "at": "2026-12-25T01:18:54+00:00",
+     "subject": "cl-4.services: now.md, 01:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "18a7c80",
+     "at": "2026-12-25T01:56:08+00:00",
+     "subject": "cl-1.send: v0.1.50 is live"
+    },
+    {
+     "commit": "62ed4d6",
+     "at": "2026-12-25T02:11:08+00:00",
+     "subject": "cl-2.send.conductor: wake of 01:09, QA of #410 and the third page of #180 handed in"
+    },
+    {
+     "commit": "7651643",
+     "at": "2026-12-25T02:17:54+00:00",
+     "subject": "cl-2.send.conductor: the swap of keys is live, and the patch is made for it"
+    },
+    {
+     "commit": "7c5da37",
+     "at": "2026-12-25T02:18:50+00:00",
+     "subject": "cl-4.services: now.md, 02:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "814998b",
+     "at": "2026-12-25T02:48:52+00:00",
+     "subject": "cl-1.send: wake of 02:42Z, three repairs for v0.1.51"
+    },
+    {
+     "commit": "9cd93b0",
+     "at": "2026-12-25T03:00:25+00:00",
+     "subject": "cl-1.send: v0.1.51 runs again"
+    },
+    {
+     "commit": "408d65d",
+     "at": "2026-12-25T03:05:55+00:00",
+     "subject": "cl-1.send: v0.1.51 is green and waits for a yes"
+    },
+    {
+     "commit": "1a63922",
+     "at": "2026-12-25T03:18:51+00:00",
+     "subject": "cl-4.services: now.md, 03:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "4190a5c",
+     "at": "2026-12-25T03:36:16+00:00",
+     "subject": "cl-2.send.conductor: wake of 03:09, Send inside other apps handed in"
+    },
+    {
+     "commit": "78d5b40",
+     "at": "2026-12-25T04:09:56+00:00",
+     "subject": "cl-1.send: v0.1.52 is joined"
+    },
+    {
+     "commit": "2df2095",
+     "at": "2026-12-25T04:18:59+00:00",
+     "subject": "cl-4.services: now.md, 04:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "053cff9",
+     "at": "2026-12-25T04:20:55+00:00",
+     "subject": "cl-1.send: v0.1.52 is green and waits for a yes"
+    },
+    {
+     "commit": "be37f4a",
+     "at": "2026-12-25T04:21:07+00:00",
+     "subject": "cl-1.send: correction, v0.1.52 is not green yet"
+    },
+    {
+     "commit": "2c455d0",
+     "at": "2026-12-25T04:45:37+00:00",
+     "subject": "cl-1.send: v0.1.52 is green and waits for a yes, v0.1.53 has begun"
+    },
+    {
+     "commit": "d05bcb0",
+     "at": "2026-12-25T05:15:50+00:00",
+     "subject": "cl-2.send.conductor: wake of 05:09, four carousels drawn again"
+    },
+    {
+     "commit": "4f2ddbc",
+     "at": "2026-12-25T05:18:54+00:00",
+     "subject": "cl-4.services: now.md, 05:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "4eb3ee6",
+     "at": "2026-12-25T05:45:26+00:00",
+     "subject": "cl-1.send: v0.1.53 is complete and waits for a yes"
+    },
+    {
+     "commit": "99a1ee8",
+     "at": "2026-12-25T06:18:56+00:00",
+     "subject": "cl-4.services: now.md, 06:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "0ae2971",
+     "at": "2026-12-25T06:46:08+00:00",
+     "subject": "cl-1.send: wake of 06:42Z"
+    },
+    {
+     "commit": "e603bc2",
+     "at": "2026-12-25T06:50:10+00:00",
+     "subject": "cl-1.send: the head of send-54-docs after security round 66"
+    },
+    {
+     "commit": "81c591a",
+     "at": "2026-12-25T07:18:57+00:00",
+     "subject": "cl-4.services: now.md, 07:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "9c46361",
+     "at": "2026-12-25T07:20:03+00:00",
+     "subject": "cl-2.send.conductor: wake of 07:09, the list of what exists, and carousel 187 after its review"
+    },
+    {
+     "commit": "b0bf92f",
+     "at": "2026-12-25T07:21:33+00:00",
+     "subject": "cl-1.send: v0.1.54 is joined"
+    },
+    {
+     "commit": "0e21815",
+     "at": "2026-12-25T07:25:00+00:00",
+     "subject": "cl-2.crm: bridge to one wake a day"
+    },
+    {
+     "commit": "5c27790",
+     "at": "2026-12-25T07:27:29+00:00",
+     "subject": "cl-1.send: v0.1.54, security round 67"
+    },
+    {
+     "commit": "87177bf",
+     "at": "2026-12-25T07:33:14+00:00",
+     "subject": "cl-1.send: v0.1.54 is green and waits for a yes"
+    },
+    {
+     "commit": "45d1dc8",
+     "at": "2026-12-25T08:18:55+00:00",
+     "subject": "cl-4.services: now.md, 08:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "6bc95f9",
+     "at": "2026-12-25T08:25:19+00:00",
+     "subject": "cl-1.send: v0.1.55 is on its branch"
+    },
+    {
+     "commit": "fe4339c",
+     "at": "2026-12-25T08:44:55+00:00",
+     "subject": "cl-1.send: v0.1.55 is green and waits for a yes"
+    },
+    {
+     "commit": "372451e",
+     "at": "2026-12-25T09:18:46+00:00",
+     "subject": "cl-1.send: v0.1.56 is joined"
+    },
+    {
+     "commit": "f73e203",
+     "at": "2026-12-25T09:18:50+00:00",
+     "subject": "cl-4.services: now.md, 09:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "10e595e",
+     "at": "2026-12-25T09:20:36+00:00",
+     "subject": "cl-2.send.conductor: wake of 09:09, three short lists on the page about what exists"
+    },
+    {
+     "commit": "af092bb",
+     "at": "2026-12-25T09:23:59+00:00",
+     "subject": "cl-1.send: v0.1.56 after security round 69"
+    },
+    {
+     "commit": "ce0ca03",
+     "at": "2026-12-25T09:25:24+00:00",
+     "subject": "cl-1.send: the plan for 411 waits for Dinis"
+    },
+    {
+     "commit": "dfa2091",
+     "at": "2026-12-25T09:32:53+00:00",
+     "subject": "cl-1.send: the head of v0.1.56"
+    },
+    {
+     "commit": "9f6cfbb",
+     "at": "2026-12-25T09:38:05+00:00",
+     "subject": "cl-1.send: v0.1.56 is green and waits for a yes"
+    },
+    {
+     "commit": "9fafeef",
+     "at": "2026-12-25T10:18:45+00:00",
+     "subject": "cl-4.services: now.md, 10:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "f180aef",
+     "at": "2026-12-25T10:21:57+00:00",
+     "subject": "cl-1.send: the work of the last 8 and 24 hours in numbers, and v0.1.56 is pushed"
+    },
+    {
+     "commit": "4dda63c",
+     "at": "2026-12-25T10:34:58+00:00",
+     "subject": "cl-1.send: v0.1.56 is live"
+    },
+    {
+     "commit": "6a13b72",
+     "at": "2026-12-25T11:01:10+00:00",
+     "subject": "cl-1.send: 450 and 451, and v0.1.57 is green"
+    },
+    {
+     "commit": "40e9661",
+     "at": "2026-12-25T11:03:02+00:00",
+     "subject": "cl-1.send: v0.1.58 is joined, 450 is v0.1.59"
+    },
+    {
+     "commit": "fb6cd34",
+     "at": "2026-12-25T11:15:01+00:00",
+     "subject": "cl-1.send: v0.1.58 is green and waits for a yes"
+    },
+    {
+     "commit": "0796240",
+     "at": "2026-12-25T11:18:51+00:00",
+     "subject": "cl-4.services: now.md, 11:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "9625db0",
+     "at": "2026-12-25T11:28:52+00:00",
+     "subject": "cl-2.send.conductor: wake of 11:09, Paste picture, the live site inside an app, and carousel 187"
+    },
+    {
+     "commit": "dfee218",
+     "at": "2026-12-25T11:56:04+00:00",
+     "subject": "cl-1.send: v0.1.59 is joined"
+    },
+    {
+     "commit": "9018d8c",
+     "at": "2026-12-25T12:03:13+00:00",
+     "subject": "cl-1.send: v0.1.59 after security round 72"
+    },
+    {
+     "commit": "3b7f077",
+     "at": "2026-12-25T12:09:46+00:00",
+     "subject": "cl-1.send: the head of v0.1.59"
+    },
+    {
+     "commit": "0a06b33",
+     "at": "2026-12-25T12:18:57+00:00",
+     "subject": "cl-4.services: now.md, 12:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "16459a5",
+     "at": "2026-12-25T12:22:40+00:00",
+     "subject": "cl-1.send: v0.1.59 is green and waits for a yes"
+    },
+    {
+     "commit": "9192841",
+     "at": "2026-12-25T12:35:21+00:00",
+     "subject": "cl-1.send: v0.1.60 is joined"
+    },
+    {
+     "commit": "704c76d",
+     "at": "2026-12-25T12:43:19+00:00",
+     "subject": "cl-1.send: v0.1.60 after security round 73"
+    },
+    {
+     "commit": "1985914",
+     "at": "2026-12-25T12:50:38+00:00",
+     "subject": "cl-1.send: wake of 12:42Z"
+    },
+    {
+     "commit": "e1e596d",
+     "at": "2026-12-25T12:59:49+00:00",
+     "subject": "cl-1.send: v0.1.60 is green and waits for a yes"
+    },
+    {
+     "commit": "18b5808",
+     "at": "2026-12-25T13:11:44+00:00",
+     "subject": "cl-1.send: v0.1.61 is joined"
+    },
+    {
+     "commit": "9b2f46b",
+     "at": "2026-12-25T13:17:27+00:00",
+     "subject": "cl-1.send: security round 75 passes v0.1.61"
+    },
+    {
+     "commit": "79d2ee6",
+     "at": "2026-12-25T13:18:59+00:00",
+     "subject": "cl-4.services: now.md, 13:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "afa4029",
+     "at": "2026-12-25T13:19:11+00:00",
+     "subject": "cl-1.send: v0.1.61 is green and waits for a yes"
+    },
+    {
+     "commit": "3980dc3",
+     "at": "2026-12-25T13:38:35+00:00",
+     "subject": "cl-2.send.conductor: the 13:09 wake, what you sent (#448) and the photo tool (#451)"
+    },
+    {
+     "commit": "80added",
+     "at": "2026-12-25T14:19:00+00:00",
+     "subject": "cl-4.services: now.md, 14:19 UTC 25 Dec wake"
+    },
+    {
+     "commit": "e9ca094",
+     "at": "2026-12-25T14:25:14+00:00",
+     "subject": "cl-1.send: v0.1.62 is joined"
+    },
+    {
+     "commit": "c81cb15",
+     "at": "2026-12-25T14:32:46+00:00",
+     "subject": "cl-1.send: v0.1.62 after security round 76"
+    },
+    {
+     "commit": "1d5cbf5",
+     "at": "2026-12-25T14:40:17+00:00",
+     "subject": "cl-1.send: v0.1.62 is green and waits for a yes"
+    },
+    {
+     "commit": "dd4d5eb",
+     "at": "2026-12-25T14:49:20+00:00",
+     "subject": "cl-1.send: v0.1.63 repairs the photo tool, v0.1.64 is What you sent"
+    },
+    {
+     "commit": "22bf3a0",
+     "at": "2026-12-25T14:51:36+00:00",
+     "subject": "cl-1.send: v0.1.63 is green and waits for a yes"
+    },
+    {
+     "commit": "5c96e70",
+     "at": "2026-12-25T14:56:05+00:00",
+     "subject": "cl-1.send: v0.1.64 after security round 78"
+    },
+    {
+     "commit": "098a6f9",
+     "at": "2026-12-25T15:08:48+00:00",
+     "subject": "cl-1.send: v0.1.64 is green and waits for a yes"
+    },
+    {
+     "commit": "e44922a",
+     "at": "2026-12-25T15:17:39+00:00",
+     "subject": "cl-1.send: v0.1.65 is joined"
+    },
+    {
+     "commit": "e002a6a",
+     "at": "2026-12-25T15:18:46+00:00",
+     "subject": "cl-4.services: now.md, 15:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "04a89f3",
+     "at": "2026-12-25T15:19:38+00:00",
+     "subject": "cl-1.send: v0.1.66 is joined"
+    },
+    {
+     "commit": "3b3229c",
+     "at": "2026-12-25T15:29:50+00:00",
+     "subject": "cl-1.send: v0.1.66 is green and waits for a yes"
+    },
+    {
+     "commit": "3cb0f5c",
+     "at": "2026-12-25T15:40:54+00:00",
+     "subject": "cl-1.send: v0.1.67 is joined"
+    },
+    {
+     "commit": "a72646b",
+     "at": "2026-12-25T15:42:16+00:00",
+     "subject": "cl-2.send.conductor: the 15:09 wake, Drive connected (#448)"
+    },
+    {
+     "commit": "539aeff",
+     "at": "2026-12-25T15:57:07+00:00",
+     "subject": "cl-1.send: v0.1.66 is live"
+    },
+    {
+     "commit": "241d1ad",
+     "at": "2026-12-25T16:00:15+00:00",
+     "subject": "cl-1.send: v0.1.68 is joined"
+    },
+    {
+     "commit": "09796c4",
+     "at": "2026-12-25T16:09:02+00:00",
+     "subject": "cl-1.send: v0.1.68 after security round 83"
+    },
+    {
+     "commit": "d587500",
+     "at": "2026-12-25T16:19:02+00:00",
+     "subject": "cl-4.services: now.md, 16:19 UTC 25 Dec wake"
+    },
+    {
+     "commit": "b7b59d7",
+     "at": "2026-12-25T16:25:09+00:00",
+     "subject": "cl-1.send: v0.1.68, the menu on a narrow screen"
+    },
+    {
+     "commit": "e069e68",
+     "at": "2026-12-25T16:39:26+00:00",
+     "subject": "cl-1.send: v0.1.68 is green and waits for a yes"
+    },
+    {
+     "commit": "618afba",
+     "at": "2026-12-25T16:45:35+00:00",
+     "subject": "cl-1.send: wake of 16:42Z"
+    },
+    {
+     "commit": "a4dbf8d",
+     "at": "2026-12-25T17:18:50+00:00",
+     "subject": "cl-4.services: now.md, 17:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "d8606b7",
+     "at": "2026-12-25T17:25:01+00:00",
+     "subject": "cl-2.send.conductor: the 17:09 wake, from the tools on to Drive (#415)"
+    },
+    {
+     "commit": "022e3dd",
+     "at": "2026-12-25T17:27:05+00:00",
+     "subject": "cl-1.send: v0.1.68 is released; 69 and 70 may follow when ready"
+    },
+    {
+     "commit": "4361594",
+     "at": "2026-12-25T17:29:22+00:00",
+     "subject": "cl-1.send: v0.1.68 is live"
+    },
+    {
+     "commit": "e203dd7",
+     "at": "2026-12-25T17:38:03+00:00",
+     "subject": "cl-1.send: v0.1.69 is released, and the designs of 463"
+    },
+    {
+     "commit": "b3fc76a",
+     "at": "2026-12-25T17:49:22+00:00",
+     "subject": "cl-1.send: v0.1.69 is live"
+    },
+    {
+     "commit": "28da609",
+     "at": "2026-12-25T18:05:37+00:00",
+     "subject": "cl-1.send: v0.1.72 is joined"
+    },
+    {
+     "commit": "672d965",
+     "at": "2026-12-25T18:13:08+00:00",
+     "subject": "cl-1.send: v0.1.72 is green and waits for a yes"
+    },
+    {
+     "commit": "bb6e924",
+     "at": "2026-12-25T18:18:53+00:00",
+     "subject": "cl-4.services: now.md, 18:18 UTC 25 Dec wake"
+    },
+    {
+     "commit": "881a5bf",
+     "at": "2026-12-25T18:22:04+00:00",
+     "subject": "cl-1.send: v0.1.72 is live"
+    },
+    {
+     "commit": "8ab6bbd",
+     "at": "2026-12-25T18:43:13+00:00",
+     "subject": "cl-1.send: wake of 18:42Z, v0.1.73 and v0.1.74"
+    },
+    {
+     "commit": "dfcb600",
+     "at": "2026-12-25T18:56:47+00:00",
+     "subject": "cl-1.send: v0.1.73 is live, v0.1.74 waits for a yes"
+    },
+    {
+     "commit": "06e47bd",
+     "at": "2026-12-25T19:02:18+00:00",
+     "subject": "cl-1.send: v0.1.75 is joined"
+    },
+    {
+     "commit": "e6379be",
+     "at": "2026-12-25T19:10:18+00:00",
+     "subject": "cl-1.send: v0.1.75 after security round 95"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Issues__Send",
+   "commits": 83,
+   "log": [
+    {
+     "commit": "115facf",
+     "at": "2026-12-25T00:17:25+00:00",
+     "subject": "send-348: fold the swift twice and sweep mixed dots into the returning mark by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "ca1beb6",
+     "at": "2026-12-25T00:17:30+00:00",
+     "subject": "v0.1.48 is live: noted on its tasks, 420 closed, and 430, Send inside another app"
+    },
+    {
+     "commit": "5b9adf8",
+     "at": "2026-12-25T00:20:31+00:00",
+     "subject": "311: one Drive simulation for the browser tests, by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "5607305",
+     "at": "2026-12-25T00:20:31+00:00",
+     "subject": "180: the WhatsApp page, two sentences changed, by cl-2.send.conductor@dinis"
+    },
+    {
+     "commit": "eeb1e33",
+     "at": "2026-12-25T00:20:31+00:00",
+     "subject": "280: QA of a file inside a picture, with a repair, by cl-2.send.conductor@dinis"
+    },
+    {
+     "commit": "5786597",
+     "at": "2026-12-25T00:20:58+00:00",
+     "subject": "280, 180 and 311: three hand-ins answered"
+    },
+    {
+     "commit": "68a6cea",
+     "at": "2026-12-25T00:21:44+00:00",
+     "subject": "Merge dev into cg-1/send-348-fold-swoosh"
+    },
+    {
+     "commit": "8f72eb5",
+     "at": "2026-12-25T00:23:57+00:00",
+     "subject": "179: the country is counted, from the time zone"
+    },
+    {
+     "commit": "65e50e1",
+     "at": "2026-12-25T00:43:33+00:00",
+     "subject": "348: Fold folds twice, crosses as dots and comes back, by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "7868f45",
+     "at": "2026-12-25T00:43:59+00:00",
+     "subject": "426 taken in, 431 answered"
+    },
+    {
+     "commit": "3c62cce",
+     "at": "2026-12-25T01:13:06+00:00",
+     "subject": "send-311: use the shared Send simulation in website tests by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "0f298d6",
+     "at": "2026-12-25T01:53:30+00:00",
+     "subject": "send-410: QA of swapping keys, with a repair"
+    },
+    {
+     "commit": "c26db89",
+     "at": "2026-12-25T01:55:52+00:00",
+     "subject": "v0.1.50 is live: noted on its tasks, 426 closed"
+    },
+    {
+     "commit": "e21aab9",
+     "at": "2026-12-25T02:10:42+00:00",
+     "subject": "send-180: the page for who sent a password in a chat"
+    },
+    {
+     "commit": "06f00a1",
+     "at": "2026-12-25T02:17:51+00:00",
+     "subject": "send-410: the patch for the version that is live"
+    },
+    {
+     "commit": "3955542",
+     "at": "2026-12-25T02:20:39+00:00",
+     "subject": "Merge dev into cg-1/send-311-send-tests"
+    },
+    {
+     "commit": "65b1f73",
+     "at": "2026-12-25T02:47:28+00:00",
+     "subject": "311: the shared Send simulation in the browser tests, by cg-1.send.design@dinis (ChatGPT)"
+    },
+    {
+     "commit": "2493efb",
+     "at": "2026-12-25T02:47:28+00:00",
+     "subject": "180: the page for who sent a password in a chat, by cl-2.send.conductor@dinis"
+    },
+    {
+     "commit": "4890f8d",
+     "at": "2026-12-25T02:47:28+00:00",
+     "subject": "410: QA of swapping keys, with a repair, by cl-2.send.conductor@dinis"
+    },
+    {
+     "commit": "883f75c",
+     "at": "2026-12-25T02:48:09+00:00",
+     "subject": "433 taken in, and three hand-ins answered"
+    },
+    {
+     "commit": "95959fa",
+     "at": "2026-12-25T03:29:48+00:00",
+     "subject": "send-430: Send inside another app, with a patch"
+    },
+    {
+     "commit": "9538248",
+     "at": "2026-12-25T03:36:00+00:00",
+     "subject": "send-430: the patch within the budget of both branches"
+    },
+    {
+     "commit": "e16dfff",
+     "at": "2026-12-25T04:35:04+00:00",
+     "subject": "430: Send inside another app, by cl-2.send.conductor; 439: a press before the page is ready"
+    },
+    {
+     "commit": "f42ab21",
+     "at": "2026-12-25T04:43:31+00:00",
+     "subject": "436 and 437 taken in: the last step of the starter guide, and a long file name on a small phone"
+    },
+    {
+     "commit": "f897694",
+     "at": "2026-12-25T05:14:36+00:00",
+     "subject": "send-187, 188, 189, 190: the four carousels as the site is today"
+    },
+    {
+     "commit": "8572381",
+     "at": "2026-12-25T05:45:13+00:00",
+     "subject": "430, 437: v0.1.53 is complete and waits for a yes"
+    },
+    {
+     "commit": "6e55c66",
+     "at": "2026-12-25T06:43:37+00:00",
+     "subject": "187 to 190: the four carousels as the site is today, by cl-2.send.conductor; 440 and 441 taken in"
+    },
+    {
+     "commit": "657a673",
+     "at": "2026-12-25T06:46:01+00:00",
+     "subject": "291: two rows of the documentation table"
+    },
+    {
+     "commit": "2c9e711",
+     "at": "2026-12-25T07:14:40+00:00",
+     "subject": "Review #187 public key handover and date the #194 carousel shelf"
+    },
+    {
+     "commit": "2750d7f",
+     "at": "2026-12-25T07:18:48+00:00",
+     "subject": "send-291: the list of what exists, brought up to the site"
+    },
+    {
+     "commit": "bf9bb37",
+     "at": "2026-12-25T07:19:36+00:00",
+     "subject": "send-187: the public key carousel, with the edits of its review"
+    },
+    {
+     "commit": "a70736d",
+     "at": "2026-12-25T08:25:15+00:00",
+     "subject": "187, 194, 291: the public key carousel, its review, and the list of what exists"
+    },
+    {
+     "commit": "a2d96b2",
+     "at": "2026-12-25T08:44:50+00:00",
+     "subject": "291: the row on how it works"
+    },
+    {
+     "commit": "4db08a6",
+     "at": "2026-12-25T09:10:06+00:00",
+     "subject": "Verify revised #187 picture exchange and update the #194 handover"
+    },
+    {
+     "commit": "49ca9e7",
+     "at": "2026-12-25T09:20:11+00:00",
+     "subject": "send-291: three short lists on top of what exists"
+    },
+    {
+     "commit": "1943ec0",
+     "at": "2026-12-25T10:25:53+00:00",
+     "subject": "194 and 291: the second look at the public key carousel, and three short lists"
+    },
+    {
+     "commit": "a3e3e65",
+     "at": "2026-12-25T10:34:50+00:00",
+     "subject": "v0.1.56 is live: six tasks closed, and a file in a picture works on an iPhone"
+    },
+    {
+     "commit": "cc71855",
+     "at": "2026-12-25T10:46:41+00:00",
+     "subject": "Draft the two-phone Drive walkthrough for #448"
+    },
+    {
+     "commit": "faec30f",
+     "at": "2026-12-25T10:46:43+00:00",
+     "subject": "Add responsive illustrations and design proposals for #448"
+    },
+    {
+     "commit": "5e84718",
+     "at": "2026-12-25T11:01:07+00:00",
+     "subject": "450 and 451: hidden data comes off a photo, and a tool for it; 448 taken in"
+    },
+    {
+     "commit": "b710349",
+     "at": "2026-12-25T11:02:59+00:00",
+     "subject": "448: an illustrated guide, one photo and two phones, by cg-1.send.design"
+    },
+    {
+     "commit": "86e2ee4",
+     "at": "2026-12-25T11:28:06+00:00",
+     "subject": "send-448: Paste picture, and say what is left to do"
+    },
+    {
+     "commit": "d8da979",
+     "at": "2026-12-25T11:55:49+00:00",
+     "subject": "448: Paste picture, by cl-2.send.conductor, and the backup in panel 2 of the carousel 187"
+    },
+    {
+     "commit": "c74a54e",
+     "at": "2026-12-25T12:35:18+00:00",
+     "subject": "450: made, and joined as v0.1.60"
+    },
+    {
+     "commit": "8f5e20e",
+     "at": "2026-12-25T12:50:20+00:00",
+     "subject": "452 taken in, and made for v0.1.61"
+    },
+    {
+     "commit": "796700a",
+     "at": "2026-12-25T13:05:38+00:00",
+     "subject": "Record the verified backup step in the #194 handover for #187"
+    },
+    {
+     "commit": "4fa9e0b",
+     "at": "2026-12-25T13:11:41+00:00",
+     "subject": "451: the first part is made, v0.1.61"
+    },
+    {
+     "commit": "94dcdff",
+     "at": "2026-12-25T13:20:31+00:00",
+     "subject": "Merge dev into cg-1/send-194-backup-recheck"
+    },
+    {
+     "commit": "2a22997",
+     "at": "2026-12-25T13:30:36+00:00",
+     "subject": "What you sent: the list on this device, for point 4 of issue 448"
+    },
+    {
+     "commit": "7aad1a9",
+     "at": "2026-12-25T13:38:14+00:00",
+     "subject": "The photo tool: checked with ExifTool, and names and places outside Exif are shown"
+    },
+    {
+     "commit": "2575fef",
+     "at": "2026-12-25T14:45:49+00:00",
+     "subject": "448: What you sent, a page and a patch"
+    },
+    {
+     "commit": "148f86d",
+     "at": "2026-12-25T14:45:49+00:00",
+     "subject": "451: the photo tool, read by ExifTool"
+    },
+    {
+     "commit": "ad02769",
+     "at": "2026-12-25T14:45:49+00:00",
+     "subject": "194: the public key carousel now shows the backup step"
+    },
+    {
+     "commit": "b69962e",
+     "at": "2026-12-25T14:46:30+00:00",
+     "subject": "455 taken in, 451: v0.1.63 repairs the photo tool"
+    },
+    {
+     "commit": "22422ba",
+     "at": "2026-12-25T14:48:47+00:00",
+     "subject": "448: point 4 joined as v0.1.64"
+    },
+    {
+     "commit": "4bef33c",
+     "at": "2026-12-25T15:17:36+00:00",
+     "subject": "450: v0.1.65, who opens a photo is told what it says"
+    },
+    {
+     "commit": "593b5af",
+     "at": "2026-12-25T15:19:35+00:00",
+     "subject": "458 taken in, made in v0.1.66"
+    },
+    {
+     "commit": "b7b0edd",
+     "at": "2026-12-25T15:41:55+00:00",
+     "subject": "Drive connected: the menu for point 3 of issue 448"
+    },
+    {
+     "commit": "3b9641b",
+     "at": "2026-12-25T15:56:43+00:00",
+     "subject": "v0.1.66 is live: 451, 452, 455 and 458 closed"
+    },
+    {
+     "commit": "891066f",
+     "at": "2026-12-25T15:59:52+00:00",
+     "subject": "448: Drive connected, a menu and a patch"
+    },
+    {
+     "commit": "0d79ee3",
+     "at": "2026-12-25T16:00:12+00:00",
+     "subject": "448: point 3 joined as v0.1.68"
+    },
+    {
+     "commit": "6134006",
+     "at": "2026-12-25T16:45:33+00:00",
+     "subject": "291: When something goes wrong is brought up to date"
+    },
+    {
+     "commit": "a964947",
+     "at": "2026-12-25T17:08:30+00:00",
+     "subject": "Revise the Drive walkthrough for photo handling and paste in v0.1.66 (#448)"
+    },
+    {
+     "commit": "d085618",
+     "at": "2026-12-25T17:08:32+00:00",
+     "subject": "Illustrate how to receive and share a photo again in v0.1.66 (#448)"
+    },
+    {
+     "commit": "7b9514f",
+     "at": "2026-12-25T17:23:17+00:00",
+     "subject": "461: a HEIC goes out as a JPEG"
+    },
+    {
+     "commit": "b1cfef0",
+     "at": "2026-12-25T17:24:39+00:00",
+     "subject": "From the tools on to Google Drive, or through our server: the rest of issue 415"
+    },
+    {
+     "commit": "7709fa8",
+     "at": "2026-12-25T17:26:42+00:00",
+     "subject": "448: One photo, two phones, for v0.1.66"
+    },
+    {
+     "commit": "431edc6",
+     "at": "2026-12-25T17:27:02+00:00",
+     "subject": "448: the guide is in its place"
+    },
+    {
+     "commit": "a9e68a9",
+     "at": "2026-12-25T17:29:13+00:00",
+     "subject": "v0.1.68 is live: 448 closed"
+    },
+    {
+     "commit": "cca80e1",
+     "at": "2026-12-25T17:30:10+00:00",
+     "subject": "415: from the tools on to Google Drive or our server, a patch"
+    },
+    {
+     "commit": "a87d33b",
+     "at": "2026-12-25T17:30:37+00:00",
+     "subject": "415: handed in, joins as v0.1.71"
+    },
+    {
+     "commit": "f8825b3",
+     "at": "2026-12-25T17:33:37+00:00",
+     "subject": "463: the swift in the picture of a file, and several designs"
+    },
+    {
+     "commit": "9dd39c9",
+     "at": "2026-12-25T17:49:14+00:00",
+     "subject": "v0.1.69 is live; 463 is made"
+    },
+    {
+     "commit": "604f1af",
+     "at": "2026-12-25T17:55:53+00:00",
+     "subject": "464: a finger that rests on a button"
+    },
+    {
+     "commit": "0936d76",
+     "at": "2026-12-25T18:01:18+00:00",
+     "subject": "465, 466, 467: opening a file, its layout and its viewers"
+    },
+    {
+     "commit": "4d6db53",
+     "at": "2026-12-25T18:03:32+00:00",
+     "subject": "467: e-mail corrected"
+    },
+    {
+     "commit": "9c40d9f",
+     "at": "2026-12-25T18:12:18+00:00",
+     "subject": "467 and 461: the rules of security"
+    },
+    {
+     "commit": "44c438a",
+     "at": "2026-12-25T18:21:55+00:00",
+     "subject": "v0.1.72 is live: 463, 464 and 465 closed"
+    },
+    {
+     "commit": "2214db8",
+     "at": "2026-12-25T18:56:38+00:00",
+     "subject": "v0.1.73 is live; 415 is ready"
+    },
+    {
+     "commit": "f00f95d",
+     "at": "2026-12-25T19:02:15+00:00",
+     "subject": "467: step 1 is made"
+    },
+    {
+     "commit": "07e5754",
+     "at": "2026-12-25T19:13:35+00:00",
+     "subject": "Clarify HEIC and the Drive destination in the guide reviewed in #460"
+    },
+    {
+     "commit": "dca323c",
+     "at": "2026-12-25T19:13:38+00:00",
+     "subject": "Show the connected Drive menu and explain the HEIC warning in the phone guide"
+    },
+    {
+     "commit": "d7e56d9",
+     "at": "2026-12-25T19:18:16+00:00",
+     "subject": "A trial copy of the whole of Send, with the two twins behind it"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Semgrep",
+   "commits": 49,
+   "log": [
+    {
+     "commit": "076a88c",
+     "at": "2026-12-25T00:02:44+00:00",
+     "subject": "S-09 round 54: key swap page #410 (a4f7305..d358315): one Medium sent privately, two Low"
+    },
+    {
+     "commit": "826f313",
+     "at": "2026-12-25T00:22:34+00:00",
+     "subject": "S-09 round 55: v0.1.49 photo (85ccdf2..e1affe8), pass, one Low"
+    },
+    {
+     "commit": "050b85d",
+     "at": "2026-12-25T00:22:49+00:00",
+     "subject": "Round 55 time per date -u"
+    },
+    {
+     "commit": "abe04b3",
+     "at": "2026-12-25T00:25:59+00:00",
+     "subject": "S-09 round 56: v0.1.49 country (e1affe8..2569a3c), pass"
+    },
+    {
+     "commit": "d8758f8",
+     "at": "2026-12-25T00:28:33+00:00",
+     "subject": "S-09 round 57: v0.1.49 final (2569a3c..78f2f9d), pass"
+    },
+    {
+     "commit": "9dded43",
+     "at": "2026-12-25T00:36:26+00:00",
+     "subject": "S-09 round 58: #410 repairs and signed files (d358315..e7d57aa): the Medium closed, one Low"
+    },
+    {
+     "commit": "4d67ccd",
+     "at": "2026-12-25T00:38:54+00:00",
+     "subject": "S-09 round 59: #410 words (e7d57aa..0f861ee), pass"
+    },
+    {
+     "commit": "0cb1526",
+     "at": "2026-12-25T00:56:27+00:00",
+     "subject": "S-09 round 60: v0.1.50 joined (78f2f9d..b31014e), pass"
+    },
+    {
+     "commit": "551fc31",
+     "at": "2026-12-25T00:56:42+00:00",
+     "subject": "Round 60 time per date -u"
+    },
+    {
+     "commit": "2e9826c",
+     "at": "2026-12-25T02:50:28+00:00",
+     "subject": "S-09 round 61: v0.1.51 swap (e2788f4..c6d73ea), pass, one Low"
+    },
+    {
+     "commit": "cd21e08",
+     "at": "2026-12-25T04:12:14+00:00",
+     "subject": "S-09 round 62: v0.1.52 (86f3270..48dca16), pass"
+    },
+    {
+     "commit": "e012ae1",
+     "at": "2026-12-25T04:37:59+00:00",
+     "subject": "S-09 round 63: v0.1.52 final and v0.1.53 inside (a528200..f06c09c), pass, one Low"
+    },
+    {
+     "commit": "f47085d",
+     "at": "2026-12-25T04:48:09+00:00",
+     "subject": "S-09 round 64: v0.1.53 saved event (f06c09c..dba8fb7), pass"
+    },
+    {
+     "commit": "aab6215",
+     "at": "2026-12-25T04:48:23+00:00",
+     "subject": "Round 64 time per date -u"
+    },
+    {
+     "commit": "19e18bf",
+     "at": "2026-12-25T05:43:46+00:00",
+     "subject": "S-09 round 65: v0.1.53 names (dba8fb7..d36285a), pass"
+    },
+    {
+     "commit": "5ce8f86",
+     "at": "2026-12-25T06:49:10+00:00",
+     "subject": "S-09 round 66: v0.1.54 security page words (d36285a..e4ebbf1)"
+    },
+    {
+     "commit": "790d483",
+     "at": "2026-12-25T07:24:55+00:00",
+     "subject": "S-09 round 67: v0.1.54 joined (d36285a..c4db468), pass"
+    },
+    {
+     "commit": "f813b82",
+     "at": "2026-12-25T08:28:19+00:00",
+     "subject": "S-09 round 68: v0.1.55 reality list (80069a5..898d133)"
+    },
+    {
+     "commit": "3c3088e",
+     "at": "2026-12-25T09:22:09+00:00",
+     "subject": "S-09 round 69: v0.1.56 tools (e88156b..bfdc196), pass; notes on the #411 plan"
+    },
+    {
+     "commit": "73c71a8",
+     "at": "2026-12-25T10:38:36+00:00",
+     "subject": "S-09 round 70: v0.1.57 lists (9b7782c..21eb262), pass"
+    },
+    {
+     "commit": "6560615",
+     "at": "2026-12-25T10:41:30+00:00",
+     "subject": "S-09 round 70: triage the detect-redos test hit, re-sign, correct the section"
+    },
+    {
+     "commit": "a013e14",
+     "at": "2026-12-25T11:08:11+00:00",
+     "subject": "S-09 round 71: v0.1.58 tools and docs, pass; notes on #450"
+    },
+    {
+     "commit": "ce68016",
+     "at": "2026-12-25T12:02:08+00:00",
+     "subject": "S-09 round 72: v0.1.59 paste (43f8daf..36557b5), pass"
+    },
+    {
+     "commit": "997b766",
+     "at": "2026-12-25T12:40:11+00:00",
+     "subject": "S-09 round 73: v0.1.60 photo data (d7071b2..1edc0e9), pass, one Low and gaps"
+    },
+    {
+     "commit": "fcae4d2",
+     "at": "2026-12-25T12:46:35+00:00",
+     "subject": "S-09 round 74: v0.1.60 photo repairs (1edc0e9..0d007fe), pass"
+    },
+    {
+     "commit": "b3ed722",
+     "at": "2026-12-25T13:17:08+00:00",
+     "subject": "S-09 round 75: v0.1.61 photo tool (0d007fe..f14847f), pass"
+    },
+    {
+     "commit": "7763964",
+     "at": "2026-12-25T14:32:16+00:00",
+     "subject": "S-09 round 76: v0.1.62 photo edit and send (f14847f..8f10c64), pass"
+    },
+    {
+     "commit": "bb2b98e",
+     "at": "2026-12-25T14:47:34+00:00",
+     "subject": "S-09 round 77: v0.1.63 photo read (8f10c64..f460563), pass"
+    },
+    {
+     "commit": "09c057b",
+     "at": "2026-12-25T14:54:46+00:00",
+     "subject": "S-09 round 78: v0.1.64 /sent/ (f460563..56c434d), pass"
+    },
+    {
+     "commit": "3aebfcd",
+     "at": "2026-12-25T15:20:50+00:00",
+     "subject": "S-09 round 79: v0.1.65 photo said (3239307..4ab8356), pass"
+    },
+    {
+     "commit": "5231e90",
+     "at": "2026-12-25T15:27:28+00:00",
+     "subject": "S-09 round 80: v0.1.66 sent (4ab8356..1b68928), pass; notes on the HEIC plan"
+    },
+    {
+     "commit": "ec2f9de",
+     "at": "2026-12-25T15:43:41+00:00",
+     "subject": "S-09 round 81: v0.1.67 png text (1b68928..3e2cc46), pass"
+    },
+    {
+     "commit": "47adcb5",
+     "at": "2026-12-25T16:01:18+00:00",
+     "subject": "S-09 round 82: HEIC module (1b4edfa..baec1bb), pass; three fixes before connecting"
+    },
+    {
+     "commit": "10873f2",
+     "at": "2026-12-25T16:04:48+00:00",
+     "subject": "S-09 round 83: v0.1.68 Drive connected (3e2cc46..5fc3de8), pass"
+    },
+    {
+     "commit": "dc4ea16",
+     "at": "2026-12-25T16:14:29+00:00",
+     "subject": "S-09 round 84: v0.1.68 first sign-in ends on a change of account; return page repair (details after release)"
+    },
+    {
+     "commit": "7e5cd81",
+     "at": "2026-12-25T16:42:48+00:00",
+     "subject": "S-09 round 85: HEIC second reading, rounds 81 and 82 answered; good enough to connect"
+    },
+    {
+     "commit": "cc90232",
+     "at": "2026-12-25T17:07:28+00:00",
+     "subject": "S-09 round 86: HEIC connected to Send; no unchanged result called clean; may be joined"
+    },
+    {
+     "commit": "f848e36",
+     "at": "2026-12-25T17:29:21+00:00",
+     "subject": "S-09 round 87: v0.1.69 slack of hdlr, infe and iloc; /learn/problems/"
+    },
+    {
+     "commit": "dbfea20",
+     "at": "2026-12-25T17:30:40+00:00",
+     "subject": "S-09 round 84 after release: the /google/ revoke fault, now public (v0.1.68 live)"
+    },
+    {
+     "commit": "b9d370d",
+     "at": "2026-12-25T17:33:38+00:00",
+     "subject": "S-09 round 88: v0.1.69 preview note whenever it stays; nothing stops v0.1.69"
+    },
+    {
+     "commit": "ccf4dc9",
+     "at": "2026-12-25T17:40:49+00:00",
+     "subject": "S-09 round 89: designs for the file picture (463); same ciphertext reused is fine"
+    },
+    {
+     "commit": "7a8c9d3",
+     "at": "2026-12-25T17:58:57+00:00",
+     "subject": "S-09 round 90: v0.1.70 own photo decoded smaller; v0.1.71 rest.js (464)"
+    },
+    {
+     "commit": "f04448c",
+     "at": "2026-12-25T18:08:12+00:00",
+     "subject": "S-09 round 91: v0.1.72 open-box.css; round 90 Infos closed"
+    },
+    {
+     "commit": "0de4aed",
+     "at": "2026-12-25T18:10:57+00:00",
+     "subject": "S-09 round 92: HEIC as JPEG (461), switched off; may be joined off"
+    },
+    {
+     "commit": "237c36c",
+     "at": "2026-12-25T18:44:49+00:00",
+     "subject": "S-09 round 93: v0.1.73 last slack, 461 by round 92, /tools/heic-test/"
+    },
+    {
+     "commit": "4076648",
+     "at": "2026-12-25T18:48:29+00:00",
+     "subject": "S-09 round 94: v0.1.74 Make a password on to the box (415)"
+    },
+    {
+     "commit": "dce949a",
+     "at": "2026-12-25T19:07:09+00:00",
+     "subject": "S-09 round 95: v0.1.75 Markdown as a page; 2 Low (table regex quadratic, bidi on the host)"
+    },
+    {
+     "commit": "6813076",
+     "at": "2026-12-25T19:10:38+00:00",
+     "subject": "S-09 round 95 as joined: v0.1.75; the two Lows still open"
+    },
+    {
+     "commit": "9705f47",
+     "at": "2026-12-25T19:17:06+00:00",
+     "subject": "S-09 round 96: v0.1.75 final, round 95 Lows and Infos closed"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Security",
+   "commits": 46,
+   "log": [
+    {
+     "commit": "8d49909",
+     "at": "2026-12-25T00:02:50+00:00",
+     "subject": "semgrep now: S-09 round 54"
+    },
+    {
+     "commit": "2959f01",
+     "at": "2026-12-25T00:22:59+00:00",
+     "subject": "semgrep now: S-09 round 55"
+    },
+    {
+     "commit": "4a31d17",
+     "at": "2026-12-25T00:26:05+00:00",
+     "subject": "semgrep now: S-09 round 56"
+    },
+    {
+     "commit": "d558519",
+     "at": "2026-12-25T00:28:39+00:00",
+     "subject": "semgrep now: S-09 round 57"
+    },
+    {
+     "commit": "b965299",
+     "at": "2026-12-25T00:36:32+00:00",
+     "subject": "semgrep now: S-09 round 58"
+    },
+    {
+     "commit": "77c86f8",
+     "at": "2026-12-25T00:39:00+00:00",
+     "subject": "semgrep now: S-09 round 59"
+    },
+    {
+     "commit": "777f1f4",
+     "at": "2026-12-25T00:56:53+00:00",
+     "subject": "semgrep now: S-09 round 60"
+    },
+    {
+     "commit": "fb443ab",
+     "at": "2026-12-25T02:50:35+00:00",
+     "subject": "semgrep now: S-09 round 61"
+    },
+    {
+     "commit": "09ceb35",
+     "at": "2026-12-25T04:12:21+00:00",
+     "subject": "semgrep now: S-09 round 62"
+    },
+    {
+     "commit": "7ee3f3c",
+     "at": "2026-12-25T04:38:05+00:00",
+     "subject": "semgrep now: S-09 round 63"
+    },
+    {
+     "commit": "44f4541",
+     "at": "2026-12-25T04:48:35+00:00",
+     "subject": "semgrep now: S-09 round 64"
+    },
+    {
+     "commit": "ea94044",
+     "at": "2026-12-25T05:43:53+00:00",
+     "subject": "semgrep now: S-09 round 65"
+    },
+    {
+     "commit": "74df274",
+     "at": "2026-12-25T06:49:17+00:00",
+     "subject": "semgrep now: S-09 round 66"
+    },
+    {
+     "commit": "830e12b",
+     "at": "2026-12-25T07:25:03+00:00",
+     "subject": "semgrep now: S-09 round 67"
+    },
+    {
+     "commit": "30b624b",
+     "at": "2026-12-25T08:28:25+00:00",
+     "subject": "semgrep now: S-09 round 68"
+    },
+    {
+     "commit": "65dcd59",
+     "at": "2026-12-25T09:22:16+00:00",
+     "subject": "semgrep now: S-09 round 69"
+    },
+    {
+     "commit": "d57a8d0",
+     "at": "2026-12-25T10:38:43+00:00",
+     "subject": "semgrep now: S-09 round 70"
+    },
+    {
+     "commit": "b6ed7ac",
+     "at": "2026-12-25T10:41:46+00:00",
+     "subject": "semgrep now: round 70 correction"
+    },
+    {
+     "commit": "6cb4ccc",
+     "at": "2026-12-25T11:08:17+00:00",
+     "subject": "semgrep now: S-09 round 71"
+    },
+    {
+     "commit": "82bb4f1",
+     "at": "2026-12-25T12:02:15+00:00",
+     "subject": "semgrep now: S-09 round 72"
+    },
+    {
+     "commit": "56b7e1c",
+     "at": "2026-12-25T12:40:17+00:00",
+     "subject": "semgrep now: S-09 round 73"
+    },
+    {
+     "commit": "f8b4d1f",
+     "at": "2026-12-25T12:46:42+00:00",
+     "subject": "semgrep now: S-09 round 74"
+    },
+    {
+     "commit": "9c8d1c7",
+     "at": "2026-12-25T13:17:15+00:00",
+     "subject": "semgrep now: S-09 round 75"
+    },
+    {
+     "commit": "74552ea",
+     "at": "2026-12-25T14:32:23+00:00",
+     "subject": "semgrep now: S-09 round 76"
+    },
+    {
+     "commit": "1847f8c",
+     "at": "2026-12-25T14:47:41+00:00",
+     "subject": "semgrep now: S-09 round 77"
+    },
+    {
+     "commit": "692a1d0",
+     "at": "2026-12-25T14:54:52+00:00",
+     "subject": "semgrep now: S-09 round 78"
+    },
+    {
+     "commit": "1c4bc44",
+     "at": "2026-12-25T15:20:57+00:00",
+     "subject": "semgrep now: S-09 round 79"
+    },
+    {
+     "commit": "b2592cb",
+     "at": "2026-12-25T15:27:34+00:00",
+     "subject": "semgrep now: S-09 round 80"
+    },
+    {
+     "commit": "7eccf1e",
+     "at": "2026-12-25T15:39:56+00:00",
+     "subject": "semgrep now: HEIC aux XMP terms"
+    },
+    {
+     "commit": "0075bb9",
+     "at": "2026-12-25T15:43:47+00:00",
+     "subject": "semgrep now: S-09 round 81"
+    },
+    {
+     "commit": "333c9e2",
+     "at": "2026-12-25T16:01:24+00:00",
+     "subject": "semgrep now: S-09 round 82"
+    },
+    {
+     "commit": "4822505",
+     "at": "2026-12-25T16:04:54+00:00",
+     "subject": "semgrep now: S-09 round 83"
+    },
+    {
+     "commit": "7f65867",
+     "at": "2026-12-25T16:14:50+00:00",
+     "subject": "now: compaction recorded; S-09 round 84"
+    },
+    {
+     "commit": "329e5c2",
+     "at": "2026-12-25T16:43:03+00:00",
+     "subject": "now: S-09 round 85"
+    },
+    {
+     "commit": "9fe72c1",
+     "at": "2026-12-25T17:07:39+00:00",
+     "subject": "now: S-09 round 86"
+    },
+    {
+     "commit": "556124b",
+     "at": "2026-12-25T17:29:33+00:00",
+     "subject": "now: S-09 round 87"
+    },
+    {
+     "commit": "688f961",
+     "at": "2026-12-25T17:30:54+00:00",
+     "subject": "now: round 84 fault published after release"
+    },
+    {
+     "commit": "8ddab29",
+     "at": "2026-12-25T17:33:52+00:00",
+     "subject": "now: S-09 round 88"
+    },
+    {
+     "commit": "b290903",
+     "at": "2026-12-25T17:41:05+00:00",
+     "subject": "now: S-09 round 89"
+    },
+    {
+     "commit": "23c1cce",
+     "at": "2026-12-25T17:59:14+00:00",
+     "subject": "now: S-09 round 90"
+    },
+    {
+     "commit": "9b9526a",
+     "at": "2026-12-25T18:11:41+00:00",
+     "subject": "now: S-09 rounds 91 and 92; advice on 467"
+    },
+    {
+     "commit": "9e464cf",
+     "at": "2026-12-25T18:45:13+00:00",
+     "subject": "now: S-09 round 93"
+    },
+    {
+     "commit": "775729c",
+     "at": "2026-12-25T18:48:45+00:00",
+     "subject": "now: S-09 round 94"
+    },
+    {
+     "commit": "4c4c5e0",
+     "at": "2026-12-25T19:07:21+00:00",
+     "subject": "now: S-09 round 95"
+    },
+    {
+     "commit": "cb4d292",
+     "at": "2026-12-25T19:10:54+00:00",
+     "subject": "now: S-09 round 95 as joined"
+    },
+    {
+     "commit": "114bf92",
+     "at": "2026-12-25T19:17:23+00:00",
+     "subject": "now: S-09 round 96"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "commits": 41,
+   "log": [
+    {
+     "commit": "60b2d07",
+     "at": "2026-12-25T00:19:25+00:00",
+     "subject": "cl-1.send.dev: #410 signed files handed in (52a19fe4)"
+    },
+    {
+     "commit": "1fdca73",
+     "at": "2026-12-25T00:33:37+00:00",
+     "subject": "cl-1.send.dev: #410 repair and round 54 handed in"
+    },
+    {
+     "commit": "8c61a7c",
+     "at": "2026-12-25T00:36:04+00:00",
+     "subject": "cl-1.send.dev: #410 merged dev, ready for security (0f861eef)"
+    },
+    {
+     "commit": "c763814",
+     "at": "2026-12-25T00:40:37+00:00",
+     "subject": "cl-1.send.dev: #410 round 58 and send-49-photo merged"
+    },
+    {
+     "commit": "31a6a12",
+     "at": "2026-12-25T00:51:08+00:00",
+     "subject": "cl-1.send.dev: #410 CI green (e0ee724f)"
+    },
+    {
+     "commit": "674ff4f",
+     "at": "2026-12-25T01:04:36+00:00",
+     "subject": "cl-1.send.dev: send-50-button merged into #410"
+    },
+    {
+     "commit": "c220883",
+     "at": "2026-12-25T01:09:02+00:00",
+     "subject": "cl-1.send.dev: v0.1.51 item 1, #418 planned"
+    },
+    {
+     "commit": "f4f310e",
+     "at": "2026-12-25T01:09:38+00:00",
+     "subject": "cl-1.send.dev: #418 brief noted"
+    },
+    {
+     "commit": "48a7292",
+     "at": "2026-12-25T01:17:23+00:00",
+     "subject": "cl-1.send.dev: #418 built (7cb6a378)"
+    },
+    {
+     "commit": "c12066b",
+     "at": "2026-12-25T01:57:45+00:00",
+     "subject": "cl-1.send.dev: v0.1.50 live; send-51-keys merged dev"
+    },
+    {
+     "commit": "fdcb0e7",
+     "at": "2026-12-25T02:02:15+00:00",
+     "subject": "cl-1.send.dev: home title over a swap"
+    },
+    {
+     "commit": "80baad2",
+     "at": "2026-12-25T03:05:07+00:00",
+     "subject": "send.dev: compaction noted; v0.1.52 change of order, send-51-swap merged"
+    },
+    {
+     "commit": "a91b3c7",
+     "at": "2026-12-25T03:40:37+00:00",
+     "subject": "send.dev: v0.1.52 items done on send-51-keys"
+    },
+    {
+     "commit": "1249a50",
+     "at": "2026-12-25T04:06:35+00:00",
+     "subject": "send.dev: round 61 Low done"
+    },
+    {
+     "commit": "e194fb9",
+     "at": "2026-12-25T04:26:07+00:00",
+     "subject": "send.dev: v0.1.53 started; #348 swoosh plan (not built)"
+    },
+    {
+     "commit": "5460bac",
+     "at": "2026-12-25T05:39:59+00:00",
+     "subject": "send.dev: #437 done on send-53-name"
+    },
+    {
+     "commit": "91c3485",
+     "at": "2026-12-25T07:19:50+00:00",
+     "subject": "send.dev: v0.1.54 pushed"
+    },
+    {
+     "commit": "bc2e683",
+     "at": "2026-12-25T09:05:55+00:00",
+     "subject": "send.dev: 411 plan (not built); 415 slice and uuid pushed"
+    },
+    {
+     "commit": "f25fba0",
+     "at": "2026-12-25T09:19:12+00:00",
+     "subject": "send.dev: v0.1.56 joined; 411 plan on the issue"
+    },
+    {
+     "commit": "224a4ca",
+     "at": "2026-12-25T09:24:47+00:00",
+     "subject": "send.dev: 411 plan, second version after security round 69"
+    },
+    {
+     "commit": "7593950",
+     "at": "2026-12-25T11:00:24+00:00",
+     "subject": "send.dev: v0.1.58 pushed"
+    },
+    {
+     "commit": "df694cf",
+     "at": "2026-12-25T11:52:21+00:00",
+     "subject": "send.dev: 450 pushed"
+    },
+    {
+     "commit": "9319e49",
+     "at": "2026-12-25T12:28:15+00:00",
+     "subject": "send.dev: 450 after security round 71"
+    },
+    {
+     "commit": "0853be9",
+     "at": "2026-12-25T12:49:54+00:00",
+     "subject": "send.dev: 450 ready to join"
+    },
+    {
+     "commit": "fd4a9cd",
+     "at": "2026-12-25T13:08:42+00:00",
+     "subject": "send.dev: 451 first slice pushed"
+    },
+    {
+     "commit": "706335a",
+     "at": "2026-12-25T13:25:45+00:00",
+     "subject": "send.dev: 450 tests brought over"
+    },
+    {
+     "commit": "a8cd780",
+     "at": "2026-12-25T14:22:01+00:00",
+     "subject": "send.dev: 451 second slice pushed"
+    },
+    {
+     "commit": "5e2103e",
+     "at": "2026-12-25T14:25:49+00:00",
+     "subject": "send.dev: v0.1.62 joined; free"
+    },
+    {
+     "commit": "090d5cd",
+     "at": "2026-12-25T14:46:26+00:00",
+     "subject": "send.dev: v0.1.63 pushed (#450 receiving side); HEIC plan on 450"
+    },
+    {
+     "commit": "a5426cd",
+     "at": "2026-12-25T15:10:17+00:00",
+     "subject": "send.dev: v0.1.63 green and reported; free"
+    },
+    {
+     "commit": "09c817a",
+     "at": "2026-12-25T15:34:07+00:00",
+     "subject": "send.dev: #450 receiving side rebased on send-64-join, PNG XMP place; reported"
+    },
+    {
+     "commit": "87ce0b6",
+     "at": "2026-12-25T15:57:52+00:00",
+     "subject": "send.dev: send-66-heic, packed PNG text and the HEIC module with tests; reported"
+    },
+    {
+     "commit": "1c2b7ed",
+     "at": "2026-12-25T16:23:00+00:00",
+     "subject": "send.dev: unpack in 8 KB pieces, aux XMP keep-list (empty); reported"
+    },
+    {
+     "commit": "5ecebc7",
+     "at": "2026-12-25T16:35:26+00:00",
+     "subject": "send.dev: HEIC round 82 repairs; reported"
+    },
+    {
+     "commit": "9fab6ab",
+     "at": "2026-12-25T17:04:18+00:00",
+     "subject": "send.dev: send-69-heic (v0.1.69) and its connection branch; reported"
+    },
+    {
+     "commit": "9cc93b3",
+     "at": "2026-12-25T17:26:32+00:00",
+     "subject": "send.dev: HEIC round 85 repairs and v0.1.69 on send-69-heic-connect; reported"
+    },
+    {
+     "commit": "152d361",
+     "at": "2026-12-25T17:57:46+00:00",
+     "subject": "send.dev: preview sentence (round 86); 461 built and switched off; reported"
+    },
+    {
+     "commit": "5f747c7",
+     "at": "2026-12-25T18:16:55+00:00",
+     "subject": "send.dev: round 87 on send-70-heic-jpeg; reported"
+    },
+    {
+     "commit": "973a2d3",
+     "at": "2026-12-25T18:39:21+00:00",
+     "subject": "send.dev: v0.1.73 with /tools/heic-test/; reported; next 467"
+    },
+    {
+     "commit": "f861d20",
+     "at": "2026-12-25T18:58:36+00:00",
+     "subject": "send.dev: v0.1.74 Markdown as a page; reported"
+    },
+    {
+     "commit": "167a9cf",
+     "at": "2026-12-25T19:15:19+00:00",
+     "subject": "send.dev: v0.1.75 Markdown on send-74-join; reported"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commits": 28,
+   "log": [
+    {
+     "commit": "906c492c",
+     "at": "2026-12-25T00:09:45+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 252, 00:09Z"
+    },
+    {
+     "commit": "a7393de8",
+     "at": "2026-12-25T01:09:53+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 253, 01:09Z"
+    },
+    {
+     "commit": "27a7ed0b",
+     "at": "2026-12-25T02:09:51+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 254, 02:09Z"
+    },
+    {
+     "commit": "064bc06d",
+     "at": "2026-12-25T03:09:50+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 255, 03:09Z"
+    },
+    {
+     "commit": "d4ef83b7",
+     "at": "2026-12-25T03:10:03+00:00",
+     "subject": "messages: router 03:10"
+    },
+    {
+     "commit": "16f94e45",
+     "at": "2026-12-25T03:11:02+00:00",
+     "subject": "b.maestro: compaction of 25 Dec recorded"
+    },
+    {
+     "commit": "a9858f28",
+     "at": "2026-12-25T04:09:44+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 256, 04:09Z"
+    },
+    {
+     "commit": "48c5a37e",
+     "at": "2026-12-25T05:09:55+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 257, 05:09Z"
+    },
+    {
+     "commit": "9eab6943",
+     "at": "2026-12-25T06:09:48+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 258, 06:09Z"
+    },
+    {
+     "commit": "3dcb0957",
+     "at": "2026-12-25T07:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 259, 07:09Z"
+    },
+    {
+     "commit": "44d7685e",
+     "at": "2026-12-25T08:09:51+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 260, 08:09Z"
+    },
+    {
+     "commit": "0cf5b712",
+     "at": "2026-12-25T09:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 261, 09:09Z"
+    },
+    {
+     "commit": "8006da6c",
+     "at": "2026-12-25T09:10:02+00:00",
+     "subject": "messages: router 09:10"
+    },
+    {
+     "commit": "88251c81",
+     "at": "2026-12-25T09:27:47+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "e3d0dc4c",
+     "at": "2026-12-25T10:09:54+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 262, 10:09Z"
+    },
+    {
+     "commit": "8355bb30",
+     "at": "2026-12-25T11:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 263, 11:09Z"
+    },
+    {
+     "commit": "45cfc5cf",
+     "at": "2026-12-25T11:38:25+00:00",
+     "subject": "observatory: daily delta run, 5 file(s)"
+    },
+    {
+     "commit": "73dc1bd4",
+     "at": "2026-12-25T12:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 264, 12:09Z"
+    },
+    {
+     "commit": "3ccf49ae",
+     "at": "2026-12-25T13:09:57+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 265, 13:09Z"
+    },
+    {
+     "commit": "28ccbd39",
+     "at": "2026-12-25T13:10:07+00:00",
+     "subject": "messages: router 13:10"
+    },
+    {
+     "commit": "bc177ded",
+     "at": "2026-12-25T14:09:58+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 266, 14:09Z"
+    },
+    {
+     "commit": "b182ddc3",
+     "at": "2026-12-25T15:09:46+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 267, 15:09Z"
+    },
+    {
+     "commit": "4d9c8185",
+     "at": "2026-12-25T16:09:50+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 268, 16:09Z"
+    },
+    {
+     "commit": "b78e37c8",
+     "at": "2026-12-25T16:49:07+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "5733954f",
+     "at": "2026-12-25T17:09:47+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 269, 17:09Z"
+    },
+    {
+     "commit": "8b600714",
+     "at": "2026-12-25T17:09:56+00:00",
+     "subject": "messages: router 17:10"
+    },
+    {
+     "commit": "b8584892",
+     "at": "2026-12-25T18:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 270, 18:09Z"
+    },
+    {
+     "commit": "2aabbd6d",
+     "at": "2026-12-25T19:09:45+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 271, 19:09Z"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM-ChatGPT",
+   "commits": 11,
+   "log": [
+    {
+     "commit": "cab0c43",
+     "at": "2026-12-25T00:35:48+00:00",
+     "subject": "t-0004 | Show the expired review and exercise reopening on a synthetic viewer copy"
+    },
+    {
+     "commit": "9ea232a",
+     "at": "2026-12-25T02:34:29+00:00",
+     "subject": "t-0004 | Keep unchanged titles editable without masking stale evidence in the viewer trial"
+    },
+    {
+     "commit": "48eccec",
+     "at": "2026-12-25T04:32:24+00:00",
+     "subject": "t-0004 | Explain spacing changes in title previews and check the Chromium textbox description"
+    },
+    {
+     "commit": "566086f",
+     "at": "2026-12-25T06:35:46+00:00",
+     "subject": "t-0004 | Keep rejected title reviews blocked across row and view changes until a fresh read"
+    },
+    {
+     "commit": "b196739",
+     "at": "2026-12-25T07:25:17+00:00",
+     "subject": "cl-2.crm.chatgpt: reading once a day"
+    },
+    {
+     "commit": "5161066",
+     "at": "2026-12-25T08:32:24+00:00",
+     "subject": "t-0004 | Replay title reviews with PR 19 and check Ask clearance on disposable ViV builds"
+    },
+    {
+     "commit": "7f489d0",
+     "at": "2026-12-25T10:31:40+00:00",
+     "subject": "t-0004 | Keep the Ask question visible during rotation and delayed status changes on copies"
+    },
+    {
+     "commit": "91711af",
+     "at": "2026-12-25T12:39:55+00:00",
+     "subject": "t-0004 | Download and recheck an exact title draft in the synthetic practice viewer"
+    },
+    {
+     "commit": "bb8a5cd",
+     "at": "2026-12-25T14:39:06+00:00",
+     "subject": "t-0004 | Keep the practice title comparison and keyboard focus clear of the sticky menu"
+    },
+    {
+     "commit": "bf7cca1",
+     "at": "2026-12-25T16:30:54+00:00",
+     "subject": "t-0004 | Keep focused practice controls visible after rotation with enlarged text"
+    },
+    {
+     "commit": "34d9c16",
+     "at": "2026-12-25T18:36:33+00:00",
+     "subject": "t-0004 | Compare a downloaded title draft in the reopened offline practice viewer"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Security",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "9bc2f06",
+     "at": "2026-12-25T07:09:40+00:00",
+     "subject": "Security: post-check News__Data 084e24f (25 Dec 07:03 release, 1,564 contracts)"
+    },
+    {
+     "commit": "4344c54",
+     "at": "2026-12-25T09:50:32+00:00",
+     "subject": "Security: 25 Dec 09:47Z wake review (no new finding; no HOLD)"
+    },
+    {
+     "commit": "efcd239",
+     "at": "2026-12-25T09:52:23+00:00",
+     "subject": "Security: pass Newsroom 68d0b9d (data feed to 084e24f) before push"
+    },
+    {
+     "commit": "48887ee",
+     "at": "2026-12-25T09:54:03+00:00",
+     "subject": "Security: post-check Newsroom 68d0b9d live"
+    },
+    {
+     "commit": "fb0589f",
+     "at": "2026-12-25T10:54:18+00:00",
+     "subject": "Security: post-check Observability 07489c6 (day file for 24 December)"
+    },
+    {
+     "commit": "1e48403",
+     "at": "2026-12-25T18:08:59+00:00",
+     "subject": "Security: post-check News__Data a1afffb (25 Dec 18:03 release, same 1,564 ids)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Acemusic",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "4996636",
+     "at": "2026-12-25T14:29:52+00:00",
+     "subject": "cl-8.acemusic: Asa Branca public-domain research"
+    },
+    {
+     "commit": "af5ab7b",
+     "at": "2026-12-25T15:20:24+00:00",
+     "subject": "cl-8.acemusic: Asa Branca, folk version heard and drafted"
+    },
+    {
+     "commit": "158d54c",
+     "at": "2026-12-25T15:21:33+00:00",
+     "subject": "cl-8.acemusic: Asa Branca on hold, counsel's conditions"
+    },
+    {
+     "commit": "291e4b1",
+     "at": "2026-12-25T15:28:39+00:00",
+     "subject": "cl-8.acemusic: Asa Branca, Salles article read; still on hold"
+    },
+    {
+     "commit": "6ccba21",
+     "at": "2026-12-25T15:36:13+00:00",
+     "subject": "cl-8.acemusic: folk toada private test logged"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "9d7eedf",
+     "at": "2026-12-25T00:21:48+00:00",
+     "subject": "cl-1.observability: scheduled drains 00:21Z"
+    },
+    {
+     "commit": "01954e0",
+     "at": "2026-12-25T04:23:08+00:00",
+     "subject": "cl-1.observability: scheduled drains 04:21Z, country check"
+    },
+    {
+     "commit": "fcfbb02",
+     "at": "2026-12-25T08:23:14+00:00",
+     "subject": "cl-1.observability: scheduled drains 08:21Z, daily report"
+    },
+    {
+     "commit": "79b4744",
+     "at": "2026-12-25T12:24:16+00:00",
+     "subject": "cl-1.observability: scheduled drains 12:22Z"
+    },
+    {
+     "commit": "2fdc10a",
+     "at": "2026-12-25T16:22:25+00:00",
+     "subject": "cl-1.observability: scheduled drains 16:21Z"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__PA",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "d2bb6ed",
+     "at": "2026-12-25T00:09:58+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor default choice question"
+    },
+    {
+     "commit": "f50cba3",
+     "at": "2026-12-25T03:10:03+00:00",
+     "subject": "cl-2.pa (gen 1): send.conductor page ask is now two chat-password pages"
+    },
+    {
+     "commit": "0fc26de",
+     "at": "2026-12-25T04:09:57+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor phone testers question"
+    },
+    {
+     "commit": "5b792b7",
+     "at": "2026-12-25T06:10:01+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor redrawn carousels ask"
+    },
+    {
+     "commit": "106c882",
+     "at": "2026-12-25T10:10:06+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor v0.1.51 go-live ask"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Decisions",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "4169468",
+     "at": "2026-12-25T07:06:34+00:00",
+     "subject": "Log cl-6.data 25 Dec 07:03 wake report"
+    },
+    {
+     "commit": "a2854b1",
+     "at": "2026-12-25T07:09:23+00:00",
+     "subject": "Log cl-6.data release 084e24f"
+    },
+    {
+     "commit": "d8a5907",
+     "at": "2026-12-25T18:06:28+00:00",
+     "subject": "Log cl-6.data 25 Dec 18:03 wake report"
+    },
+    {
+     "commit": "79e962d",
+     "at": "2026-12-25T18:08:40+00:00",
+     "subject": "Log cl-6.data release a1afffb"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Maestro",
+   "commits": 3,
+   "log": [
+    {
+     "commit": "aec2cde",
+     "at": "2026-12-25T00:36:33+00:00",
+     "subject": "now.md: heartbeat 25 Dec 00:36Z"
+    },
+    {
+     "commit": "e33b1d3",
+     "at": "2026-12-25T08:36:28+00:00",
+     "subject": "now.md: heartbeat 25 Dec 08:36Z"
+    },
+    {
+     "commit": "3c02ef6",
+     "at": "2026-12-25T12:36:35+00:00",
+     "subject": "now.md: heartbeat 25 Dec 12:36Z"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "7013cdc",
+     "at": "2026-12-25T07:09:33+00:00",
+     "subject": "cl-6.data 25 Dec 07:03 wake: the 9 allowed sources ran, 0 failed; released News__Data 084e24f. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    },
+    {
+     "commit": "6486910",
+     "at": "2026-12-25T18:08:41+00:00",
+     "subject": "cl-6.data 25 Dec 18:03 wake: the 9 allowed sources ran, 0 failed; released News__Data a1afffb. Blocked on Dinis or abp: KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Data",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "084e24f",
+     "at": "2026-12-25T07:06:24+00:00",
+     "subject": "Data: 25 Dec 07:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC's file of 20 Dec unchanged; 1,564 contracts (30 published 25 Sep left the 90-day window). Events Lagos 46, Tavira 13 (5 ended 24 Dec); status files regenerated"
+    },
+    {
+     "commit": "a1afffb",
+     "at": "2026-12-25T18:06:19+00:00",
+     "subject": "Data: 25 Dec 18:03 wake. run.mjs with no list ran the 9 allowed sources, 0 failed. base-gov-pt: IMPIC's file of 20 Dec unchanged; 1,564 contracts, same ids. Events Lagos 46, Tavira 13; status files regenerated"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "a33f9cc",
+     "at": "2026-12-25T00:58:36+00:00",
+     "subject": "now: 00:59Z wake, no change"
+    },
+    {
+     "commit": "4be5773",
+     "at": "2026-12-25T12:58:51+00:00",
+     "subject": "now: 12:59Z wake, no change"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "a93f9e4",
+     "at": "2026-12-25T07:23:55+00:00",
+     "subject": "cl-2.crm.chatgpt: 25 Dec 07:23 wake"
+    },
+    {
+     "commit": "bb0c236",
+     "at": "2026-12-25T07:25:17+00:00",
+     "subject": "cl-2.crm.chatgpt: one wake a day, hand-over block current"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Template__Observability",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "29ee48a",
+     "at": "2026-12-25T00:20:37+00:00",
+     "subject": "send.sgit.ai and newsroom.sgit.ai: country on (Dinis Cruz, 25 Dec 2026: \"Yes turn country on\")"
+    },
+    {
+     "commit": "e1b1656",
+     "at": "2026-12-25T00:27:25+00:00",
+     "subject": "Report: countries with few views folded into 'other' per site (country_min); send.sgit.ai 5"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Observability",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "07489c6",
+     "at": "2026-12-25T10:53:50+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: daily views file for 2026-12-24 (v2, zero readers)"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__News__Newsroom",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "68d0b9d",
+     "at": "2026-12-25T09:51:26+00:00",
+     "subject": "Data feed: repin to 084e24f (cl-6.data's v0.1.259)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWeb-Site/Site__Delivery__F-0045__Classical-Mashups",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "321d12d",
+     "at": "2026-12-25T15:36:16+00:00",
+     "subject": "melody-match: add F major"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Counsel",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "56fa891",
+     "at": "2026-12-25T15:21:12+00:00",
+     "subject": "cl-8.counsel: opinion on Asa Branca folk tune (hold for pre-1947 evidence)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "30a0f58",
+     "at": "2026-12-25T04:48:51+00:00",
+     "subject": "cl-4.maestro: now.md, compaction recorded 25 Dec"
+    }
+   ]
+  }
+ ],
+ "total_commits": 530
+}
