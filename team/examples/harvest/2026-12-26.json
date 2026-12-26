@@ -1,0 +1,4162 @@
+{
+ "day": "2026-12-26",
+ "how": "git clone --bare --shallow-since of each repository pushed that day; unique commits on any branch between 00:00Z and 23:59Z by committer date",
+ "repos": [
+  {
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "commits": 155,
+   "log": [
+    {
+     "commit": "10ed53e",
+     "at": "2026-12-26T00:04:30+00:00",
+     "subject": "cl-1.send: v0.2.1 is green and waits for Dinis"
+    },
+    {
+     "commit": "46252aa",
+     "at": "2026-12-26T00:18:46+00:00",
+     "subject": "cl-4.services: now.md, 00:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "d5f4a3b",
+     "at": "2026-12-26T00:46:40+00:00",
+     "subject": "cl-1.send: the wake of 00:42Z"
+    },
+    {
+     "commit": "eacd344",
+     "at": "2026-12-26T00:52:50+00:00",
+     "subject": "cl-1.send: v0.2.2 is green and waits for Dinis"
+    },
+    {
+     "commit": "41029ee",
+     "at": "2026-12-26T01:18:58+00:00",
+     "subject": "cl-4.services: now.md, 01:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "13c932b",
+     "at": "2026-12-26T01:21:16+00:00",
+     "subject": "cl-2.send.conductor: the 01:09 wake, a visit to the live v0.2.0 (#291)"
+    },
+    {
+     "commit": "94ae3b1",
+     "at": "2026-12-26T02:18:50+00:00",
+     "subject": "cl-4.services: now.md, 02:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "68289f2",
+     "at": "2026-12-26T02:46:17+00:00",
+     "subject": "cl-1.send: the wake of 02:42Z"
+    },
+    {
+     "commit": "340631f",
+     "at": "2026-12-26T02:53:02+00:00",
+     "subject": "cl-1.send: v0.2.3 is green and waits for Dinis"
+    },
+    {
+     "commit": "456aa58",
+     "at": "2026-12-26T03:10:22+00:00",
+     "subject": "cl-2.send.conductor: the 03:09 wake, nothing open"
+    },
+    {
+     "commit": "49d8e95",
+     "at": "2026-12-26T03:18:48+00:00",
+     "subject": "cl-4.services: now.md, 03:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "93a126b",
+     "at": "2026-12-26T04:18:48+00:00",
+     "subject": "cl-4.services: now.md, 04:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "c187ed4",
+     "at": "2026-12-26T04:43:57+00:00",
+     "subject": "cl-1.send: the wake of 04:42Z"
+    },
+    {
+     "commit": "5a7d269",
+     "at": "2026-12-26T04:47:56+00:00",
+     "subject": "cl-1.send: the plan for the Video Recorder is with security"
+    },
+    {
+     "commit": "5debf46",
+     "at": "2026-12-26T04:49:49+00:00",
+     "subject": "cl-1.send: the Video Recorder asks for an address"
+    },
+    {
+     "commit": "adbda67",
+     "at": "2026-12-26T05:02:12+00:00",
+     "subject": "cl-1.send: the copy of the Video Recorder is with security"
+    },
+    {
+     "commit": "e4fc73a",
+     "at": "2026-12-26T05:06:32+00:00",
+     "subject": "cl-1.send: seven changes for the Video Recorder"
+    },
+    {
+     "commit": "10ab765",
+     "at": "2026-12-26T05:18:55+00:00",
+     "subject": "cl-4.services: now.md, 05:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "f4d5ca6",
+     "at": "2026-12-26T05:22:30+00:00",
+     "subject": "cl-2.send.conductor: the page for the REST API (#289) is handed in"
+    },
+    {
+     "commit": "997f441",
+     "at": "2026-12-26T05:34:24+00:00",
+     "subject": "cl-1.send: the Video Recorder runs on a test machine"
+    },
+    {
+     "commit": "9850b32",
+     "at": "2026-12-26T05:40:28+00:00",
+     "subject": "cl-1.send: the Video Recorder passes security and waits for an address"
+    },
+    {
+     "commit": "407c871",
+     "at": "2026-12-26T05:56:54+00:00",
+     "subject": "cl-1.send: v0.2.4 is being checked"
+    },
+    {
+     "commit": "b9e9a17",
+     "at": "2026-12-26T06:02:43+00:00",
+     "subject": "cl-1.send: v0.2.4 is green and waits for Dinis"
+    },
+    {
+     "commit": "b32096f",
+     "at": "2026-12-26T06:18:50+00:00",
+     "subject": "cl-4.services: now.md, 06:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "a67369d",
+     "at": "2026-12-26T06:29:04+00:00",
+     "subject": "cl-1.send: the Video Recorder fits a phone"
+    },
+    {
+     "commit": "8911edb",
+     "at": "2026-12-26T06:42:58+00:00",
+     "subject": "cl-1.send: the wake of 06:42Z"
+    },
+    {
+     "commit": "46e748c",
+     "at": "2026-12-26T07:14:35+00:00",
+     "subject": "cl-2.send.conductor: the three points of security for the REST programs (#289) are handed in"
+    },
+    {
+     "commit": "ecdcada",
+     "at": "2026-12-26T07:18:58+00:00",
+     "subject": "cl-4.services: now.md, 07:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "441fb86",
+     "at": "2026-12-26T08:18:56+00:00",
+     "subject": "cl-4.services: now.md, 08:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "7205aeb",
+     "at": "2026-12-26T08:25:12+00:00",
+     "subject": "cl-1.send: v0.2.5 is being checked, and a question about counting"
+    },
+    {
+     "commit": "b815e04",
+     "at": "2026-12-26T08:31:05+00:00",
+     "subject": "cl-1.send: v0.2.5 is green and waits for Dinis"
+    },
+    {
+     "commit": "cc62afa",
+     "at": "2026-12-26T08:42:47+00:00",
+     "subject": "cl-1.send: the wake of 08:42Z"
+    },
+    {
+     "commit": "b536284",
+     "at": "2026-12-26T08:50:22+00:00",
+     "subject": "cl-1.send: Save after Stop in the Video Recorder"
+    },
+    {
+     "commit": "77efed4",
+     "at": "2026-12-26T09:18:47+00:00",
+     "subject": "cl-4.services: now.md, 09:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "e3c8403",
+     "at": "2026-12-26T09:26:01+00:00",
+     "subject": "cl-2.send.conductor: the loud skip for all test suites (#289) is handed in"
+    },
+    {
+     "commit": "54a879f",
+     "at": "2026-12-26T10:19:00+00:00",
+     "subject": "cl-4.services: now.md, 10:19 UTC 26 Dec wake"
+    },
+    {
+     "commit": "b8406f9",
+     "at": "2026-12-26T10:45:09+00:00",
+     "subject": "cl-1.send: the wake of 10:42Z"
+    },
+    {
+     "commit": "922d452",
+     "at": "2026-12-26T10:53:37+00:00",
+     "subject": "cl-1.send: v0.2.5 is released, and what Dinis asked for next"
+    },
+    {
+     "commit": "786962a",
+     "at": "2026-12-26T10:58:54+00:00",
+     "subject": "cl-1.send: the plan of the user area is with security, and one question for Dinis"
+    },
+    {
+     "commit": "24f0ef8",
+     "at": "2026-12-26T11:03:23+00:00",
+     "subject": "cl-1.send: v0.2.5 is live and looked at"
+    },
+    {
+     "commit": "9e40926",
+     "at": "2026-12-26T11:04:20+00:00",
+     "subject": "cl-1.send: security answered on the plan of the user area"
+    },
+    {
+     "commit": "9157af2",
+     "at": "2026-12-26T11:07:31+00:00",
+     "subject": "cl-1.send: 483 is passed by security"
+    },
+    {
+     "commit": "c410eb2",
+     "at": "2026-12-26T11:09:07+00:00",
+     "subject": "cl-1.send: security says yes to the plan of 486"
+    },
+    {
+     "commit": "4e0d88d",
+     "at": "2026-12-26T11:18:57+00:00",
+     "subject": "cl-4.services: now.md, 11:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "19485ca",
+     "at": "2026-12-26T11:30:35+00:00",
+     "subject": "cl-1.send: v0.2.6 in the making, and the first designs are in"
+    },
+    {
+     "commit": "1ede2c3",
+     "at": "2026-12-26T11:40:36+00:00",
+     "subject": "cl-2.send.conductor: the media centre (#501) is handed in"
+    },
+    {
+     "commit": "6faaeeb",
+     "at": "2026-12-26T11:46:19+00:00",
+     "subject": "cl-1.send: v0.2.6 to v0.2.8 in the making"
+    },
+    {
+     "commit": "247614e",
+     "at": "2026-12-26T11:57:37+00:00",
+     "subject": "cl-1.send: two decisions by Dinis, and the user area as an application with no back end"
+    },
+    {
+     "commit": "cc37a19",
+     "at": "2026-12-26T12:03:00+00:00",
+     "subject": "cl-1.send: a debrief about GitHub issues, and the journalist"
+    },
+    {
+     "commit": "3903258",
+     "at": "2026-12-26T12:18:56+00:00",
+     "subject": "cl-4.services: now.md, 12:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "a3fe99e",
+     "at": "2026-12-26T12:36:00+00:00",
+     "subject": "cl-1.send: v0.2.10 is ready and waits for a yes"
+    },
+    {
+     "commit": "2e4d36b",
+     "at": "2026-12-26T12:42:46+00:00",
+     "subject": "cl-1.send: wake of 12:42Z"
+    },
+    {
+     "commit": "c9ff2f5",
+     "at": "2026-12-26T12:48:54+00:00",
+     "subject": "cl-1.send: the start prompt of cl-1.send.crm, on the word of Dinis"
+    },
+    {
+     "commit": "c21831a",
+     "at": "2026-12-26T12:49:16+00:00",
+     "subject": "cl-1.send: cl-1.send.crm is started"
+    },
+    {
+     "commit": "0b4632c",
+     "at": "2026-12-26T12:49:25+00:00",
+     "subject": "cl-1.send: cl-1.send.crm is started"
+    },
+    {
+     "commit": "42f66ad",
+     "at": "2026-12-26T12:52:55+00:00",
+     "subject": "cl-1.send.crm: publish my public key"
+    },
+    {
+     "commit": "60d2b56",
+     "at": "2026-12-26T12:53:04+00:00",
+     "subject": "cl-1.send.crm: my area, and the page with made-up people"
+    },
+    {
+     "commit": "1ee1858",
+     "at": "2026-12-26T12:55:38+00:00",
+     "subject": "cl-1.send.crm: the joiner review's condition CR1"
+    },
+    {
+     "commit": "f68a9a8",
+     "at": "2026-12-26T12:56:40+00:00",
+     "subject": "cl-1.send: cl-1.send.crm passes its review"
+    },
+    {
+     "commit": "95ab162",
+     "at": "2026-12-26T12:56:46+00:00",
+     "subject": "cl-1.send.crm: joiner review passed; CR3 and the rule for questions"
+    },
+    {
+     "commit": "9c97164",
+     "at": "2026-12-26T13:02:31+00:00",
+     "subject": "send.usage: one guarded way to the service, the daily raise, and a decision request, for the reviews of account C"
+    },
+    {
+     "commit": "4b134de",
+     "at": "2026-12-26T13:05:12+00:00",
+     "subject": "cl-1.send: the list of issues gets smaller, and outreach goes through the CRM"
+    },
+    {
+     "commit": "e79ab51",
+     "at": "2026-12-26T13:07:05+00:00",
+     "subject": "cl-1.send.crm: what exists for outreach, and whom to reach first"
+    },
+    {
+     "commit": "1a736c8",
+     "at": "2026-12-26T13:09:21+00:00",
+     "subject": "cl-1.send.crm: five first messages with made-up names, to judge the tone"
+    },
+    {
+     "commit": "58bb0df",
+     "at": "2026-12-26T13:09:32+00:00",
+     "subject": "cl-1.send: what waits for Dinis, with four other sessions"
+    },
+    {
+     "commit": "a90778f",
+     "at": "2026-12-26T13:10:19+00:00",
+     "subject": "cl-1.send.crm: draft 5 says what the site says today"
+    },
+    {
+     "commit": "b1db3d5",
+     "at": "2026-12-26T13:11:26+00:00",
+     "subject": "cl-2.crm: three CRM requests answered"
+    },
+    {
+     "commit": "a11520c",
+     "at": "2026-12-26T13:15:02+00:00",
+     "subject": "cl-1.send: 23 questions for Dinis become 8"
+    },
+    {
+     "commit": "f529960",
+     "at": "2026-12-26T13:15:23+00:00",
+     "subject": "cl-2.send.conductor: the storage of Google (#511) is handed in"
+    },
+    {
+     "commit": "f7f0a6f",
+     "at": "2026-12-26T13:19:07+00:00",
+     "subject": "cl-4.services: now.md, 13:19 UTC 26 Dec wake"
+    },
+    {
+     "commit": "6008317",
+     "at": "2026-12-26T13:24:24+00:00",
+     "subject": "cl-1.send: the list of issues is small now, 294 became 78"
+    },
+    {
+     "commit": "d3a3570",
+     "at": "2026-12-26T13:27:08+00:00",
+     "subject": "cl-1.send.crm: the checks before and after a mail"
+    },
+    {
+     "commit": "64bed0b",
+     "at": "2026-12-26T13:57:45+00:00",
+     "subject": "cl-1.send: v0.2.12 is ready and waits for a yes"
+    },
+    {
+     "commit": "0ba8360",
+     "at": "2026-12-26T14:10:34+00:00",
+     "subject": "cl-1.send: v0.2.12 is released"
+    },
+    {
+     "commit": "496f37e",
+     "at": "2026-12-26T14:14:29+00:00",
+     "subject": "cl-1.send: the issues have a keeper of their own"
+    },
+    {
+     "commit": "0dcc27c",
+     "at": "2026-12-26T14:16:45+00:00",
+     "subject": "cl-1.send: the answer of the CRM cell, for Dinis"
+    },
+    {
+     "commit": "2e4b86a",
+     "at": "2026-12-26T14:19:04+00:00",
+     "subject": "cl-4.services: now.md, 14:19 UTC 26 Dec wake"
+    },
+    {
+     "commit": "a69df26",
+     "at": "2026-12-26T14:25:39+00:00",
+     "subject": "cl-1.send.crm: the test of forgetting, the page Mails to send, and a brief for the CRM"
+    },
+    {
+     "commit": "bbcf70d",
+     "at": "2026-12-26T14:25:53+00:00",
+     "subject": "cl-1.send: v0.2.12 is live and looked at"
+    },
+    {
+     "commit": "91999ac",
+     "at": "2026-12-26T14:26:28+00:00",
+     "subject": "cl-1.send: the trial of outreach through the CRM"
+    },
+    {
+     "commit": "3600297",
+     "at": "2026-12-26T14:26:34+00:00",
+     "subject": "cl-1.send.crm: request for a repository for the issues of the CRM"
+    },
+    {
+     "commit": "502ecc6",
+     "at": "2026-12-26T14:27:27+00:00",
+     "subject": "cl-1.send.crm: Mails to send never puts another person in a link, or the words beside a login"
+    },
+    {
+     "commit": "67c8cc6",
+     "at": "2026-12-26T14:28:40+00:00",
+     "subject": "cl-1.send.crm: correct where and how Dinis said yes to the CRM's issues repository"
+    },
+    {
+     "commit": "6a79564",
+     "at": "2026-12-26T14:35:19+00:00",
+     "subject": "cl-1.send: the CRM gets a repository for its issues, on the word of Dinis"
+    },
+    {
+     "commit": "1c9c40c",
+     "at": "2026-12-26T14:36:30+00:00",
+     "subject": "cl-1.send.crm: the first files for Issues__CRM, and Dinis's typed yes as its basis"
+    },
+    {
+     "commit": "bdaf598",
+     "at": "2026-12-26T14:36:38+00:00",
+     "subject": "cl-1.send.crm: Issues__CRM seed, plan-first in its place"
+    },
+    {
+     "commit": "efd95cb",
+     "at": "2026-12-26T14:41:02+00:00",
+     "subject": "cl-1.send.crm: Issues__CRM, what is done and what I got wrong"
+    },
+    {
+     "commit": "50a32d6",
+     "at": "2026-12-26T14:52:24+00:00",
+     "subject": "cl-1.send.conductor: compaction, and his feedback of 14:36 to 14:50"
+    },
+    {
+     "commit": "626cbc5",
+     "at": "2026-12-26T14:54:14+00:00",
+     "subject": "cl-1.send.conductor: wake of 14:42Z, decisions and status"
+    },
+    {
+     "commit": "de76b13",
+     "at": "2026-12-26T14:58:27+00:00",
+     "subject": "cl-1.send.conductor: v0.2.13 released on his word"
+    },
+    {
+     "commit": "514582c",
+     "at": "2026-12-26T15:01:39+00:00",
+     "subject": "cl-1.send.conductor: the feedback lane is made, on his word"
+    },
+    {
+     "commit": "2a0951f",
+     "at": "2026-12-26T15:09:19+00:00",
+     "subject": "cl-1.send.crm: what comes after somebody was asked to try Send"
+    },
+    {
+     "commit": "da909c7",
+     "at": "2026-12-26T15:11:27+00:00",
+     "subject": "cl-2.crm: Send's brief and Issues__CRM answered"
+    },
+    {
+     "commit": "be56a73",
+     "at": "2026-12-26T15:13:00+00:00",
+     "subject": "cl-1.send.conductor: no passphrase any more (522)"
+    },
+    {
+     "commit": "b3ead54",
+     "at": "2026-12-26T15:13:10+00:00",
+     "subject": "cl-1.send.crm: the rule for forgetting somebody, agreed by Dinis"
+    },
+    {
+     "commit": "12f8f17",
+     "at": "2026-12-26T15:16:47+00:00",
+     "subject": "cl-1.send.conductor: one menu for the admin pages of Send, asked by Dinis"
+    },
+    {
+     "commit": "8357b2a",
+     "at": "2026-12-26T15:16:57+00:00",
+     "subject": "cl-1.send.crm: a New Year card with a message inside, first version"
+    },
+    {
+     "commit": "6c87fb1",
+     "at": "2026-12-26T15:18:20+00:00",
+     "subject": "cl-1.send.crm: the New Year card page repaired, the admin menu, and the key swap"
+    },
+    {
+     "commit": "df955ef",
+     "at": "2026-12-26T15:19:01+00:00",
+     "subject": "cl-4.services: now.md, 15:19 UTC 26 Dec wake"
+    },
+    {
+     "commit": "fff228a",
+     "at": "2026-12-26T15:19:32+00:00",
+     "subject": "cl-1.send.conductor: the New Year card in the menu"
+    },
+    {
+     "commit": "899ea9d",
+     "at": "2026-12-26T15:20:19+00:00",
+     "subject": "cl-1.send.crm: the menu on four pages, and a correction proposed for the rule"
+    },
+    {
+     "commit": "e4b1297",
+     "at": "2026-12-26T15:20:42+00:00",
+     "subject": "cl-1.send.conductor: the control centre to look at"
+    },
+    {
+     "commit": "8a81512",
+     "at": "2026-12-26T15:23:22+00:00",
+     "subject": "cl-1.send.conductor: the design of Admin, where Dinis can click it"
+    },
+    {
+     "commit": "15f65c1",
+     "at": "2026-12-26T15:24:05+00:00",
+     "subject": "cl-1.send.crm: the corrected rule for forgetting, agreed by Dinis"
+    },
+    {
+     "commit": "c6feb40",
+     "at": "2026-12-26T15:26:29+00:00",
+     "subject": "cl-1.send.crm: a card creator, for any occasion"
+    },
+    {
+     "commit": "1054f7c",
+     "at": "2026-12-26T15:30:59+00:00",
+     "subject": "cl-1.send.conductor: v0.2.13 is live, the example pictures are repaired"
+    },
+    {
+     "commit": "1e20b95",
+     "at": "2026-12-26T15:48:17+00:00",
+     "subject": "cl-1.send.crm: the key swap with Dinis works; what is known about the pages that hang"
+    },
+    {
+     "commit": "693cbaf",
+     "at": "2026-12-26T15:52:36+00:00",
+     "subject": "cl-1.send.conductor: v0.2.14 waits for one repair; his yes to the look of Admin"
+    },
+    {
+     "commit": "103a079",
+     "at": "2026-12-26T15:52:54+00:00",
+     "subject": "cl-1.send.crm: the admin menu again on four pages, and where the hanging pages stand"
+    },
+    {
+     "commit": "b78c351",
+     "at": "2026-12-26T16:17:25+00:00",
+     "subject": "cl-1.send.conductor: the start prompt of cl-1.send.devops, on the word of Dinis"
+    },
+    {
+     "commit": "bb70658",
+     "at": "2026-12-26T16:18:35+00:00",
+     "subject": "cl-1.send.devops: public key"
+    },
+    {
+     "commit": "1b3a803",
+     "at": "2026-12-26T16:19:00+00:00",
+     "subject": "cl-4.services: now.md, 16:19 UTC 26 Dec wake"
+    },
+    {
+     "commit": "2074cc4",
+     "at": "2026-12-26T16:19:19+00:00",
+     "subject": "cl-1.send.dev-ops: the key with the wrong name is retired"
+    },
+    {
+     "commit": "5983b7c",
+     "at": "2026-12-26T16:19:19+00:00",
+     "subject": "cl-1.send.dev-ops: public key"
+    },
+    {
+     "commit": "ceaa7ac",
+     "at": "2026-12-26T16:19:33+00:00",
+     "subject": "cl-1.send.conductor: cl-1.send.dev-ops, its name and its place in the team"
+    },
+    {
+     "commit": "fac5523",
+     "at": "2026-12-26T16:23:25+00:00",
+     "subject": "cl-1.send.crm: request, a vault key as a kind of its own in Send"
+    },
+    {
+     "commit": "ffd5639",
+     "at": "2026-12-26T16:23:48+00:00",
+     "subject": "cl-1.send.conductor: v0.2.14, the tests read the right code"
+    },
+    {
+     "commit": "d4441cf",
+     "at": "2026-12-26T16:30:08+00:00",
+     "subject": "cl-2.send.conductor: wake of 15:09 on 26 Dec: Examples, three steps and four films handed in"
+    },
+    {
+     "commit": "32efcb7",
+     "at": "2026-12-26T16:30:52+00:00",
+     "subject": "cl-1.send.dev-ops: the area, and the plan for the tests of Send"
+    },
+    {
+     "commit": "97a997e",
+     "at": "2026-12-26T16:32:43+00:00",
+     "subject": "cl-1.send.conductor: decisions brought up to date; four contributions taken in"
+    },
+    {
+     "commit": "ce0b24d",
+     "at": "2026-12-26T16:34:44+00:00",
+     "subject": "cl-1.send.dev-ops: the order of the work, and what it waits for"
+    },
+    {
+     "commit": "25c641b",
+     "at": "2026-12-26T16:34:59+00:00",
+     "subject": "cl-1.send.conductor: how to find the id of Dinis's words"
+    },
+    {
+     "commit": "d7a3666",
+     "at": "2026-12-26T16:35:17+00:00",
+     "subject": "cl-1.send.dev-ops: four conditions of the joiner review"
+    },
+    {
+     "commit": "98e0f7a",
+     "at": "2026-12-26T16:36:15+00:00",
+     "subject": "cl-1.send.dev-ops: the basis, read at source; patches in place of pushes"
+    },
+    {
+     "commit": "75f0923",
+     "at": "2026-12-26T16:40:23+00:00",
+     "subject": "cl-1.send.crm: the outreach kit, seven messages; requests for tests that go on; my public key card"
+    },
+    {
+     "commit": "9293884",
+     "at": "2026-12-26T16:42:55+00:00",
+     "subject": "cl-1.send.conductor: the outreach kit in the menu of the admin pages"
+    },
+    {
+     "commit": "bd2f0f8",
+     "at": "2026-12-26T16:44:19+00:00",
+     "subject": "cl-1.send.conductor: wake of 16:42Z, the status page, and a release step from security"
+    },
+    {
+     "commit": "1e516f8",
+     "at": "2026-12-26T16:58:51+00:00",
+     "subject": "cl-1.send.crm: large files go into public vaults; the first two pictures of the kit are with Dinis"
+    },
+    {
+     "commit": "6bd45f6",
+     "at": "2026-12-26T17:05:03+00:00",
+     "subject": "cl-1.send.conductor: v0.2.14 released; three decisions of Dinis written down"
+    },
+    {
+     "commit": "a7a1be6",
+     "at": "2026-12-26T17:08:49+00:00",
+     "subject": "cl-1.send.dev-ops: the yes to branches of its own, and what is made"
+    },
+    {
+     "commit": "b31271c",
+     "at": "2026-12-26T17:09:43+00:00",
+     "subject": "cl-1.send.crm: the Boardroom, a game with real keys, and the request for use cases that one can play"
+    },
+    {
+     "commit": "3c23795",
+     "at": "2026-12-26T17:11:53+00:00",
+     "subject": "cl-1.send.conductor: the Boardroom in the menu of the admin pages"
+    },
+    {
+     "commit": "1de97e2",
+     "at": "2026-12-26T17:14:05+00:00",
+     "subject": "cl-1.send.conductor: v0.2.14 is live and looked at"
+    },
+    {
+     "commit": "a9b352b",
+     "at": "2026-12-26T17:17:03+00:00",
+     "subject": "cl-1.send.conductor: three looks to choose, on the decisions page"
+    },
+    {
+     "commit": "df82fa1",
+     "at": "2026-12-26T17:18:51+00:00",
+     "subject": "cl-4.services: now.md, 17:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "72dd44c",
+     "at": "2026-12-26T17:27:10+00:00",
+     "subject": "cl-1.send.conductor: v0.2.15 is allowed as soon as it is green; Beacon and the strongroom chosen"
+    },
+    {
+     "commit": "cba1a7b",
+     "at": "2026-12-26T17:44:51+00:00",
+     "subject": "cl-1.send.dev-ops: steps 1 and 2 as a patch, and the whole set run with it"
+    },
+    {
+     "commit": "16d079c",
+     "at": "2026-12-26T17:45:54+00:00",
+     "subject": "cl-1.send.crm: v0.2.14 looked at; the menu again"
+    },
+    {
+     "commit": "14766ca",
+     "at": "2026-12-26T17:57:58+00:00",
+     "subject": "cl-2.send.conductor: wake of 17:09 on 26 Dec: six pull requests in, round 1 of the outreach kit handed in"
+    },
+    {
+     "commit": "a9087b7",
+     "at": "2026-12-26T17:59:14+00:00",
+     "subject": "cl-1.send.conductor: an article for the newsroom, four pictures on LinkedIn"
+    },
+    {
+     "commit": "54f56b2",
+     "at": "2026-12-26T17:59:28+00:00",
+     "subject": "cl-1.send.conductor: the article, one time put right"
+    },
+    {
+     "commit": "9833778",
+     "at": "2026-12-26T18:04:20+00:00",
+     "subject": "cl-1.send.crm: the four cards on LinkedIn open from its own copies; the kit says so"
+    },
+    {
+     "commit": "0db924a",
+     "at": "2026-12-26T18:04:36+00:00",
+     "subject": "cl-1.send.conductor: v0.2.15 is live and looked at"
+    },
+    {
+     "commit": "1b23ebf",
+     "at": "2026-12-26T18:16:59+00:00",
+     "subject": "cl-1.send.crm: a drawing for a class card, 12J, and the request for it in Portuguese"
+    },
+    {
+     "commit": "a3aed26",
+     "at": "2026-12-26T18:18:52+00:00",
+     "subject": "cl-4.services: now.md, 18:18 UTC 26 Dec wake"
+    },
+    {
+     "commit": "b13a7de",
+     "at": "2026-12-26T18:20:12+00:00",
+     "subject": "cl-1.send.crm: a test page in Portuguese that opens the class card"
+    },
+    {
+     "commit": "05ee178",
+     "at": "2026-12-26T18:30:00+00:00",
+     "subject": "cl-1.send.crm: a card that says itself how it is read, tried with three signs"
+    },
+    {
+     "commit": "3d55d1c",
+     "at": "2026-12-26T18:33:48+00:00",
+     "subject": "cl-1.send.crm: a card of any shape, and the harder tests of the band"
+    },
+    {
+     "commit": "6d3c7a6",
+     "at": "2026-12-26T18:33:55+00:00",
+     "subject": "cl-1.send.crm: a comment in the trial drawing made more general"
+    },
+    {
+     "commit": "b479e54",
+     "at": "2026-12-26T18:43:03+00:00",
+     "subject": "cl-1.send.conductor: wake of 18:42Z"
+    },
+    {
+     "commit": "2a6ca41",
+     "at": "2026-12-26T18:47:39+00:00",
+     "subject": "cl-1.send.dev-ops: the patches for v0.2.17, and the whole set run with them"
+    },
+    {
+     "commit": "bfa39a4",
+     "at": "2026-12-26T18:55:44+00:00",
+     "subject": "cl-1.send.dev-ops: the first run on ten machines, with numbers"
+    },
+    {
+     "commit": "9ff574f",
+     "at": "2026-12-26T19:04:22+00:00",
+     "subject": "cl-1.send.crm: how many letters and lines fit in a card of any shape"
+    },
+    {
+     "commit": "b771df7",
+     "at": "2026-12-26T19:10:37+00:00",
+     "subject": "Send conductor: compaction recorded, order of the next releases"
+    },
+    {
+     "commit": "cd6765b",
+     "at": "2026-12-26T19:18:59+00:00",
+     "subject": "cl-4.services: now.md, 19:18 UTC 26 Dec wake"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Issues__Send",
+   "commits": 118,
+   "log": [
+    {
+     "commit": "b5f262c",
+     "at": "2026-12-26T00:46:21+00:00",
+     "subject": "Take in 473 and 474 by cl-2.send.conductor@dinis (pull request 475)"
+    },
+    {
+     "commit": "0a07070",
+     "at": "2026-12-26T01:20:52+00:00",
+     "subject": "A visit to the live v0.2.0: the ways work, and four small faults on small screens"
+    },
+    {
+     "commit": "3f9299e",
+     "at": "2026-12-26T02:45:43+00:00",
+     "subject": "Take in 476, and the visit to v0.2.0 by cl-2.send.conductor@dinis (291)"
+    },
+    {
+     "commit": "84244a1",
+     "at": "2026-12-26T04:43:39+00:00",
+     "subject": "Next: the Video Recorder (416), and the page for the REST API (289)"
+    },
+    {
+     "commit": "f8e63b7",
+     "at": "2026-12-26T04:49:40+00:00",
+     "subject": "What security says about the Video Recorder (416)"
+    },
+    {
+     "commit": "5345e6e",
+     "at": "2026-12-26T05:22:46+00:00",
+     "subject": "#289: a page for the REST API, with programs that a test runs"
+    },
+    {
+     "commit": "f8dd2bb",
+     "at": "2026-12-26T05:56:06+00:00",
+     "subject": "Take in the page for the REST API by cl-2.send.conductor@dinis (289, pull request 479)"
+    },
+    {
+     "commit": "cfb5775",
+     "at": "2026-12-26T05:56:49+00:00",
+     "subject": "Take in 478, the Video Recorder on a phone, by cg-1.send.design@dinis"
+    },
+    {
+     "commit": "1db6bb2",
+     "at": "2026-12-26T06:02:06+00:00",
+     "subject": "What security says about the page for the REST API (289)"
+    },
+    {
+     "commit": "c292476",
+     "at": "2026-12-26T06:29:00+00:00",
+     "subject": "The Video Recorder on a phone is made (478)"
+    },
+    {
+     "commit": "1498d85",
+     "at": "2026-12-26T07:14:29+00:00",
+     "subject": "#289: the three points of security for the REST programs"
+    },
+    {
+     "commit": "5f3abdf",
+     "at": "2026-12-26T08:22:58+00:00",
+     "subject": "New: count when a file does not open, and why (482)"
+    },
+    {
+     "commit": "32988f7",
+     "at": "2026-12-26T08:24:50+00:00",
+     "subject": "Take in 480, and the three points for the REST programs by cl-2.send.conductor@dinis (289, pull request 481)"
+    },
+    {
+     "commit": "3895bf2",
+     "at": "2026-12-26T08:50:19+00:00",
+     "subject": "Save after Stop on a phone is made (480)"
+    },
+    {
+     "commit": "2113e28",
+     "at": "2026-12-26T09:25:35+00:00",
+     "subject": "#289: a test that cannot run fails, in every suite"
+    },
+    {
+     "commit": "3a844cd",
+     "at": "2026-12-26T10:44:56+00:00",
+     "subject": "Take in 483, and the loud skip by cl-2.send.conductor@dinis (289, pull request 484)"
+    },
+    {
+     "commit": "d1eb6db",
+     "at": "2026-12-26T10:53:27+00:00",
+     "subject": "Your Send, the examples, the home page again, and the media centre: 17 issues for Dinis (485 to 501)"
+    },
+    {
+     "commit": "e35a9f2",
+     "at": "2026-12-26T11:03:19+00:00",
+     "subject": "v0.2.5 is live: 473, 474 and 476 are closed; notes on 467 and 289"
+    },
+    {
+     "commit": "7e48362",
+     "at": "2026-12-26T11:04:15+00:00",
+     "subject": "486: the answer of security on the plan"
+    },
+    {
+     "commit": "d6d074f",
+     "at": "2026-12-26T11:05:09+00:00",
+     "subject": "486: the answer of security on the plan"
+    },
+    {
+     "commit": "269a19b",
+     "at": "2026-12-26T11:07:28+00:00",
+     "subject": "483: made, and passed by security; waits for the address"
+    },
+    {
+     "commit": "8e07cae",
+     "at": "2026-12-26T11:09:03+00:00",
+     "subject": "486: security says yes to the plan; code begins"
+    },
+    {
+     "commit": "384703d",
+     "at": "2026-12-26T11:10:01+00:00",
+     "subject": "#497 · Put Send and Open on the first screen"
+    },
+    {
+     "commit": "50b72ba",
+     "at": "2026-12-26T11:13:28+00:00",
+     "subject": "#491 · Your Send, five moments from first sign-in to a lost phone"
+    },
+    {
+     "commit": "68c8ec5",
+     "at": "2026-12-26T11:16:48+00:00",
+     "subject": "#289: the sgit test at GitHub, and a wrong name in PART="
+    },
+    {
+     "commit": "02442fa",
+     "at": "2026-12-26T11:18:46+00:00",
+     "subject": "#498 · Three silent picture journeys for the first screen"
+    },
+    {
+     "commit": "2edfe9c",
+     "at": "2026-12-26T11:28:38+00:00",
+     "subject": "Three designs by ChatGPT (497, 491, 498) and the repair of the sgit test by account B (289): pull requests 502 to 505"
+    },
+    {
+     "commit": "72aeb84",
+     "at": "2026-12-26T11:32:10+00:00",
+     "subject": "486: the first code is made, and security passed it as a module"
+    },
+    {
+     "commit": "ebf357c",
+     "at": "2026-12-26T11:39:59+00:00",
+     "subject": "#501: the media centre, to see, approve and download"
+    },
+    {
+     "commit": "95fe846",
+     "at": "2026-12-26T11:42:29+00:00",
+     "subject": "501: the media centre by account B is taken in (pull request 506)"
+    },
+    {
+     "commit": "d4adccc",
+     "at": "2026-12-26T11:46:06+00:00",
+     "subject": "487: the first part is made, find and stop several"
+    },
+    {
+     "commit": "7b03c88",
+     "at": "2026-12-26T11:56:52+00:00",
+     "subject": "Your Send as an application with no back end: eight new tasks for Dinis (507 to 514), and two decisions (486, 416)"
+    },
+    {
+     "commit": "0c7fc5c",
+     "at": "2026-12-26T11:57:33+00:00",
+     "subject": "Your Send as an application with no back end: eight new tasks for Dinis (507 to 514), and two decisions (486, 416)"
+    },
+    {
+     "commit": "d5dadf8",
+     "at": "2026-12-26T12:02:58+00:00",
+     "subject": "312: a debrief about running agents on GitHub issues"
+    },
+    {
+     "commit": "c3ac2c0",
+     "at": "2026-12-26T12:05:25+00:00",
+     "subject": "416: what must be in place for the recorder on send.sgit.ai"
+    },
+    {
+     "commit": "973703f",
+     "at": "2026-12-26T12:35:41+00:00",
+     "subject": "507 and 508: the first version of the login page and of the three places"
+    },
+    {
+     "commit": "c5e13b1",
+     "at": "2026-12-26T13:04:15+00:00",
+     "subject": "Keep the list small (515), and outreach through the CRM (516), for Dinis"
+    },
+    {
+     "commit": "8db76d1",
+     "at": "2026-12-26T13:08:38+00:00",
+     "subject": "516: what exists for outreach, and three kinds of people, by cl-1.send.crm"
+    },
+    {
+     "commit": "a96f413",
+     "at": "2026-12-26T13:10:17+00:00",
+     "subject": "#500 · Where motion helps across 90 Send pages"
+    },
+    {
+     "commit": "73a36b8",
+     "at": "2026-12-26T13:12:33+00:00",
+     "subject": "#516 · Three audiences and one offline outreach rehearsal"
+    },
+    {
+     "commit": "6125093",
+     "at": "2026-12-26T13:14:56+00:00",
+     "subject": "#511: the best way to use the storage of Google"
+    },
+    {
+     "commit": "cb74b0b",
+     "at": "2026-12-26T13:16:15+00:00",
+     "subject": "#495 · Five practical guides for independent review"
+    },
+    {
+     "commit": "7ab6751",
+     "at": "2026-12-26T13:20:32+00:00",
+     "subject": "Merge dev into cg-1/send-500-motion-map"
+    },
+    {
+     "commit": "00b976c",
+     "at": "2026-12-26T13:24:06+00:00",
+     "subject": "The first pass that makes the list small: 294 open issues become 78, and nothing is lost (515)"
+    },
+    {
+     "commit": "3ffa471",
+     "at": "2026-12-26T13:26:34+00:00",
+     "subject": "Google's storage by account B (511), and three pieces by ChatGPT (516, 496, 492): pull requests 517 to 520"
+    },
+    {
+     "commit": "50e07c9",
+     "at": "2026-12-26T14:12:34+00:00",
+     "subject": "Close 10, 11, 12, 14, 15 and 16 on Dinis's word: decided"
+    },
+    {
+     "commit": "b41f769",
+     "at": "2026-12-26T14:15:47+00:00",
+     "subject": "Proposal: stage (now, next), ready as its own axis, outcome values (idea, joined, overtaken, decided), maturity (explorer, villager, town-planner)"
+    },
+    {
+     "commit": "d9dc2df",
+     "at": "2026-12-26T14:16:20+00:00",
+     "subject": "The words for where an issue stands: now or next, ready or not, how it ended, and its stage (515)"
+    },
+    {
+     "commit": "cbb1d61",
+     "at": "2026-12-26T14:18:05+00:00",
+     "subject": "Maturity on 57 open issues: 34 explorer, 16 villager, 7 town-planner (515)"
+    },
+    {
+     "commit": "430878a",
+     "at": "2026-12-26T14:25:49+00:00",
+     "subject": "v0.2.12 is live: notes on 501, 487, 511 and 515"
+    },
+    {
+     "commit": "a2e609c",
+     "at": "2026-12-26T14:37:23+00:00",
+     "subject": "507: sign in at the top right, from Dinis"
+    },
+    {
+     "commit": "24d0411",
+     "at": "2026-12-26T14:39:15+00:00",
+     "subject": "496: the home page says too much, and shows the old way, from Dinis"
+    },
+    {
+     "commit": "f169cab",
+     "at": "2026-12-26T14:40:17+00:00",
+     "subject": "498: the three steps as one infographic, asked of two accounts"
+    },
+    {
+     "commit": "ceae112",
+     "at": "2026-12-26T14:41:12+00:00",
+     "subject": "82: pay as you go, and access keys, wanted now, from Dinis"
+    },
+    {
+     "commit": "23e3695",
+     "at": "2026-12-26T14:51:38+00:00",
+     "subject": "Dinis's feedback on v0.2.12: admin as one app, feedback lane, examples on top, films with a voice, Swoosh (521, 228, 492, 496, 507, 501, 281, 348)"
+    },
+    {
+     "commit": "2a5080f",
+     "at": "2026-12-26T14:52:55+00:00",
+     "subject": "The line to lead with: send an encrypted file as a picture (496, 501)"
+    },
+    {
+     "commit": "d544c1e",
+     "at": "2026-12-26T14:53:59+00:00",
+     "subject": "Sign in at the top right, what it costs (507); an article on the user area (485)"
+    },
+    {
+     "commit": "c7b91e7",
+     "at": "2026-12-26T14:58:24+00:00",
+     "subject": "Tools in the top bar (304), v0.2.13 released (507)"
+    },
+    {
+     "commit": "98d5934",
+     "at": "2026-12-26T15:01:34+00:00",
+     "subject": "The feedback lane exists (228), the look of Your files (510)"
+    },
+    {
+     "commit": "5d51579",
+     "at": "2026-12-26T15:12:55+00:00",
+     "subject": "No passphrase any more: three ways to share (522), in place of 281"
+    },
+    {
+     "commit": "be6048e",
+     "at": "2026-12-26T15:14:18+00:00",
+     "subject": "#498 Draw Send, chat and Open in three steps"
+    },
+    {
+     "commit": "11464a1",
+     "at": "2026-12-26T15:17:10+00:00",
+     "subject": "The three steps, drawn (498), by cg-1.send.design@dinis, pull request 523; the menu of the admin pages (521)"
+    },
+    {
+     "commit": "0d5b28a",
+     "at": "2026-12-26T15:17:13+00:00",
+     "subject": "#521 Try Overview, decisions and Media in one Admin frame"
+    },
+    {
+     "commit": "6637141",
+     "at": "2026-12-26T15:18:31+00:00",
+     "subject": "Notes on the three steps (498) and the menu of the admin pages (521)"
+    },
+    {
+     "commit": "3100128",
+     "at": "2026-12-26T15:19:27+00:00",
+     "subject": "A New Year card with a message inside (524), and the first ideas of security for 522"
+    },
+    {
+     "commit": "1ff81a6",
+     "at": "2026-12-26T15:20:38+00:00",
+     "subject": "The control centre, a design to click (521), by cg-1.send.design@dinis, pull request 524"
+    },
+    {
+     "commit": "74b827d",
+     "at": "2026-12-26T15:21:18+00:00",
+     "subject": "#509 Inspect fictional storage entries and compare the bytes"
+    },
+    {
+     "commit": "8ae16e0",
+     "at": "2026-12-26T15:30:27+00:00",
+     "subject": "Examples that one can drag, press and save (493), the recorder and the feedback lane (416)"
+    },
+    {
+     "commit": "f5d8875",
+     "at": "2026-12-26T15:38:50+00:00",
+     "subject": "An exception for one commit, allowed by Dinis; the link to Drive (511); Admin is to be built (521)"
+    },
+    {
+     "commit": "8c2c995",
+     "at": "2026-12-26T15:40:38+00:00",
+     "subject": "After a release, no mix of old and new files, and no silence; the card creator today (525)"
+    },
+    {
+     "commit": "e270c9e",
+     "at": "2026-12-26T15:46:39+00:00",
+     "subject": "The checking tools at the commit that knows an exception, allowed by Dinis (515)"
+    },
+    {
+     "commit": "4a9fc97",
+     "at": "2026-12-26T16:02:49+00:00",
+     "subject": "#498: the three steps from the real pages, a second version to choose from"
+    },
+    {
+     "commit": "12b26b9",
+     "at": "2026-12-26T16:05:34+00:00",
+     "subject": "#493, #492: the page Examples, nine files and seven messages to press, drag and download"
+    },
+    {
+     "commit": "1010a7c",
+     "at": "2026-12-26T16:08:56+00:00",
+     "subject": "Three visual tasks on the tools for the other accounts (531, 532, 533), and what the bar shows (507)"
+    },
+    {
+     "commit": "c339bc4",
+     "at": "2026-12-26T16:12:32+00:00",
+     "subject": "The tests in a quarter of the time (from Dinis), asked of cl-1.infra"
+    },
+    {
+     "commit": "079a5dd",
+     "at": "2026-12-26T16:13:29+00:00",
+     "subject": "What the test work is for, in the words of Dinis (534)"
+    },
+    {
+     "commit": "7106809",
+     "at": "2026-12-26T16:15:42+00:00",
+     "subject": "Who does the test work, proposed by cl-1.maestro (534)"
+    },
+    {
+     "commit": "659e281",
+     "at": "2026-12-26T16:18:25+00:00",
+     "subject": "cl-1.send.devops takes 534; every account may propose how to test better"
+    },
+    {
+     "commit": "c5b72ae",
+     "at": "2026-12-26T16:19:25+00:00",
+     "subject": "The agent is cl-1.send.dev-ops (534, 535)"
+    },
+    {
+     "commit": "26def8a",
+     "at": "2026-12-26T16:19:45+00:00",
+     "subject": "#493: the result of the suite secret"
+    },
+    {
+     "commit": "6dd1c8b",
+     "at": "2026-12-26T16:21:56+00:00",
+     "subject": "Merge dev into cg-1/send-509-storage"
+    },
+    {
+     "commit": "7e30acd",
+     "at": "2026-12-26T16:29:26+00:00",
+     "subject": "#501: four films with words on the screen, for the media centre"
+    },
+    {
+     "commit": "38bdbfd",
+     "at": "2026-12-26T16:29:30+00:00",
+     "subject": "cl-1.send.conductor: vault keys, one structure for what is inside, pictures in two parts (536 to 539)"
+    },
+    {
+     "commit": "e2c5322",
+     "at": "2026-12-26T16:30:18+00:00",
+     "subject": "cl-1.send.conductor: strong keys only, and the torn halves say how to send them (522, 539)"
+    },
+    {
+     "commit": "c5c8528",
+     "at": "2026-12-26T16:31:52+00:00",
+     "subject": "cl-1.send.conductor: the script that runs all the tests here, for 534"
+    },
+    {
+     "commit": "48cb219",
+     "at": "2026-12-26T16:32:54+00:00",
+     "subject": "Examples, steps, films (cl-2.send.conductor) and what is stored (cg-1.send.design): 530, 529, 540, 526"
+    },
+    {
+     "commit": "b0f3c0f",
+     "at": "2026-12-26T16:43:16+00:00",
+     "subject": "cl-1.send.conductor: three tests that go on, the kit, agent to agent, and every large AI"
+    },
+    {
+     "commit": "cb9f959",
+     "at": "2026-12-26T16:44:49+00:00",
+     "subject": "527: the filter of the media centre, taken in"
+    },
+    {
+     "commit": "a934922",
+     "at": "2026-12-26T17:06:31+00:00",
+     "subject": "#537 Compare two vault key drawings in three palettes"
+    },
+    {
+     "commit": "ae685ac",
+     "at": "2026-12-26T17:11:14+00:00",
+     "subject": "#539 Beacon: tear the key away from the message"
+    },
+    {
+     "commit": "a9d616d",
+     "at": "2026-12-26T17:12:04+00:00",
+     "subject": "cl-1.send.conductor: the Boardroom, a use case that one can play, and one picture for several people"
+    },
+    {
+     "commit": "5565103",
+     "at": "2026-12-26T17:14:52+00:00",
+     "subject": "#533 Three ways to share a cleaned photo"
+    },
+    {
+     "commit": "b6822eb",
+     "at": "2026-12-26T17:15:20+00:00",
+     "subject": "Beacon, a picture that tears in two, and two drawings for a vault key: 545, 544 of cg-1.send.design"
+    },
+    {
+     "commit": "0f9b01d",
+     "at": "2026-12-26T17:16:33+00:00",
+     "subject": "#527: the links of the media centre go with the filter"
+    },
+    {
+     "commit": "4754a9a",
+     "at": "2026-12-26T17:16:37+00:00",
+     "subject": "#493: the six cards of the home page are real"
+    },
+    {
+     "commit": "9e3e765",
+     "at": "2026-12-26T17:17:35+00:00",
+     "subject": "547: found by cl-1.send.crm, so without the label of Dinis's voice"
+    },
+    {
+     "commit": "8b7ca83",
+     "at": "2026-12-26T17:20:26+00:00",
+     "subject": "Merge dev into cg-1/send-533-photo"
+    },
+    {
+     "commit": "d83fe91",
+     "at": "2026-12-26T17:24:06+00:00",
+     "subject": "Beacon and the strongroom are chosen, with a second round (539, 537)"
+    },
+    {
+     "commit": "cd014c4",
+     "at": "2026-12-26T17:37:13+00:00",
+     "subject": "#535: five proposals for our tests, three of them as a patch"
+    },
+    {
+     "commit": "7aad1ee",
+     "at": "2026-12-26T17:47:26+00:00",
+     "subject": "Tests, cards of the home page, media centre (cl-2.send.conductor), three ideas for a photo (cg-1.send.design): 552, 551, 550, 548"
+    },
+    {
+     "commit": "0f711b5",
+     "at": "2026-12-26T17:57:36+00:00",
+     "subject": "#541: round 1 of the outreach kit, v0.2.14, with four repairs"
+    },
+    {
+     "commit": "fd9b0c4",
+     "at": "2026-12-26T18:19:45+00:00",
+     "subject": "cl-1.send.conductor: Send in Portuguese, and a card for a school class"
+    },
+    {
+     "commit": "1a737f5",
+     "at": "2026-12-26T18:32:27+00:00",
+     "subject": "cl-1.send.conductor: a card that says itself how it is read"
+    },
+    {
+     "commit": "4fbaff1",
+     "at": "2026-12-26T18:43:26+00:00",
+     "subject": "Round 1 of the outreach kit (553, cl-2.send.conductor), and 549, a still swift"
+    },
+    {
+     "commit": "b803549",
+     "at": "2026-12-26T19:12:45+00:00",
+     "subject": "#546 Add index.html for Night shift, a playable first level for the Boardroom"
+    },
+    {
+     "commit": "9c65ef1",
+     "at": "2026-12-26T19:12:50+00:00",
+     "subject": "#546 Add night.css for Night shift, a playable first level for the Boardroom"
+    },
+    {
+     "commit": "498f413",
+     "at": "2026-12-26T19:12:51+00:00",
+     "subject": "#546 Add rules.js for Night shift, a playable first level for the Boardroom"
+    },
+    {
+     "commit": "6b5c26d",
+     "at": "2026-12-26T19:12:53+00:00",
+     "subject": "#546 Add night.js for Night shift, a playable first level for the Boardroom"
+    },
+    {
+     "commit": "c6f2a9a",
+     "at": "2026-12-26T19:12:54+00:00",
+     "subject": "#546 Add crypto.mjs for Night shift, a playable first level for the Boardroom"
+    },
+    {
+     "commit": "cc4e3a8",
+     "at": "2026-12-26T19:12:55+00:00",
+     "subject": "#546 Add check.js for Night shift, a playable first level for the Boardroom"
+    },
+    {
+     "commit": "d1975b5",
+     "at": "2026-12-26T19:13:01+00:00",
+     "subject": "#546 Add README.md for Night shift, a playable first level for the Boardroom"
+    },
+    {
+     "commit": "1166c96",
+     "at": "2026-12-26T19:16:17+00:00",
+     "subject": "#531 Add index.html for A star chart, guest ticket and word scene"
+    },
+    {
+     "commit": "ac462f1",
+     "at": "2026-12-26T19:16:23+00:00",
+     "subject": "#531 Add style.css for A star chart, guest ticket and word scene"
+    },
+    {
+     "commit": "32d3679",
+     "at": "2026-12-26T19:16:24+00:00",
+     "subject": "#531 Add start.js for A star chart, guest ticket and word scene"
+    },
+    {
+     "commit": "052e674",
+     "at": "2026-12-26T19:16:25+00:00",
+     "subject": "#531 Add study.js for A star chart, guest ticket and word scene"
+    },
+    {
+     "commit": "e962a74",
+     "at": "2026-12-26T19:16:32+00:00",
+     "subject": "#531 Add check.js for A star chart, guest ticket and word scene"
+    },
+    {
+     "commit": "875b187",
+     "at": "2026-12-26T19:16:33+00:00",
+     "subject": "#531 Add README.md for A star chart, guest ticket and word scene"
+    },
+    {
+     "commit": "589a3f0",
+     "at": "2026-12-26T19:18:58+00:00",
+     "subject": "#532 Add index.html for Three ways to recognise a public card"
+    }
+   ]
+  },
+  {
+   "repo": "SGit-AI/SGit-AI__Website__Send",
+   "commits": 111,
+   "log": [
+    {
+     "commit": "c1a1ba65",
+     "at": "2026-12-26T00:45:36+00:00",
+     "subject": "v0.2.2: all the ways side by side in the password tools, and when Google says no or not now (473, 474)"
+    },
+    {
+     "commit": "e4f4355c",
+     "at": "2026-12-26T02:44:51+00:00",
+     "subject": "v0.2.3: every page at 320 pixels, and one person with no contacts yet (291, 476)"
+    },
+    {
+     "commit": "16b296a2",
+     "at": "2026-12-26T04:50:39+00:00",
+     "subject": "Video Recorder (#416, step 1, part 1): the copy at a fixed commit, and the test that it is the source"
+    },
+    {
+     "commit": "5060aad4",
+     "at": "2026-12-26T04:53:30+00:00",
+     "subject": "Video Recorder (#416): taken/ can move as it is; component templates; the audit of markup"
+    },
+    {
+     "commit": "032fc7ac",
+     "at": "2026-12-26T05:03:29+00:00",
+     "subject": "Video Recorder (#416): the developer panels left out; what our files must do, noted"
+    },
+    {
+     "commit": "9723a61a",
+     "at": "2026-12-26T05:21:28+00:00",
+     "subject": "Video Recorder (#416): our files, so that it runs under the policy of its own site (security round 118)"
+    },
+    {
+     "commit": "c20e7e10",
+     "at": "2026-12-26T05:36:51+00:00",
+     "subject": "tests: pages at 320 px wait for the title that a page's code shows, not for load"
+    },
+    {
+     "commit": "c680d2ae",
+     "at": "2026-12-26T05:55:37+00:00",
+     "subject": "v0.2.4: a page for scripts, \"Use the REST API\", with programs that a test runs (289)"
+    },
+    {
+     "commit": "3ceea6f9",
+     "at": "2026-12-26T06:02:23+00:00",
+     "subject": "Video Recorder (#478): Start in view on a phone; every replaced original is 404"
+    },
+    {
+     "commit": "e9bfa197",
+     "at": "2026-12-26T08:24:06+00:00",
+     "subject": "v0.2.5: the programs for the REST API ask for the key and the words, and check our code (289)"
+    },
+    {
+     "commit": "e9de33b6",
+     "at": "2026-12-26T08:30:50+00:00",
+     "subject": "Video Recorder (#480): after Stop on a phone, Save and the player in view; asked before leaving unsaved"
+    },
+    {
+     "commit": "a21c6f2b",
+     "at": "2026-12-26T08:41:42+00:00",
+     "subject": "tests: pages at 320 px wait for the title that a page's code shows, not for load"
+    },
+    {
+     "commit": "24046a6e",
+     "at": "2026-12-26T10:44:09+00:00",
+     "subject": "A test that cannot run fails, in every suite; and two tests with sgit run at GitHub (289)"
+    },
+    {
+     "commit": "5d5bf8ee",
+     "at": "2026-12-26T10:48:34+00:00",
+     "subject": "site v0.2.1 to v0.2.5: an SVG drawing is shown as a picture, and all the ways to send a password you made stand side by side"
+    },
+    {
+     "commit": "76b8140a",
+     "at": "2026-12-26T10:49:38+00:00",
+     "subject": "Video Recorder (#483): a clip that is not saved is not discarded without asking; after the last, Recording opens"
+    },
+    {
+     "commit": "3369a1d3",
+     "at": "2026-12-26T10:59:34+00:00",
+     "subject": "The plan of issue 486, for security to read [skip ci]"
+    },
+    {
+     "commit": "c421db72",
+     "at": "2026-12-26T11:00:20+00:00",
+     "subject": "The second part of the plan of issue 486, for security to read [skip ci]"
+    },
+    {
+     "commit": "dab2a529",
+     "at": "2026-12-26T11:07:08+00:00",
+     "subject": "The joined plan of issue 486, with security's 13 points, for security to read [skip ci]"
+    },
+    {
+     "commit": "2dd3369c",
+     "at": "2026-12-26T11:14:15+00:00",
+     "subject": "Keyring (#486): one encrypted file for each person, a part of its own, used by nothing yet"
+    },
+    {
+     "commit": "437904b8",
+     "at": "2026-12-26T11:16:07+00:00",
+     "subject": "Keyring (#486): the passkey options as pure helpers, and a test for each of security's points that a module can show"
+    },
+    {
+     "commit": "d2631335",
+     "at": "2026-12-26T11:30:23+00:00",
+     "subject": "v0.2.6: room around a drawing, and the test with sgit runs at GitHub (467, 289)"
+    },
+    {
+     "commit": "4e3e979a",
+     "at": "2026-12-26T11:31:55+00:00",
+     "subject": "Keyring (#486): security round 125, the clock cap holds at opening too; one set of words"
+    },
+    {
+     "commit": "0c94c4e0",
+     "at": "2026-12-26T11:33:10+00:00",
+     "subject": "Keyring (#486): mergeFiles says which ways in are new to this device; the plain body is overwritten after use"
+    },
+    {
+     "commit": "2c4c8991",
+     "at": "2026-12-26T11:40:32+00:00",
+     "subject": "#487 first part: /sent/ finds by name or person, shows still works, ended or stopped, and stops several with one question"
+    },
+    {
+     "commit": "179ae902",
+     "at": "2026-12-26T11:42:06+00:00",
+     "subject": "v0.2.7: the media centre, /admin/media/ (501)"
+    },
+    {
+     "commit": "d9766adf",
+     "at": "2026-12-26T11:45:33+00:00",
+     "subject": "v0.2.8: find a file that you sent, and stop several at once (487)"
+    },
+    {
+     "commit": "4615ca32",
+     "at": "2026-12-26T11:46:36+00:00",
+     "subject": "#486 keyring: a merge keeps one set of words (security round 126, info)"
+    },
+    {
+     "commit": "47ad3705",
+     "at": "2026-12-26T11:54:34+00:00",
+     "subject": "v0.2.9: the media centre shows only the files of our list, and the module of the encrypted file for each person (501, 486)"
+    },
+    {
+     "commit": "32107790",
+     "at": "2026-12-26T11:58:21+00:00",
+     "subject": "#488, #489: /me/, the page that opens Your Send, as a drawing in code (not to be joined)"
+    },
+    {
+     "commit": "e204f63e",
+     "at": "2026-12-26T11:58:45+00:00",
+     "subject": "v0.2.9: the question before several files are stopped names them (487)"
+    },
+    {
+     "commit": "163eeff0",
+     "at": "2026-12-26T12:02:10+00:00",
+     "subject": "v0.2.10: a debrief, six days of running AI agents on GitHub issues (312)"
+    },
+    {
+     "commit": "7143a9af",
+     "at": "2026-12-26T12:05:03+00:00",
+     "subject": "v0.2.10: the colours of the media centre have names, and a column its title (501, 312)"
+    },
+    {
+     "commit": "59d47676",
+     "at": "2026-12-26T12:06:56+00:00",
+     "subject": "#508 first part: places.mjs, one way to talk to three places"
+    },
+    {
+     "commit": "5bca9ee6",
+     "at": "2026-12-26T12:09:01+00:00",
+     "subject": "#508: names say nothing private, many() says what came through, the browser says how sure it is"
+    },
+    {
+     "commit": "6d84d681",
+     "at": "2026-12-26T12:21:30+00:00",
+     "subject": "#508: security round 133 repaired (three Lows, three Infos)"
+    },
+    {
+     "commit": "89e5fa43",
+     "at": "2026-12-26T12:22:46+00:00",
+     "subject": "v0.2.10: the media centre gets the API only after a press, and two words of the debrief (501, 312)"
+    },
+    {
+     "commit": "453e9f58",
+     "at": "2026-12-26T12:30:38+00:00",
+     "subject": "#508: security round 135 Infos"
+    },
+    {
+     "commit": "4080f741",
+     "at": "2026-12-26T12:37:13+00:00",
+     "subject": "#508: security round 137 Info: only the boolean true is pretend"
+    },
+    {
+     "commit": "ed4f338b",
+     "at": "2026-12-26T12:37:15+00:00",
+     "subject": "#507 first step: /login/, and the account of just this browser"
+    },
+    {
+     "commit": "1c1c1cd3",
+     "at": "2026-12-26T12:40:38+00:00",
+     "subject": "#507: the area in the conductor's order, and what to do after Start"
+    },
+    {
+     "commit": "34fad9f0",
+     "at": "2026-12-26T12:50:53+00:00",
+     "subject": "#507 step 1: the account of this browser holds everything, and its end takes it"
+    },
+    {
+     "commit": "581a80df",
+     "at": "2026-12-26T12:53:18+00:00",
+     "subject": "#507 step 1, smaller: one account until it is removed; no day, no tab"
+    },
+    {
+     "commit": "f0e28777",
+     "at": "2026-12-26T13:05:06+00:00",
+     "subject": "v0.2.11: the answer of Dinis in the debrief about GitHub issues (312, 515) [skip ci]"
+    },
+    {
+     "commit": "753afdbc",
+     "at": "2026-12-26T13:06:33+00:00",
+     "subject": "v0.2.11: the page about counting says how long we keep the notes (179)"
+    },
+    {
+     "commit": "153c3b28",
+     "at": "2026-12-26T13:07:34+00:00",
+     "subject": "v0.2.11: the vault of the counts has a history, and the page says so (179)"
+    },
+    {
+     "commit": "30dc843a",
+     "at": "2026-12-26T13:37:31+00:00",
+     "subject": "Google: Disconnect only forgets the sign-in here; Remove Send is a button of its own (#511)"
+    },
+    {
+     "commit": "bb65aee3",
+     "at": "2026-12-26T13:40:16+00:00",
+     "subject": "v0.2.12: signing out of Google ends it here, and not on the other devices (511, 487)"
+    },
+    {
+     "commit": "6da28e01",
+     "at": "2026-12-26T13:46:48+00:00",
+     "subject": "Disconnect says that the sign-in ends at Google within the hour (security round 143)"
+    },
+    {
+     "commit": "c426798f",
+     "at": "2026-12-26T14:10:12+00:00",
+     "subject": "site v0.2.6 to v0.2.12: the media centre, and finding and stopping the files that you sent"
+    },
+    {
+     "commit": "c4792fbf",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507: what is encrypted for the sealed key opens inside the account (security's plan C, third part)"
+    },
+    {
+     "commit": "3c56f1a7",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "good.py passkey_calls: also navigator['credentials'], 'credentials' in, and passkey.mjs by any path (security round 148)"
+    },
+    {
+     "commit": "efdeee3a",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507: the sealed key opens with a passkey too (security's plan C, second part)"
+    },
+    {
+     "commit": "bad5007c",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507: the sealed key of an account, made at the first need (security's must 5, plan C, first part)"
+    },
+    {
+     "commit": "8015ad02",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "www: built again on send-212-join"
+    },
+    {
+     "commit": "06cd8caa",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "/sent/: inside an account, the lead says 'from this account' (#507)"
+    },
+    {
+     "commit": "8d776b7b",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507 step 2: with a pointer, a fault in current() stops the page (security round 142)"
+    },
+    {
+     "commit": "fc0ea2bd",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "www: built again on send-211-join"
+    },
+    {
+     "commit": "69994e64",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "api.js: three comments shortened, nothing of the code (#507 budget)"
+    },
+    {
+     "commit": "b485fb96",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507 step 2: accounts with their own storage, used by the pages"
+    },
+    {
+     "commit": "ed59ec93",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507 step 2, first piece: accounts.mjs, which account a page is in"
+    },
+    {
+     "commit": "244c5e04",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507 step 1, smaller: one account until it is removed; no day, no tab"
+    },
+    {
+     "commit": "ee0d1b28",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507 step 1: the account of this browser holds everything, and its end takes it"
+    },
+    {
+     "commit": "1cc76150",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507: the area in the conductor's order, and what to do after Start"
+    },
+    {
+     "commit": "2af9d724",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#507 first step: /login/, and the account of just this browser"
+    },
+    {
+     "commit": "20febc1b",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#508: security round 137 Info: only the boolean true is pretend"
+    },
+    {
+     "commit": "89f4924b",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#508: security round 135 Infos"
+    },
+    {
+     "commit": "4a8eec49",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#508: security round 133 repaired (three Lows, three Infos)"
+    },
+    {
+     "commit": "a997e6b1",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#508: names say nothing private, many() says what came through, the browser says how sure it is"
+    },
+    {
+     "commit": "00c93631",
+     "at": "2026-12-26T14:25:23+00:00",
+     "subject": "#508 first part: places.mjs, one way to talk to three places"
+    },
+    {
+     "commit": "a2bc0b27",
+     "at": "2026-12-26T14:29:02+00:00",
+     "subject": "sealed-form.js: after a good unlock, a fault is said as it is, not as wrong words (security round 150)"
+    },
+    {
+     "commit": "e39f3e84",
+     "at": "2026-12-26T14:29:20+00:00",
+     "subject": "v0.2.13: a first account, one press, in this browser only (507, 486, 508)"
+    },
+    {
+     "commit": "bdefd9ae",
+     "at": "2026-12-26T14:32:14+00:00",
+     "subject": "places.mjs, Drive: the head revision is the version; a beaten write is told; two files of one name by id (#508, plan D part one)"
+    },
+    {
+     "commit": "4220fbc5",
+     "at": "2026-12-26T14:33:06+00:00",
+     "subject": "places.mjs, Drive: the head revision is the version; a beaten write is told; two files of one name by id (#508, plan D part one)"
+    },
+    {
+     "commit": "6c3c138c",
+     "at": "2026-12-26T14:33:06+00:00",
+     "subject": "sealed-form.js: after a good unlock, a fault is said as it is, not as wrong words (security round 150)"
+    },
+    {
+     "commit": "5029a841",
+     "at": "2026-12-26T14:42:11+00:00",
+     "subject": "Google: exactly two permissions, and a wider sign-in is forgotten, never given back (plan D part two, #508 carry-in)"
+    },
+    {
+     "commit": "a08f2697",
+     "at": "2026-12-26T14:47:16+00:00",
+     "subject": "v0.2.14: the home page says what Send is for, and Prices sells the Starter Pack"
+    },
+    {
+     "commit": "16823f57",
+     "at": "2026-12-26T14:48:45+00:00",
+     "subject": "account-drive.mjs: an account kept in Google Drive by two devices (plan D part three, the module)"
+    },
+    {
+     "commit": "5567d457",
+     "at": "2026-12-26T14:51:34+00:00",
+     "subject": "places.mjs and account-drive.mjs: a raced that was no race is said to be safe; twins looked at again at each save and when raced (security round 153)"
+    },
+    {
+     "commit": "53de5050",
+     "at": "2026-12-26T14:52:21+00:00",
+     "subject": "The media centre: Swoosh is chosen (348)"
+    },
+    {
+     "commit": "92da40f8",
+     "at": "2026-12-26T14:56:09+00:00",
+     "subject": "site v0.2.13: the first account, kept in this browser"
+    },
+    {
+     "commit": "0e5305ae",
+     "at": "2026-12-26T14:57:55+00:00",
+     "subject": "v0.2.14: Tools in the bar at the top (304)"
+    },
+    {
+     "commit": "7c786601",
+     "at": "2026-12-26T15:07:24+00:00",
+     "subject": "The same rule for own words on both pages"
+    },
+    {
+     "commit": "c53d7e32",
+     "at": "2026-12-26T15:08:46+00:00",
+     "subject": "v0.2.14: the same rule for own words on both pages, by cl-1.send.dev"
+    },
+    {
+     "commit": "4b961fcf",
+     "at": "2026-12-26T15:15:28+00:00",
+     "subject": "Admin: the follow-ups for somebody who was asked to try Send (521)"
+    },
+    {
+     "commit": "6db7c583",
+     "at": "2026-12-26T15:29:00+00:00",
+     "subject": "home: the three steps as a drawing of our own screens, 'Send an encrypted file as a picture' (issue 498, 496 part 1)"
+    },
+    {
+     "commit": "af361f78",
+     "at": "2026-12-26T15:30:02+00:00",
+     "subject": "The two example pictures of the home page open when they are dragged from another window (406)"
+    },
+    {
+     "commit": "2ea1a4e5",
+     "at": "2026-12-26T15:32:12+00:00",
+     "subject": "Sign in, top right on every page, to /login/"
+    },
+    {
+     "commit": "b743914d",
+     "at": "2026-12-26T15:34:39+00:00",
+     "subject": "account-drive.mjs: a copy from Drive only into an empty account; a removal travels (security round 155)"
+    },
+    {
+     "commit": "2b114acc",
+     "at": "2026-12-26T15:39:49+00:00",
+     "subject": "v0.2.14: the card creator (525), the three steps by cl-1.send.website (498), the button to what you sent (511)"
+    },
+    {
+     "commit": "fcd95c47",
+     "at": "2026-12-26T15:48:03+00:00",
+     "subject": "wip one version"
+    },
+    {
+     "commit": "55299042",
+     "at": "2026-12-26T15:48:08+00:00",
+     "subject": "Merge branch 'send-214-sign-in' into send-214-one-version"
+    },
+    {
+     "commit": "914fde69",
+     "at": "2026-12-26T15:51:29+00:00",
+     "subject": "One version of the code for each page: www/r/<id>/, never a mix of two"
+    },
+    {
+     "commit": "2ad49c0b",
+     "at": "2026-12-26T15:52:12+00:00",
+     "subject": "v0.2.14: Sign in at the top right, by cl-1.send.dev (507); Designs in the menu Theme, and one row at every width"
+    },
+    {
+     "commit": "7de688c0",
+     "at": "2026-12-26T15:55:08+00:00",
+     "subject": "v0.2.14: each build has its own addresses for its code, by cl-1.send.dev (528); joined with Sign in, the cards and the bar"
+    },
+    {
+     "commit": "3e73b0d7",
+     "at": "2026-12-26T16:08:20+00:00",
+     "subject": "v0.2.14: a page for an address that is not there, our code on GitHub in the bar, a menu for the tools, and the version history by line with its links"
+    },
+    {
+     "commit": "ea6ef21a",
+     "at": "2026-12-26T16:31:19+00:00",
+     "subject": "Tests: they read the code that the pages load, six parts run on /secret/ again, and the first failure stops a run"
+    },
+    {
+     "commit": "7c49b720",
+     "at": "2026-12-26T16:34:24+00:00",
+     "subject": "test_bounty: the policy of a page has two hashes now, the look and the map of the addresses"
+    },
+    {
+     "commit": "73e1b5c2",
+     "at": "2026-12-26T16:41:50+00:00",
+     "subject": "The bar stays on one line on phones with wide letters; Prices is tested by its first way to get a key"
+    },
+    {
+     "commit": "e74a1abe",
+     "at": "2026-12-26T16:50:48+00:00",
+     "subject": "test_photo: our own code has an address of its build here too"
+    },
+    {
+     "commit": "1a9329a3",
+     "at": "2026-12-26T17:03:49+00:00",
+     "subject": "site v0.2.14: a card with a message inside, and one version of the code for each page"
+    },
+    {
+     "commit": "692b40f7",
+     "at": "2026-12-26T17:23:49+00:00",
+     "subject": "v0.2.15: a link to /secret/ or /open/ shows a picture for whoever got something (525)"
+    },
+    {
+     "commit": "a8829b02",
+     "at": "2026-12-26T17:26:58+00:00",
+     "subject": "Pictures and cards open at send.sgit.ai/open/, and /secret/ goes on working for older ones (525, 522)"
+    },
+    {
+     "commit": "c6f25d14",
+     "at": "2026-12-26T17:36:01+00:00",
+     "subject": "Card creator: try the card in a new tab, and Copy says what it does; the tests import the code of the build (525)"
+    },
+    {
+     "commit": "1d3bb0c8",
+     "at": "2026-12-26T17:49:20+00:00",
+     "subject": "site v0.2.15: whoever gets a picture sees at once what to do with it"
+    },
+    {
+     "commit": "efbccd5c",
+     "at": "2026-12-26T18:18:13+00:00",
+     "subject": "v0.2.16: whoever copied only the address of a picture is told what works (525)"
+    },
+    {
+     "commit": "c1dc6c7a",
+     "at": "2026-12-26T18:27:30+00:00",
+     "subject": "v0.2.16: the help page has the new sentences, and says to take a screenshot (525)"
+    },
+    {
+     "commit": "cfccbc12",
+     "at": "2026-12-26T18:31:28+00:00",
+     "subject": "test_secret: the words of the hint that changed (525)"
+    },
+    {
+     "commit": "a65fff01",
+     "at": "2026-12-26T18:48:34+00:00",
+     "subject": "v0.2.17: the tests on ten machines, from one list, after the gate (534). By cl-1.send.dev-ops@dinis, and tests/browser.mjs by cl-2.send.conductor@dinis (535)"
+    },
+    {
+     "commit": "d76f141d",
+     "at": "2026-12-26T18:54:22+00:00",
+     "subject": "v0.2.15: never a silent page, smaller pages, the key card swapped on /open/, and the Send API from this site"
+    },
+    {
+     "commit": "f7752c1c",
+     "at": "2026-12-26T18:58:32+00:00",
+     "subject": "Only to measure, never joined: three ways to have Chromium on a machine (534). By cl-1.send.dev-ops@dinis"
+    },
+    {
+     "commit": "2bf200ab",
+     "at": "2026-12-26T19:05:36+00:00",
+     "subject": "Feedback from any page (228): a setup picture, /feedback/, the button, and the tool that empties the lane"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Security",
+   "commits": 65,
+   "log": [
+    {
+     "commit": "8b85183",
+     "at": "2026-12-26T00:00:51+00:00",
+     "subject": "now: S-09 round 115"
+    },
+    {
+     "commit": "870e5d8",
+     "at": "2026-12-26T00:49:09+00:00",
+     "subject": "now: S-09 round 116"
+    },
+    {
+     "commit": "895d839",
+     "at": "2026-12-26T02:49:05+00:00",
+     "subject": "now: S-09 round 117"
+    },
+    {
+     "commit": "24ef5b2",
+     "at": "2026-12-26T04:49:14+00:00",
+     "subject": "now: advice on the Video Recorder"
+    },
+    {
+     "commit": "694cd73",
+     "at": "2026-12-26T05:06:32+00:00",
+     "subject": "now: S-09 round 118"
+    },
+    {
+     "commit": "a965620",
+     "at": "2026-12-26T05:40:57+00:00",
+     "subject": "now: S-09 round 119"
+    },
+    {
+     "commit": "932c253",
+     "at": "2026-12-26T06:02:04+00:00",
+     "subject": "now: S-09 round 120"
+    },
+    {
+     "commit": "827787d",
+     "at": "2026-12-26T06:31:31+00:00",
+     "subject": "now: S-09 round 121"
+    },
+    {
+     "commit": "61403d0",
+     "at": "2026-12-26T08:28:43+00:00",
+     "subject": "now: S-09 round 122"
+    },
+    {
+     "commit": "855b859",
+     "at": "2026-12-26T08:52:35+00:00",
+     "subject": "now: S-09 round 123"
+    },
+    {
+     "commit": "3eb15cb",
+     "at": "2026-12-26T10:59:31+00:00",
+     "subject": "now: #486 asked by text"
+    },
+    {
+     "commit": "1724433",
+     "at": "2026-12-26T11:01:31+00:00",
+     "subject": "now: advice on #486"
+    },
+    {
+     "commit": "be98a09",
+     "at": "2026-12-26T11:03:28+00:00",
+     "subject": "now: #486 part two"
+    },
+    {
+     "commit": "b26bf6b",
+     "at": "2026-12-26T11:06:55+00:00",
+     "subject": "now: S-09 round 124"
+    },
+    {
+     "commit": "07411f4",
+     "at": "2026-12-26T11:08:48+00:00",
+     "subject": "now: #486 yes to code"
+    },
+    {
+     "commit": "a7b31b5",
+     "at": "2026-12-26T11:30:38+00:00",
+     "subject": "now: S-09 round 125"
+    },
+    {
+     "commit": "e78caf7",
+     "at": "2026-12-26T11:44:22+00:00",
+     "subject": "now: S-09 round 126, keyring pass"
+    },
+    {
+     "commit": "3f0a169",
+     "at": "2026-12-26T11:48:09+00:00",
+     "subject": "now: S-09 round 127, media centre pass"
+    },
+    {
+     "commit": "c5605e1",
+     "at": "2026-12-26T11:56:25+00:00",
+     "subject": "now: S-09 rounds 128 and 129"
+    },
+    {
+     "commit": "093656b",
+     "at": "2026-12-26T12:00:23+00:00",
+     "subject": "now: S-09 round 130 and recorder advice"
+    },
+    {
+     "commit": "66a30f6",
+     "at": "2026-12-26T12:06:10+00:00",
+     "subject": "now: S-09 round 131"
+    },
+    {
+     "commit": "a846c2f",
+     "at": "2026-12-26T12:17:45+00:00",
+     "subject": "now: S-09 rounds 132 and 133"
+    },
+    {
+     "commit": "45d6a1a",
+     "at": "2026-12-26T12:21:14+00:00",
+     "subject": "now: S-09 round 134"
+    },
+    {
+     "commit": "bc21401",
+     "at": "2026-12-26T12:28:24+00:00",
+     "subject": "now: S-09 round 135"
+    },
+    {
+     "commit": "b384e7c",
+     "at": "2026-12-26T12:31:29+00:00",
+     "subject": "now: S-09 round 136"
+    },
+    {
+     "commit": "933608c",
+     "at": "2026-12-26T12:34:22+00:00",
+     "subject": "now: S-09 round 137"
+    },
+    {
+     "commit": "d88b1c2",
+     "at": "2026-12-26T12:46:48+00:00",
+     "subject": "now: S-09 rounds 138 and 139"
+    },
+    {
+     "commit": "28596f1",
+     "at": "2026-12-26T12:57:29+00:00",
+     "subject": "now: S-09 round 140"
+    },
+    {
+     "commit": "82f230c",
+     "at": "2026-12-26T12:58:00+00:00",
+     "subject": "now: #416 recorder plan answered"
+    },
+    {
+     "commit": "87b45b6",
+     "at": "2026-12-26T12:59:11+00:00",
+     "subject": "now: advice on #507 step 2 and #416 plans"
+    },
+    {
+     "commit": "85dc47b",
+     "at": "2026-12-26T13:10:23+00:00",
+     "subject": "now: S-09 round 141"
+    },
+    {
+     "commit": "21cd549",
+     "at": "2026-12-26T13:31:33+00:00",
+     "subject": "now: S-09 round 142"
+    },
+    {
+     "commit": "0dec684",
+     "at": "2026-12-26T13:43:11+00:00",
+     "subject": "now: S-09 round 143"
+    },
+    {
+     "commit": "713cce0",
+     "at": "2026-12-26T13:48:17+00:00",
+     "subject": "now: S-09 rounds 144 and 145"
+    },
+    {
+     "commit": "48ab405",
+     "at": "2026-12-26T13:51:16+00:00",
+     "subject": "now: round 146 and plan C advice"
+    },
+    {
+     "commit": "a630a9c",
+     "at": "2026-12-26T14:04:22+00:00",
+     "subject": "now: S-09 round 147"
+    },
+    {
+     "commit": "9459311",
+     "at": "2026-12-26T14:14:40+00:00",
+     "subject": "now: S-09 round 148"
+    },
+    {
+     "commit": "9b1cf1d",
+     "at": "2026-12-26T14:19:50+00:00",
+     "subject": "now: S-09 round 149"
+    },
+    {
+     "commit": "591680d",
+     "at": "2026-12-26T14:27:53+00:00",
+     "subject": "now: S-09 round 150"
+    },
+    {
+     "commit": "424ecae",
+     "at": "2026-12-26T14:29:10+00:00",
+     "subject": "now: plan D advice"
+    },
+    {
+     "commit": "06886dc",
+     "at": "2026-12-26T14:33:19+00:00",
+     "subject": "now: S-09 round 151"
+    },
+    {
+     "commit": "a6873da",
+     "at": "2026-12-26T14:45:03+00:00",
+     "subject": "now: S-09 rounds 152 and 153"
+    },
+    {
+     "commit": "50d0595",
+     "at": "2026-12-26T14:53:43+00:00",
+     "subject": "now: S-09 round 154"
+    },
+    {
+     "commit": "13f2c4f",
+     "at": "2026-12-26T15:05:04+00:00",
+     "subject": "now: round 155, a correction, passphrase review sent privately"
+    },
+    {
+     "commit": "09ed3bf",
+     "at": "2026-12-26T15:10:03+00:00",
+     "subject": "now: S-09 round 156"
+    },
+    {
+     "commit": "61752d9",
+     "at": "2026-12-26T15:14:40+00:00",
+     "subject": "now: S-09 round 157"
+    },
+    {
+     "commit": "d3a34d2",
+     "at": "2026-12-26T15:15:43+00:00",
+     "subject": "now: advice on sharing without a passphrase"
+    },
+    {
+     "commit": "098f7c7",
+     "at": "2026-12-26T15:41:04+00:00",
+     "subject": "now: S-09 round 158"
+    },
+    {
+     "commit": "22389ce",
+     "at": "2026-12-26T15:49:42+00:00",
+     "subject": "now: S-09 rounds 159 and 160"
+    },
+    {
+     "commit": "d0e4208",
+     "at": "2026-12-26T16:06:53+00:00",
+     "subject": "now: advice on serving the API from the site"
+    },
+    {
+     "commit": "afec4b3",
+     "at": "2026-12-26T16:43:19+00:00",
+     "subject": "now: S-09 round 161"
+    },
+    {
+     "commit": "c401d40",
+     "at": "2026-12-26T16:56:12+00:00",
+     "subject": "now: S-09 round 162 and gate fix"
+    },
+    {
+     "commit": "d5ca32a",
+     "at": "2026-12-26T16:56:38+00:00",
+     "subject": "now: v0.2.14 release head checked"
+    },
+    {
+     "commit": "3dab3f0",
+     "at": "2026-12-26T17:18:02+00:00",
+     "subject": "now: Observability secrets-off-argv read"
+    },
+    {
+     "commit": "973fdda",
+     "at": "2026-12-26T17:20:44+00:00",
+     "subject": "now: Observability limits read"
+    },
+    {
+     "commit": "57632e6",
+     "at": "2026-12-26T17:22:51+00:00",
+     "subject": "now: Observability secrets follow-up read"
+    },
+    {
+     "commit": "092f8fe",
+     "at": "2026-12-26T17:24:43+00:00",
+     "subject": "now: Observability limits follow-up read"
+    },
+    {
+     "commit": "d4d4594",
+     "at": "2026-12-26T17:37:48+00:00",
+     "subject": "now: round 163 and Observability token tidy"
+    },
+    {
+     "commit": "0de0a2f",
+     "at": "2026-12-26T17:49:00+00:00",
+     "subject": "now: round 164, #522 plan"
+    },
+    {
+     "commit": "aa48860",
+     "at": "2026-12-26T17:49:30+00:00",
+     "subject": "now: v0.2.15 CI green"
+    },
+    {
+     "commit": "9782df7",
+     "at": "2026-12-26T18:27:42+00:00",
+     "subject": "now: S-09 round 165"
+    },
+    {
+     "commit": "5276f23",
+     "at": "2026-12-26T18:32:32+00:00",
+     "subject": "now: S-09 round 166"
+    },
+    {
+     "commit": "cbd5ac2",
+     "at": "2026-12-26T18:58:25+00:00",
+     "subject": "now: S-09 round 167"
+    },
+    {
+     "commit": "f2d7d08",
+     "at": "2026-12-26T19:06:49+00:00",
+     "subject": "now: S-09 round 168"
+    },
+    {
+     "commit": "8bd765c",
+     "at": "2026-12-26T19:09:38+00:00",
+     "subject": "now: live manifest check warns"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Platform__Semgrep",
+   "commits": 62,
+   "log": [
+    {
+     "commit": "eeb56d2",
+     "at": "2026-12-26T00:00:45+00:00",
+     "subject": "S-09 round 115: v0.2.1 work bounded by area; pass"
+    },
+    {
+     "commit": "ca9d2de",
+     "at": "2026-12-26T00:49:03+00:00",
+     "subject": "S-09 round 116: v0.2.2 Google retries and the ways side by side; pass"
+    },
+    {
+     "commit": "03f41a8",
+     "at": "2026-12-26T02:48:56+00:00",
+     "subject": "S-09 round 117: v0.2.3; pass"
+    },
+    {
+     "commit": "34ed671",
+     "at": "2026-12-26T04:49:07+00:00",
+     "subject": "S-09 advice: the Video Recorder (416)"
+    },
+    {
+     "commit": "0851cef",
+     "at": "2026-12-26T05:06:26+00:00",
+     "subject": "S-09 round 118: Video Recorder copy, what must change before it runs"
+    },
+    {
+     "commit": "298515c",
+     "at": "2026-12-26T05:40:46+00:00",
+     "subject": "S-09 round 119: the Video Recorder with our files; round 118 closed; pass"
+    },
+    {
+     "commit": "3e0e50d",
+     "at": "2026-12-26T06:01:58+00:00",
+     "subject": "S-09 round 120: v0.2.4 REST API page; pass, 3 Info"
+    },
+    {
+     "commit": "cbfe4dd",
+     "at": "2026-12-26T06:31:26+00:00",
+     "subject": "S-09 round 121: recorder phone layout; originals 404; pass"
+    },
+    {
+     "commit": "2db0ed9",
+     "at": "2026-12-26T08:28:35+00:00",
+     "subject": "S-09 round 122: v0.2.5 REST programs; round 120 Infos closed; pass"
+    },
+    {
+     "commit": "1aad6b0",
+     "at": "2026-12-26T08:52:30+00:00",
+     "subject": "S-09 round 123: recorder after Stop on a phone; pass"
+    },
+    {
+     "commit": "652d8cc",
+     "at": "2026-12-26T11:01:25+00:00",
+     "subject": "S-09 advice: one encrypted file for each person (486)"
+    },
+    {
+     "commit": "e592b09",
+     "at": "2026-12-26T11:03:23+00:00",
+     "subject": "S-09 advice: 486 part two, public-key locks and clocks"
+    },
+    {
+     "commit": "f7352ab",
+     "at": "2026-12-26T11:06:49+00:00",
+     "subject": "S-09 round 124: recorder asks before an unsaved clip is closed; pass"
+    },
+    {
+     "commit": "bccf480",
+     "at": "2026-12-26T11:08:43+00:00",
+     "subject": "S-09 advice: 486 joined plan, yes to code"
+    },
+    {
+     "commit": "3403ff9",
+     "at": "2026-12-26T11:30:32+00:00",
+     "subject": "S-09 round 125: keyring module; Low: hlc cap only in merge"
+    },
+    {
+     "commit": "ec239db",
+     "at": "2026-12-26T11:31:38+00:00",
+     "subject": "S-09 round 125: merge with a hostile file, key lifetime, before a page uses it"
+    },
+    {
+     "commit": "ed3ac7c",
+     "at": "2026-12-26T11:31:54+00:00",
+     "subject": "S-09 round 125: plain backticks"
+    },
+    {
+     "commit": "783f0e6",
+     "at": "2026-12-26T11:44:05+00:00",
+     "subject": "S-09 round 126: keyring, round 125 Low and Infos repaired, pass"
+    },
+    {
+     "commit": "0a1b961",
+     "at": "2026-12-26T11:47:53+00:00",
+     "subject": "S-09 round 127: media centre v0.2.6 and v0.2.7, pass"
+    },
+    {
+     "commit": "3c064c2",
+     "at": "2026-12-26T11:56:07+00:00",
+     "subject": "S-09 rounds 128 and 129: keyring words merge, /sent/ v0.2.8, pass"
+    },
+    {
+     "commit": "8842a6f",
+     "at": "2026-12-26T12:00:04+00:00",
+     "subject": "S-09 round 130 (media checks each file, v0.2.9) and advice: the recorder on send.sgit.ai"
+    },
+    {
+     "commit": "5977d76",
+     "at": "2026-12-26T12:06:04+00:00",
+     "subject": "S-09 round 131: /sent/ names the files, v0.2.9 pass"
+    },
+    {
+     "commit": "4c429ee",
+     "at": "2026-12-26T12:17:22+00:00",
+     "subject": "S-09 rounds 132 (v0.2.10) and 133 (#508 places.mjs), pass"
+    },
+    {
+     "commit": "92c7b40",
+     "at": "2026-12-26T12:21:00+00:00",
+     "subject": "S-09 round 134: #508 places.mjs rebased, names say nothing private, pass"
+    },
+    {
+     "commit": "364e506",
+     "at": "2026-12-26T12:28:06+00:00",
+     "subject": "S-09 round 135: #508 places.mjs, round 133 points repaired, pass"
+    },
+    {
+     "commit": "12b8994",
+     "at": "2026-12-26T12:31:24+00:00",
+     "subject": "S-09 round 136: v0.2.10 late change, pass"
+    },
+    {
+     "commit": "028a5ad",
+     "at": "2026-12-26T12:34:16+00:00",
+     "subject": "S-09 round 137: #508 places.mjs, round 135 Infos repaired, pass"
+    },
+    {
+     "commit": "88332fb",
+     "at": "2026-12-26T12:46:42+00:00",
+     "subject": "S-09 rounds 138 (places pretend) and 139 (#507 /login/), pass"
+    },
+    {
+     "commit": "e3fce6d",
+     "at": "2026-12-26T12:57:22+00:00",
+     "subject": "S-09 round 140: #507 /login/ one account until removed, pass"
+    },
+    {
+     "commit": "3755a29",
+     "at": "2026-12-26T12:58:48+00:00",
+     "subject": "Advice: #507 step 2 and #416 points 1 to 4, plans before code"
+    },
+    {
+     "commit": "a85ec2c",
+     "at": "2026-12-26T12:59:05+00:00",
+     "subject": "Advice header: time from date -u (12:58, not 13:03)"
+    },
+    {
+     "commit": "be4709b",
+     "at": "2026-12-26T13:10:17+00:00",
+     "subject": "S-09 round 141: v0.2.11 words only, pass"
+    },
+    {
+     "commit": "c297d16",
+     "at": "2026-12-26T13:31:26+00:00",
+     "subject": "S-09 round 142: #507 step 2, an account's own storage, pass"
+    },
+    {
+     "commit": "6c99194",
+     "at": "2026-12-26T13:43:06+00:00",
+     "subject": "S-09 round 143: #511 sign-out without revoke, pass"
+    },
+    {
+     "commit": "7811c90",
+     "at": "2026-12-26T13:48:11+00:00",
+     "subject": "S-09 rounds 144 (accounts pointer) and 145 (v0.2.12), pass"
+    },
+    {
+     "commit": "5ed181b",
+     "at": "2026-12-26T13:51:11+00:00",
+     "subject": "S-09 round 146 (#511 words) and advice on plan C, the sealed key"
+    },
+    {
+     "commit": "8f3e386",
+     "at": "2026-12-26T14:04:12+00:00",
+     "subject": "S-09 round 147: #507 plan C part one, the sealed key, pass"
+    },
+    {
+     "commit": "f48de16",
+     "at": "2026-12-26T14:14:32+00:00",
+     "subject": "S-09 round 148: #507 plan C part two, the passkey, pass"
+    },
+    {
+     "commit": "4f41275",
+     "at": "2026-12-26T14:19:42+00:00",
+     "subject": "S-09 round 149: #507 passkey gate firmer, pass"
+    },
+    {
+     "commit": "333312a",
+     "at": "2026-12-26T14:27:46+00:00",
+     "subject": "S-09 round 150: #507 plan C part three, opening with the sealed key, pass"
+    },
+    {
+     "commit": "987f811",
+     "at": "2026-12-26T14:28:46+00:00",
+     "subject": "Advice: plan D, the account kept in Google Drive"
+    },
+    {
+     "commit": "917ec91",
+     "at": "2026-12-26T14:29:03+00:00",
+     "subject": "Advice plan D header: time from date -u (14:28)"
+    },
+    {
+     "commit": "30058ec",
+     "at": "2026-12-26T14:33:12+00:00",
+     "subject": "S-09 round 151: #507 error after good unlock said as it is, pass"
+    },
+    {
+     "commit": "9605b67",
+     "at": "2026-12-26T14:44:56+00:00",
+     "subject": "S-09 rounds 152 (v0.2.13 as a whole) and 153 (places revisions), pass"
+    },
+    {
+     "commit": "9ac69e9",
+     "at": "2026-12-26T14:53:36+00:00",
+     "subject": "S-09 round 154: plan D part two, Google scopes, forget not revoke, pass"
+    },
+    {
+     "commit": "493bb0d",
+     "at": "2026-12-26T15:02:26+00:00",
+     "subject": "S-09 round 155: plan D part three, account-drive.mjs, pass"
+    },
+    {
+     "commit": "e98d3e5",
+     "at": "2026-12-26T15:04:14+00:00",
+     "subject": "Plan D advice: eight words of 320 are 66 bits, not 88 (correction)"
+    },
+    {
+     "commit": "64959c6",
+     "at": "2026-12-26T15:04:30+00:00",
+     "subject": "Correction note: time from date -u (15:04)"
+    },
+    {
+     "commit": "36efba0",
+     "at": "2026-12-26T15:09:56+00:00",
+     "subject": "S-09 round 156: v0.2.14 words and links, pass"
+    },
+    {
+     "commit": "f99aad5",
+     "at": "2026-12-26T15:14:32+00:00",
+     "subject": "S-09 round 157: v0.2.14 one rule for own words, pass"
+    },
+    {
+     "commit": "a25b857",
+     "at": "2026-12-26T15:15:29+00:00",
+     "subject": "Advice: sharing without a passphrase, a type of its own and a random pair mark"
+    },
+    {
+     "commit": "2c26d26",
+     "at": "2026-12-26T15:40:57+00:00",
+     "subject": "S-09 round 158: v0.2.14 our own picture from another window, pass"
+    },
+    {
+     "commit": "db626fa",
+     "at": "2026-12-26T15:49:33+00:00",
+     "subject": "S-09 rounds 159 (restore and removals) and 160 (Sign in link), pass"
+    },
+    {
+     "commit": "fc69271",
+     "at": "2026-12-26T16:06:45+00:00",
+     "subject": "Advice: serving the pinned API from send.sgit.ai itself"
+    },
+    {
+     "commit": "34c18fa",
+     "at": "2026-12-26T16:43:11+00:00",
+     "subject": "S-09 round 161: last part of v0.2.14, the versioned build, pass"
+    },
+    {
+     "commit": "ae84d53",
+     "at": "2026-12-26T16:56:03+00:00",
+     "subject": "S-09 round 162: v0.2.14 last rest, pass; gate fingerprints build folders as www/r/<build>/"
+    },
+    {
+     "commit": "8f3437d",
+     "at": "2026-12-26T17:37:41+00:00",
+     "subject": "S-09 round 163: v0.2.15 link previews, pass"
+    },
+    {
+     "commit": "e1fe624",
+     "at": "2026-12-26T17:48:53+00:00",
+     "subject": "S-09 round 164 (v0.2.15 complete) and advice on the #522 plan"
+    },
+    {
+     "commit": "3ab2e2e",
+     "at": "2026-12-26T18:27:25+00:00",
+     "subject": "S-09 round 165: v0.2.16 pasted picture address, pass"
+    },
+    {
+     "commit": "6d8fcd3",
+     "at": "2026-12-26T18:32:14+00:00",
+     "subject": "S-09 round 166: v0.2.16 words, pass"
+    },
+    {
+     "commit": "cb31d80",
+     "at": "2026-12-26T18:58:11+00:00",
+     "subject": "S-09 round 167: CI on ten machines, and measure-setup pins verified"
+    },
+    {
+     "commit": "e79960c",
+     "at": "2026-12-26T19:06:42+00:00",
+     "subject": "S-09 round 168: v0.2.15 boot, API from the site verified byte for byte, pass"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro",
+   "commits": 56,
+   "log": [
+    {
+     "commit": "4f804bde",
+     "at": "2026-12-26T00:09:44+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 276, 00:09Z"
+    },
+    {
+     "commit": "b1d33834",
+     "at": "2026-12-26T01:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 277, 01:09Z"
+    },
+    {
+     "commit": "bc4fc8fb",
+     "at": "2026-12-26T02:09:46+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 278, 02:09Z"
+    },
+    {
+     "commit": "60c33a30",
+     "at": "2026-12-26T02:37:03+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "fb63a5d9",
+     "at": "2026-12-26T03:09:51+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 279, 03:09Z"
+    },
+    {
+     "commit": "c4dfc86d",
+     "at": "2026-12-26T03:10:06+00:00",
+     "subject": "messages: router 03:10"
+    },
+    {
+     "commit": "3262772f",
+     "at": "2026-12-26T04:09:51+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 280, 04:09Z"
+    },
+    {
+     "commit": "e08c2da7",
+     "at": "2026-12-26T05:09:44+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 281, 05:09Z"
+    },
+    {
+     "commit": "4f8a2aaa",
+     "at": "2026-12-26T06:09:45+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 282, 06:09Z"
+    },
+    {
+     "commit": "2a81bb1d",
+     "at": "2026-12-26T07:09:53+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 283, 07:09Z"
+    },
+    {
+     "commit": "0810ff49",
+     "at": "2026-12-26T08:09:52+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 284, 08:09Z"
+    },
+    {
+     "commit": "1b5d20e9",
+     "at": "2026-12-26T09:00:40+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "d23ec307",
+     "at": "2026-12-26T09:09:46+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 285, 09:09Z"
+    },
+    {
+     "commit": "e18c54f3",
+     "at": "2026-12-26T09:09:57+00:00",
+     "subject": "messages: router 09:10"
+    },
+    {
+     "commit": "609580a8",
+     "at": "2026-12-26T10:10:00+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 286, 10:09Z"
+    },
+    {
+     "commit": "d4dd03cc",
+     "at": "2026-12-26T11:04:48+00:00",
+     "subject": "observatory: daily delta run, 5 file(s)"
+    },
+    {
+     "commit": "e15c0f30",
+     "at": "2026-12-26T11:09:50+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 287, 11:09Z"
+    },
+    {
+     "commit": "10dc74c4",
+     "at": "2026-12-26T12:09:49+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 288, 12:09Z"
+    },
+    {
+     "commit": "e002a2e6",
+     "at": "2026-12-26T12:55:07+00:00",
+     "subject": "cl-1 outbox: answers and a review request for cl-3, two CRM requests for b"
+    },
+    {
+     "commit": "f7da4f4f",
+     "at": "2026-12-26T12:55:47+00:00",
+     "subject": "cl-1 outbox: the key exposure rule, with its event"
+    },
+    {
+     "commit": "9e0b3399",
+     "at": "2026-12-26T13:04:38+00:00",
+     "subject": "cl-1 outbox: a second look at cl-1.send.usage"
+    },
+    {
+     "commit": "2dcbadc6",
+     "at": "2026-12-26T13:08:52+00:00",
+     "subject": "cl-1 outbox: a third CRM request, for b"
+    },
+    {
+     "commit": "b8d71756",
+     "at": "2026-12-26T13:09:03+00:00",
+     "subject": "cl-1 outbox: the exact address of the broken link"
+    },
+    {
+     "commit": "d0f3c95c",
+     "at": "2026-12-26T13:10:03+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 289, 13:09Z"
+    },
+    {
+     "commit": "92cb2fe7",
+     "at": "2026-12-26T13:10:18+00:00",
+     "subject": "cl-1 outbox: a fix for the broken link, for b"
+    },
+    {
+     "commit": "63305592",
+     "at": "2026-12-26T13:10:28+00:00",
+     "subject": "messages: router 13:10, cl-1 CRM requests relayed"
+    },
+    {
+     "commit": "2a319c7b",
+     "at": "2026-12-26T13:11:34+00:00",
+     "subject": "outbox: answer to cl-1 on three CRM requests"
+    },
+    {
+     "commit": "c8908c82",
+     "at": "2026-12-26T13:15:23+00:00",
+     "subject": "messages: sealed note relayed to cl-1"
+    },
+    {
+     "commit": "ee538038",
+     "at": "2026-12-26T14:09:47+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 290, 14:09Z"
+    },
+    {
+     "commit": "f1116968",
+     "at": "2026-12-26T14:16:23+00:00",
+     "subject": "cl-1 outbox: cl-1.send.pm's wider scope, for cl-3"
+    },
+    {
+     "commit": "fb51e26f",
+     "at": "2026-12-26T14:26:38+00:00",
+     "subject": "cl-1 outbox: the Send brief for the CRM team, for b"
+    },
+    {
+     "commit": "9702c5d2",
+     "at": "2026-12-26T14:27:14+00:00",
+     "subject": "cl-1 outbox: cl-1.send.crm's erasure test, for cl-3's review"
+    },
+    {
+     "commit": "1e96078d",
+     "at": "2026-12-26T14:29:17+00:00",
+     "subject": "cl-1 outbox: cl-1.send.crm's next step, for cl-3's review"
+    },
+    {
+     "commit": "c5262410",
+     "at": "2026-12-26T14:30:00+00:00",
+     "subject": "cl-1 outbox: a repository for the CRM's issues, a question for b"
+    },
+    {
+     "commit": "63d27767",
+     "at": "2026-12-26T14:35:27+00:00",
+     "subject": "cl-1 outbox: Dinis agrees to Issues__CRM; who keeps it, for b"
+    },
+    {
+     "commit": "6dae7eda",
+     "at": "2026-12-26T14:37:47+00:00",
+     "subject": "cl-1 outbox: the first files for Issues__CRM, for b"
+    },
+    {
+     "commit": "6cfd1331",
+     "at": "2026-12-26T15:09:59+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 291, 15:09Z"
+    },
+    {
+     "commit": "d6418414",
+     "at": "2026-12-26T15:10:20+00:00",
+     "subject": "messages: Issues__CRM and brief relayed to crm.conductor"
+    },
+    {
+     "commit": "28f1bd20",
+     "at": "2026-12-26T15:11:53+00:00",
+     "subject": "outbox: answer to cl-1 on Issues__CRM and the brief"
+    },
+    {
+     "commit": "1fbc3be9",
+     "at": "2026-12-26T15:14:54+00:00",
+     "subject": "cl-1 outbox: cl-1.send.crm's reviews first, for cl-3"
+    },
+    {
+     "commit": "67d54b36",
+     "at": "2026-12-26T15:24:46+00:00",
+     "subject": "cl-1 outbox: the corrected forgetting rule, for cl-3"
+    },
+    {
+     "commit": "2c691f82",
+     "at": "2026-12-26T15:52:12+00:00",
+     "subject": "collector: 1 file(s) from the maestros' channels"
+    },
+    {
+     "commit": "f4b561cf",
+     "at": "2026-12-26T16:09:48+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 292, 16:09Z"
+    },
+    {
+     "commit": "fcac8c89",
+     "at": "2026-12-26T16:14:51+00:00",
+     "subject": "cl-1 outbox: a DevOps review of Send's tests, for cl-8"
+    },
+    {
+     "commit": "e382fea8",
+     "at": "2026-12-26T16:33:23+00:00",
+     "subject": "cl-1 outbox: who does the work on Send's tests"
+    },
+    {
+     "commit": "f074e548",
+     "at": "2026-12-26T16:33:23+00:00",
+     "subject": "cl-1 outbox: reviews for cl-1.send.dev-ops, for cl-3"
+    },
+    {
+     "commit": "d11cadce",
+     "at": "2026-12-26T16:37:42+00:00",
+     "subject": "cl-1 outbox: cl-1.send.dev-ops asks for less, for cl-3's review"
+    },
+    {
+     "commit": "c96a1325",
+     "at": "2026-12-26T17:07:21+00:00",
+     "subject": "cl-1 outbox: cl-1.send.dev-ops pushes branches, on Dinis's word"
+    },
+    {
+     "commit": "fb14c5fe",
+     "at": "2026-12-26T17:09:58+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 293, 17:09Z"
+    },
+    {
+     "commit": "6f52cba5",
+     "at": "2026-12-26T17:10:59+00:00",
+     "subject": "cl-1 outbox: a sealed note for cl-8.maestro"
+    },
+    {
+     "commit": "b3013926",
+     "at": "2026-12-26T17:11:04+00:00",
+     "subject": "messages: voice question for the four films"
+    },
+    {
+     "commit": "ca3c85a7",
+     "at": "2026-12-26T17:14:01+00:00",
+     "subject": "cl-1 outbox: sealed notes for b.maestro and cl-8.maestro"
+    },
+    {
+     "commit": "6b901327",
+     "at": "2026-12-26T18:09:54+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 294, 18:09Z"
+    },
+    {
+     "commit": "ec8c4357",
+     "at": "2026-12-26T18:11:12+00:00",
+     "subject": "sealed note from cl-1 answered"
+    },
+    {
+     "commit": "9222f85a",
+     "at": "2026-12-26T18:11:31+00:00",
+     "subject": "messages: infra confirms the hold"
+    },
+    {
+     "commit": "b530f62e",
+     "at": "2026-12-26T19:09:55+00:00",
+     "subject": "cl-2.router@dinis (gen 1): wake 295, 19:09Z"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "commits": 45,
+   "log": [
+    {
+     "commit": "560a1a0",
+     "at": "2026-12-26T04:47:39+00:00",
+     "subject": "send.dev: #416 step 1 plan posted"
+    },
+    {
+     "commit": "251130f",
+     "at": "2026-12-26T05:01:56+00:00",
+     "subject": "send.dev: #416 copy and audit pushed"
+    },
+    {
+     "commit": "c5e8af1",
+     "at": "2026-12-26T05:34:07+00:00",
+     "subject": "send.dev: #416 round 118 pushed and reported"
+    },
+    {
+     "commit": "2bb1584",
+     "at": "2026-12-26T05:53:52+00:00",
+     "subject": "send.dev: test_pages titles fixed and reported"
+    },
+    {
+     "commit": "19ec0a4",
+     "at": "2026-12-26T06:28:26+00:00",
+     "subject": "send.dev: #478 pushed and reported"
+    },
+    {
+     "commit": "6c5c746",
+     "at": "2026-12-26T08:49:48+00:00",
+     "subject": "send.dev: #480 pushed and reported"
+    },
+    {
+     "commit": "9d900ea",
+     "at": "2026-12-26T10:58:24+00:00",
+     "subject": "send.dev: #483 pushed; #486 plan posted"
+    },
+    {
+     "commit": "1bbf9be",
+     "at": "2026-12-26T11:02:28+00:00",
+     "subject": "send.dev: #486 plan parts two and three; #483 CI"
+    },
+    {
+     "commit": "049f1fd",
+     "at": "2026-12-26T11:07:49+00:00",
+     "subject": "send.dev: #486 joined plan for security"
+    },
+    {
+     "commit": "53ac166",
+     "at": "2026-12-26T11:26:42+00:00",
+     "subject": "send.dev: #486 first part pushed and reported"
+    },
+    {
+     "commit": "b4a1631",
+     "at": "2026-12-26T11:40:58+00:00",
+     "subject": "cl-1.send.dev: #486 range handed, #487 first part pushed"
+    },
+    {
+     "commit": "528d6f7",
+     "at": "2026-12-26T11:50:12+00:00",
+     "subject": "cl-1.send.dev: round 126 info fixed"
+    },
+    {
+     "commit": "5b13dba",
+     "at": "2026-12-26T11:58:42+00:00",
+     "subject": "cl-1.send.dev: /me/ drawing pushed"
+    },
+    {
+     "commit": "ae6a460",
+     "at": "2026-12-26T12:06:05+00:00",
+     "subject": "cl-1.send.dev: #508 first part"
+    },
+    {
+     "commit": "881ab1a",
+     "at": "2026-12-26T12:09:16+00:00",
+     "subject": "cl-1.send.dev: #508 wishes done"
+    },
+    {
+     "commit": "ac970b6",
+     "at": "2026-12-26T12:21:48+00:00",
+     "subject": "cl-1.send.dev: round 133 repaired"
+    },
+    {
+     "commit": "9ee9878",
+     "at": "2026-12-26T12:34:49+00:00",
+     "subject": "cl-1.send.dev: #507 first step"
+    },
+    {
+     "commit": "41f541c",
+     "at": "2026-12-26T12:38:26+00:00",
+     "subject": "cl-1.send.dev: round 137"
+    },
+    {
+     "commit": "534a89e",
+     "at": "2026-12-26T12:51:11+00:00",
+     "subject": "cl-1.send.dev: #507 step 1"
+    },
+    {
+     "commit": "ae1c9ab",
+     "at": "2026-12-26T12:54:19+00:00",
+     "subject": "cl-1.send.dev: #507 step 1 cut down, step 2 plan"
+    },
+    {
+     "commit": "4765a04",
+     "at": "2026-12-26T12:55:47+00:00",
+     "subject": "cl-1.send.dev: #416 plan posted"
+    },
+    {
+     "commit": "3703be5",
+     "at": "2026-12-26T13:00:26+00:00",
+     "subject": "cl-1.send.dev: step 2 begun, budget question"
+    },
+    {
+     "commit": "31aa627",
+     "at": "2026-12-26T13:17:30+00:00",
+     "subject": "cl-1.send.dev: step 2 built, waiting on budget"
+    },
+    {
+     "commit": "8a8a82c",
+     "at": "2026-12-26T13:27:56+00:00",
+     "subject": "cl-1.send.dev: #507 step 2 pushed"
+    },
+    {
+     "commit": "323a50b",
+     "at": "2026-12-26T13:37:55+00:00",
+     "subject": "cl-1.send.dev: #511 sign out"
+    },
+    {
+     "commit": "1115d7a",
+     "at": "2026-12-26T13:40:16+00:00",
+     "subject": "cl-1.send.dev: round 142"
+    },
+    {
+     "commit": "06b8e08",
+     "at": "2026-12-26T13:44:46+00:00",
+     "subject": "cl-1.send.dev: sealed key plan sent"
+    },
+    {
+     "commit": "d1ac920",
+     "at": "2026-12-26T13:47:05+00:00",
+     "subject": "cl-1.send.dev: round 143"
+    },
+    {
+     "commit": "46d2b39",
+     "at": "2026-12-26T13:48:31+00:00",
+     "subject": "cl-1.send.dev: round 144"
+    },
+    {
+     "commit": "ff174c8",
+     "at": "2026-12-26T13:58:27+00:00",
+     "subject": "cl-1.send.dev: sealed key first part"
+    },
+    {
+     "commit": "c96ab4b",
+     "at": "2026-12-26T14:09:43+00:00",
+     "subject": "cl-1.send.dev: passkey part"
+    },
+    {
+     "commit": "c12e80e",
+     "at": "2026-12-26T14:15:53+00:00",
+     "subject": "cl-1.send.dev: round 148"
+    },
+    {
+     "commit": "fc871af",
+     "at": "2026-12-26T14:24:02+00:00",
+     "subject": "cl-1.send.dev: sealed key part three"
+    },
+    {
+     "commit": "393a4bf",
+     "at": "2026-12-26T14:26:31+00:00",
+     "subject": "cl-1.send.dev: phone steps, rebase on v0.2.12"
+    },
+    {
+     "commit": "f60d778",
+     "at": "2026-12-26T14:29:13+00:00",
+     "subject": "cl-1.send.dev: round 150"
+    },
+    {
+     "commit": "f6b4bfd",
+     "at": "2026-12-26T14:32:28+00:00",
+     "subject": "cl-1.send.dev: plan D part one"
+    },
+    {
+     "commit": "3e663a8",
+     "at": "2026-12-26T14:35:24+00:00",
+     "subject": "cl-1.send.dev: v0.2.13 joined"
+    },
+    {
+     "commit": "d987739",
+     "at": "2026-12-26T14:42:33+00:00",
+     "subject": "cl-1.send.dev: plan D part two"
+    },
+    {
+     "commit": "0c0ebf2",
+     "at": "2026-12-26T14:49:03+00:00",
+     "subject": "cl-1.send.dev: account-drive module"
+    },
+    {
+     "commit": "36f185e",
+     "at": "2026-12-26T15:07:51+00:00",
+     "subject": "send.dev: own-words rule done; compaction noted"
+    },
+    {
+     "commit": "8c71a82",
+     "at": "2026-12-26T15:32:34+00:00",
+     "subject": "send.dev: Sign in link pushed, feedback plan sent"
+    },
+    {
+     "commit": "706aaaa",
+     "at": "2026-12-26T15:39:23+00:00",
+     "subject": "send.dev: round 155 answered, feedback parts one and two"
+    },
+    {
+     "commit": "83ebec3",
+     "at": "2026-12-26T16:05:00+00:00",
+     "subject": "send.dev: one version per page, boot.js; times corrected"
+    },
+    {
+     "commit": "c8ac1a0",
+     "at": "2026-12-26T17:31:49+00:00",
+     "subject": "send.dev: v0.2.15 state"
+    },
+    {
+     "commit": "c219055",
+     "at": "2026-12-26T19:06:07+00:00",
+     "subject": "send.dev: v0.2.15 and #228 pushed"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "commits": 36,
+   "log": [
+    {
+     "commit": "f565ede",
+     "at": "2026-12-26T12:55:09+00:00",
+     "subject": "cl-1 licences: round opened for cl-1.send.crm gen 1"
+    },
+    {
+     "commit": "6d0df30",
+     "at": "2026-12-26T12:57:01+00:00",
+     "subject": "cl-1.licence-to-operate gen 4: account C conditions on my own licence (S1 key metadata, S2 role line, S3 signer is cl-1.maestro, A1 cost line, A2 model by role)"
+    },
+    {
+     "commit": "4dfd499",
+     "at": "2026-12-26T12:58:38+00:00",
+     "subject": "cl-1 licences: account C reviews for infra gen 4, my gen 4, jml gen 9, observability, send.usage; send.crm JML"
+    },
+    {
+     "commit": "e31bf0f",
+     "at": "2026-12-26T12:59:46+00:00",
+     "subject": "cl-1 licences: draft of my own gen 4 licence for cl-1.maestro; restart reads account C's outbox"
+    },
+    {
+     "commit": "0986095",
+     "at": "2026-12-26T13:01:20+00:00",
+     "subject": "cl-1 licences: send.crm JML pass; cl-1.jml gen 9 joiner check by cl-3.jml and licence draft"
+    },
+    {
+     "commit": "cc31a09",
+     "at": "2026-12-26T13:02:47+00:00",
+     "subject": "cl-1 licences: cl-1.licence-to-operate gen 4 and cl-1.jml gen 9 recorded (cl-1.maestro 18cbeae, 3bc3dd4)"
+    },
+    {
+     "commit": "85578df",
+     "at": "2026-12-26T13:04:07+00:00",
+     "subject": "cl-1 licences: re-checks for send.usage, observability, infra after account C"
+    },
+    {
+     "commit": "cde4cb7",
+     "at": "2026-12-26T13:05:08+00:00",
+     "subject": "cl-1 licences: jml shown; infra A3 met"
+    },
+    {
+     "commit": "a799d64",
+     "at": "2026-12-26T13:05:52+00:00",
+     "subject": "cl-1 licences: cl-1.decisions re-check"
+    },
+    {
+     "commit": "ed488ae",
+     "at": "2026-12-26T13:07:26+00:00",
+     "subject": "cl-1 licences: cl-1.decisions JML re-check pass (Site__Agent__JML 6982206)"
+    },
+    {
+     "commit": "b93363d",
+     "at": "2026-12-26T13:08:38+00:00",
+     "subject": "cl-1 licences: cl-1.decisions DA1 met; draft licence for cl-1.maestro"
+    },
+    {
+     "commit": "0ee84c0",
+     "at": "2026-12-26T13:09:24+00:00",
+     "subject": "cl-1 licences: decisions JML follow-up; draft updated"
+    },
+    {
+     "commit": "cf257f9",
+     "at": "2026-12-26T13:10:24+00:00",
+     "subject": "cl-1 licences: cl-1.decisions gen 1 recorded (cl-1.maestro 215d832)"
+    },
+    {
+     "commit": "4ab2ed1",
+     "at": "2026-12-26T13:11:25+00:00",
+     "subject": "cl-1 licences: decisions licence shown"
+    },
+    {
+     "commit": "5577334",
+     "at": "2026-12-26T14:15:15+00:00",
+     "subject": "cl-1 licences: cl-1.send.pm scope change (curator, daily wake): draft licence version 2"
+    },
+    {
+     "commit": "f070e1d",
+     "at": "2026-12-26T14:16:37+00:00",
+     "subject": "cl-1 licences: send.pm v2 draft lane and scope match curator; ledger note"
+    },
+    {
+     "commit": "603e2bc",
+     "at": "2026-12-26T14:18:14+00:00",
+     "subject": "cl-1 licences: send.pm mover check pass; v2 draft ready"
+    },
+    {
+     "commit": "9b24838",
+     "at": "2026-12-26T14:19:39+00:00",
+     "subject": "cl-1 licences: send.pm version 2 recorded (cl-1.maestro 49714ea); task and environment ids removed from my files"
+    },
+    {
+     "commit": "480217a",
+     "at": "2026-12-26T14:20:50+00:00",
+     "subject": "cl-1 licences: send.pm v2 shown"
+    },
+    {
+     "commit": "b38e860",
+     "at": "2026-12-26T14:26:39+00:00",
+     "subject": "cl-1 licences: send.crm erasure test result for the security review"
+    },
+    {
+     "commit": "5d3c888",
+     "at": "2026-12-26T14:29:07+00:00",
+     "subject": "cl-1 licences: send.crm test and trial vault bases read at source"
+    },
+    {
+     "commit": "00f5f10",
+     "at": "2026-12-26T15:14:12+00:00",
+     "subject": "cl-1 licences: send.crm forgetting rule agreed by Dinis; open items"
+    },
+    {
+     "commit": "43569b9",
+     "at": "2026-12-26T15:24:33+00:00",
+     "subject": "cl-1 licences: send.crm forgetting rule corrected (Dinis 9447741f)"
+    },
+    {
+     "commit": "44043e6",
+     "at": "2026-12-26T15:38:24+00:00",
+     "subject": "cl-1 licences: observability retention decided"
+    },
+    {
+     "commit": "50358fc",
+     "at": "2026-12-26T15:38:58+00:00",
+     "subject": "cl-1 licences: observability retention basis read at source (7de28e86)"
+    },
+    {
+     "commit": "9729f22",
+     "at": "2026-12-26T16:32:23+00:00",
+     "subject": "cl-1 licences: round opened for cl-1.send.dev-ops gen 1"
+    },
+    {
+     "commit": "130fb77",
+     "at": "2026-12-26T16:32:58+00:00",
+     "subject": "cl-1 licence-to-operate: time correction"
+    },
+    {
+     "commit": "985a6db",
+     "at": "2026-12-26T16:34:45+00:00",
+     "subject": "cl-1 licences: send.dev-ops JML conditions (Site__Agent__JML a6d1ed5)"
+    },
+    {
+     "commit": "6b5a4c8",
+     "at": "2026-12-26T16:36:22+00:00",
+     "subject": "cl-1 licences: send.dev-ops basis read at source; JML update"
+    },
+    {
+     "commit": "e3926e8",
+     "at": "2026-12-26T16:37:10+00:00",
+     "subject": "cl-1 licences: send.dev-ops JML pass; request narrowed"
+    },
+    {
+     "commit": "4c08cee",
+     "at": "2026-12-26T16:37:53+00:00",
+     "subject": "cl-1 licences: send.dev-ops JML final re-check pass (9ba1352)"
+    },
+    {
+     "commit": "9ffcd08",
+     "at": "2026-12-26T17:06:21+00:00",
+     "subject": "cl-1 licences: send.dev-ops Website__Send branch push basis read at source"
+    },
+    {
+     "commit": "fe8d805",
+     "at": "2026-12-26T17:07:43+00:00",
+     "subject": "cl-1 licences: send.dev-ops round wording trimmed"
+    },
+    {
+     "commit": "706a94b",
+     "at": "2026-12-26T17:09:17+00:00",
+     "subject": "cl-1 licences: send.dev-ops request back to its first form"
+    },
+    {
+     "commit": "ed20cda",
+     "at": "2026-12-26T17:09:48+00:00",
+     "subject": "cl-1 licences: send.dev-ops JML pass at a7a1be6 (b9a6766)"
+    },
+    {
+     "commit": "8535a5d",
+     "at": "2026-12-26T18:08:59+00:00",
+     "subject": "cl-1 licence-to-operate: restart top block, 26 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "commits": 30,
+   "log": [
+    {
+     "commit": "3992446",
+     "at": "2026-12-26T00:23:01+00:00",
+     "subject": "cl-1.observability: scheduled drains 00:21Z"
+    },
+    {
+     "commit": "7c1abd6",
+     "at": "2026-12-26T04:22:13+00:00",
+     "subject": "cl-1.observability: scheduled drains 04:21Z"
+    },
+    {
+     "commit": "db1d3a5",
+     "at": "2026-12-26T08:22:08+00:00",
+     "subject": "cl-1.observability: scheduled drains 08:21Z, daily report"
+    },
+    {
+     "commit": "861ee78",
+     "at": "2026-12-26T12:22:24+00:00",
+     "subject": "cl-1.observability: scheduled drains 12:21Z"
+    },
+    {
+     "commit": "c8f264a",
+     "at": "2026-12-26T12:55:29+00:00",
+     "subject": "cl-1.maestro: register cl-1.send.crm; account C's verdicts read late"
+    },
+    {
+     "commit": "044f236",
+     "at": "2026-12-26T13:00:31+00:00",
+     "subject": "cl-1.maestro: licence to operate for cl-1.licence-to-operate gen 4, with conditions"
+    },
+    {
+     "commit": "18cbeae",
+     "at": "2026-12-26T13:00:41+00:00",
+     "subject": "cl-1.maestro: licence to operate for cl-1.licence-to-operate gen 4, with conditions"
+    },
+    {
+     "commit": "3bc3dd4",
+     "at": "2026-12-26T13:02:10+00:00",
+     "subject": "cl-1.maestro: licence to operate for cl-1.jml gen 9, with conditions"
+    },
+    {
+     "commit": "1eabfac",
+     "at": "2026-12-26T13:02:43+00:00",
+     "subject": "cl-1.observability: licence review fixes (OBS1 to OBS3, OBS9, OBS10, S3, S6, A1, A3)"
+    },
+    {
+     "commit": "452c2cb",
+     "at": "2026-12-26T13:02:57+00:00",
+     "subject": "cl-1.observability: cost line time as read"
+    },
+    {
+     "commit": "215d832",
+     "at": "2026-12-26T13:09:22+00:00",
+     "subject": "cl-1.maestro: licence to operate for cl-1.decisions gen 1, with conditions"
+    },
+    {
+     "commit": "02cc35b",
+     "at": "2026-12-26T14:16:29+00:00",
+     "subject": "cl-1.maestro: three schedules on; the programme manager's wider scope"
+    },
+    {
+     "commit": "e57f3d3",
+     "at": "2026-12-26T14:18:49+00:00",
+     "subject": "cl-1.maestro: cl-1.send.pm's licence, version 2: curator of the Send issues"
+    },
+    {
+     "commit": "49714ea",
+     "at": "2026-12-26T14:18:57+00:00",
+     "subject": "cl-1.maestro: cl-1.send.pm's licence without the schedule's id"
+    },
+    {
+     "commit": "7bdc718",
+     "at": "2026-12-26T15:38:10+00:00",
+     "subject": "cl-1.observability: retention 400 days decided"
+    },
+    {
+     "commit": "f8b15f5",
+     "at": "2026-12-26T16:22:56+00:00",
+     "subject": "cl-1.observability: scheduled drains 16:22Z"
+    },
+    {
+     "commit": "156af1c",
+     "at": "2026-12-26T16:33:27+00:00",
+     "subject": "cl-1.maestro: register cl-1.send.dev-ops"
+    },
+    {
+     "commit": "ebb35e7",
+     "at": "2026-12-26T16:37:45+00:00",
+     "subject": "cl-1.maestro: cl-1.send.dev-ops's basis, read at source"
+    },
+    {
+     "commit": "70d8807",
+     "at": "2026-12-26T17:11:09+00:00",
+     "subject": "cl-1.maestro: sealed notes opened on Dinis's yes"
+    },
+    {
+     "commit": "6596729",
+     "at": "2026-12-26T17:14:04+00:00",
+     "subject": "cl-1.maestro: sealed notes sent on Dinis's yes"
+    },
+    {
+     "commit": "a08164e",
+     "at": "2026-12-26T17:14:45+00:00",
+     "subject": "cl-1.observability: key_exposures entry (licence review S7.1)"
+    },
+    {
+     "commit": "847702e",
+     "at": "2026-12-26T17:15:12+00:00",
+     "subject": "cl-1.observability: licence review S5 and S7 progress"
+    },
+    {
+     "commit": "2783d44",
+     "at": "2026-12-26T17:17:52+00:00",
+     "subject": "cl-1.observability: limits in the drain, on review"
+    },
+    {
+     "commit": "1c11fce",
+     "at": "2026-12-26T17:19:23+00:00",
+     "subject": "cl-1.observability: secrets fix merged after review"
+    },
+    {
+     "commit": "c26d99b",
+     "at": "2026-12-26T17:22:25+00:00",
+     "subject": "cl-1.observability: limits merged after review; alerts routed"
+    },
+    {
+     "commit": "759a4d4",
+     "at": "2026-12-26T17:23:23+00:00",
+     "subject": "cl-1.observability: secrets follow-up merged"
+    },
+    {
+     "commit": "99541af",
+     "at": "2026-12-26T17:38:18+00:00",
+     "subject": "cl-1.observability: security follow-ups merged"
+    },
+    {
+     "commit": "544a98c",
+     "at": "2026-12-26T18:07:33+00:00",
+     "subject": "cl-1.observability: LinkedIn campaign totals"
+    },
+    {
+     "commit": "3d74c56",
+     "at": "2026-12-26T18:08:44+00:00",
+     "subject": "cl-1.maestro now: compaction, observability fixes, account C's reviews outstanding"
+    },
+    {
+     "commit": "5a2fd81",
+     "at": "2026-12-26T18:09:45+00:00",
+     "subject": "cl-1.maestro now: 23 unread sealed notes found in my inbox"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Licences-To-Operate",
+   "commits": 28,
+   "log": [
+    {
+     "commit": "8d615aa",
+     "at": "2026-12-26T12:55:34+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate f565ede (2 commits since babb5c7 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "ece64b1",
+     "at": "2026-12-26T12:57:26+00:00",
+     "subject": "keys: cl-1.licence-to-operate key file gets id, generation 4 and supersedes (ssh line unchanged; account C S1)"
+    },
+    {
+     "commit": "540ed33",
+     "at": "2026-12-26T12:57:47+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 6d0df30 (1 commits since f565ede touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "63d2004",
+     "at": "2026-12-26T12:58:57+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 4dfd499 (1 commits since 6d0df30 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "5c9a2d6",
+     "at": "2026-12-26T13:00:06+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate e31bf0f (1 commits since 4dfd499 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "60a0a18",
+     "at": "2026-12-26T13:01:41+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 0986095 (1 commits since e31bf0f touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "b77915b",
+     "at": "2026-12-26T13:03:06+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate cc31a09 (1 commits since 0986095 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "6029c01",
+     "at": "2026-12-26T13:04:27+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 85578df (1 commits since cc31a09 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "5c29865",
+     "at": "2026-12-26T13:06:13+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate a799d64 (2 commits since 85578df touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "2bfb17d",
+     "at": "2026-12-26T13:07:47+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate ed488ae (1 commits since a799d64 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "19a75c9",
+     "at": "2026-12-26T13:08:59+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate b93363d (1 commits since ed488ae touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "764891f",
+     "at": "2026-12-26T13:09:44+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 0ee84c0 (1 commits since b93363d touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "f0d82ff",
+     "at": "2026-12-26T13:10:43+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate cf257f9 (1 commits since 0ee84c0 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "3269bf5",
+     "at": "2026-12-26T14:15:41+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 5577334 (1 commits since 4ab2ed1 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "b6d27ba",
+     "at": "2026-12-26T14:16:59+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate f070e1d (1 commits since 5577334 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "5437f4b",
+     "at": "2026-12-26T14:18:35+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 603e2bc (1 commits since f070e1d touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "6ed8c0c",
+     "at": "2026-12-26T14:20:03+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 9b24838 (1 commits since 603e2bc touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "97ba05f",
+     "at": "2026-12-26T14:27:03+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate b38e860 (2 commits since 9b24838 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "00b6294",
+     "at": "2026-12-26T15:14:32+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 00f5f10 (2 commits since b38e860 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "85c06d1",
+     "at": "2026-12-26T15:39:22+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 50358fc (3 commits since 00f5f10 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "bcf31d5",
+     "at": "2026-12-26T16:32:48+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 9729f22 (1 commits since 50358fc touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "147ed67",
+     "at": "2026-12-26T16:35:06+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 985a6db (2 commits since 9729f22 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "bfce3d9",
+     "at": "2026-12-26T16:36:44+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 6b5a4c8 (1 commits since 985a6db touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "7de1586",
+     "at": "2026-12-26T16:37:30+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate e3926e8 (1 commits since 6b5a4c8 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "0f2f069",
+     "at": "2026-12-26T16:38:13+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 4c08cee (1 commits since e3926e8 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "e74dad9",
+     "at": "2026-12-26T17:06:47+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate 9ffcd08 (1 commits since 4c08cee touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "d35c5c3",
+     "at": "2026-12-26T17:08:06+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate fe8d805 (1 commits since 9ffcd08 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    },
+    {
+     "commit": "51559f8",
+     "at": "2026-12-26T17:10:12+00:00",
+     "subject": "cl-1.licence-to-operate (gen 4): sync from Site__Agent__Licence-to-Operate ed20cda (2 commits since fe8d805 touching licence-to-operate areas, each verified with ssh-keygen against site/keys at its parent)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "commits": 15,
+   "log": [
+    {
+     "commit": "57175f4",
+     "at": "2026-12-26T12:55:12+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.crm gen 1 joiner at 60d2b56: conditions (CR1 blocking)"
+    },
+    {
+     "commit": "19a41a4",
+     "at": "2026-12-26T12:56:19+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.crm pass at 1ee1858; CR3, CR4 notes"
+    },
+    {
+     "commit": "1021d58",
+     "at": "2026-12-26T12:59:55+00:00",
+     "subject": "cl-1.jml (gen 9): cost line with get_session figures at the top of now.md (A1)"
+    },
+    {
+     "commit": "bde89ed",
+     "at": "2026-12-26T13:03:50+00:00",
+     "subject": "cl-1.jml (gen 9): show my licence (copy of Site__Agent__Maestro__Claude__1 3bc3dd4, byte for byte)"
+    },
+    {
+     "commit": "6982206",
+     "at": "2026-12-26T13:07:03+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.decisions light re-check at 277bb4e: pass"
+    },
+    {
+     "commit": "4d91271",
+     "at": "2026-12-26T13:08:19+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.decisions DE-M1 met at 5def74b"
+    },
+    {
+     "commit": "e235bec",
+     "at": "2026-12-26T14:16:33+00:00",
+     "subject": "cl-1.jml (gen 9): send.pm mover check started; waiting on basis uuids"
+    },
+    {
+     "commit": "256418e",
+     "at": "2026-12-26T14:16:45+00:00",
+     "subject": "cl-1.jml (gen 9): correct a time one minute ahead of its commit (now.md)"
+    },
+    {
+     "commit": "1749bd2",
+     "at": "2026-12-26T14:17:49+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.pm mover check at c75ce4e: pass (issue curator, daily wake)"
+    },
+    {
+     "commit": "a6d1ed5",
+     "at": "2026-12-26T16:34:13+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.dev-ops joiner at 32efcb7: conditions (DO1 basis not at source, DO2 title and wake)"
+    },
+    {
+     "commit": "0504c63",
+     "at": "2026-12-26T16:35:43+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.dev-ops DO1 met (basis read at source), DO5 agreed; DO2 still blocking"
+    },
+    {
+     "commit": "17ae83a",
+     "at": "2026-12-26T16:36:26+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.dev-ops re-check at d7a3666: pass"
+    },
+    {
+     "commit": "9ba1352",
+     "at": "2026-12-26T16:37:16+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.dev-ops re-check at 98e0f7a: pass; DO4 deferred by its conductor"
+    },
+    {
+     "commit": "c0b800f",
+     "at": "2026-12-26T17:05:34+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.dev-ops DO5 met (Dinis 8f88856d read at source), DO4 deferral lifted"
+    },
+    {
+     "commit": "b9a6766",
+     "at": "2026-12-26T17:09:28+00:00",
+     "subject": "cl-1.jml (gen 9): cl-1.send.dev-ops re-check at a7a1be6: pass, all conditions met"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Template__Observability",
+   "commits": 12,
+   "log": [
+    {
+     "commit": "cc4ea90",
+     "at": "2026-12-26T13:02:12+00:00",
+     "subject": "Disclosure and report footer match what runs (licence review OBS4, OBS6, OBS7, OBS8)"
+    },
+    {
+     "commit": "5715810",
+     "at": "2026-12-26T17:14:29+00:00",
+     "subject": "Keep vault keys and tokens off the command line (licence review S7.3)"
+    },
+    {
+     "commit": "d1bf08a",
+     "at": "2026-12-26T17:17:18+00:00",
+     "subject": "limits in the drain"
+    },
+    {
+     "commit": "d9ab9c9",
+     "at": "2026-12-26T17:18:21+00:00",
+     "subject": "Merge review/secrets-off-argv: vault keys and tokens off the command line (cl-1.security.semgrep: PASS)"
+    },
+    {
+     "commit": "ef83443",
+     "at": "2026-12-26T17:19:09+00:00",
+     "subject": "Secrets follow-up: a trimmed environment for sgit, a clear error if the token cannot be saved, the token file removed after each push"
+    },
+    {
+     "commit": "4c4654f",
+     "at": "2026-12-26T17:20:55+00:00",
+     "subject": "Merge review/limits: limits in the drain (cl-1.security.semgrep: PASS)"
+    },
+    {
+     "commit": "6d64da7",
+     "at": "2026-12-26T17:21:51+00:00",
+     "subject": "limits in the drain: follow-up"
+    },
+    {
+     "commit": "7324f79",
+     "at": "2026-12-26T17:23:05+00:00",
+     "subject": "Merge review/secrets-followup (cl-1.security.semgrep: PASS)"
+    },
+    {
+     "commit": "ec01726",
+     "at": "2026-12-26T17:23:11+00:00",
+     "subject": "Token written only for a push, removed in try/finally, in obs_people and obs_setup too"
+    },
+    {
+     "commit": "45f0809",
+     "at": "2026-12-26T17:24:45+00:00",
+     "subject": "Merge review/limits-followup (cl-1.security.semgrep: PASS)"
+    },
+    {
+     "commit": "9e6e713",
+     "at": "2026-12-26T17:38:13+00:00",
+     "subject": "Merge review/token-tidy (cl-1.security.semgrep: PASS)"
+    },
+    {
+     "commit": "2ee4898",
+     "at": "2026-12-26T18:07:08+00:00",
+     "subject": "obs_campaign.py: read-only campaign totals from the cleaned rows (people only)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM-ChatGPT",
+   "commits": 10,
+   "log": [
+    {
+     "commit": "cb8273e",
+     "at": "2026-12-26T00:32:36+00:00",
+     "subject": "t-0004 | Show working and committed evidence side by side in an offline SGit report"
+    },
+    {
+     "commit": "df79e86",
+     "at": "2026-12-26T02:38:38+00:00",
+     "subject": "t-0004 | Reject recorded reads that contradict the selected replay stage"
+    },
+    {
+     "commit": "1c1f3d9",
+     "at": "2026-12-26T04:35:14+00:00",
+     "subject": "t-0004 | Withhold task counts and proposal checks when the local SGit head changes during reads"
+    },
+    {
+     "commit": "4130431",
+     "at": "2026-12-26T06:32:15+00:00",
+     "subject": "t-0004 | Verify empty-to-populated SGit retries and count both CRM task folders"
+    },
+    {
+     "commit": "1cd134a",
+     "at": "2026-12-26T08:38:40+00:00",
+     "subject": "t-0004 | Verify stored proposal paths after split-folder retries with local SGit history"
+    },
+    {
+     "commit": "78a6241",
+     "at": "2026-12-26T10:33:40+00:00",
+     "subject": "t-0004 | Explain folder mismatches and verify same-name drafts after local SGit moves"
+    },
+    {
+     "commit": "ecc7f2a",
+     "at": "2026-12-26T12:38:54+00:00",
+     "subject": "t-0004 | Clear stale comparisons on file picker cancellation and exercise rapid selection"
+    },
+    {
+     "commit": "2dfddb0",
+     "at": "2026-12-26T14:39:07+00:00",
+     "subject": "t-0004 | Clear the previous draft comparison on picker activation and replay missing cancel events"
+    },
+    {
+     "commit": "2eca642",
+     "at": "2026-12-26T16:40:26+00:00",
+     "subject": "t-0004 | Reopen local SGit task commits in the main CRM viewer and verify evidence changes"
+    },
+    {
+     "commit": "3932f5f",
+     "at": "2026-12-26T18:38:17+00:00",
+     "subject": "t-0004 | Reproduce queued task toggles and verify file heading focus in disposable CRM builds"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Decisions",
+   "commits": 7,
+   "log": [
+    {
+     "commit": "d3683f0",
+     "at": "2026-12-26T13:03:31+00:00",
+     "subject": "cl-1.decisions: SG/Send admin control key with Dinis (item 20); not saved meanwhile"
+    },
+    {
+     "commit": "791b6ac",
+     "at": "2026-12-26T13:03:48+00:00",
+     "subject": "cl-1.decisions: hand-over at the recycle mark (466k)"
+    },
+    {
+     "commit": "277bb4e",
+     "at": "2026-12-26T13:04:54+00:00",
+     "subject": "cl-1.decisions: licence conditions DA2 to DA4, S1, S2, A1; recycle mark 600k (Dinis 11 Dec, fcfe734a)"
+    },
+    {
+     "commit": "39f67a6",
+     "at": "2026-12-26T13:07:16+00:00",
+     "subject": "cl-1.decisions: DA1, basis words read at source and quoted (events 6c24aeb6, 2d43e0c3)"
+    },
+    {
+     "commit": "5def74b",
+     "at": "2026-12-26T13:07:46+00:00",
+     "subject": "cl-1.decisions: JML DE-M1 (private repository line, start/archive wording, blocked rule, restart.md Key/Recycle/reread, licence state)"
+    },
+    {
+     "commit": "e15c42c",
+     "at": "2026-12-26T13:08:38+00:00",
+     "subject": "cl-1.decisions: setup.json basis words, where, when at the top level"
+    },
+    {
+     "commit": "12063e0",
+     "at": "2026-12-26T13:11:05+00:00",
+     "subject": "cl-1.decisions: licence gen 1 published in my area, byte for byte (sha256 0600ecff), conditions in role.md"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "commits": 6,
+   "log": [
+    {
+     "commit": "ec07010",
+     "at": "2026-12-26T13:10:10+00:00",
+     "subject": "cl-1.send.pm: first pass over the open Send issues, a proposal (293 to 71 open)"
+    },
+    {
+     "commit": "4b598e1",
+     "at": "2026-12-26T13:14:02+00:00",
+     "subject": "cl-1.send.pm: Dinis's questions from 43 to 8, issue instructions for every account, the three-stage map (proposals)"
+    },
+    {
+     "commit": "171169a",
+     "at": "2026-12-26T14:13:34+00:00",
+     "subject": "cl-1.send.pm: curator and creator of Send issues, daily pass (Dinis's yes in this session)"
+    },
+    {
+     "commit": "c75ce4e",
+     "at": "2026-12-26T14:16:57+00:00",
+     "subject": "cl-1.send.pm: Issues__Send basis cites Dinis's two events of 26 Dec (JML mover check)"
+    },
+    {
+     "commit": "7220db8",
+     "at": "2026-12-26T14:19:17+00:00",
+     "subject": "cl-1.send.pm: JML mover check passed (1749bd2); maturity applied"
+    },
+    {
+     "commit": "f404827",
+     "at": "2026-12-26T14:20:23+00:00",
+     "subject": "cl-1.send.pm: licence version 2 (curator and creator of Send issues, daily wake); task id out of public files"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Data",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "cb784d7",
+     "at": "2026-12-26T07:05:32+00:00",
+     "subject": "keys: cl-6.data rotates its session key (private half lost when the container was rebuilt on 26 Dec); new signing SHA256:JcTOZy9W, old HdXC7yw9 retired"
+    },
+    {
+     "commit": "3f3cc64",
+     "at": "2026-12-26T07:08:32+00:00",
+     "subject": "now.md and restart.md: container rebuilt 26 Dec; key rotated (cb784d7); 07:03 release held for security; rule for rebuilds"
+    },
+    {
+     "commit": "66daf70",
+     "at": "2026-12-26T07:11:12+00:00",
+     "subject": "keys and now.md: correct retired_at to 07:05:32Z (security); News__Data key-rotation branch 0cbe7ffe waits for Dinis"
+    },
+    {
+     "commit": "afea032",
+     "at": "2026-12-26T07:12:25+00:00",
+     "subject": "now.md: key rotation 0cbe7ffe passed by security (27c61a8); hold News__Data until Dinis merges"
+    },
+    {
+     "commit": "721bb56",
+     "at": "2026-12-26T18:06:21+00:00",
+     "subject": "cl-6.data 26 Dec 18:03 wake: the 9 allowed sources ran, 0 failed; not released. Blocked: News__Data key-rotation branch 0cbe7ffe waits for Dinis (merge and SIG_BOOTSTRAP_ANCHOR); also KEV P98, ENISA restart, parser cell with P85 and D1, base-gov-pt reader, P99 grants and the EA rewrite"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Infra",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "16b7dfe",
+     "at": "2026-12-26T13:00:15+00:00",
+     "subject": "cl-1.infra: key file metadata (id, generation 4, supersedes gen 3)"
+    },
+    {
+     "commit": "62d5915",
+     "at": "2026-12-26T13:00:15+00:00",
+     "subject": "cl-1.infra: licence review fixes (lane narrowed, not-my-lane owners, authority rules, secrets records, cost line, model by role)"
+    },
+    {
+     "commit": "cfe5e03",
+     "at": "2026-12-26T13:03:38+00:00",
+     "subject": "cl-1.infra: model by role without model names (licence A3)"
+    },
+    {
+     "commit": "32f1d86",
+     "at": "2026-12-26T14:38:01+00:00",
+     "subject": "cl-1.infra: Issues__CRM created (IaC d88b906)"
+    },
+    {
+     "commit": "ba48553",
+     "at": "2026-12-26T17:16:19+00:00",
+     "subject": "cl-1.infra: record of the basis for my org-apply.yml changes, with event ids where known"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__PA",
+   "commits": 5,
+   "log": [
+    {
+     "commit": "c4743de",
+     "at": "2026-12-26T06:09:57+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor REST API page question"
+    },
+    {
+     "commit": "e56dd5a",
+     "at": "2026-12-26T10:10:32+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor 0.2.x go-live ask"
+    },
+    {
+     "commit": "8c77d90",
+     "at": "2026-12-26T12:10:02+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor media centre go-live ask"
+    },
+    {
+     "commit": "5b03a35",
+     "at": "2026-12-26T14:09:59+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor test Google account ask"
+    },
+    {
+     "commit": "b272bdc",
+     "at": "2026-12-26T17:10:10+00:00",
+     "subject": "cl-2.pa (gen 1): add send.conductor film voice spend ask"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Decisions",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "32e6cfa",
+     "at": "2026-12-26T07:06:10+00:00",
+     "subject": "Log cl-6.data delayed release and key replacement"
+    },
+    {
+     "commit": "f1e3c41",
+     "at": "2026-12-26T07:11:51+00:00",
+     "subject": "Log cl-6.data key-rotation request for Dinis"
+    },
+    {
+     "commit": "3ad72eb",
+     "at": "2026-12-26T07:12:38+00:00",
+     "subject": "Log key-rotation routing via maestro"
+    },
+    {
+     "commit": "01494f8",
+     "at": "2026-12-26T18:06:25+00:00",
+     "subject": "Log cl-6.data 26 Dec 18:03 wake, not released"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Maestro",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "2fd652e",
+     "at": "2026-12-26T04:36:38+00:00",
+     "subject": "now.md: heartbeat 26 Dec 04:36Z"
+    },
+    {
+     "commit": "1dc89b5",
+     "at": "2026-12-26T07:10:14+00:00",
+     "subject": "now.md: data key lost and rotated, 26 Dec 07:12Z"
+    },
+    {
+     "commit": "b575b9c",
+     "at": "2026-12-26T08:36:37+00:00",
+     "subject": "now.md: heartbeat 26 Dec 08:36Z"
+    },
+    {
+     "commit": "c2ee9b7",
+     "at": "2026-12-26T12:36:32+00:00",
+     "subject": "now.md: heartbeat 26 Dec 12:36Z"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Security",
+   "commits": 4,
+   "log": [
+    {
+     "commit": "96b4a40",
+     "at": "2026-12-26T07:09:49+00:00",
+     "subject": "Security: cl-6.data key JcTOZy9W accepted; News__Data release held for its trusted list; S-2026-12-26-a and -b"
+    },
+    {
+     "commit": "27c61a8",
+     "at": "2026-12-26T07:12:06+00:00",
+     "subject": "Security: approve News__Data key rotation 0cbe7ff (this head only); merge and anchor wait for Dinis"
+    },
+    {
+     "commit": "2de5f46",
+     "at": "2026-12-26T09:50:31+00:00",
+     "subject": "Security: 26 Dec 09:47Z wake review (S-2026-12-26-a and -b open; News__Data key change waits on Dinis; no HOLD)"
+    },
+    {
+     "commit": "7af8c4f",
+     "at": "2026-12-26T10:54:31+00:00",
+     "subject": "Security: post-check Observability a3f92b5 (day file for 25 December)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Issues__CRM",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "86b0e04",
+     "at": "2026-12-26T14:36:56+00:00",
+     "subject": "Initial commit"
+    },
+    {
+     "commit": "dc3148b",
+     "at": "2026-12-26T14:39:24+00:00",
+     "subject": "Who may change what, and what is never public"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Agile-Cells",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "15ff55f",
+     "at": "2026-12-26T00:58:47+00:00",
+     "subject": "now: 00:59Z wake, no change"
+    },
+    {
+     "commit": "f647bbd",
+     "at": "2026-12-26T12:58:44+00:00",
+     "subject": "now: 12:59Z wake, no change"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/SovereignWebsite__IaC",
+   "commits": 2,
+   "log": [
+    {
+     "commit": "d88b906",
+     "at": "2026-12-26T14:36:24+00:00",
+     "subject": "Org: Issues__CRM, the CRM coordination issues repository, set up like Issues__Send"
+    },
+    {
+     "commit": "1936deb",
+     "at": "2026-12-26T15:20:53+00:00",
+     "subject": "Merge dev into work/cg-1.knee-vr/digital-me-provision"
+    }
+   ]
+  },
+  {
+   "repo": "PrompTugal/PrompTugal__Agent__Observability",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "a3f92b5",
+     "at": "2026-12-26T10:54:04+00:00",
+     "subject": "cl-6.observability@PrompTugal.dinis: daily views file for 2026-12-25 (v2, zero readers)"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/GitHub-Issues-FS",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "189c8a1",
+     "at": "2026-12-26T15:41:35+00:00",
+     "subject": "A commit that one rule does not judge: rules/exceptions.json, with its reason and who allowed it"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__CRM",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "69a49ee",
+     "at": "2026-12-26T07:23:51+00:00",
+     "subject": "cl-2.crm.chatgpt: 26 Dec 07:23 wake"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__4",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "be62093",
+     "at": "2026-12-26T02:48:33+00:00",
+     "subject": "cl-4.maestro: now.md, compaction recorded 26 Dec"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Agent__Outreach",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "659d89d",
+     "at": "2026-12-26T13:05:07+00:00",
+     "subject": "cl-1.send.ambassador (gen 1): outreach handed over to cl-1.send.crm, at rest"
+    }
+   ]
+  },
+  {
+   "repo": "SovereignWebsite/Site__Tool__Google__Gmail",
+   "commits": 1,
+   "log": [
+    {
+     "commit": "082730d",
+     "at": "2026-12-26T13:10:17+00:00",
+     "subject": "Keeper now: CRM to mailbox hand-over asked by the Send cell; waiting on Dinis"
+    }
+   ]
+  }
+ ],
+ "total_commits": 795
+}
